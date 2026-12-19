@@ -30,11 +30,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _grammatica_ankers import OUD_ANKER_NAAR_NIEUW  # noqa: E402
+from gemeen import BRON_NIEUW_DIR, REPO_ROOT, ZINNEN_CSV, lees_csv  # noqa: E402
 
-ROOT = Path(__file__).resolve().parents[2]
-CSV_PATH = ROOT / "assets/zinnen/zinnen.csv"
+ROOT = REPO_ROOT
+CSV_PATH = ZINNEN_CSV
 GRAMMATICA_MD = ROOT / "_ai/grammatica.md"
-BRON_NIEUW = ROOT / "bron/nieuw"
+BRON_NIEUW = BRON_NIEUW_DIR
 
 _HOOFDSTUK_KOP_RE = re.compile(r"^#{2,3}\s+Hoofdstuk\s+(\d+)\b", re.MULTILINE)
 _SECTIE_KOP_RE = re.compile(r"^###\s+(\d+\.\d+)\b", re.MULTILINE)
@@ -124,10 +125,9 @@ def load_bron_nieuw_vocab(boek_rows: list[dict]) -> set[str]:
         pad = BRON_NIEUW / fname
         if not pad.exists():
             continue
-        with pad.open(encoding="utf-8-sig", newline="") as f:
-            for r in csv.DictReader(f):
-                for c in cols:
-                    add_forms(r.get(c) or "")
+        for r in lees_csv(pad, vereist=False):
+            for c in cols:
+                add_forms(r.get(c) or "")
 
     for row in boek_rows:
         add_forms(row.get("tarifit") or "")

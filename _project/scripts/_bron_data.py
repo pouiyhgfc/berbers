@@ -6,27 +6,21 @@ voor een refactor die niets aan gedrag toevoegt).
 """
 from __future__ import annotations
 
-import csv
 import sys
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
-ZINNEN_CSV = REPO_ROOT / "assets" / "zinnen" / "zinnen.csv"
-WOORDENLIJST_CSV = REPO_ROOT / "assets" / "woordenlijst" / "woordenlijst.csv"
-MORFEMEN_CSV = REPO_ROOT / "bron" / "morfemen.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gemeen import (  # noqa: E402
+    MORFEMEN_CSV,
+    REPO_ROOT,
+    WOORDENLIJST_CSV,
+    ZINNEN_CSV,
+    lees_csv,
+    parse_tags,
+    tarifit_tokens,
+)
 
 CEFR_RANG = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
-
-
-def parse_tags(tags: str) -> dict[str, str]:
-    out: dict[str, str] = {}
-    for part in tags.split(";"):
-        part = part.strip()
-        if not part or ":" not in part:
-            continue
-        k, _, v = part.partition(":")
-        out[k.strip()] = v.strip()
-    return out
 
 
 def zin_sorteersleutel(row: dict) -> tuple[int, int]:
@@ -42,30 +36,24 @@ def zin_sorteersleutel(row: dict) -> tuple[int, int]:
 
 def laad_zinnen() -> tuple[dict[str, list[dict]], dict[str, dict]]:
     """Geeft (context_index, id_index) van assets/zinnen/zinnen.csv."""
-    if not ZINNEN_CSV.exists():
-        sys.exit(f"FOUT: {ZINNEN_CSV} ontbreekt")
     context_index: dict[str, list[dict]] = {}
     id_index: dict[str, dict] = {}
-    with ZINNEN_CSV.open(encoding="utf-8-sig", newline="") as f:
-        for row in csv.DictReader(f):
-            tags = parse_tags(row.get("tags", ""))
-            zin_id = tags.get("id")
-            context = tags.get("context")
-            entry = {**row, "id": zin_id, "context": context}
-            if zin_id:
-                id_index[zin_id] = entry
-            if context:
-                context_index.setdefault(context, []).append(entry)
+    for row in lees_csv(ZINNEN_CSV):
+        tags = parse_tags(row.get("tags", ""))
+        zin_id = tags.get("id")
+        context = tags.get("context")
+        entry = {**row, "id": zin_id, "context": context}
+        if zin_id:
+            id_index[zin_id] = entry
+        if context:
+            context_index.setdefault(context, []).append(entry)
     for rows in context_index.values():
         rows.sort(key=zin_sorteersleutel)
     return context_index, id_index
 
 
 def laad_woordenlijst() -> list[dict]:
-    if not WOORDENLIJST_CSV.exists():
-        sys.exit(f"FOUT: {WOORDENLIJST_CSV} ontbreekt")
-    with WOORDENLIJST_CSV.open(encoding="utf-8-sig", newline="") as f:
-        return list(csv.DictReader(f))
+    return lees_csv(WOORDENLIJST_CSV)
 
 
 def woordenlijst_lemma_index(rows: list[dict]) -> dict[str, dict]:
@@ -92,32 +80,26 @@ def woordenlijst_lemma_index(rows: list[dict]) -> dict[str, dict]:
 
 
 def laad_morfemen() -> list[dict]:
-    if not MORFEMEN_CSV.exists():
-        return []
-    with MORFEMEN_CSV.open(encoding="utf-8-sig", newline="") as f:
-        return list(csv.DictReader(f))
+    return lees_csv(MORFEMEN_CSV, vereist=False)
 
 
 def laad_gemaakte_zinnen() -> dict[str, list[dict]]:
     """Indexeert enkelvoudige `gemaakt (patroon)`-zinnen met niet-lege NL en EN op woord-id."""
-    if not ZINNEN_CSV.exists():
-        sys.exit(f"FOUT: {ZINNEN_CSV} ontbreekt")
     index: dict[str, list[dict]] = {}
-    with ZINNEN_CSV.open(encoding="utf-8-sig", newline="") as f:
-        for row in csv.DictReader(f):
-            if row.get("bron") != "gemaakt (patroon)":
-                continue
-            if not (row.get("nl") or "").strip() or not (row.get("en") or "").strip():
-                continue
-            woord_tags = [
-                p.strip().split(":", 1)[1].strip()
-                for p in (row.get("tags") or "").split(";")
-                if p.strip().startswith("woord:")
-            ]
-            if len(woord_tags) == 1 and woord_tags[0]:
-                index.setdefault(woord_tags[0], []).append({**row, "id": None, "context": None})
-            elif len(woord_tags) == 2 and all(woord_tags):
-                index.setdefault(f"{woord_tags[0]}+{woord_tags[1]}", []).append({**row, "id": None, "context": None})
+    for row in lees_csv(ZINNEN_CSV):
+        if row.get("bron") != "gemaakt (patroon)":
+            continue
+        if not (row.get("nl") or "").strip() or not (row.get("en") or "").strip():
+            continue
+        woord_tags = [
+            p.strip().split(":", 1)[1].strip()
+            for p in (row.get("tags") or "").split(";")
+            if p.strip().startswith("woord:")
+        ]
+        if len(woord_tags) == 1 and woord_tags[0]:
+            index.setdefault(woord_tags[0], []).append({**row, "id": None, "context": None})
+        elif len(woord_tags) == 2 and all(woord_tags):
+            index.setdefault(f"{woord_tags[0]}+{woord_tags[1]}", []).append({**row, "id": None, "context": None})
     return index
 
 
@@ -253,27 +235,6 @@ def boekpagina(resolved: list[dict], prefix: str = "boek p.") -> str:
     if len(paginas) == 1:
         return f"{prefix}{next(iter(paginas))}"
     return f"{prefix}{min(paginas)}–{max(paginas)}"
-
-
-# '[' en ']' zijn redactionele groeperingshaken om frasen heen (zinnen.csv markeert er
-# bijzinnen mee) — geen onderdeel van de Tarifit-vorm, dus splitsen. Zelfde keuze als in
-# _gen_common.py, dat ze al van de tokenrand stript.
-_TAR_SPLIT_CHARS = ' \t\n.,;:!?()«»„“”[]'
-
-
-def tarifit_tokens(tekst: str) -> list[str]:
-    tokens: list[str] = []
-    huidig = []
-    for ch in tekst:
-        if ch in _TAR_SPLIT_CHARS:
-            if huidig:
-                tokens.append("".join(huidig))
-                huidig = []
-        else:
-            huidig.append(ch)
-    if huidig:
-        tokens.append("".join(huidig))
-    return [t.strip("-") for t in tokens if t.strip("-")]
 
 
 def kernwoorden_auto(resolved: list[dict], lemma_index: dict[str, dict]) -> list[dict]:

@@ -148,4 +148,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - Engelse versies aangemaakt in `bron/lessen/en/36.md` t/m `38.md` met Engelse titels/doelen en identieke Tarifit-tokens voor strikte pariteit.
 - `plan/VRAGEN.md` aangevuld met punten uit blok 8 (`nenṭeq`/`nḍeq`, `aṛebbi`/`aabbi`, `waṭṭas`/`aṭṭaṣ` en de splitsing les 37 vs. `lezen.html`) en tabel `Stand` bijgewerkt naar `klaar` (fase 5 compleet).
 
+## Revamp fase 6a (2026-12-19)
+- Oude plannen/notities (`PLAN-HERSTRUCTURERING.md`, `TODO-TAALCHECK.md`, `INVENTARIS.md`, 10 oude plannen in `plan/`), losse werkbestanden in `_project/` (`_handoff.md`, `_boek-tekst.txt`, `_classify-overrides.csv`, `_oefeningen-blocks.txt`, `generated/`) en 20 eenmalige scripts uit `_project/scripts/` verplaatst naar `_project/archief/` (niets gewist).
+- Gedeelde module `_project/scripts/gemeen.py` aangemaakt (paden, `lees_csv`, `parse_tags`, `normaliseer_tarifit`, `tar_tokens`, `tarifit_tokens`) en aangesloten in 8 actieve scripts zonder gedragswijziging.
+- `Makefile` opgeruimd met 12 werkende doelen en één regel uitleg per doel (inclusief `grammatica`, `woordenlijst`, `zinnen-maken` en `links`).
+- Aantal actieve bestanden (excl. `.git/`, `__pycache__/`, `_project/archief/`): van **245** naar **198** (root `.md`: 5 → 2; `plan/`: 12 → 2; `_project/scripts/`: 40 → 21; `_project/generated/`: 11 → 0).
+- Alle 13 scripts + `_ai/`-driftcheck slagen met nul diff in `nl/`, `en/`, `assets/`, `styles.css` en `_ai/`; 6 voor/na-schermafbeeldingen vergeleken (4 exact byte-identiek, `zinnen` 0,0% diff, `index` zelfde afmeting met max 11/255 compositing-verschil). Tabel `Stand` bijgewerkt naar `sessie 6a klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

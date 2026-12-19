@@ -22,12 +22,14 @@ CSV-schema (koprij verplicht, 8 kolommen):
 Draaien:  python _project/scripts/gen_zinnen_md.py
 """
 
-import csv
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-CSV_PATH = ROOT / "assets/zinnen/zinnen.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gemeen import REPO_ROOT, ZINNEN_CSV, lees_csv  # noqa: E402
+
+ROOT = REPO_ROOT
+CSV_PATH = ZINNEN_CSV
 OUT_PATH = ROOT / "_ai/zinnen.md"
 
 VERPLICHT = {"tarifit", "nl", "en"}  # kolommen moeten bestaan; per rij: tarifit + (nl of en)
@@ -71,26 +73,21 @@ def load_rows() -> list[dict]:
         print(f"  LET OP: {CSV_PATH.relative_to(ROOT)} bestaat nog niet — lege zinnenbank.")
         return []
     rows: list[dict] = []
-    with open(CSV_PATH, encoding="utf-8-sig", newline="") as f:
-        reader = csv.DictReader(f)
-        missing = VERPLICHT - set(reader.fieldnames or [])
-        if missing:
-            sys.exit(f"FOUT: zinnen.csv mist verplichte kolom(men): {sorted(missing)}")
-        for i, row in enumerate(reader, start=2):
-            tarifit = (row.get("tarifit") or "").strip()
-            nl = (row.get("nl") or "").strip()
-            en = (row.get("en") or "").strip()
-            if not tarifit and not nl and not en:
-                continue  # lege regel
-            if not tarifit or not (nl or en):
-                sys.exit(
-                    f"FOUT: regel {i} mist tarifit of een vertaling (nl of en) — "
-                    "repareer de CSV, ik vul niets aan."
-                )
-            if tarifit == "tarifit":
-                print(f"  Overgeslagen: dubbele koprij op regel {i}.")
-                continue
-            rows.append(row)
+    for i, row in enumerate(lees_csv(CSV_PATH, verplicht=VERPLICHT), start=2):
+        tarifit = (row.get("tarifit") or "").strip()
+        nl = (row.get("nl") or "").strip()
+        en = (row.get("en") or "").strip()
+        if not tarifit and not nl and not en:
+            continue  # lege regel
+        if not tarifit or not (nl or en):
+            sys.exit(
+                f"FOUT: regel {i} mist tarifit of een vertaling (nl of en) — "
+                "repareer de CSV, ik vul niets aan."
+            )
+        if tarifit == "tarifit":
+            print(f"  Overgeslagen: dubbele koprij op regel {i}.")
+            continue
+        rows.append(row)
     return rows
 
 

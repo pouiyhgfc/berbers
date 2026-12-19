@@ -28,9 +28,12 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-BRON_NIEUW = ROOT / "bron" / "nieuw"
-OUT_CSV = ROOT / "assets" / "zinnen" / "zinnen.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gemeen import BRON_NIEUW_DIR, REPO_ROOT, ZINNEN_CSV, lees_csv  # noqa: E402
+
+ROOT = REPO_ROOT
+BRON_NIEUW = BRON_NIEUW_DIR
+OUT_CSV = ZINNEN_CSV
 
 OUT_HEADER = ["tarifit", "nl", "en", "gloss", "hoofdstuk", "les", "bron", "tags"]
 _TOKEN_SPLIT_RE = re.compile(r"[\s,?!.…«»„“”\"\[\]()]+")
@@ -41,8 +44,7 @@ _TOKEN_SPLIT_RE = re.compile(r"[\s,?!.…«»„“”\"\[\]()]+")
 # ---------------------------------------------------------------------------
 
 def load_csv(name: str) -> list[dict]:
-    with (BRON_NIEUW / name).open(encoding="utf-8-sig", newline="") as f:
-        return list(csv.DictReader(f))
+    return lees_csv(BRON_NIEUW / name)
 
 
 def build_vocab(woorden, naamw, bijv, verv, werkw, boek_rows) -> set[str]:

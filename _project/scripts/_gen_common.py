@@ -21,9 +21,12 @@ een token, dan faalt de round-trip-check.
 
 import re
 import sys
-import unicodedata
+from pathlib import Path
 
 from bs4 import BeautifulSoup, NavigableString, Tag
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gemeen import EDGE_PUNCT_HTML, _strip_edges, tar_tokens  # noqa: E402, F401
 
 # ---------------------------------------------------------------------------
 # Banner (stap 3.4)
@@ -41,34 +44,10 @@ def banner(src: str, script: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Tarifit-tokenizer — één definitie voor beide kanten van de round-trip
+# Tarifit-tokenizer — herëxporteerd uit gemeen.py (één definitie voor beide kanten)
 # ---------------------------------------------------------------------------
 
-# Edge-leestekens die we van de RAND van een token strippen. Bewust géén '(' ')' '/' '-' :
-# die zitten binnenin echte Tarifit-vormen (bv. xa(d), m(u)-, bu-/m(u)-, ad-) en mogen niet weg.
-# '[' en ']' zijn groeperingshaken om frasen heen → wél van de rand strippen.
-_EDGE_PUNCT = set('"“”„‘’,.;:?!…·→—–~[]')
-
-
-def _strip_edges(token: str) -> str:
-    return token.strip("".join(_EDGE_PUNCT))
-
-
-def tar_tokens(text: str) -> set[str]:
-    """
-    Canonieke Tarifit-tokenverzameling uit een stuk tekst (inhoud van één of meer tar-spans,
-    of de tekst tussen backticks in de markdown). Splitst op whitespace, normaliseert
-    rand-leestekens en Unicode (NFC), laat lege/puur-leesteken-tokens vallen.
-
-    Deze functie is met OPZET identiek voor HTML en markdown — alleen zo vergelijkt de
-    round-trip-check dezelfde normalisatie aan beide kanten.
-    """
-    tokens: set[str] = set()
-    for raw in text.split():
-        tok = _strip_edges(unicodedata.normalize("NFC", raw))
-        if tok and any(ch.isalpha() for ch in tok):
-            tokens.add(tok)
-    return tokens
+_EDGE_PUNCT = set(EDGE_PUNCT_HTML)
 
 
 def tar_tokens_from_html(main: Tag) -> set[str]:

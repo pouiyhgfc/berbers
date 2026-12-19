@@ -27,14 +27,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bron_data import laad_gemaakte_zinnen, laad_morfemen, tarifit_tokens  # noqa: E402
 from _manifest import Manifest, ManifestError, load_manifest  # noqa: E402
 from _grammatica_ankers import map_anker  # noqa: E402
+from gemeen import REPO_ROOT, WOORDENLIJST_CSV, ZINNEN_CSV, lees_csv, parse_tags  # noqa: E402
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
 LESSEN_DIR = REPO_ROOT / "bron" / "lessen"
 KAARTEN_DIR = REPO_ROOT / "bron" / "kaarten"
 SELECTIES_DIR = REPO_ROOT / "bron" / "selecties"
-ZINNEN_CSV = REPO_ROOT / "assets" / "zinnen" / "zinnen.csv"
 ZINNEN_OUD_CSV = REPO_ROOT / "_project" / "archief" / "zinnen-oud.csv"
-WOORDENLIJST_CSV = REPO_ROOT / "assets" / "woordenlijst" / "woordenlijst.csv"
 UITLEG_HTML = REPO_ROOT / "nl" / "uitleg.html"
 GRAMMAR_HTML = REPO_ROOT / "en" / "grammar.html"
 
@@ -80,33 +78,19 @@ class Fouten:
         return len(self.items)
 
 
-def parse_tags(tags: str) -> dict[str, str]:
-    out: dict[str, str] = {}
-    for part in tags.split(";"):
-        part = part.strip()
-        if not part or ":" not in part:
-            continue
-        k, _, v = part.partition(":")
-        out[k.strip()] = v.strip()
-    return out
-
-
 def laad_zinnen() -> tuple[dict[str, list[dict]], dict[str, dict]]:
     """Geeft (context_index, id_index) van assets/zinnen/zinnen.csv."""
-    if not ZINNEN_CSV.exists():
-        sys.exit(f"FOUT: {ZINNEN_CSV} ontbreekt")
     context_index: dict[str, list[dict]] = {}
     id_index: dict[str, dict] = {}
-    with ZINNEN_CSV.open(encoding="utf-8-sig", newline="") as f:
-        for row in csv.DictReader(f):
-            tags = parse_tags(row.get("tags", ""))
-            zin_id = tags.get("id")
-            context = tags.get("context")
-            entry = {**row, "id": zin_id, "context": context}
-            if zin_id:
-                id_index[zin_id] = entry
-            if context:
-                context_index.setdefault(context, []).append(entry)
+    for row in lees_csv(ZINNEN_CSV):
+        tags = parse_tags(row.get("tags", ""))
+        zin_id = tags.get("id")
+        context = tags.get("context")
+        entry = {**row, "id": zin_id, "context": context}
+        if zin_id:
+            id_index[zin_id] = entry
+        if context:
+            context_index.setdefault(context, []).append(entry)
     return context_index, id_index
 
 

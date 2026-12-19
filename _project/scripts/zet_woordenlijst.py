@@ -15,11 +15,14 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-NIEUW_CSV = ROOT / "bron" / "nieuw" / "woorden.csv"
-OUDE_EXTRA_CSV = ROOT / "bron" / "nieuw" / "oude-site-woorden.csv"
-EN_CSV = ROOT / "bron" / "nieuw" / "woorden-en.csv"
-OUT_CSV = ROOT / "assets" / "woordenlijst" / "woordenlijst.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gemeen import BRON_NIEUW_DIR, REPO_ROOT, WOORDENLIJST_CSV, lees_csv  # noqa: E402
+
+ROOT = REPO_ROOT
+NIEUW_CSV = BRON_NIEUW_DIR / "woorden.csv"
+OUDE_EXTRA_CSV = BRON_NIEUW_DIR / "oude-site-woorden.csv"
+EN_CSV = BRON_NIEUW_DIR / "woorden-en.csv"
+OUT_CSV = WOORDENLIJST_CSV
 
 OUT_HEADER = [
     "tarifit",
@@ -44,18 +47,12 @@ def slug(waarde: str) -> str:
 
 
 def load_en_map() -> dict[str, str]:
-    if not EN_CSV.exists():
-        sys.exit(f"FOUT: {EN_CSV} ontbreekt")
     out: dict[str, str] = {}
-    with EN_CSV.open(encoding="utf-8-sig", newline="") as f:
-        reader = csv.DictReader(f)
-        if not {"key", "en"} <= set(reader.fieldnames or []):
-            sys.exit(f"FOUT: {EN_CSV} mist kolommen key/en (gevonden: {reader.fieldnames})")
-        for row in reader:
-            k = (row.get("key") or "").strip()
-            v = (row.get("en") or "").strip()
-            if k:
-                out[k] = v
+    for row in lees_csv(EN_CSV, verplicht={"key", "en"}):
+        k = (row.get("key") or "").strip()
+        v = (row.get("en") or "").strip()
+        if k:
+            out[k] = v
     return out
 
 
@@ -69,39 +66,37 @@ def main() -> int:
     missing_en: list[str] = []
 
     n_nieuw = 0
-    with NIEUW_CSV.open(encoding="utf-8-sig", newline="") as f:
-        for row in csv.DictReader(f):
-            wid = row["id"]
-            en = en_map.get(wid, "").strip()
-            if not en:
-                missing_en.append(f"{wid} ({row['nl']})")
-            cefr = row["niveau"].strip()
-            ws = row["woordsoort"]
-            thema = row["thema"]
-            tags = (
-                f"tarifit::cefr::{cefr} "
-                f"tarifit::woordsoort::{slug(ws)} "
-                f"tarifit::thema::{slug(thema)}"
-            )
-            out_rows.append([
-                row["tarifit"],
-                row["nl"],
-                en,
-                cefr,
-                ws,
-                thema,
-                tags,
-                row["andere_versies"],
-                row["meervoud"],
-                row["vrouwelijk"],
-                wid,
-            ])
-            n_nieuw += 1
+    for row in lees_csv(NIEUW_CSV):
+        wid = row["id"]
+        en = en_map.get(wid, "").strip()
+        if not en:
+            missing_en.append(f"{wid} ({row['nl']})")
+        cefr = row["niveau"].strip()
+        ws = row["woordsoort"]
+        thema = row["thema"]
+        tags = (
+            f"tarifit::cefr::{cefr} "
+            f"tarifit::woordsoort::{slug(ws)} "
+            f"tarifit::thema::{slug(thema)}"
+        )
+        out_rows.append([
+            row["tarifit"],
+            row["nl"],
+            en,
+            cefr,
+            ws,
+            thema,
+            tags,
+            row["andere_versies"],
+            row["meervoud"],
+            row["vrouwelijk"],
+            wid,
+        ])
+        n_nieuw += 1
 
     n_extra = 0
     n_skipped = 0
-    with OUDE_EXTRA_CSV.open(encoding="utf-8-sig", newline="") as f:
-        for i, row in enumerate(csv.DictReader(f), start=1):
+    for i, row in enumerate(lees_csv(OUDE_EXTRA_CSV), start=1):
             besluit = (row.get("besluit") or "").strip().lower()
             if besluit.startswith("zelfde als ") or besluit in {"weg", "verwijderen", "skip"}:
                 n_skipped += 1

@@ -12,7 +12,7 @@ Doel: de cursus gebruikt overal de nieuwe, gecontroleerde woorden, vormen, zinne
 | 3 | Nieuwe zinnen erin + zinnenmaker | 2 | klaar |
 | 4 | Nieuwe grammatica-pagina | 1–2 | klaar |
 | 5 | Lessen herschrijven, per blok | 8 | klaar |
-| 6 | Code opruimen | 2 | open |
+| 6 | Code opruimen | 2 | sessie 6a klaar |
 | 7 | Eindcontrole | 1 | open |
 
 Werk de kolom Status bij aan het eind van elke sessie.
