@@ -2,55 +2,63 @@
 id: 33
 slug: mm-twa
 blok: 7
-titel: "mm- en twa-"
-doel: "Middel- en passiefvormen herkennen."
-grammatica: [s4-2]
+titel: "Werkwoorden met mm- en twa-"
+titel_en: "Verbs with mm- and twa-"
+doel: "'Elkaar' en 'gedaan worden' herkennen met mm- en twa-."
+doel_en: "Recognize 'each other' and passive forms with mm- and twa-."
+grammatica: [h9]
 zinnen:
+  - ids: [p53-07, p53-08, p53-10, p53-17, p53-18, p53-12, p53-15, p53-16, p54-14, p54-16, p54-17, p54-18, p54-19, p55-03, p55-09]
+verdieping_zinnen:
   - context: "the-middle-prefix-mm-"
   - context: "the-passive-prefix-twa-"
   - context: "combined-derivations"
-kernwoorden: auto
+kernwoorden: [mřaɣa, mneɣ, ixef, ayawya, mmenḍaa, mmenz, twaẓẓu, twacc, caaz, afeǧaḥ, iyyaa, ssemneɣ]
 status: af
 ---
-Na de causatief van les 32 nog twee voorvoegsels: `mm-` voor "elkaar" en `twa-` voor "gedaan worden".
+Na `ss-` uit les 32 leer je nog twee handige voorstukjes: `mm-` voor "elkaar" (en soms "gedaan worden") en `twa-` voor "gedaan worden".
 
 ### `mm-` — elkaar
 
-Het middenvoorvoegsel maakt van een handeling iets wederzijds:
+Met `mm-` geef je aan dat twee of meer mensen iets bij elkaar doen:
 
-| Basis | Met `mm-` |
+| Basiswerkwoord | Met `mm-` |
 | --- | --- |
 | `řaɣa` "roepen" | `mřaɣa` "elkaar roepen" |
 | `nɣ` "doden" | `mneɣ` "vechten" (letterlijk: elkaar doden) |
 | `wweṯ` "slaan" | `mřewṯa` "elkaar slaan" |
 | `aḏes` "dichtbij zijn" | `mřaḏas` "dicht bij elkaar zijn" |
 
-Wederkerigheid kan ook zonder voorvoegsel, met een los woord: `nraja ayawya` en `nraja ijjen d wenneyni` betekenen allebei "wij wachtten op elkaar". En voor "zichzelf" gebruik je `ixef` "hoofd": `yewta ixef nnes` — "hij sloeg zichzelf".
+Je kunt "elkaar" ook met losse woorden zeggen: `nṛaja ayawya` en `nṛaja ijjen ḏ wenneɣni` betekenen allebei "wij wachtten op elkaar". En voor "zichzelf" gebruik je `ixef` ("hoofd"): `yewṯa ixef nnes` — "hij sloeg zichzelf".
 
-### Dezelfde vorm, passieve betekenis
+### Dezelfde vorm, maar dan "gedaan worden"
 
-Soms levert `mm-` (of de variant met *n-*) geen "elkaar" maar "gedaan worden" op: `ndaa` "gooien" → `mmenḍaa` "gegooid worden"; `ḏfes` "vouwen" → `nneḍfes` "gevouwen worden"; `aazem` "openen" → `nnuaẓem` "geopend worden".
+Soms geeft `mm-` (of een variant met *n-*) geen "elkaar", maar "gedaan worden": `nḍaa` "gooien" → `mmenḍaa` "gegooid worden"; `ḍfes` "vouwen" → `nneḍfes` "gevouwen worden"; `aaẓem` "openen" → `nnuaẓem` "geopend worden".
 
-En let op wat het aspect toevoegt — perfectief tegenover imperfectief geeft een betekenisverschil dat het Nederlands met een heel ander woord maakt:
+Let ook op het verschil tussen iets dat klaar is en iets dat steeds/mogelijk geldt:
 
-- `temmenz ttumuhin-nni` — "de auto **is verkocht**"
-- `tetmenza ttumubin-nni` — "de auto **is verkoopbaar**"
+- `ṯemmenz ṭṭumuḇin-nni` — "de auto **is verkocht**"
+- `ṯetmenza ṭṭumuḇin-nni` — "de auto **is verkoopbaar**"
 
-### `twa-` — de echte passief
+### `twa-` — echt "gedaan worden"
 
-`ẓẓu` "planten" → `ṯwazzu` "geplant worden"; `cc` "eten" → `ṯwacc` "gegeten worden".
+Met `twa-` maak je duidelijk dat iets wordt gedaan: `ẓẓu` "planten" → `twaẓẓu` "geplant worden"; `cc` "eten" → `twacc` "gegeten worden".
 
-> **Beperking** — bij `twa-` kun je niet vermelden dóór wie de handeling gedaan werd. Alleen "X werd gedaan", nooit "…door de man".
+> **Let op** — bij `twa-` zeg je niet *door wie* het gebeurde. Alleen "het werd geplant", nooit "door de boer".
 
-Bij werkwoorden die zowel met als zonder lijdend voorwerp kunnen, ontstaat een drietrapsverschil:
+Bij werkwoorden die je met én zonder lijdend voorwerp kunt gebruiken, geeft dat drie mooie nuances:
 
-- `icaaz ufeǧah iyyaa` — "de boer ploegde het veld"
+- `icaaz ufeǧaḥ iyyaa` — "de boer ploegde het veld"
 - `icaaz yiyyaa` — "het veld is geploegd" (toestand)
-- `yetwacaaz yiyyaa` — "het veld is geploegd" (met nadruk op de handeling)
+- `yetwacaaz yiyyaa` — "het veld is geploegd" (nadruk op de handeling)
 
-### Stapelen maar
+### Voorstukjes stapelen
 
-De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten rennen" → `ṯwasizzeř` "gemaakt worden om te rennen". Of andersom: `neɣ` "doden" → `mneɣ` "vechten" → `ssemneɣ` "laten vechten"; `ṛqa` "ontmoeten" → `mseřqa` "elkaar ontmoeten" → `semserqa` "elkaar laten ontmoeten".
+Je kunt `ss-`, `mm-` en `twa-` zelfs op elkaar stapelen:
+
+- `azzeř` "rennen" → `ssizzeř` "laten rennen" → `twasizzeř` "aan het rennen gezet worden"
+- `neɣ` "doden" → `mneɣ` "vechten" → `ssemneɣ` "laten vechten"
+- `řqa` "ontmoeten" → `mseřqa` "elkaar ontmoeten" → `semseřqa` "elkaar laten ontmoeten"
 
 {{zinnen}}
 {{kernwoorden}}

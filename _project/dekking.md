@@ -35,10 +35,10 @@
 | 29 | willen-kunnen | 15 | 12 | 0 | af | — |
 | 30 | relatieven | 15 | 10 | 0 | af | — |
 | 31 | cleft | 14 | 10 | 0 | af | — |
-| 32 | causatief | 19 | 16 | 0 | af | — |
-| 33 | mm-twa | 41 | 36 | 0 | af | — |
-| 34 | keelklanken | 14 | 6 | 0 | af | — |
-| 35 | geminatie | 25 | 11 | 0 | af | — |
+| 32 | causatief | 15 | 12 | 0 | af | — |
+| 33 | mm-twa | 15 | 12 | 0 | af | — |
+| 34 | keelklanken | 15 | 11 | 0 | af | — |
+| 35 | geminatie | 15 | 11 | 0 | af | — |
 | 36 | dialogen | 70 | 75 | 0 | af | — |
 | 37 | sprookje | 96 | 93 | 0 | concept | — |
 | 38 | izran | 42 | 77 | 0 | af | — |
@@ -47,16 +47,13 @@
 
 | contextstring | geclaimd door |
 |---|---|
-| assimilations-with-t-and-t | 35 |
 | back-consonants | 34 |
 | cleft-constructions | 31 |
-| combined-derivations | 33 |
 | dialogues | 36 |
 | direct-object-relatives | 30 |
 | emphasizers | 15 |
 | focalization:-cleft-sentences | 31 |
 | free-pronouns | 03 |
-| geminated-consonants | 35 |
 | indefinite-relatives | 30 |
 | indirect-object-relatives | 30 |
 | l-and-r | 04 |
@@ -64,7 +61,6 @@
 | lack-of-spirantization-after-alveolar-nasals | 34 |
 | lack-of-spirantization-in-word-final-consonant-clusters | 34 |
 | numerals | 17 |
-| other-consonant-assimilations | 35 |
 | pharyngealization | 34 |
 | prepositional-relatives | 30 |
 | r-and-rr | 04 |
@@ -72,10 +68,6 @@
 | state | 13 |
 | stops-and-spirantized-consonants | 34 |
 | subject-relatives | 30 |
-| the-causative-prefix-ss- | 32 |
-| the-middle-prefix-mm- | 33 |
-| the-passive-prefix-twa- | 33 |
-| transitivity-and-valency | 32 |
 | vowels | 02 |
 
 ## Gedeelde claims

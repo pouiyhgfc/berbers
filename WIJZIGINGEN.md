@@ -134,4 +134,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `plan/VRAGEN.md` aangevuld met punten uit blok 6 (`tajaa`/`ttajaa`, `aɣrum`/`aɣṛum`, `ṯewwaaṯ`/`ṯawwuaṯ`).
 - Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 6/8 klaar`.
 
+## Revamp fase 5, blok 7 (2026-12-19)
+- Lessen 32–35 (`bron/lessen/32-causatief.md` t/m `35-geminatie.md`) herschreven in gewone taal (hoofdstuk 9 en 2 van `bron/nieuw/grammatica.md`), zonder onverklaarde vaktermen en met spelling uit `bron/nieuw/`.
+- Oude OCR- en spelfouten in de uitleg hersteld (o.a. `iaḍ`/`ssiaḍ`, `ssiḏef`, `aqḇuc`, `ṭṭumuḇin-nni`, `yeddakkʷař`, `yemřec`/`imeǧec`, `ẓṛixṯ`, `t tamɣaaṯ`, `ḏegg ifri`, `ḏeggʷ funas`).
+- Per les 15 hoofdzinnen (lessen 32 en 34 met `gemaakt`-zinnen; lessen 33 en 35 met boekzinnen), 11–12 kernwoorden en overige boekzinnen ontdubbeld in **Verdieping** (les 34 toont alle 14 boekzinnen + 1 `gemaakt` direct).
+- Engelse versies aangemaakt in `bron/lessen/en/32.md` t/m `35.md` met Engelse titels/doelen en identieke Tarifit-tokens voor strikte pariteit.
+- `plan/VRAGEN.md` aangevuld met spelling- en vertaalpunten uit blok 7 (`sekkaa`/`ssekkaa`, `nɣ`/`neɣ`, `nẓum`/`zum`, `yeŋwa`/`yeŋʷa`, `p24-01`, `p54-06`, `p54-10`) en tabel `Stand` bijgewerkt naar `blok 7/8 klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

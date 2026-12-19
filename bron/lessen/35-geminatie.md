@@ -2,51 +2,56 @@
 id: 35
 slug: geminatie
 blok: 7
-titel: "Verdubbeling & versmelting"
-doel: "Geminaten en assimilaties herkennen."
-grammatica: [s2-6, s2-8]
+titel: "Verdubbeling en samensmelting"
+titel_en: "Doubled sounds and sound blending"
+doel: "Verdubbelde medeklinkers en samengesmolten woorden herkennen."
+doel_en: "Recognize doubled consonants and blended words."
+grammatica: [h2]
 zinnen:
+  - ids: [p27-05, p27-06, p28-02, p28-03, p28-06, p28-07, p28-08, p28-09, p29-01, p29-02, p30-06, p30-07, p30-09, p30-10, p30-11]
+verdieping_zinnen:
   - context: "geminated-consonants"
   - context: "assimilations-with-t-and-t"
   - context: "other-consonant-assimilations"
-kernwoorden: auto
+kernwoorden: [zḏeɣ, nḍu, neɣ, mřec, weḍḍaa, ẓaa, ṯamɣaaṯ, ifri, aḏraa, afunas, ffeɣ]
 status: af
 ---
-Twee klankverschijnselen die je overal tegenkomt: medeklinkers die verdubbelen, en woorden die aan elkaar plakken.
+Twee dingen die je in gesproken Tarifit overal hoort: medeklinkers die dubbel worden uitgesproken, en woorden die aan elkaar vastsmelten.
 
-### Verdubbeling doet grammaticaal werk
+### Verdubbeling verandert de betekenis
 
-Een verdubbelde medeklinker is in Tarifit geen toevallige uitspraakvariant — het is vaak hét verschil tussen perfectief en imperfectief (les 07). Kijk maar:
+Een dubbele medeklinker is in het Tarifit geen toeval — het is vaak precies het verschil tussen eenmalig of afgerond en "steeds / altijd" (les 07). Kijk maar:
 
-| Perfectief | Imperfectief | Betekenis |
+| Enkel | Dubbel (altijd / steeds) | Betekenis |
 | --- | --- | --- |
-| `yezdeɣ` | `izeddeɣ` | hij woont / woont altijd |
-| `yendu` | `inettu` | hij sprong / springt altijd |
-| `yenɣa` | `ineqq` | hij doodde / doodt altijd |
-| `yemfes` | `imedzes` | hij trouwde / trouwt altijd |
+| `yezḏeɣ` | `izeddeɣ` | hij woont / hij woont altijd |
+| `yenḍu` | `ineṭṭu` | hij sprong / hij springt altijd |
+| `yenɣa` | `ineqq` | hij doodde / hij doodt altijd |
+| `yemřec` | `imeǧec` | hij trouwde / hij trouwt altijd |
 
-Steeds diezelfde ingreep: een medeklinker in het midden wordt zwaarder, en de handeling wordt een gewoonte.
+Steeds hetzelfde principe: de zachte of enkele medeklinker in het midden wordt hard en zwaar (`ḏ` wordt *dd*, `ḍ` wordt een dubbele `ṭ`, `ɣ` wordt *qq*, `ř` wordt `ǧ`), en de handeling wordt een gewoonte.
 
-### Klanken die elkaar aanpassen
+### Klanken die samensmelten
 
-Botsen twee klanken bij een woordgrens, dan versmelten ze. Het pijltje `<` in deze voorbeelden laat zien wat de oorspronkelijke vorm was:
+Botsen twee klanken op een woordgrens, dan vloeien ze vaak samen tot één nieuwe klank:
 
-- `zrixt (< *zriɣ-t)` — "ik zag hem": de `ɣ` en de *t* worden samen een *x*
-- `t tamɣaat (< d tamɣaat)` — "het is een vrouw": de `d` past zich aan de volgende *t* aan
-- `attawi (< *a d-tawi)` — "zij zal hierheen brengen"
+- `ẓṛixṯ` (uit `*ẓṛiɣ-ṯ`) — "ik zag hem": `ɣ` en `ṯ` worden samen `x` + `ṯ`
+- `t tamɣaaṯ` (uit `ḏ ṯamɣaaṯ`) — "het is een vrouw": `ḏ` en `ṯ` worden samen twee harde *t*'s
+- `attawi` (uit `a d-ṯawi`) — "zij zal hierheen brengen"
+- `a teffeɣ` (uit `aḏ ṯeffeɣ`) en `a neffeɣ` (uit `aḏ neffeɣ`) — "zij zal naar buiten gaan" / "wij zullen naar buiten gaan"
 
 ### Voorzetsels die vastplakken
 
-Het gebeurt vooral bij de korte voorzetsels uit les 23, die met hun naamwoord samensmelten tot één woord:
+Dit gebeurt vooral bij de korte voorzetsels uit les 23, die met het woord erachter één geheel vormen:
 
-- `degg ifri (< *di yifri)` — "in de grot"
-- `zzegg duraa (< zzi iduraa)` — "van de bergen"
-- `deggwfunas (< *di ufunas)` — "in de os"
-- `zeggwdraa (< *zi wedraa)` — "van de berg"
+- `ḏegg ifri` (uit `ḏi yifri`) — "in de grot"
+- `zzegg ḏuraa` (uit `zzi iḏuraa`) — "van de bergen"
+- `ḏeggʷ funas` (uit `ḏi ufunas`) — "in de os"
+- `zeggʷ ḏraa` (uit `zi weḏraa`) — "van de berg"
 
-Zie je in die laatste twee de lipronding uit les 34 terugkomen? De *u* en *w* van het naamwoord kleuren de voorafgaande medeklinker.
+In `ḏeggʷ` en `zeggʷ` herken je de geronde lipklank (`ʷ`) uit les 34: de *u* en *w* van het volgende woord kleuren de medeklinker ervoor mee.
 
-> **Waarom dit ertoe doet** — je hoort in gesproken Tarifit vaak niet de losse woorden die op papier staan. Herken je deze patronen, dan kun je een versmolten vorm terugvertalen naar de delen waaruit hij is opgebouwd.
+> **Waarom dit handig is** — in gesproken Tarifit hoor je vaak niet de losse woorden zoals ze op papier staan. Als je deze patronen herkent, kun je een samengesmolten vorm makkelijk terugbrengen naar de losse stukjes.
 
 {{zinnen}}
 {{kernwoorden}}

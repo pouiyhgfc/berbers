@@ -66,3 +66,17 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
    - `aɣrum` (`p128-04`) tegenover `aɣṛum` (`w0111`).
    - `ṯewwaaṯ` (`p128-05`) tegenover `ṯawwuaṯ` (`w1574`).
    - In de uitleg en kernwoorden volgen we `woorden.csv`; in de boekzinnen blijft de boekvorm staan.
+
+## Fase 5, blok 7 (lessen 32–35)
+
+1. **Spellingverschillen tussen boekzinnen en `woorden.csv` / `grammatica.md`:**
+   - `sekkaa` (`p53-04`) tegenover `ssekkaa` (`w1383`).
+   - `nɣ` (`p53-09`) tegenover `neɣ` (`p55-01` en `w1045`).
+   - `nẓum` (`p25-02`) tegenover `zum` (`w1920`).
+   - `yeŋwa` (`p26-01`) tegenover `yeŋʷa` (`bron/nieuw/grammatica.md`, hoofdstuk 2).
+   - In de kernwoorden volgen we `woorden.csv`; in de boekzinnen blijft de boekvorm staan.
+
+2. **Kleine vertaal- en typefoutjes in `assets/zinnen/zinnen.csv`:**
+   - `p24-01`: `yeddaa` is vertaald als "hij woont" ("he lives"), terwijl `ddaa` (`w0503`) "leven" betekent (en `zḏeɣ` "wonen").
+   - `p54-06`: Engelse vertaling heeft `"to be fold"` in plaats van `"to be folded"`.
+   - `p54-10`: Engelse vertaling heeft `"to be hid"` in plaats van `"to be hidden"`.

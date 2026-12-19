@@ -2848,11 +2848,11 @@ In een vraag met een vraagwoord laat je `ḏ` en `i` weg: `(ḏ) netta i d-yusin
 - `aṛṛuḍ` · kleren · A1 · kleding & sieraad
 - `waaǧi` · is niet (geen ww.) · B1 · functiewoorden
 
-## Les 32 — Causatief ss-
+## Les 32 — Werkwoorden met ss-
 
 *Blok 7 · Les 32 · af*
 
-'Doen …'-werkwoorden maken met ss-.
+Met ss- werkwoorden maken met de betekenis 'laten doen'.
 
 ---
 
@@ -2860,43 +2860,45 @@ boek p.52–53
 
 Uitleg: Hoofdstuk 9 (uitleg.html#h9)
 
-Eén voorvoegsel verandert "rennen" in "laten rennen" en "eten" in "voeren". Waar het Nederlands twee losse werkwoorden nodig heeft, bouwt Tarifit ze uit één stam.
+Eén klein voorstukje verandert "rennen" in "laten rennen" en "eten" in "te eten geven". Waar het Nederlands twee losse werkwoorden nodig heeft, bouwt het Tarifit ze gewoon uit hetzelfde woord.
 
-#### De regel: `ss-` = "laten X-en"
+#### De regel: `ss-` betekent "laten doen"
 
-| Basis | Causatief |
+Zet je `ss-` voor een werkwoord, dan betekent het dat iemand anders ervoor zorgt dat het gebeurt:
+
+| Basiswerkwoord | Met `ss-` |
 | --- | --- |
 | `ggenfa` "genezen worden" | `sgenfa` "genezen (iemand)" |
 | `azzeř` "rennen" | `ssizzeř` "laten rennen" |
 | `cc` "eten" | `ssecc` "voeden" |
-| `iaḏ` "dragen" | `ssiaḏ` "aankleden" |
+| `iaḍ` "dragen" | `ssiaḍ` "aankleden (iemand)" |
 | `ffeɣ` "naar buiten gaan" | `ssufeɣ` "naar buiten laten gaan" |
 | `kkaa` "opstaan" | `sekkaa` "laten opstaan" |
-| `aḏef` "naar binnen gaan" | `ssidef` "naar binnen laten gaan" |
+| `aḏef` "naar binnen gaan" | `ssiḏef` "naar binnen laten gaan" |
 
-#### Drie vormregels
+#### Drie kleine aanpassingen
 
-Het voorvoegsel past zich aan de stam aan:
+Het stukje `ss-` past zich een beetje aan het woord erachter aan:
 
-1. Begint de stam al met een dubbele medeklinker, dan blijft er één s over: `ggenfa` → `sgenfa`, `kkaa` → `sekkaa`.
-2. Botsen er te veel medeklinkers, dan schuift er een u tussen: `ffeɣ` → `ssufeɣ`.
-3. Begint de stam met een a-klank, dan wordt die een i: `aḏef` → `ssidef`, `iaḏ` → `ssiaḏ`.
+1. Begint het woord al met een dubbele medeklinker, dan blijft er één s over: `ggenfa` → `sgenfa`, `kkaa` → `sekkaa`.
+2. Komen er anders te veel medeklinkers achter elkaar, dan schuift er een u tussen: `ffeɣ` → `ssufeɣ`.
+3. Begint het woord met een a-klank, dan verandert die in een i: `aḏef` → `ssiḏef`, `iaḍ` → `ssiaḍ`.
 
-#### Wat het met de zin doet
+#### Wie doet het in de zin?
 
-Een causatief voegt een handelende persoon toe: waar eerst iemand zelf rende, laat nu iemand ánders hem rennen. Het werkwoord krijgt er dus een lijdend voorwerp bij.
+Met `ss-` komt er iemand bij in de zin: eerst rende iemand zelf, nu laat iemand anders hem rennen.
 
-Datzelfde spel met de rolverdeling zie je ook zónder voorvoegsel. Vergelijk `yeswia aman` — "hij heeft water gedronken" met het kale `yeswa` — "hij heeft gedronken". En let op dit paar, waar alleen de staat van het naamwoord verschilt (les 13):
+Soms verandert de rolverdeling ook zónder `ss-`. Vergelijk `yeswa aman` ("hij heeft water gedronken") met het korte `yeswa` ("hij heeft gedronken"). En let op dit paar, waar alleen de verbonden vorm van het zelfstandig naamwoord verschilt (les 13):
 
-- `iɛemmaa aqbuc nnes` — "hij heeft zijn waterkruik gevuld"
-- `iɛemmaa weqbuc nnes` — "zijn waterkruik is gevuld"
+- `iɛemmaa aqḇuc nnes` — "hij heeft zijn waterkruik gevuld"
+- `iɛemmaa weqḇuc nnes` — "zijn waterkruik is gevuld"
 
-Zelfde werkwoordsvorm, maar de verbonden staat maakt van de kruik het onderwerp in plaats van het lijdend voorwerp.
-
-#### the causative prefix ss
+Zelfde werkwoordsvorm, maar door de verbonden vorm wordt de kruik het onderwerp in plaats van wat er gevuld wordt.
 
 | Tarifit | Nederlands |
 | --- | --- |
+| iɛemmaa aqḇuc nnes | hij heeft zijn waterkruik gevuld |
+| iɛemmaa weqḇuc nnes | zijn waterkruik is gevuld |
 | ggenfa | genezen worden |
 | sgenfa | genezen (iemand) |
 | azzeř | rennen |
@@ -2907,6 +2909,21 @@ Zelfde werkwoordsvorm, maar de verbonden staat maakt van de kruik het onderwerp 
 | ssiaḍ | aankleden (iemand) |
 | ffeɣ | naar buiten gaan |
 | ssufeɣ | naar buiten laten gaan |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| xseɣ aḏ ssecceɣ | ik wil voeden |
+| mayemmi ṯessiḏfeḏ? | waarom heb je binnengelaten? |
+| xseɣ aḏ ssufɣeɣ | ik wil naar buiten brengen |
+
+#### Verdieping: Verdieping
+
+#### the causative prefix ss
+
+| Tarifit | Nederlands |
+| --- | --- |
 | kkaa | opstaan |
 | sekkaa | laten opstaan |
 | aḏef | naar binnen gaan |
@@ -2919,34 +2936,27 @@ Zelfde werkwoordsvorm, maar de verbonden staat maakt van de kruik het onderwerp 
 | yeswa aman | hij heeft water gedronken |
 | yeswa | hij heeft gedronken |
 | yesřa i wawař | hij hoorde de woorden (meewerkend voorwerp) |
-| iɛemmaa aqḇuc nnes | hij heeft zijn waterkruik gevuld |
-| iɛemmaa weqḇuc nnes | zijn waterkruik is gevuld |
 
 #### Kernwoorden
 
-- `aman` · water (mv.) · A1 · eten & drinken
-- `azzeř` · rennen · A1 · handelingen
-- `cc` · eten · A1 · eten & drinken
-- `kkaa` · opstaan · A1 · handelingen
-- `aḏef` · binnengaan · A2 · handelingen
-- `ffeɣ` · uitgaan, naar buiten gaan · A2 · handelingen
-- `i` · aan, voor · A2 · functiewoorden
-- `iaḍ` · zich aankleden · A2 · kleding & sieraad
-- `ssufeɣ` · naar buiten brengen, uitlaten · A2 · handelingen
 - `ggenfa` · genezen · B1 · gezondheid
 - `sgenfa` · beter maken, genezen · B1 · gezondheid
-- `ssecc` · voeden, te eten geven · B1 · landbouw & veeteelt & visserij
-- `ssiaḍ` · aankleden (iemand) · B1 · kleding & sieraad
-- `ssiḏef` · binnenlaten · B1 · handelingen
-- `aqḇuc` · waterkruik · mv: `iquḇac` · B2 · huis & huishouden
-
+- `azzeř` · rennen · A1 · handelingen
 - `ssizzeř` · laten rennen · B2 · handelingen
+- `ssecc` · voeden, te eten geven · B1 · landbouw & veeteelt & visserij
+- `iaḍ` · zich aankleden · A2 · kleding & sieraad
+- `ssiaḍ` · aankleden (iemand) · B1 · kleding & sieraad
+- `ssufeɣ` · naar buiten brengen, uitlaten · A2 · handelingen
+- `ssiḏef` · binnenlaten · B1 · handelingen
+- `ssekkaa` · wakker maken, laten opstaan · A2 · handelingen
+- `aqḇuc` · waterkruik · mv: `iquḇac` · B2 · huis & huishouden
+- `ɛemmaa` · vullen · A1 · eigenschappen & kleuren
 
-## Les 33 — mm- en twa-
+## Les 33 — Werkwoorden met mm- en twa-
 
 *Blok 7 · Les 33 · af*
 
-Middel- en passiefvormen herkennen.
+'Elkaar' en 'gedaan worden' herkennen met mm- en twa-.
 
 ---
 
@@ -2954,62 +2964,78 @@ boek p.53–55
 
 Uitleg: Hoofdstuk 9 (uitleg.html#h9)
 
-Na de causatief van les 32 nog twee voorvoegsels: `mm-` voor "elkaar" en `twa-` voor "gedaan worden".
+Na `ss-` uit les 32 leer je nog twee handige voorstukjes: `mm-` voor "elkaar" (en soms "gedaan worden") en `twa-` voor "gedaan worden".
 
 #### `mm-` — elkaar
 
-Het middenvoorvoegsel maakt van een handeling iets wederzijds:
+Met `mm-` geef je aan dat twee of meer mensen iets bij elkaar doen:
 
-| Basis | Met `mm-` |
+| Basiswerkwoord | Met `mm-` |
 | --- | --- |
 | `řaɣa` "roepen" | `mřaɣa` "elkaar roepen" |
 | `nɣ` "doden" | `mneɣ` "vechten" (letterlijk: elkaar doden) |
 | `wweṯ` "slaan" | `mřewṯa` "elkaar slaan" |
 | `aḏes` "dichtbij zijn" | `mřaḏas` "dicht bij elkaar zijn" |
 
-Wederkerigheid kan ook zonder voorvoegsel, met een los woord: `nraja ayawya` en `nraja ijjen d wenneyni` betekenen allebei "wij wachtten op elkaar". En voor "zichzelf" gebruik je `ixef` "hoofd": `yewta ixef nnes` — "hij sloeg zichzelf".
+Je kunt "elkaar" ook met losse woorden zeggen: `nṛaja ayawya` en `nṛaja ijjen ḏ wenneɣni` betekenen allebei "wij wachtten op elkaar". En voor "zichzelf" gebruik je `ixef` ("hoofd"): `yewṯa ixef nnes` — "hij sloeg zichzelf".
 
-#### Dezelfde vorm, passieve betekenis
+#### Dezelfde vorm, maar dan "gedaan worden"
 
-Soms levert `mm-` (of de variant met n- ) geen "elkaar" maar "gedaan worden" op: `ndaa` "gooien" → `mmenḍaa` "gegooid worden"; `ḏfes` "vouwen" → `nneḍfes` "gevouwen worden"; `aazem` "openen" → `nnuaẓem` "geopend worden".
+Soms geeft `mm-` (of een variant met n- ) geen "elkaar", maar "gedaan worden": `nḍaa` "gooien" → `mmenḍaa` "gegooid worden"; `ḍfes` "vouwen" → `nneḍfes` "gevouwen worden"; `aaẓem` "openen" → `nnuaẓem` "geopend worden".
 
-En let op wat het aspect toevoegt — perfectief tegenover imperfectief geeft een betekenisverschil dat het Nederlands met een heel ander woord maakt:
+Let ook op het verschil tussen iets dat klaar is en iets dat steeds/mogelijk geldt:
 
-- `temmenz ttumuhin-nni` — "de auto is verkocht "
-- `tetmenza ttumubin-nni` — "de auto is verkoopbaar "
+- `ṯemmenz ṭṭumuḇin-nni` — "de auto is verkocht "
+- `ṯetmenza ṭṭumuḇin-nni` — "de auto is verkoopbaar "
 
-#### `twa-` — de echte passief
+#### `twa-` — echt "gedaan worden"
 
-`ẓẓu` "planten" → `ṯwazzu` "geplant worden"; `cc` "eten" → `ṯwacc` "gegeten worden".
+Met `twa-` maak je duidelijk dat iets wordt gedaan: `ẓẓu` "planten" → `twaẓẓu` "geplant worden"; `cc` "eten" → `twacc` "gegeten worden".
 
-> **Beperking** — bij `twa-` kun je niet vermelden dóór wie de handeling gedaan werd. Alleen "X werd gedaan", nooit "…door de man".
+> **Let op** — bij `twa-` zeg je niet door wie het gebeurde. Alleen "het werd geplant", nooit "door de boer".
 
-Bij werkwoorden die zowel met als zonder lijdend voorwerp kunnen, ontstaat een drietrapsverschil:
+Bij werkwoorden die je met én zonder lijdend voorwerp kunt gebruiken, geeft dat drie mooie nuances:
 
-- `icaaz ufeǧah iyyaa` — "de boer ploegde het veld"
+- `icaaz ufeǧaḥ iyyaa` — "de boer ploegde het veld"
 - `icaaz yiyyaa` — "het veld is geploegd" (toestand)
-- `yetwacaaz yiyyaa` — "het veld is geploegd" (met nadruk op de handeling)
+- `yetwacaaz yiyyaa` — "het veld is geploegd" (nadruk op de handeling)
 
-#### Stapelen maar
+#### Voorstukjes stapelen
 
-De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten rennen" → `ṯwasizzeř` "gemaakt worden om te rennen". Of andersom: `neɣ` "doden" → `mneɣ` "vechten" → `ssemneɣ` "laten vechten"; `ṛqa` "ontmoeten" → `mseřqa` "elkaar ontmoeten" → `semserqa` "elkaar laten ontmoeten".
+Je kunt `ss-`, `mm-` en `twa-` zelfs op elkaar stapelen:
 
-#### the middle prefix mm
+- `azzeř` "rennen" → `ssizzeř` "laten rennen" → `twasizzeř` "aan het rennen gezet worden"
+- `neɣ` "doden" → `mneɣ` "vechten" → `ssemneɣ` "laten vechten"
+- `řqa` "ontmoeten" → `mseřqa` "elkaar ontmoeten" → `semseřqa` "elkaar laten ontmoeten"
 
 | Tarifit | Nederlands |
 | --- | --- |
 | řaɣa | roepen |
 | mřaɣa | elkaar roepen |
-| nɣ | doden |
 | mneɣ | vechten (lett. elkaar doden) |
-| nḍaa | gooien |
 | mmenḍaa | gegooid worden |
-| aani | toevoegen |
-| mmaani | toegevoegd worden |
 | ṯemmenz ṭṭumuḇin-nni | de auto is verkocht |
 | ṯetmenza ṭṭumuḇin-nni | de auto is verkoopbaar |
 | yewṯa ixef nnes | hij sloeg zichzelf |
 | nṛaja ayawya | wij wachtten op elkaar |
+| twaẓẓu | geplant worden |
+| twacc | gegeten worden |
+| icaaz ufeǧaḥ iyyaa | de boer ploegde het veld |
+| icaaz yiyyaa | het veld is geploegd |
+| yetwacaaz yiyyaa | het veld is geploegd |
+| ssemneɣ | laten vechten |
+| twasizzeř | gemaakt worden om te rennen |
+
+#### Verdieping: Verdieping
+
+#### the middle prefix mm
+
+| Tarifit | Nederlands |
+| --- | --- |
+| nɣ | doden |
+| nḍaa | gooien |
+| aani | toevoegen |
+| mmaani | toegevoegd worden |
 | nṛaja ijjen ḏ wenneɣni | wij wachtten op elkaar |
 | aḏes | dichtbij zijn |
 | mřaḏas | dicht bij elkaar zijn |
@@ -3029,12 +3055,7 @@ De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten r
 | Tarifit | Nederlands |
 | --- | --- |
 | ẓẓu | planten |
-| twaẓẓu | geplant worden |
 | cc | eten |
-| twacc | gegeten worden |
-| icaaz ufeǧaḥ iyyaa | de boer ploegde het veld |
-| icaaz yiyyaa | het veld is geploegd |
-| yetwacaaz yiyyaa | het veld is geploegd |
 
 #### combined derivations
 
@@ -3042,59 +3063,32 @@ De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten r
 | --- | --- |
 | neɣ | doden |
 | mneɣ | vechten |
-| ssemneɣ | laten vechten |
 | řqa | ontmoeten |
 | mseřqa | elkaar ontmoeten |
 | semseřqa | elkaar laten ontmoeten |
 | azzeř | rennen |
 | ssizzeř | laten rennen |
-| twasizzeř | gemaakt worden om te rennen |
 
 #### Kernwoorden
 
-- `aaẓem` · openen · A1 · handelingen
-- `ayawya` · elkaar · A1 · functiewoorden
-- `azzeř` · rennen · A1 · handelingen
-- `aḏes` · dichtbij zijn · A1 · plaats & richting & geografie
-- `cc` · eten · A1 · eten & drinken
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `ixef` · zelf · A1 · functiewoorden
-- `mseřqa` · elkaar ontmoeten · A1 · samenleving & volken
-- `řaɣa` · roepen · A1 · taal & school & communicatie
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `aani` · toevoegen · A2 · handelingen
-- `ffaa` · verstoppen · A2 · handelingen
-- `iyyaa` · veld, akker · mv: `iyran` · A2 · landbouw & veeteelt & visserij
-- `mneɣ` · vechten, (elkaar) doden · A2 · samenleving & volken
-- `neɣ` · doden · A2 · samenleving & volken
-
-- `nneqřeḇ` · omdraaien, omkeren · A2 · handelingen
-- `nḍaa` · gooien · A2 · handelingen
-- `qřeḇ` · omdraaien, proberen, proeven · ook: `nneḍ` · A2 · handelingen
-- `wweṯ` · slaan, raken · A2 · handelingen
-- `řqa` · tegenkomen, botsen · A2 · handelingen
-- `ḍfes` · vouwen · A2 · handelingen
-- `ẓẓu` · planten · A2 · landbouw & veeteelt & visserij
-- `nnuffaa` · zich verstoppen · B1 · handelingen
-- `mmaani` · toenemen · B2 · handelingen
-- `mmenḍaa` · weggegooid worden · B2 · handelingen
 - `mřaɣa` · elkaar roepen · B2 · taal & school & communicatie
-- `mřaḏas` · elkaar naderen · B2 · handelingen
-- `mřewṯa` · elkaar slaan · B2 · handelingen
-- `nneḍfes` · gevouwen worden · B2 · handelingen
-- `nnuaẓem` · geopend worden · B2 · handelingen
-- `semseřqa` · laten ontmoeten · B2 · samenleving & volken
-- `ssemneɣ` · laten vechten · B2 · handelingen
-- `ssizzeř` · laten rennen · B2 · handelingen
-- `twacc` · gegeten worden · B2 · eten & drinken
-- `twasizzeř` · aan het rennen gezet worden · B2 · handelingen
+- `mneɣ` · vechten, (elkaar) doden · A2 · samenleving & volken
+- `ixef` · zelf · A1 · functiewoorden
+- `ayawya` · elkaar · A1 · functiewoorden
+- `mmenḍaa` · weggegooid worden · B2 · handelingen
+- `mmenz` · verkocht worden · B2 · handel & geld
 - `twaẓẓu` · geplant worden · B2 · landbouw & veeteelt & visserij
+- `twacc` · gegeten worden · B2 · eten & drinken
+- `caaz` · ploegen, land bewerken · B1 · landbouw & veeteelt & visserij
+- `afeǧaḥ` · boer · mv: `ifeǧaḥen` · A2 · landbouw & veeteelt & visserij
+- `iyyaa` · veld, akker · mv: `iyran` · A2 · landbouw & veeteelt & visserij
+- `ssemneɣ` · laten vechten · B2 · handelingen
 
-## Les 34 — Keelklanken & emfatische medeklinkers
+## Les 34 — Keelklanken en bijzondere medeklinkers
 
 *Blok 7 · Les 34 · af*
 
-De 'moeilijke' medeklinkers horen en lezen.
+De bijzondere medeklinkers van het Tarifit herkennen en uitspreken.
 
 ---
 
@@ -3102,33 +3096,38 @@ boek p.24–30
 
 Uitleg: Hoofdstuk 2 (uitleg.html#h2)
 
-Les 02 ging over de klinkers. Nu de medeklinkers die het Nederlands niet kent — precies de klanken die Tarifit zo herkenbaar maken.
+In les 02 heb je kennisgemaakt met de klinkers. Nu kijken we naar de medeklinkers die het Nederlands niet kent — precies de klanken die het Tarifit zijn eigen geluid geven.
 
 #### De keelklanken
 
 | Letter | Hoe maak je hem? |
 | --- | --- |
-| `ɣ` | de Arabische ﻍ — als de zachte g in Groningen |
-| `x` | scherpe keel- ch, als in lachen |
+| `ɣ` | zoals de zachte g in Groningen (de Arabische ﻍ) |
+| `x` | scherpe keel- ch, zoals in lachen |
 | `q` | een k, maar zo diep mogelijk in de keel |
 | `ḥ` | uitademen door een vernauwde keel, alsof je een spiegel beademt |
-| `ɛ` | knijpende klank achter in de keel — de Arabische ع |
+| `ɛ` | een knijpende klank achter in de keel (de Arabische ع) |
 
-> **Tip** — voor `q`, `ḥ` en `ɛ` kun je Arabische uitspraaklessen gebruiken: het zijn exact dezelfde klanken als ق, ح en ع.
+> **Tip** — voor `q`, `ḥ` en `ɛ` kun je prima Arabische uitspraakfilmpjes gebruiken: het zijn precies dezelfde klanken als ق, ح en ع.
 
-#### De emfatische (donkere) medeklinkers
+#### Zware medeklinkers met een punt eronder
 
-De letters met een punt eronder — `ḍ`, `ṣ`, `ṭ`, `ẓ`, `ṛ` — spreek je dieper en verder achterin uit. Onthoud uit les 02: zo'n letter kleurt de klinkers in het hele woord donker mee.
+De letters met een punt eronder — `ḍ`, `ṣ`, `ṭ`, `ẓ`, `ṛ` — spreek je dieper achter in de mond uit. Onthoud uit les 02: zo'n zware letter kleurt de klinkers in het hele woord wat donkerder mee, zoals in `nẓum` ("wij vastten").
 
-#### De blazende medeklinkers
+#### Zachte medeklinkers met een streepje eronder
 
-De letters met een streepje eronder — `ḇ`, `ḏ`, `ṯ`, `ḵ` — zijn "zachte" varianten die je niet afsluit maar laat doorblazen: `ḏ` klinkt als th in het Engelse this, `ṯ` als th in think.
+De letters met een streepje eronder — `ḇ`, `ḏ`, `ṯ`, `ḵ` — zijn zachte varianten waarbij je de lucht laat doorblazen. Zo klinkt `ḏ` als th in het Engelse this, en `ṯ` als th in think.
 
-#### De gelabialiseerde medeklinkers
+Na een n wordt zo'n zachte `ṯ` trouwens vaak weer een harde t:
 
-Een aparte groep: medeklinkers die je met getuite lippen uitspreekt, alsof er een korte w aan vastzit. Je herkent ze aan de w erachter: `yegwa` "het kookte", `gewweḏ` "leiden", `yeddakkwaf` "hij gaat altijd terug".
+- `ijjen ṯmeṭṭuṯ` → `ijjen tmeṭṭuṯ` — "een vrouw"
+- `ḇaḇa-s n ṯḥenjiaṯ` → `ḇaḇa-s n tḥenjiaṯ` — "de vader van het meisje"
 
-Dat lipronden ontstaat vaak uit een samensmelting met een naburig woord — `gwaman` komt uit `n waman` "van het water". Zulke versmeltingen zijn het onderwerp van les 35.
+#### Geronde medeklinkers met `ʷ` of w
+
+Sommige medeklinkers spreek je uit met getuite lippen, alsof er een korte w aan vastzit. Je herkent ze aan `ʷ` of w erachter: `yeŋwa` ("het kookte"), `gewweḏ` ("leiden"), `yeddakkʷař` ("hij gaat altijd terug").
+
+Die w -klank ontstaat soms ook doordat twee woorden samensmelten, zoals `ŋwaman` uit `n waman` ("van het water"). Zulke samensmeltingen zie je in les 35.
 
 #### pharyngealization
 
@@ -3174,20 +3173,31 @@ Dat lipronden ontstaat vaak uit een samensmelting met een naburig woord — `gwa
 | ijjen ṯmeṭṭuṯ > ijjen tmeṭṭuṯ | een vrouw |
 | ḇaḇa-s n ṯḥenjiaṯ > ḇaḇa-s n tḥenjiaṯ | de vader van het meisje |
 
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| xseɣ aḏ gewwḏeɣ | ik wil leiden |
+
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `n` · van · A1 · functiewoorden
-- `uyua` · lopen · A1 · handelingen
-- `ḏin` · daar · ook: `ḏinni` · A1 · plaats & richting & geografie
 - `gewweḏ` · leiden · B1 · handelingen
+- `uyua` · lopen · A1 · handelingen
+- `ddaa` · leven · A2 · gevoel & denken
+- `nḍu` · springen · A1 · handelingen
+- `ḏweř` · terugkeren, worden · ook: `ɛqeḇ` · A1 · functiewoorden
+- `ɣennej` · zingen · A1 · muziek & kunst
+- `ṯameṭṭuṯ` · vrouw, echtgenote · mv: `ṯimeṭṭuṯin` · A2 · familie & mensen
+- `ṯaḥenjiaṯ` · meisje · mv: `ṯiḥenjirin` · B1 · familie & mensen
+- `zum` · vasten · B1 · religie & leven-dood
+- `sseŋw` · koken · ook: `ṯaaṯaa` · A1 · eten & drinken
+- `aman` · water (mv.) · A1 · eten & drinken
 
-## Les 35 — Verdubbeling & versmelting
+## Les 35 — Verdubbeling en samensmelting
 
 *Blok 7 · Les 35 · af*
 
-Geminaten en assimilaties herkennen.
+Verdubbelde medeklinkers en samengesmolten woorden herkennen.
 
 ---
 
@@ -3195,65 +3205,76 @@ boek p.27–30
 
 Uitleg: Hoofdstuk 2 (uitleg.html#h2)
 
-Twee klankverschijnselen die je overal tegenkomt: medeklinkers die verdubbelen, en woorden die aan elkaar plakken.
+Twee dingen die je in gesproken Tarifit overal hoort: medeklinkers die dubbel worden uitgesproken, en woorden die aan elkaar vastsmelten.
 
-#### Verdubbeling doet grammaticaal werk
+#### Verdubbeling verandert de betekenis
 
-Een verdubbelde medeklinker is in Tarifit geen toevallige uitspraakvariant — het is vaak hét verschil tussen perfectief en imperfectief (les 07). Kijk maar:
+Een dubbele medeklinker is in het Tarifit geen toeval — het is vaak precies het verschil tussen eenmalig of afgerond en "steeds / altijd" (les 07). Kijk maar:
 
-| Perfectief | Imperfectief | Betekenis |
+| Enkel | Dubbel (altijd / steeds) | Betekenis |
 | --- | --- | --- |
-| `yezdeɣ` | `izeddeɣ` | hij woont / woont altijd |
-| `yendu` | `inettu` | hij sprong / springt altijd |
-| `yenɣa` | `ineqq` | hij doodde / doodt altijd |
-| `yemfes` | `imedzes` | hij trouwde / trouwt altijd |
+| `yezḏeɣ` | `izeddeɣ` | hij woont / hij woont altijd |
+| `yenḍu` | `ineṭṭu` | hij sprong / hij springt altijd |
+| `yenɣa` | `ineqq` | hij doodde / hij doodt altijd |
+| `yemřec` | `imeǧec` | hij trouwde / hij trouwt altijd |
 
-Steeds diezelfde ingreep: een medeklinker in het midden wordt zwaarder, en de handeling wordt een gewoonte.
+Steeds hetzelfde principe: de zachte of enkele medeklinker in het midden wordt hard en zwaar ( `ḏ` wordt dd, `ḍ` wordt een dubbele `ṭ`, `ɣ` wordt qq, `ř` wordt `ǧ` ), en de handeling wordt een gewoonte.
 
-#### Klanken die elkaar aanpassen
+#### Klanken die samensmelten
 
-Botsen twee klanken bij een woordgrens, dan versmelten ze. Het pijltje `<` in deze voorbeelden laat zien wat de oorspronkelijke vorm was:
+Botsen twee klanken op een woordgrens, dan vloeien ze vaak samen tot één nieuwe klank:
 
-- `zrixt (< *zriɣ-t)` — "ik zag hem": de `ɣ` en de t worden samen een x
-- `t tamɣaat (< d tamɣaat)` — "het is een vrouw": de `d` past zich aan de volgende t aan
-- `attawi (< *a d-tawi)` — "zij zal hierheen brengen"
+- `ẓṛixṯ` (uit `*ẓṛiɣ-ṯ` ) — "ik zag hem": `ɣ` en `ṯ` worden samen `x` + `ṯ`
+- `t tamɣaaṯ` (uit `ḏ ṯamɣaaṯ` ) — "het is een vrouw": `ḏ` en `ṯ` worden samen twee harde t 's
+- `attawi` (uit `a d-ṯawi` ) — "zij zal hierheen brengen"
+- `a teffeɣ` (uit `aḏ ṯeffeɣ` ) en `a neffeɣ` (uit `aḏ neffeɣ` ) — "zij zal naar buiten gaan" / "wij zullen naar buiten gaan"
 
 #### Voorzetsels die vastplakken
 
-Het gebeurt vooral bij de korte voorzetsels uit les 23, die met hun naamwoord samensmelten tot één woord:
+Dit gebeurt vooral bij de korte voorzetsels uit les 23, die met het woord erachter één geheel vormen:
 
-- `degg ifri (< *di yifri)` — "in de grot"
-- `zzegg duraa (< zzi iduraa)` — "van de bergen"
-- `deggwfunas (< *di ufunas)` — "in de os"
-- `zeggwdraa (< *zi wedraa)` — "van de berg"
+- `ḏegg ifri` (uit `ḏi yifri` ) — "in de grot"
+- `zzegg ḏuraa` (uit `zzi iḏuraa` ) — "van de bergen"
+- `ḏeggʷ funas` (uit `ḏi ufunas` ) — "in de os"
+- `zeggʷ ḏraa` (uit `zi weḏraa` ) — "van de berg"
 
-Zie je in die laatste twee de lipronding uit les 34 terugkomen? De u en w van het naamwoord kleuren de voorafgaande medeklinker.
+In `ḏeggʷ` en `zeggʷ` herken je de geronde lipklank ( `ʷ` ) uit les 34: de u en w van het volgende woord kleuren de medeklinker ervoor mee.
 
-> **Waarom dit ertoe doet** — je hoort in gesproken Tarifit vaak niet de losse woorden die op papier staan. Herken je deze patronen, dan kun je een versmolten vorm terugvertalen naar de delen waaruit hij is opgebouwd.
-
-#### geminated consonants
+> **Waarom dit handig is** — in gesproken Tarifit hoor je vaak niet de losse woorden zoals ze op papier staan. Als je deze patronen herkent, kun je een samengesmolten vorm makkelijk terugbrengen naar de losse stukjes.
 
 | Tarifit | Nederlands |
 | --- | --- |
 | yezḏeɣ | hij woont |
 | izeddeɣ | hij woont altijd |
-| ṯessfehmeḏḏ-as | jij deed hem begrijpen |
 | yenḍu | hij sprong |
 | ineṭṭu | hij springt altijd |
-| yeḏweř | hij werd |
-| yeddakkʷař | hij wordt altijd |
 | yenɣa | hij doodde |
 | ineqq | hij doodt altijd |
 | yemřec | hij trouwde |
 | imeǧec | hij trouwt altijd |
+| ẓṛixṯ (< *ẓṛiɣ-ṯ) | ik zag hem |
+| t tamɣaaṯ (< ḏ ṯamɣaaṯ) | het is een vrouw |
+| a teffeɣ < aḏ ṯeffeɣ | zij zal naar buiten gaan |
+| a neffeɣ < aḏ neffeɣ | wij zullen naar buiten gaan |
+| ḏegg ifri (< *ḏi yifri) | in de grot |
+| zzegg ḏuraa (< zzi iḏuraa) | van de bergen |
+| ḏeggʷ funas (< *ḏi ufunas) | in de os |
+
+#### Verdieping: Verdieping
+
+#### geminated consonants
+
+| Tarifit | Nederlands |
+| --- | --- |
+| ṯessfehmeḏḏ-as | jij deed hem begrijpen |
+| yeḏweř | hij werd |
+| yeddakkʷař | hij wordt altijd |
 | weḍḍaa | verloren zijn |
 
 #### assimilations with t and t
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ẓṛixṯ (< *ẓṛiɣ-ṯ) | ik zag hem |
-| t tamɣaaṯ (< ḏ ṯamɣaaṯ) | het is een vrouw |
 | attawi (< *a d-ṯawi) | zij zal hierheen brengen |
 
 #### other consonant assimilations
@@ -3261,29 +3282,24 @@ Zie je in die laatste twee de lipronding uit les 34 terugkomen? De u en w van he
 | Tarifit | Nederlands |
 | --- | --- |
 | n necc ~ ḏ necc | ik ben het |
-| a teffeɣ < aḏ ṯeffeɣ | zij zal naar buiten gaan |
-| a neffeɣ < aḏ neffeɣ | wij zullen naar buiten gaan |
 | yiwy-az-d ~ yiwy-as-d | hij bracht naar hem hierheen |
-| ḏegg ifri (< *ḏi yifri) | in de grot |
-| zzegg ḏuraa (< zzi iḏuraa) | van de bergen |
-| ḏeggʷ funas (< *ḏi ufunas) | in de os |
 | zeggʷ ḏraa (< *zi weḏraa) | van de berg |
 | igg ffɣen | dat naar buiten is gegaan |
 | wigg nnan | wie zei |
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `n` · van · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `zi` · van, uit, vanaf · ook: `zzi / zeg / zegg / zeggʷ / zzay-` · A1 · functiewoorden
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `ṯamɣaaṯ` · vrouw · mv: `ṯimɣaṛin` · A1 · familie & mensen
+- `zḏeɣ` · wonen · ook: `ddaa` · A1 · huis & huishouden
+- `nḍu` · springen · A1 · handelingen
+- `neɣ` · doden · A2 · samenleving & volken
+- `mřec` · trouwen · A1 · familie & mensen
 - `weḍḍaa` · verdwalen, kwijtraken · A2 · handelingen
+- `ẓaa` · zien, bekijken · ook: `wařa` · A1 · lichaam
+- `ṯamɣaaṯ` · vrouw · mv: `ṯimɣaṛin` · A1 · familie & mensen
 - `ifri` · grot · mv: `ifran` · B1 · natuur & weer
-- `zzi` · melken · B1 · landbouw & veeteelt & visserij
+- `aḏraa` · berg · mv: `iḏuraa` · A1 · natuur & weer
+- `afunas` · stier, os · mv: `ifunasen` · A2 · dieren
+- `ffeɣ` · uitgaan, naar buiten gaan · A2 · handelingen
 
 ## Les 36 — De dialogen
 

@@ -2,47 +2,54 @@
 id: 32
 slug: causatief
 blok: 7
-titel: "Causatief ss-"
-doel: "'Doen …'-werkwoorden maken met ss-."
-grammatica: [s4-2]
+titel: "Werkwoorden met ss-"
+titel_en: "Verbs with ss-"
+doel: "Met ss- werkwoorden maken met de betekenis 'laten doen'."
+doel_en: "Build 'make someone do' verbs with the prefix ss-."
+grammatica: [h9]
 zinnen:
+  - ids: [p52-06, p52-07, p52-08, p52-09, p52-10, p52-11, p52-12, p52-13, p53-01, p53-02, p52-04, p52-05]
+  - gemaakt: [w1367:3, w1410:1, w1425:1]
+verdieping_zinnen:
   - context: "the-causative-prefix-ss-"
   - context: "transitivity-and-valency"
-kernwoorden: auto
+kernwoorden: [ggenfa, sgenfa, azzeř, ssizzeř, ssecc, iaḍ, ssiaḍ, ssufeɣ, ssiḏef, ssekkaa, aqḇuc, ɛemmaa]
 status: af
 ---
-Eén voorvoegsel verandert "rennen" in "laten rennen" en "eten" in "voeren". Waar het Nederlands twee losse werkwoorden nodig heeft, bouwt Tarifit ze uit één stam.
+Eén klein voorstukje verandert "rennen" in "laten rennen" en "eten" in "te eten geven". Waar het Nederlands twee losse werkwoorden nodig heeft, bouwt het Tarifit ze gewoon uit hetzelfde woord.
 
-### De regel: `ss-` = "laten X-en"
+### De regel: `ss-` betekent "laten doen"
 
-| Basis | Causatief |
+Zet je `ss-` voor een werkwoord, dan betekent het dat iemand anders ervoor zorgt dat het gebeurt:
+
+| Basiswerkwoord | Met `ss-` |
 | --- | --- |
 | `ggenfa` "genezen worden" | `sgenfa` "genezen (iemand)" |
 | `azzeř` "rennen" | `ssizzeř` "laten rennen" |
 | `cc` "eten" | `ssecc` "voeden" |
-| `iaḏ` "dragen" | `ssiaḏ` "aankleden" |
+| `iaḍ` "dragen" | `ssiaḍ` "aankleden (iemand)" |
 | `ffeɣ` "naar buiten gaan" | `ssufeɣ` "naar buiten laten gaan" |
 | `kkaa` "opstaan" | `sekkaa` "laten opstaan" |
-| `aḏef` "naar binnen gaan" | `ssidef` "naar binnen laten gaan" |
+| `aḏef` "naar binnen gaan" | `ssiḏef` "naar binnen laten gaan" |
 
-### Drie vormregels
+### Drie kleine aanpassingen
 
-Het voorvoegsel past zich aan de stam aan:
+Het stukje `ss-` past zich een beetje aan het woord erachter aan:
 
-1. **Begint de stam al met een dubbele medeklinker**, dan blijft er één *s* over: `ggenfa` → `sgenfa`, `kkaa` → `sekkaa`.
-2. **Botsen er te veel medeklinkers**, dan schuift er een *u* tussen: `ffeɣ` → `ssufeɣ`.
-3. **Begint de stam met een a-klank**, dan wordt die een *i*: `aḏef` → `ssidef`, `iaḏ` → `ssiaḏ`.
+1. **Begint het woord al met een dubbele medeklinker**, dan blijft er één *s* over: `ggenfa` → `sgenfa`, `kkaa` → `sekkaa`.
+2. **Komen er anders te veel medeklinkers achter elkaar**, dan schuift er een *u* tussen: `ffeɣ` → `ssufeɣ`.
+3. **Begint het woord met een a-klank**, dan verandert die in een *i*: `aḏef` → `ssiḏef`, `iaḍ` → `ssiaḍ`.
 
-### Wat het met de zin doet
+### Wie doet het in de zin?
 
-Een causatief voegt een handelende persoon toe: waar eerst iemand zelf rende, laat nu iemand ánders hem rennen. Het werkwoord krijgt er dus een lijdend voorwerp bij.
+Met `ss-` komt er iemand bij in de zin: eerst rende iemand zelf, nu laat iemand anders hem rennen.
 
-Datzelfde spel met de rolverdeling zie je ook zónder voorvoegsel. Vergelijk `yeswia aman` — "hij heeft water gedronken" met het kale `yeswa` — "hij heeft gedronken". En let op dit paar, waar alleen de **staat** van het naamwoord verschilt (les 13):
+Soms verandert de rolverdeling ook zónder `ss-`. Vergelijk `yeswa aman` ("hij heeft water gedronken") met het korte `yeswa` ("hij heeft gedronken"). En let op dit paar, waar alleen de **verbonden vorm** van het zelfstandig naamwoord verschilt (les 13):
 
-- `iɛemmaa aqbuc nnes` — "hij heeft zijn waterkruik gevuld"
-- `iɛemmaa weqbuc nnes` — "zijn waterkruik is gevuld"
+- `iɛemmaa aqḇuc nnes` — "hij heeft zijn waterkruik gevuld"
+- `iɛemmaa weqḇuc nnes` — "zijn waterkruik is gevuld"
 
-Zelfde werkwoordsvorm, maar de verbonden staat maakt van de kruik het onderwerp in plaats van het lijdend voorwerp.
+Zelfde werkwoordsvorm, maar door de verbonden vorm wordt de kruik het onderwerp in plaats van wat er gevuld wordt.
 
 {{zinnen}}
 {{kernwoorden}}
