@@ -1,6 +1,6 @@
 # Revamp van de cursus — plan voor Antigravity
 
-Doel: de cursus gebruikt overal de nieuwe, gecontroleerde woorden, vormen, zinnen en grammatica. De oefenopdrachten gaan eruit, de uitleg wordt duidelijker en er komen veel meer zinnen bij.
+Doel: de cursus gebruikt overal de nieuwe, gecontroleerde woorden, vormen, zinnen en grammatica. De oefenopdrachten gaan eruit, de uitleg wordt duidelijker, er komen veel meer zinnen bij en de code wordt opgeruimd.
 
 ## Stand
 
@@ -12,7 +12,8 @@ Doel: de cursus gebruikt overal de nieuwe, gecontroleerde woorden, vormen, zinne
 | 3 | Nieuwe zinnen erin + zinnenmaker | 2 | open |
 | 4 | Nieuwe grammatica-pagina | 1–2 | open |
 | 5 | Lessen herschrijven, per blok | 8 | open |
-| 6 | Eindcontrole en live zetten | 1 | open |
+| 6 | Code opruimen | 2 | open |
+| 7 | Eindcontrole | 1 | open |
 
 Werk de kolom Status bij aan het eind van elke sessie.
 
@@ -38,7 +39,7 @@ Andere versies van een woord staan in `andere_versies`, gescheiden door ` / `. Z
 
 1. **Typ nooit zelf Tarifit.** Elk Tarifit-woord komt letterlijk uit een bestand in `bron/nieuw/`. Nieuwe zinnen maak je alleen met een script dat `zinpatronen.md` invult met vormen uit die bestanden.
 2. **Jij mag wel:** HTML, CSS, JS en Python schrijven, Nederlandse uitleg schrijven en Nederlands naar Engels vertalen.
-3. **Eén fase per sessie, één branch per fase** (`revamp/fase-N`). Niets naar `main` zonder akkoord van Idries op de Vercel-testversie.
+3. **Eén fase per sessie, direct op `main`.** Zet vóór je begint een tag `voor-fase-N` (bij fase 5: `voor-fase-5-blok-B`), zodat alles terug te draaien is. Commit en push pas naar `main` als `make check` en `check_links.py` slagen. Vercel zet `main` meteen live, dus push nooit iets half afs.
 4. **NL en EN samen.** De Tarifit-tekst is op beide pagina's gelijk, alleen de uitleg verschilt. `make parity` bewaakt dit.
 5. **Gegenereerde bestanden niet met de hand bewerken** (`nl/blok-*.html`, `lezen.html`, `cursus.html`, `_ai/*.md`). Pas de bron aan en draai `make cursus` en `make build`.
 6. **Stop bij twijfel.** Klopt iets niet met de bestanden, schrijf het in `plan/VRAGEN.md` en ga door met de rest.
@@ -49,7 +50,6 @@ Andere versies van een woord staan in `andere_versies`, gescheiden door ` / `. Z
 
 ## Fase 0 — Veilig beginnen
 
-- Maak een branch `revamp/fase-0`.
 - Vervang in `CLAUDE.md` de "Hardste regel" door regel 1 en 2 hierboven, en noem `bron/nieuw/` als canonieke bron.
 - Zet een regel in `CLAUDE.md` dat dit plan (`plan/REVAMP-ANTIGRAVITY.md`) het huidige plan is. Oudere plannen in `plan/` gelden niet meer.
 
@@ -121,17 +121,41 @@ Doe blok 1 eerst en laat Idries het op de testversie bekijken voordat je aan blo
 
 **Klaar als:** alle 38 lessen bijgewerkt zijn en `plan/VRAGEN.md` alleen nog vragen bevat die Idries moet beantwoorden.
 
-## Fase 6 — Eindcontrole en live
+## Fase 6 — Code opruimen (2 sessies)
+
+Doel: een kleine, overzichtelijke map waarin alleen staat wat de site en de bouwscripts echt gebruiken. De site moet er daarna precies hetzelfde uitzien.
+
+**Regels voor opruimen**
+- Wis niets dat nog gebruikt wordt. Zoek eerst met grep of een bestand ergens genoemd wordt (HTML, JS, Python, Makefile, `vercel.json`).
+- Twijfel je, verplaats het naar `_project/archief/` in plaats van het te wissen.
+- Maak vóór en na het opruimen schermafbeeldingen van 6 pagina's (start, één les, woordenlijst, zinnen, uitleg, kaarten) en vergelijk ze. Ze moeten gelijk zijn.
+
+**Sessie 6a: mappen en scripts**
+- Oude plannen en notities (`PLAN-HERSTRUCTURERING.md`, `TODO-TAALCHECK.md`, `INVENTARIS.md`, alles in `plan/` behalve dit plan en `VRAGEN.md`, `_project/_handoff.md`) naar `_project/archief/`.
+- Eenmalige scripts in `_project/scripts/` (bijvoorbeeld de `_*.py`-bestanden, `_fix_*`, `recon_*`, `apply_spelling_*`, `convert_*`) naar `_project/archief/scripts/`, tenzij de Makefile of een ander script ze gebruikt.
+- Gedeelde code van de scripts (CSV lezen, Tarifit normaliseren) in één bestand `_project/scripts/gemeen.py`.
+- `Makefile`: alleen doelen die nog werken, met één regel uitleg per doel.
+
+**Sessie 6b: website-code**
+- `styles.css`: dubbele en ongebruikte regels weg.
+- JS in `assets/js/` en `assets/cursus/`: ongebruikte functies en bestanden weg. Dezelfde code op meerdere plekken samenvoegen.
+- Pagina's die nergens meer gelinkt zijn: archiveren. Pagina's voor woord-inzenden alleen houden als ze werken.
+- Kopteksten en menu's van alle pagina's uit één sjabloon (`bron/sjablonen/`).
+- `CLAUDE.md` bijwerken: korte uitleg van de mappen, de bronbestanden en de make-commando's. Een nieuwe sessie moet hiermee meteen kunnen beginnen.
+
+**Klaar als:** de schermafbeeldingen gelijk zijn, `make check` en `check_links.py` slagen, en de map duidelijk kleiner is (zet het aantal bestanden voor en na in `WIJZIGINGEN.md`).
+
+## Fase 7 — Eindcontrole
 
 - `make check` en `check_links.py` zonder fouten.
 - Zoek in alle pagina's naar Tarifit-woorden die niet in `bron/nieuw/` staan (script). Moet 0 zijn, of op `plan/VRAGEN.md` staan.
 - Bekijk de site op een telefoonscherm.
-- Na akkoord van Idries: alle `revamp/`-branches naar `main`.
+- Laat Idries `plan/VRAGEN.md` doorlopen.
 
 ---
 
 ## Startprompt per sessie (kopieer naar Antigravity)
 
-> Lees `CLAUDE.md` en `plan/REVAMP-ANTIGRAVITY.md`. Voer fase **N** uit, en alleen die fase. Houd je aan de vaste regels, vooral: typ nooit zelf Tarifit. Maak branch `revamp/fase-N`. Draai aan het eind `make check`, werk de tabel Stand bij en schrijf 5 regels in `WIJZIGINGEN.md`. Zet vragen in `plan/VRAGEN.md`. Stop daarna en vertel me wat ik op de testversie moet bekijken.
+> Haal de laatste versie van `main` op. Lees `CLAUDE.md` en `plan/REVAMP-ANTIGRAVITY.md`. Voer fase **N** uit, en alleen die fase. Houd je aan de vaste regels, vooral: typ nooit zelf Tarifit. Zet eerst tag `voor-fase-N`. Draai aan het eind `make check` en `check_links.py`, werk de tabel Stand bij en schrijf 5 regels in `WIJZIGINGEN.md`. Push pas naar `main` als alles slaagt. Zet vragen in `plan/VRAGEN.md`. Stop daarna en vertel me in gewone taal wat ik op de site moet bekijken.
 
-Voor fase 5 vervang je "fase **N**" door "fase 5, blok **B**".
+Voor fase 5 vervang je "fase **N**" door "fase 5, blok **B**" en de tag door `voor-fase-5-blok-B`.
