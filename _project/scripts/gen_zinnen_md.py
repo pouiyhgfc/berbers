@@ -130,7 +130,8 @@ def build_markdown(rows: list[dict]) -> str:
 
 def main() -> None:
     rows = load_rows()
-    OUT_PATH.write_text(build_markdown(rows), encoding="utf-8")
+    with OUT_PATH.open("w", encoding="utf-8", newline="\n") as f:
+        f.write(build_markdown(rows))
     print(f"Geschreven: {OUT_PATH.relative_to(ROOT)}  ({len(rows)} zinnen)")
 
 

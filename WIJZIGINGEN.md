@@ -78,4 +78,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `nl/woordenlijst.html`, `en/wordlist.html` en `assets/js/tarifit-search.js` bijgewerkt: subregels voor andere versies/meervoud/vrouwelijk, zoeken op alle vormen, nieuwe `J`-rubriek, bijgewerkte filters en werkende niveau-knoppen.
 - `check_bronnen.py`, `_bron_data.py` en `gen_woordenlijst_md.py` aangepast op de 11-koloms CSV; tabel `Stand` bijgewerkt naar `klaar`.
 
+## Revamp fase 3 (2026-12-19)
+- `_project/archief/zinnen-oud.csv` bewaard als archief; `assets/zinnen/zinnen.csv` vervangen en uitgebreid via `_project/scripts/maak_zinnen.py` (1208 boekzinnen + 678 bestaande gemaakte + 2426 nieuw gegenereerde zinnen = 4312 totaal).
+- Alle nieuwe zinnen zijn gebouwd uit `bron/nieuw/zinpatronen.md` met alleen vormen uit `bron/nieuw/` en gecontroleerd door de token- en duplicaatvalidator in `maak_zinnen.py`.
+- `nl/zinnen.html` en `en/zinnen.html` uitgebreid met het label `"gemaakt, niet uit het boek"` / `"generated, not from the book"`, filter *Alle / Alleen boek / Alleen gemaakt* en paginering per 200 zinnen.
+- `check_zinnen.py`, `check_spelling_zinnen.py`, `bouw_cursus.py`, `gen_zinnen_md.py` en `check_bronnen.py` aangepast op de nieuwe spelling en gemaakte zinnen.
+- Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt: fase 3 staat op `klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

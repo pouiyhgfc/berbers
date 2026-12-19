@@ -139,6 +139,32 @@
       border-radius: 2px;
       margin-left: 6px;
       text-transform: uppercase;
+    }.zn-meta .zn-chip-gemaakt {
+      color: #7a4b00;
+      background: #fdf6e9;
+      border-color: #e6d4b3;
+      text-transform: none;
+      letter-spacing: 0.01em;
+      margin-left: 0;
+    }.zn-more-wrap {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      padding: 24px 0 8px;
+    }.zn-more-btn {
+      padding: 8px 18px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+      background: var(--bg);
+      border: 1px solid var(--rule-strong);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }.zn-more-btn:hover {
+      color: var(--accent);
+      border-color: var(--accent);
     }.zn-copy {
       flex-shrink: 0;
       padding: 6px 12px;
@@ -244,13 +270,13 @@
 
   <main class="boek-container" style="max-width: 1080px;">
     <div class="boek-intro" style="margin-bottom: 24px;">
-      <div class="eyebrow">geattesteerd materiaal</div>
+      <div class="eyebrow">zinnenbank</div>
       <h1 style="font-family: var(--font-display); font-size: 44px; font-weight: 500; letter-spacing: -0.02em; margin: 0 0 16px;">Zinnen</h1>
-      <p class="lead">Zinnen letterlijk uit het boek, met vindplaats — om te doorzoeken, te lezen of te oefenen.</p>
+      <p class="lead">Zinnen uit het boek en extra oefenzinnen gemaakt volgens boekpatronen — om te doorzoeken, te lezen of te oefenen.</p>
 
       <div class="zn-info">
-        <p><strong>Herkomst:</strong> elke zin komt letterlijk uit <em>An Introduction to Tarifiyt Berber</em> (Mourigh &amp; Kossmann 2019). De vindplaats staat bij elke zin (bv. <code>boek p. 52</code>).</p>
-        <p><strong>Zoeken &amp; filteren:</strong> diakritische tekens worden genegeerd, dus <code>taddart</code> vindt ook <em class="tar">ṯaddarṯ</em>. Filter op onderwerp (context) of paginanummer.</p>
+        <p><strong>Herkomst:</strong> boekzinnen komen letterlijk uit <em>An Introduction to Tarifiyt Berber</em> (Mourigh &amp; Kossmann 2019), met vindplaats (bv. <code>boek p. 52</code>). Gemaakte oefenzinnen hebben het label <span class="zn-chip zn-chip-gemaakt">gemaakt, niet uit het boek</span> en zijn gebouwd uit vaste patronen met gecontroleerde vormen uit de woordenlijst.</p>
+        <p><strong>Zoeken &amp; filteren:</strong> diakritische tekens worden genegeerd, dus <code>taddart</code> vindt ook <em class="tar">ṯaddaaṯ</em>. Filter op herkomst (<em>Alle / Alleen boek / Alleen gemaakt</em>), onderwerp of paginanummer.</p>
         <p><strong>Ontbrekende NL-vertaling?</strong> Sommige zinnen tonen tijdelijk de Engelse vertaling cursief met het label <span class="zn-fallback-label">EN</span> — dat betekent dat de Nederlandse vertaling nog ontbreekt in de bron.</p>
       </div>
     </div>
@@ -259,6 +285,12 @@
       <input type="text" class="zn-search" id="searchBox" placeholder="Zoek een zin (Tarifit of Nederlands)..." autocomplete="off">
 
       <div class="zn-filters">
+        <div class="zn-filter-group" id="bronFilter">
+          <span class="zn-filter-label">Herkomst:</span>
+          <button class="zn-toggle-btn is-active" data-bron="">Alle</button>
+          <button class="zn-toggle-btn" data-bron="boek">Alleen boek</button>
+          <button class="zn-toggle-btn" data-bron="gemaakt">Alleen gemaakt</button>
+        </div>
         <div class="zn-filter-group" id="contextFilterGroup">
           <span class="zn-filter-label">Onderwerp:</span>
           <select id="contextSelect" class="zn-select"><option value="">alle</option></select>
@@ -302,11 +334,15 @@
     // 0 tarifit · 1 nl · 2 en · 3 gloss · 4 hoofdstuk · 5 les · 6 bron · 7 tags
     let ENTRIES = [];
     let FILTER_QUERY = '';
+    let FILTER_BRON = '';
     let FILTER_CONTEXT = '';
     let FILTER_HOOFDSTUK = '';
     let FILTER_PAGE = '';
     let FILTER_LES = '';
     let VIEW = 'lijst';
+    const PAGE_SIZE = 200;
+    let VISIBLE_LIMIT = PAGE_SIZE;
+    let LAST_FILTERED = [];
 
     function prettifyContext(c) {
       if (!c) return '';
@@ -343,10 +379,15 @@
       const translationHtml = e.translation
         ? `<div class="zn-vertaling${fallback}">${escapeHtml(e.translation)}${e.usedFallback ? ' <span class="zn-fallback-label">EN</span>' : ''}</div>`
         : '';
-      const metaParts = [escapeHtml(e.bron || '—')];
-      if (e.hoofdstuk) metaParts.push('§' + escapeHtml(e.hoofdstuk));
-      let meta = metaParts.join(' · ');
-      if (e.context) meta += `<span class="zn-chip">${escapeHtml(prettifyContext(e.context))}</span>`;
+      let meta = '';
+      if (e.isGemaakt) {
+        meta = `<span class="zn-chip zn-chip-gemaakt">gemaakt, niet uit het boek</span>`;
+      } else {
+        const metaParts = [escapeHtml(e.bron || '—')];
+        if (e.hoofdstuk) metaParts.push('§' + escapeHtml(e.hoofdstuk));
+        meta = metaParts.join(' · ');
+        if (e.context) meta += `<span class="zn-chip">${escapeHtml(prettifyContext(e.context))}</span>`;
+      }
       return `<div class="zn-card" data-tarifit="${escapeHtml(e.tarifit)}">`
         + `<div class="zn-card-main">`
         + `<div class="zn-tarifit">${escapeHtml(e.tarifit)}</div>`
@@ -363,13 +404,16 @@
         container.innerHTML = '<div class="zn-empty">Geen zinnen gevonden voor de huidige filters.</div>';
         return;
       }
-      container.innerHTML = `<div class="zn-list">${entries.map(renderEntry).join('')}</div>`;
-      container.querySelectorAll('.zn-copy').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const tarifit = btn.closest('.zn-card').dataset.tarifit;
-          copySentence(btn, tarifit);
-        });
-      });
+      const shown = entries.slice(0, VISIBLE_LIMIT);
+      const remaining = entries.length - shown.length;
+      let moreHtml = '';
+      if (remaining > 0) {
+        moreHtml = `<div class="zn-more-wrap">`
+          + `<button class="zn-more-btn" type="button" data-action="more">Toon meer (nog ${remaining} zinnen)</button>`
+          + `<button class="zn-more-btn" type="button" data-action="all">Toon alle (${entries.length})</button>`
+          + `</div>`;
+      }
+      container.innerHTML = `<div class="zn-list">${shown.map(renderEntry).join('')}</div>${moreHtml}`;
     }
 
     function renderDialogues(entries) {
@@ -406,13 +450,24 @@
     }
 
     function updateStats(entries) {
-      document.getElementById('stats').textContent = `${entries.length} van ${ENTRIES.length} zinnen`;
+      const el = document.getElementById('stats');
+      const noFilter = !FILTER_QUERY.trim() && !FILTER_BRON && !FILTER_CONTEXT && !FILTER_HOOFDSTUK && !FILTER_PAGE && !FILTER_LES;
+      if (noFilter) {
+        const gemaaktCount = entries.filter(e => e.isGemaakt).length;
+        const boekCount = entries.length - gemaaktCount;
+        el.textContent = `${entries.length} zinnen (${boekCount} boek · ${gemaaktCount} gemaakt)`;
+      } else {
+        el.textContent = `${entries.length} van ${ENTRIES.length} zinnen`;
+      }
     }
 
-    function applyFilters() {
+    function applyFilters(resetLimit = true) {
+      if (resetLimit) VISIBLE_LIMIT = PAGE_SIZE;
       const q = FILTER_QUERY.trim().toLowerCase();
       const nq = q ? normalize(q) : '';
       const filtered = ENTRIES.filter(e => {
+        if (FILTER_BRON === 'boek' && e.isGemaakt) return false;
+        if (FILTER_BRON === 'gemaakt' && !e.isGemaakt) return false;
         if (FILTER_CONTEXT && e.context !== FILTER_CONTEXT) return false;
         if (FILTER_HOOFDSTUK && !e.hoofdstukList.includes(FILTER_HOOFDSTUK)) return false;
         if (FILTER_PAGE && String(e.pageNum) !== FILTER_PAGE) return false;
@@ -424,13 +479,24 @@
         }
         return true;
       });
+      LAST_FILTERED = filtered.slice().sort((a, b) =>
+        (a.isGemaakt - b.isGemaakt) || a.pageNum - b.pageNum || a.idTag.localeCompare(b.idTag)
+      );
       if (VIEW === 'dialogen') {
-        renderDialogues(filtered);
+        renderDialogues(LAST_FILTERED);
       } else {
-        renderList(filtered.slice().sort((a, b) => a.pageNum - b.pageNum || a.idTag.localeCompare(b.idTag)));
+        renderList(LAST_FILTERED);
       }
-      updateStats(filtered);
-      return filtered;
+      updateStats(LAST_FILTERED);
+      return LAST_FILTERED;
+    }
+
+    function setBronFilter(bron) {
+      FILTER_BRON = bron;
+      document.querySelectorAll('#bronFilter .zn-toggle-btn').forEach(b => {
+        b.classList.toggle('is-active', b.dataset.bron === bron);
+      });
+      applyFilters();
     }
 
     function setView(view) {
@@ -486,9 +552,12 @@
           const les = (r[5] || '').trim();
           const bron = (r[6] || '').trim();
           const tags = (r[7] || '').trim();
+          const tagList = tags ? tags.split(';').map(t => t.trim()) : [];
+          const isGemaakt = bron.toLowerCase().includes('gemaakt') || tagList.includes('gemaakt');
           const usedFallback = !nl && !!en;
           return {
             tarifit, nl, en, hoofdstuk, les, bron, tags,
+            isGemaakt,
             translation: nl || en,
             usedFallback,
             context: extractTag(tags, 'context'),
@@ -503,6 +572,24 @@
         buildHoofdstukOptions(ENTRIES);
         applyFilters();
 
+        document.getElementById('zinnenList').addEventListener('click', e => {
+          const copyBtn = e.target.closest('.zn-copy');
+          if (copyBtn) {
+            const tarifit = copyBtn.closest('.zn-card').dataset.tarifit;
+            copySentence(copyBtn, tarifit);
+            return;
+          }
+          const moreBtn = e.target.closest('.zn-more-btn');
+          if (moreBtn) {
+            VISIBLE_LIMIT = moreBtn.dataset.action === 'all'
+              ? LAST_FILTERED.length
+              : VISIBLE_LIMIT + PAGE_SIZE;
+            renderList(LAST_FILTERED);
+          }
+        });
+        document.querySelectorAll('#bronFilter .zn-toggle-btn').forEach(b => {
+          b.addEventListener('click', () => setBronFilter(b.dataset.bron));
+        });
         document.getElementById('searchBox').addEventListener('input', e => {
           FILTER_QUERY = e.target.value;
           applyFilters();

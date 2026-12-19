@@ -32,6 +32,7 @@ LESSEN_DIR = REPO_ROOT / "bron" / "lessen"
 KAARTEN_DIR = REPO_ROOT / "bron" / "kaarten"
 SELECTIES_DIR = REPO_ROOT / "bron" / "selecties"
 ZINNEN_CSV = REPO_ROOT / "assets" / "zinnen" / "zinnen.csv"
+ZINNEN_OUD_CSV = REPO_ROOT / "_project" / "archief" / "zinnen-oud.csv"
 WOORDENLIJST_CSV = REPO_ROOT / "assets" / "woordenlijst" / "woordenlijst.csv"
 UITLEG_HTML = REPO_ROOT / "nl" / "uitleg.html"
 
@@ -334,6 +335,15 @@ def main() -> int:
 
     context_index, id_index = laad_zinnen()
     alle_contexts = sorted(context_index.keys())
+    # Overgang fase 3 -> fase 5: oude lesbestanden verwijzen soms nog naar OCR-spelling
+    # uit zinnen-oud.csv voor dezelfde zin-id's.
+    oud_zinnen_by_id: dict[str, str] = {}
+    if ZINNEN_OUD_CSV.exists():
+        with ZINNEN_OUD_CSV.open(encoding="utf-8-sig", newline="") as f:
+            for row in csv.DictReader(f):
+                zin_id = parse_tags(row.get("tags", "")).get("id")
+                if zin_id and row.get("tarifit"):
+                    oud_zinnen_by_id[zin_id] = row["tarifit"]
     ankers = laad_ankers()
     woordenlijst_rows, wl_fouten = laad_woordenlijst()
     fouten.items.extend(wl_fouten.items)
@@ -359,6 +369,9 @@ def main() -> int:
         geclaimde_tokens = set()
         for row in resolved + verdieping_resolved:
             geclaimde_tokens |= {t.lower() for t in tarifit_tokens(row.get("tarifit", ""))}
+            zin_id = row.get("id")
+            if zin_id and zin_id in oud_zinnen_by_id:
+                geclaimde_tokens |= {t.lower() for t in tarifit_tokens(oud_zinnen_by_id[zin_id])}
         toegestane_tokens = lemma_set | morfemen_vormen | geclaimde_tokens
         check_tarifit_in_proza(m, toegestane_tokens, fouten)
 

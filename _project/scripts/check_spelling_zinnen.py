@@ -55,7 +55,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-WOORDENLIJST_CSV = ROOT / "assets/woordenlijst/woordenlijst.csv"
+BRON_NIEUW = ROOT / "bron/nieuw"
+WOORDENLIJST_CSV = BRON_NIEUW / "woorden.csv"
 ZINNEN_CSV = ROOT / "assets/zinnen/zinnen.csv"
 RAPPORTEN = ROOT / "_project/rapporten"
 
@@ -66,49 +67,82 @@ _EDGE_PUNCT = '"“”„‘’,.;:?!…·→>*()[]{}«»—–- '
 
 
 def normalize_tarifit(s: str) -> str:
-    """Eén-op-één port van normalize() in nl/woordenlijst.html — zie moduledocstring."""
+    """Synchroon met normalize() in assets/js/tarifit-search.js."""
     s = s.lower()
     s = unicodedata.normalize("NFD", s)
     s = _COMBINING_RE.sub("", s)
     for a, b in (
         ("ḏ", "d"), ("ḍ", "d"), ("ṯ", "t"), ("ṭ", "t"),
         ("ḥ", "h"), ("ɣ", "g"), ("ɛ", "a"), ("ř", "r"),
-        ("ṛ", "r"), ("ẓ", "z"), ("ǧ", "j"), ("ṣ", "s"),
-        ("ǧ", "g"), ("ḇ", "b"), ("ḵ", "k"), ("ḷ", "l"),
+        ("ṛ", "r"), ("ẓ", "z"), ("ǧ", "j"), ("č", "c"),
+        ("š", "c"), ("ž", "j"), ("ṣ", "s"), ("ḇ", "b"),
+        ("ḵ", "k"), ("ḷ", "l"), ("ṃ", "m"), ("ṗ", "p"),
+        ("ŋ", "n"), ("ʷ", "w"),
     ):
         s = s.replace(a, b)
     return s
 
 
 def load_woordenlijst() -> tuple[set[str], dict[str, list[dict]]]:
-    """(exacte spellingen, platgeslagen vorm -> lijst van {spelling, nl, en})."""
+    """Leest nieuwe spelling uit bron/nieuw/woorden.csv (en exacte vormen uit
+    naamwoorden.csv, bijvoeglijk.csv, vervoegingen.csv, werkwoorden.csv)."""
     if not WOORDENLIJST_CSV.exists():
         sys.exit(f"FOUT: {WOORDENLIJST_CSV.relative_to(ROOT)} ontbreekt.")
     exact: set[str] = set()
     flat_map: dict[str, list[dict]] = {}
     seen_per_flat: dict[str, set[str]] = {}
+
+    def add_exact(val: str) -> None:
+        for part in re.split(r"[\s/;~(),?!.…]+", (val or "").strip()):
+            tok = part.strip("-")
+            if tok and tok != "—":
+                exact.add(tok)
+                exact.add(tok.lower())
+
     with open(WOORDENLIJST_CSV, encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         for row in reader:
-            raw = (row.get("tarifit") or "").strip()
-            if not raw:
-                continue
-            for variant in raw.split("/"):
-                variant = variant.strip()
-                if not variant:
+            for col in ("tarifit", "andere_versies", "meervoud", "vrouwelijk"):
+                add_exact(row.get(col) or "")
+            for col in ("tarifit", "andere_versies"):
+                raw = (row.get(col) or "").strip()
+                if not raw:
                     continue
-                exact.add(variant)
-                flat = normalize_tarifit(variant)
-                if not flat:
-                    continue
-                seen = seen_per_flat.setdefault(flat, set())
-                if variant in seen:
-                    continue
-                seen.add(variant)
-                flat_map.setdefault(flat, []).append(
-                    {"spelling": variant, "nl": (row.get("nl") or "").strip(),
-                     "en": (row.get("en") or "").strip()}
-                )
+                for variant in re.split(r"\s*[/;~]\s*", raw):
+                    variant = variant.strip()
+                    if not variant:
+                        continue
+                    exact.add(variant)
+                    flat = normalize_tarifit(variant)
+                    if not flat:
+                        continue
+                    seen = seen_per_flat.setdefault(flat, set())
+                    if variant in seen:
+                        continue
+                    seen.add(variant)
+                    flat_map.setdefault(flat, []).append(
+                        {"spelling": variant, "nl": (row.get("nl") or "").strip(),
+                         "en": (row.get("en") or "").strip()}
+                    )
+
+    extra_files = [
+        ("naamwoorden.csv", ("Enkelvoud", "Meervoud", "Na voorzetsel (ev)", "Na voorzetsel (mv)")),
+        ("bijvoeglijk.csv", ("Mannelijk (ev)", "Vrouwelijk (ev)", "Mannelijk (mv)", "Vrouwelijk (mv)",
+                             "Na voorzetsel (m ev)", "Na voorzetsel (v ev)", "Na voorzetsel (v mv)")),
+        ("vervoegingen.csv", ("Basis", "ik", "jij", "hij", "zij (ev)", "wij",
+                              "jullie (m)", "jullie (v)", "zij (m)", "zij (v)")),
+        ("werkwoorden.csv", ("Basis", "Verleden", "Verleden na waa (niet)", "Nu / steeds",
+                             "Nu na waa (niet)", "Zelfstandig naamwoord", "Tweede vorm in het boek")),
+    ]
+    for fname, cols in extra_files:
+        pad = BRON_NIEUW / fname
+        if not pad.exists():
+            continue
+        with open(pad, encoding="utf-8-sig", newline="") as f:
+            for row in csv.DictReader(f):
+                for c in cols:
+                    add_exact(row.get(c) or "")
+
     return exact, flat_map
 
 

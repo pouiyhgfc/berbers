@@ -25,16 +25,16 @@ Naast `mamec teǧid?` hoor je drie korte vragen die allemaal ongeveer "alles goe
 
 | Tarifit | Nederlands |
 | --- | --- |
-| s-salamu slikum | hallo. |
-| wa elikum s-salam | hallo. |
-| mamec teǧid? mliḥ ca niɣ? | hoe gaat het met je? alles goed? |
-| mliḥ, l-hamdu li-lah | het gaat goed met mij, geprezen zij de Heer. |
+| s-salamu ɛlikum | hallo. |
+| wa ɛlikum s-salam | hallo. |
+| mamec ṯeǧiḏ? mliḥ ca niɣ? | hoe gaat het met je? alles goed? |
+| mliḥ, l-ḥamdu li-lah | het gaat goed met mij, geprezen zij de Heer. |
 | la-bas? | gaat het goed met jou? |
-| (la-bas), l-hamdu li-lah | (het gaat goed), geprezen zij de Heer. |
+| (la-bas), l-ḥamdu li-lah | (het gaat goed), geprezen zij de Heer. |
 | bi-xir? | alles goed? |
-| (bi-xir) l-hamdu li-lah | goed, geprezen zij de Heer. |
-| sseḥḥet mliḥ? | is je gezondheid goed? |
-| l-hamdu li-lah | geprezen zij de Heer. |
+| (bi-xir) l-ḥamdu li-lah | goed, geprezen zij de Heer. |
+| ṣṣeḥḥeṯ mliḥ? | is je gezondheid goed? |
+| l-ḥamdu li-lah | geprezen zij de Heer. |
 
 #### Drie woorden die je meteen kunt gebruiken
 
@@ -53,6 +53,7 @@ Naast `mamec teǧid?` hoor je drie korte vragen die allemaal ongeveer "alles goe
 - `mamec` · hoe · A1 · functiewoorden
 - `mliḥ` · goed · A1 · eigenschappen & kleuren
 - `niɣ` · of · A1 · functiewoorden
+- `ṣṣeḥḥeṯ` · gezondheid · A1 · gezondheid
 
 ## Les 02 — Klank & spelling I: klinkers, e, w/y
 
@@ -103,26 +104,25 @@ De w en y zijn de medeklinker-versies van u en i. Je ziet ze vaak aan het begin 
 | yessfehm-as | hij legde het hem uit |
 | yessefhem ayyaw inu > yessfehm ayyaw inu | hij deed mijn kleinzoon begrijpen |
 | yexs | hij wil |
-| semset | wikkel! (meervoud) |
+| cemseṯ | wikkel! (meervoud) |
 
 #### semivowels and high vowels
 
 | Tarifit | Nederlands |
 | --- | --- |
 | yewzen | hij woog |
-| yudef | hij kwam binnen |
+| yuḏef | hij kwam binnen |
 | yefhem | hij begreep |
 | ifehm-as | hij begreep hem |
-| *yufey > yu n | hij ging omhoog |
-| ufyen | zij gingen omhoog |
-| *yendew > yendu | hij sprong |
-| nedwen | zij sprongen |
+| *yuřey > yuři | hij ging omhoog |
+| uřyen | zij gingen omhoog |
+| *yenḍew > yenḍu | hij sprong |
+| neḍwen | zij sprongen |
 
 > **Meer weten?** — het volledige klanksysteem (alle medeklinkers, spirantisering, assimilaties) staat in de uitleg, hoofdstuk 2. De "moeilijke" keelklanken krijgen een eigen les (34), net als verdubbeling en versmelting (35).
 
 #### Kernwoorden
 
-- `n` · van · A1 · functiewoorden
 - `ayyaw` · kleinzoon · A2 · familie & mensen
 - `inu` · mijn · A2 · functiewoorden
 - `iřes` · tong · A2 · lichaam
@@ -170,55 +170,58 @@ Volgt er geen naamwoord, dan vervalt het partikel: `wanita nnes` — "dit hier i
 
 | Tarifit | Nederlands |
 | --- | --- |
-| d necc | ik ben het |
-| netta d amezzyan men | hij is de jongste van hen |
-| aayaz nnes d lmalik | haar man is de koning |
-| t tamɣaat < d tamɣaat | het is een vrouw |
-| netta d aḏḇiḇ | hij is een dokter |
-| netta d wedbib | hij en de dokter |
-| qa ḏin ispunya | daar zijn Spanjaarden |
+| ḏ necc | ik ben het |
+| netta ḏ ameẓẓyan nsen | hij is de jongste van hen |
+| aayaz nnes ḏ lmalik | haar man is de koning |
+| t tamɣaaṯ < ḏ ṯamɣaaṯ | het is een vrouw |
+| netta ḏ aḍḇiḇ | hij is een dokter |
+| netta ḏ weḍḇiḇ | hij en de dokter |
+| qa ḏin isṗunya | daar zijn Spanjaarden |
 | wanita nnes | dit hier is van hem |
-| ɣar-i ijjen ttumubin | ik heb een auto |
-| iri d aayaz | wees een man! |
-| ad yiri d aayaz | hij zal een man zijn |
-| tiriɣ di tanja | ik woon (lett. ik ben altijd) in Tanger |
-| aayaz-enni yeǧan d uma-s | de man die zijn broer is |
-| mani teǧa Tfayetmas? | waar is Tlaytmas? |
-| qa d necc i yeǧan d Yusef | ik ben degene die Yousef is |
-| rḥid i di ǧa pintura | de muur waarop verf zit |
-| rḥid i di ǧa rkwazi | de muur waarin ramen zitten |
-| Llah yeǧa | God bestaat |
-| cem t tamezzyant | jij bent jong |
-| qa-cem t tamezzyant | jij bent jong |
-| uma-s qa-t di ṯaddaaṯ | zijn broer is thuis |
-| qa da ijj iɣeyḏ | hier is een geitenlammetje |
-| Mřič, dayes ispunya | Melilla, daar zitten de Spanjaarden in |
-| iruḥ ɣaa baba | hij ging naar mijn vader |
-| baba, ɣaa-s ttmenyaṯ | mijn vader heeft geld |
-| ɣar-i ijjen ttumubin | ik heb een auto |
-| taḥenjiat i ɣaa ǧa umedduker | een meisje dat een vriend heeft |
-| taḥenjiat i ɣaa ǧa imeddukar | een meisje dat (mannelijke) vrienden heeft |
-| taḥenjiat i waa ɣaa ǧi yemma-s | een meisje dat geen moeder heeft |
-| wi yiran ttumubin-a | van wie is deze auto? (lett. wie bezit deze auto) |
-| wi t-yiran | van wie is het? (lett. wie bezit het) |
-| wi s-yiran | van wie (kind) ben jij?, wie is jouw vader? |
-| min t-yiran, taɣarrabut-a | wat voor boot is het (met name waarvan is het gemaakt) |
-| yegga am wayrad | hij is als een leeuw |
+| ɣar-i ijjen ṭṭumuḇin | ik heb een auto |
+| iři ḏ aayaz | wees een man! |
+| aḏ yiři ḏ aayaz | hij zal een man zijn |
+| tiřiɣ ḏi ṭanja | ik woon (lett. ik ben altijd) in Tanger |
+| aayaz-enni yeǧan ḏ uma-s | de man die zijn broer is |
+| mani ṯeǧa Třayeṯmas? | waar is Tlaytmas? |
+| qa ḏ necc i yeǧan ḏ Yusef | ik ben degene die Yousef is |
+| řḥiḍ i ḏi ǧa pintura | de muur waarop verf zit |
+| řḥiḍ i ḏi ǧa řkwaẓi | de muur waarin ramen zitten |
+| Ḷḷah yeǧa | God bestaat |
+| cem t tameẓẓyant | jij bent jong |
+| qa-cem t tameẓẓyant | jij bent jong |
+| uma-s qa-ṯ ḏi ṯaddaaṯ | zijn broer is thuis |
+| qa ḏa ijj iɣeyḏ | hier is een geitenlammetje |
+| Mřič, ḏayes isṗunya | Melilla, daar zitten de Spanjaarden in |
+| iṛuḥ ɣaa ḇaḇa | hij ging naar mijn vader |
+| ḇaḇa, ɣaa-s ttmenyaṯ | mijn vader heeft geld |
+| ɣar-i ijjen ṭṭumuḇin | ik heb een auto |
+| ṯaḥenjiaṯ i ɣaa ǧa umeddukeř | een meisje dat een vriend heeft |
+| ṯaḥenjiaṯ i ɣaa ǧa imeddukař | een meisje dat (mannelijke) vrienden heeft |
+| ṯaḥenjiaṯ i waa ɣaa ǧi yemma-s | een meisje dat geen moeder heeft |
+| wi yiřan ṭṭumuḇin-a | van wie is deze auto? (lett. wie bezit deze auto) |
+| wi t-yiřan | van wie is het? (lett. wie bezit het) |
+| wi c-yiřan | van wie (kind) ben jij?, wie is jouw vader? |
+| min t-yiřan, ṯaɣaṛṛaḇuṯ-a | wat voor boot is het (met name waarvan is het gemaakt) |
+| yegga am wayraḏ | hij is als een leeuw |
 
 #### free pronouns
 
 | Tarifit | Nederlands |
 | --- | --- |
-| necc d Mimun | ik ben Mimoun |
-| d necc | ik ben het |
-| necc, yesseqsa-ayi Minmn | wat mij betreft, Mimoun heeft mij gevraagd |
-| tezr-it, netta | zij heeft hem gezien, hem |
-| udaabbi wanita d arifi am cekk | deze is waarschijnlijk een Rifijn zoals jij |
+| necc ḏ Mimun | ik ben Mimoun |
+| ḏ necc | ik ben het |
+| necc, yesseqsa-ayi Mimun | wat mij betreft, Mimoun heeft mij gevraagd |
+| ṯeẓṛ-iṯ, netta | zij heeft hem gezien, hem |
+| uḍaabbi wanita ḏ arifi am cekk | deze is waarschijnlijk een Rifijn zoals jij |
 
 #### Kernwoorden
 
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
 - `am` · als, zoals · A1 · functiewoorden
+- `ameẓẓyan` · klein · A1 · eigenschappen & kleuren
+- `aḍḇiḇ` · dokter · A1 · gezondheid
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `cek` · jij (m) · A1 · functiewoorden
 - `cem` · jij (v) · A1 · functiewoorden
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
@@ -226,21 +229,29 @@ Volgt er geen naamwoord, dan vervalt het partikel: `wanita nnes` — "dit hier i
 - `mani` · waar · A1 · functiewoorden
 - `mayen` · wat · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
+
 - `netta` · hij · A1 · functiewoorden
 - `ttmenyaṯ` · geld · A1 · handel & geld
 - `waa` · niet (voor ww.) · A1 · functiewoorden
-
 - `wi` · wie · A1 · functiewoorden
+- `řḥiḍ` · muur · A1 · huis & huishouden
 - `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ḇaḇa` · vader · A1 · familie & mensen
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
+- `ḏi` · in · A1 · functiewoorden
 - `ḏin` · daar · A1 · plaats & richting & geografie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `d` · hierheen · A2 · functiewoorden
+- `ṯamɣaaṯ` · vrouw · A1 · familie & mensen
 - `i` · aan, voor · A2 · functiewoorden
-- `iri` · nek, hals · A2 · lichaam
+- `iři` · zijn · A2 · overig
 - `pintura` · verf · A2 · huis & huishouden
 - `yegga` · gedaan · A2 · handelingen
+- `ḷḷa` · God · A2 · religie & leven-dood
+- `ṭṭumuḇin` · auto · A2 · vervoer & reizen
 - `arifi` · Riffijn · B1 · samenleving & volken
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
+- `ṯaḥenjiaṯ` · meisje · B1 · familie & mensen
 - `iɣeyḏ` · geitenbok · B2 · dieren
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
@@ -280,14 +291,14 @@ Een r die níét direct door een klinker wordt gevolgd, hoor je in Nador nauweli
 | --- | --- |
 | *yekker > yekkaa | hij stond op |
 | *yekka > yekka | hij ging voorbij |
-| *yebda > yebda | hij verdeelde |
+| *yeḇḏa > yeḇḏa | hij verdeelde |
 | ari | ga omhoog! |
 
 #### l and r
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yeqfa | hij bakte |
+| yeqřa | hij bakte |
 | iqeǧa | hij bakt altijd |
 
 #### Kernwoorden
@@ -336,18 +347,19 @@ Diezelfde korte uitgangen bestaan ook bij werkwoorden: "hem", "het" en "hen" han
 
 | Tarifit | Nederlands |
 | --- | --- |
-| qa-ten diha = qa-yen diha | zij zijn daarginds |
-| yessufɣ-it | hij heeft hem naar buiten laten gaan |
+| qa-ṯen ḏiha = qa-yen ḏiha | zij zijn daarginds |
+| yessufɣ-iṯ | hij heeft hem naar buiten laten gaan |
 | yemjaa | hij heeft geoogst |
-| yemjar-it | hij heeft het geoogst |
-| yecc-it | hij heeft het gegeten |
-| yessru-ten | hij deed hen huilen |
-| ssufɣex-t | ik heb hem naar buiten laten gaan |
-| wi dayi-yessufɣen? | wie heeft mij naar buiten laten gaan? |
+| yemjar-iṯ | hij heeft het geoogst |
+| yecc-iṯ | hij heeft het gegeten |
+| yessru-ṯen | hij deed hen huilen |
+| ssufɣex-ṯ | ik heb hem naar buiten laten gaan |
+| wi ḏayi-yessufɣen? | wie heeft mij naar buiten laten gaan? |
 
 #### Kernwoorden
 
 - `wi` · wie · A1 · functiewoorden
+- `ḏiha` · daar · A2 · functiewoorden
 
 ## Les 06 — De vervoeging: alle personen
 
@@ -396,30 +408,31 @@ In Nederlandse woordenboeken staat de infinitief ("zitten"); in Tarifit is de ba
 | --- | --- |
 | qqim | ga zitten! |
 | qqimeɣ | ik zit |
-| teqqimed | jij zit |
+| ṯeqqimeḏ | jij zit |
 | yeqqim | hij zit |
-| teqqim | zij zit |
+| ṯeqqim | zij zit |
 | neqqim | wij zitten |
-| teqqimem | jullie (mannen) zitten |
-| teqqiment | jullie (vrouwen) zitten |
+| ṯeqqimem | jullie (mannen) zitten |
+| ṯeqqiment | jullie (vrouwen) zitten |
 | qqimen | zij (mannen) zitten |
 | qqiment | zij (vrouwen) zitten |
-| neqqimet | laten we zitten |
+| neqqimeṯ | laten we zitten |
 | neqqiment | laten we zitten (vrouwen) |
 | yeqqimen | (die/dat) zit(ten) |
-| yudef | hij ging naar binnen |
-| yaawer | hij vluchtte |
-| isedzem | hij groette |
-| snef | rooster! |
-| senfeɣ | ik roosterde |
+| yuḏef | hij ging naar binnen |
+| yaaweř | hij vluchtte |
+| iseǧem | hij groette |
+| cnef | rooster! |
+| cenfeɣ | ik roosterde |
 | yeɛfu | hij vergaf |
 | ɛfun | zij vergaven |
-| yeksi | hij nam |
-| ksin | zij namen |
+| yeḵsi | hij nam |
+| ḵsin | zij namen |
 
 #### Kernwoorden
 
 - `qqim` · zitten, blijven · A1 · handelingen
+- `cnef` · roosteren, grillen · B1 · eten & drinken
 
 ## Les 07 — Afgerond of bezig: perfectief & imperfectief
 
@@ -462,27 +475,27 @@ De imperfectief heeft vaak een eigen stamvorm (met verdubbeling of een t -voorvo
 | Tarifit | Nederlands |
 | --- | --- |
 | ijjen yetkeyyaf ssbasa | iemand rookt gewoonlijk (l) hasjpijpen |
-| asřem xmi yetmetta di řeḇḥaa, inettar-it-id řeḇḥaa | een vis, wanneer hij sterft (l) in de zee, gooit de zee (l) hem eruit (op het land) |
-| a kis d-ireḥḥeg jjenn itegg qaɛ mayen texsed | een geest zal naar buiten komen (ad + A) naar jou die (l) alles doet wat je wilt |
-| yetqeǧab i teḥramin uřa d icten ma tus-az-d | hij paste (de schoen) (l) bij de meisjes (één voor één), maar hij paste (P) geen van hen |
-| a das-ntic min zi ɣa tɛiced | wij zullen je altijd geven (l) waarvan je zult leven (ad + A) |
+| asřem xmi yetmetta ḏi řeḇḥaa, ineṭṭar-iṯ-id řeḇḥaa | een vis, wanneer hij sterft (l) in de zee, gooit de zee (l) hem eruit (op het land) |
+| a kic d-iřeḥḥeg jjenn itegg qaɛ mayen ṯexseḏ | een geest zal naar buiten komen (ad + A) naar jou die (l) alles doet wat je wilt |
+| yetqeǧaḇ i ṯeḥramin uřa ḏ icten ma ṯus-az-d | hij paste (de schoen) (l) bij de meisjes (één voor één), maar hij paste (P) geen van hen |
+| a ḏac-ntic min zi ɣa ṯɛiceḏ | wij zullen je altijd geven (l) waarvan je zult leven (ad + A) |
 | amenni yeggua yeggua yeggua yetseqsa yetseqsa | zo ging hij (l) en ging (l) en ging (l) en vroeg (l) en vroeg (l) |
-| ad ggmn ad gguan ad gguan | zij gingen (ad+1) en gingen (ad+1) en gingen (ad+1) (keer op keer) |
-| qa baba qa iteddez ari, aqzin qa yetzu | (qa) mijn vader is espartogras aan het stampen (qa l) en de hond is aan het blaffen (qa l) |
-| min da ttegged? | wat doe je (l) hier? |
-| yebda usaadun nnes itett-it | zijn muildier begon het te eten (l) |
-| yeqqim yeccat-it itazzer xas | hij begon hem te slaan (l) en achter hem aan te rennen (l) (en ging hier een tijdje mee door) |
+| aḏ gguan aḏ gguan aḏ gguan | zij gingen (ad+1) en gingen (ad+1) en gingen (ad+1) (keer op keer) |
+| qa ḇaḇa qa iteddez ari, aqzin qa yetzu | (qa) mijn vader is espartogras aan het stampen (qa l) en de hond is aan het blaffen (qa l) |
+| min ḏa tteggeḏ? | wat doe je (l) hier? |
+| yeḇḏa usaaḏun nnes itett-it | zijn muildier begon het te eten (l) |
+| yeqqim yeccaṯ-iṯ itazzeř xas | hij begon hem te slaan (l) en achter hem aan te rennen (l) (en ging hier een tijdje mee door) |
 
 #### the perfective
 
 | Tarifit | Nederlands |
 | --- | --- |
 | ijjen nnhaa yenna-as yinsi i wuccen | op een dag zei Egel (P) tegen Jakhals |
-| iɛemmaa aɣarraf s waman | hij vulde [P] de kruik met water |
-| Mřič tudes | Melilla is dichtbij [P] |
-| iɛemmaa uɣarraf s waman | de kruik is vol water |
-| mařa teggid-ten a dac-wseɣ yeği | als je ze uitvoert (P) (nl. bepaalde opdrachten), zal ik je mijn dochter geven (ad + A) |
-| mri teɣrid iri tufid řxeḏmeṯ tesbeḥ | als je gestudeerd had (P), zou je een goede baan gevonden hebben (P) |
+| iɛemmaa uɣaṛṛaf s waman | hij vulde [P] de kruik met water |
+| Mřič ṯuḏes | Melilla is dichtbij [P] |
+| iɛemmaa uɣaṛṛaf s waman | de kruik is vol water |
+| mařa ṯeggiḏ-ṯen a ḏac-wceɣ yeǧi | als je ze uitvoert (P) (nl. bepaalde opdrachten), zal ik je mijn dochter geven (ad + A) |
+| mři ṯeɣṛiḏ iři ṯufiḏ řxeḏmeṯ ṯesḇeḥ | als je gestudeerd had (P), zou je een goede baan gevonden hebben (P) |
 
 #### Kernwoorden
 
@@ -491,21 +504,27 @@ De imperfectief heeft vaak een eigen stamvorm (met verdubbeling of een t -voorvo
 - `aqzin` · hond · A1 · dieren
 - `ari` · schrijven · A1 · taal & school & communicatie
 - `asřem` · vis · A1 · dieren
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `ict` · één (v) · A1 · getallen & hoeveelheid
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `mayen` · wat · A1 · functiewoorden
 - `maǧa` · als · A1 · functiewoorden
 - `uřa` · ook, ook niet (+ ḏ) · A1 · functiewoorden
+- `yeǧi` · dochter · A1 · familie & mensen
+
 - `zi` · van, uit, vanaf · A1 · functiewoorden
 - `řeḇḥaa` · zee · A1 · natuur & weer
-
 - `řxeḏmeṯ` · werk · A1 · werk & beroep & ambacht
-- `d` · hierheen · A2 · functiewoorden
+- `ḇaḇa` · vader · A1 · familie & mensen
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
+- `ḏi` · in · A1 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
-- `iri` · nek, hals · A2 · lichaam
+- `iři` · zijn · A2 · overig
 - `nnhaa` · dag · A2 · tijd
 - `xemmi` · wanneer, als · A2 · functiewoorden
 - `jjenn` · geest, djinn · B1 · religie & leven-dood
+- `mři` · als (onwerkelijk) · B1 · functiewoorden
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
 - `qaɛ` · helemaal · B1 · functiewoorden
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
@@ -547,35 +566,36 @@ Wil je een stelliger toekomst, gebruik dan `xa`: `xa d-yas ɛad` — "hij zal ze
 | Tarifit | Nederlands |
 | --- | --- |
 | aḏef-d | kom binnen! |
-| gg ixef nnem therced, tezzred di tmuat, tegged ijjen tzewda dayes řḥenni | doe alsof je ziek bent, ga op de grond liggen, en zet een bord met henna neer |
-| a d-yas ɛad | hij zal komen (denk ik), hij zou kunnen komen |
-| xa d-yas ɛad | hij zal zeker / ongetwijfeld komen |
-| ṯiwecca ad yiri d ssefṯ | morgen is het zaterdag |
-| di yum-lqiyama, ad yeḥkem qrrebbi x yewdan | op de Oordeelsdag zal de Heer over de mensen oordelen |
-| a d-yas ɛad | hij zal komen, hij zou kunnen komen |
-| udaabbi a d~yas | hij zal waarschijnlijk komen |
-| tewv-asen ad arren ibawen | zij gaf ze zodat zij bonen zouden planten (ad + A) (d.w.z. zij gaf hun bonen die zij moesten planten) |
-| teggen řfaxaa bac ad ssengwen Imakla | zij legden houtskool neer om (has) eten te koken (ad + A) |
+| gg ixef nnem ṯheřceḏ, ṯeẓẓřeḏ ḏi ṯmuaṯ, ṯeggeḏ ijjen ṯẓewḍa ḏayes řḥenni | doe alsof je ziek bent, ga op de grond liggen, en zet een bord met henna neer |
+| a d-yas ɛaḏ | hij zal komen (denk ik), hij zou kunnen komen |
+| xa d-yas ɛaḏ | hij zal zeker / ongetwijfeld komen |
+| ṯiwecca aḏ yiři ḏ ssefṯ | morgen is het zaterdag |
+| ḏi yum-lqiyama, aḏ yeḥkem aṛṛebbi x yewḏan | op de Oordeelsdag zal de Heer over de mensen oordelen |
+| a d-yas ɛaḏ | hij zal komen, hij zou kunnen komen |
+| uḍaabbi a d-yas | hij zal waarschijnlijk komen |
+| ṯewc-asen aḏ arren iḇawen | zij gaf ze zodat zij bonen zouden planten (ad + A) (d.w.z. zij gaf hun bonen die zij moesten planten) |
+| teggen řfaxaa ḇac aḏ sseŋwen lmakla | zij legden houtskool neer om (has) eten te koken (ad + A) |
 | a naaḥet | laten we gaan |
-| ad aazun x yemma-tsen ad sseqsan | zij zochten (de hele tijd) (ad + A) naar hun moeder, zij vroegen (de hele tijd) (ad + A) |
-| itawi ṯixsi-nni a t-yessidef, a t-id-yarr | hij bracht (l) de hele tijd het(zelfde) schaap, hij liet (ad + A) het naar binnen en bracht (ad + A) het terug |
+| aḏ aazun x yemma-ṯsen aḏ sseqsan | zij zochten (de hele tijd) (ad + A) naar hun moeder, zij vroegen (de hele tijd) (ad + A) |
+| itawi ṯixsi-nni a t-yessiḏef, a t-id-yarr | hij bracht (l) de hele tijd het(zelfde) schaap, hij liet (ad + A) het naar binnen en bracht (ad + A) het terug |
 | umi ɣa yemɣaa iqess-ayi ifassen | toen hij groot geworden was (ad + A), sneed hij mijn handen af |
 
 #### modal preverbal clitics
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ad yaaggweh | hij zal naar huis gaan, hij zou naar huis kunnen gaan, hij zou naar huis moeten gaan |
-| ad teggenfa > a teggenfa | zij zal herstellen |
-| a t-yesgenfa | hij zal hem genezen |
+| aḏ yaaggʷeḥ | hij zal naar huis gaan, hij zou naar huis kunnen gaan, hij zou naar huis moeten gaan |
+| aḏ ṯeggenfa > a teggenfa | zij zal herstellen |
+| a ṯ-yesgenfa | hij zal hem genezen |
 | a c-yesgenfa | hij zal jou genezen |
 | min ɣa negg | wat zullen we doen? |
-| umi ɣa yemmet... | toen hij gestorven was... |
-| xa tdu | zij zal (zeker) wegvliegen |
+| umi ɣa yemmeṯ... | toen hij gestorven was... |
+| xa tḍu | zij zal (zeker) wegvliegen |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `gg` · doen, maken, lijken op · A1 · handelingen
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `ixef` · zelf · A1 · functiewoorden
@@ -583,12 +603,17 @@ Wil je een stelliger toekomst, gebruik dan `xa`: `xa d-yas ɛad` — "hij zal ze
 - `nnec` · jouw · A1 · functiewoorden
 - `umi` · aan wie · A1 · functiewoorden
 - `x` · op · A1 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏi` · in · A1 · functiewoorden
 - `ṯiwecca` · morgen · A1 · tijd
-- `d` · hierheen · A2 · functiewoorden
-- `xaḏ` · zeker zullen · A2 · functiewoorden
-- `řfaxaa` · houtskool · B1 · natuur & weer
 
+- `aṛṛebbi` · God, de Heer · A2 · religie & leven-dood
+- `lmakla` · eten · A2 · eten & drinken
+- `xaḏ` · zeker zullen · A2 · functiewoorden
+- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
+- `řfaxaa` · houtskool · B1 · natuur & weer
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ḇac` · zodat, om te · B1 · functiewoorden
 - `yawm-lqiyyama` · Oordeelsdag · B2 · religie & leven-dood
 - `řḥenni` · henna · B2 · kleding & sieraad
 
@@ -631,65 +656,77 @@ Twee kleine woorden die overal opduiken: `qa` maakt iets relevant voor nú, `tu�
 
 | Tarifit | Nederlands |
 | --- | --- |
-| qa-t diha | hij is daarginds |
-| aaweř, qa a d-yas baba, qa a s-ineɣ | vlucht! mijn vader zal komen [qa ad + A] en hij zal je doden [qa ad + A]! |
-| qa a taaḥed ɣaa ḇarra | pas op met naar buiten gaan!, ga niet naar buiten! |
-| qa ad iraḥ ɣaa ḇarra | pas op dat hij niet naar buiten gaat! |
-| qa a traḥed! | ga niet! |
-| qa a traḥed a t-tafed dinni | je zal gaan, en hem daar vinden |
-| baba qa yeggua-d | mijn vader komt eraan |
-| qa yetseddaɛ-aneɣ | hij stoort ons altijd (l) (en dat zorgt ervoor dat ik actie onderneem) |
-| qa iɛemmaa aɣarraf s waman | hij heeft [qa P] de kruik met water gevuld |
-| qa yenna-am ujeǧid | de koning heeft [qa P] je verteld... |
-| Mřič qa tudes | Melilla is dichtbij |
-| ṯamza qa waa ttwiri, ttřam | de menseneetster kon niet zien [dit verklaart de situatie en is dus direct relevant voor de luisteraar], het was donker |
+| qa-ṯ ḏiha | hij is daarginds |
+| aaweř, qa a d-yas ḇaḇa, qa a c-ineɣ | vlucht! mijn vader zal komen [qa ad + A] en hij zal je doden [qa ad + A]! |
+| qa a taaḥeḏ ɣaa ḇaṛṛa | pas op met naar buiten gaan!, ga niet naar buiten! |
+| qa aḏ iṛaḥ ɣaa ḇaṛṛa | pas op dat hij niet naar buiten gaat! |
+| qa a tṛaḥeḏ! | ga niet! |
+| qa a tṛaḥeḏ a t-tafeḏ ḏinni | je zal gaan, en hem daar vinden |
+| ḇaḇa qa yeggua-d | mijn vader komt eraan |
+| qa yetṣeḍḍaɛ-aneɣ | hij stoort ons altijd (l) (en dat zorgt ervoor dat ik actie onderneem) |
+| qa iɛemmaa aɣaṛṛaf s waman | hij heeft [qa P] de kruik met water gevuld |
+| qa yenna-am ujeǧiḏ | de koning heeft [qa P] je verteld... |
+| Mřič qa ṯuḏes | Melilla is dichtbij |
+| ṯamẓa qa waa ttwiři, ṭṭřam | de menseneetster kon niet zien [dit verklaart de situatie en is dus direct relevant voor de luisteraar], het was donker |
 | qa waa ssineɣ ca | ik weet het (echt) niet |
 | qa tuɣa-yen ɣaam | jij had ze vroeger (lett. vroeger waren ze bij jou) |
-| neccin qa netɛis di Hulanḏa | wij, (qa) wij wonen in Nederland |
-| qa azyen ujenna yewda-d | (qa) de helft van de hemel is naar beneden gevallen |
-| qa isennanen-ni qa teɛdu | (qa) wat deze doornen betreft, (qa) zij is er net langsgekomen |
+| neccin qa netɛic ḏi hulanḍa | wij, (qa) wij wonen in Nederland |
+| qa azyen ujenna yewḍa-d | (qa) de helft van de hemel is naar beneden gevallen |
+| qa isennanen-ni qa ṯeɛḏu | (qa) wat deze doornen betreft, (qa) zij is er net langsgekomen |
 
 #### tugha 'past'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tuɣa-c d ameddukeř inu | jij was vroeger mijn vriend |
+| tuɣa-c ḏ ameddukeř inu | jij was vroeger mijn vriend |
 | mani c-tuɣa? | waar ben je geweest? |
-| waa c-tuyi ca d ameddukeř inu | jij was mijn vriend niet |
-| zzman tuɣa ṯnayen n Ḍuru tsekkwa | vroeger was een dirham (lett. twee douro) veel waard |
-| itaaḥ ɣaa tuatut-enni tuɣa yarra | hij ging vroeger naar de vijgenboom die hij (eerder) geplant had |
-| tuɣa-t d ameddukeř inu | hij was vroeger mijn vriend (maar is dat niet meer, bv. omdat hij overleden is) |
-| tuɣa-ayi di ṯaddaaṯ | ik was thuis |
-| tinin, tuɣa sswejdent seksu | die (vrouwen), (tugha) zij hadden couscous klaargemaakt |
-| maɛlik c-tuɣa d uma... | als jij mijn broer geweest was... |
+| waa c-tuɣi ca ḏ ameddukeř inu | jij was mijn vriend niet |
+| zzman tuɣa ṯnayen n ḍuṛu ṯsekkʷa | vroeger was een dirham (lett. twee douro) veel waard |
+| itaaḥ ɣaa ṯuaṯuṯ-enni tuɣa yarra | hij ging vroeger naar de vijgenboom die hij (eerder) geplant had |
+| tuɣa-ṯ ḏ ameddukeř inu | hij was vroeger mijn vriend (maar is dat niet meer, bv. omdat hij overleden is) |
+| tuɣa-ayi ḏi ṯaddaaṯ | ik was thuis |
+| ṯinin, tuɣa sswejḏent seḵsu | die (vrouwen), (tugha) zij hadden couscous klaargemaakt |
+| maɛlik c-tuɣa ḏ uma... | als jij mijn broer geweest was... |
 | mani c-tuɣa? | waar was jij? |
-| xzaa mamec daɣ-tuɣa yeqqaa | kijk wat hij vroeger tegen ons zei! |
-| tuɣa waa yeccin | hij wist het niet |
+| xzaa mamec ḏaɣ-tuɣa yeqqaa | kijk wat hij vroeger tegen ons zei! |
+| tuɣa waa yessin | hij wist het niet |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `ameddukeř` · vriend · A1 · familie & mensen
 - `azyen` · helft, half · A1 · getallen & hoeveelheid
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `Hulanḍa` · Nederland · A1 · plaats & richting & geografie
 - `mamec` · hoe · A1 · functiewoorden
 - `mani` · waar · A1 · functiewoorden
 - `n` · van · A1 · functiewoorden
 - `neccin` · wij · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `xzaa` · kijken · A1 · lichaam
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
-- `ṯaddaaṯ` · huis · A1 · huis & huishouden
 
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ḇaḇa` · vader · A1 · familie & mensen
+- `ḇaṛṛa` · buiten · A1 · plaats & richting & geografie
+- `ḍuṛu` · halve dirham · A1 · getallen & hoeveelheid
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏi` · in · A1 · functiewoorden
+- `ḏin` · daar · A1 · plaats & richting & geografie
+- `ṯaddaaṯ` · huis · A1 · huis & huishouden
 - `ṯnayen` · twee · A1 · getallen & hoeveelheid
-- `d` · hierheen · A2 · functiewoorden
 - `inu` · mijn · A2 · functiewoorden
+- `seḵsu` · couscous · A2 · eten & drinken
 - `uma` · broer · A2 · familie & mensen
+- `ḏiha` · daar · A2 · functiewoorden
 - `aaweř` · vluchten · B1 · handelingen
+- `aɣaṛṛaf` · waterkan · B1 · huis & huishouden
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
+- `ṭṭřam` · duisternis · B1 · natuur & weer
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 - `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
 - `zzman` · vroeger, verleden · B2 · tijd
+- `ṯamẓa` · vrouwelijk monster, heks · B2 · religie & leven-dood
 
 ## Les 10 — Kijk! Lijkt! Alsjeblieft: aqqa, tɣiř, aɣ
 
@@ -723,21 +760,21 @@ Bij het overhandigen van iets, ook altijd met meewerkend voorwerp: `aɣ-am` — 
 | --- | --- |
 | aqqa ṯxaḏent | hier is de ring |
 | aqq-et | hier is het |
-| yumayen aqq-et da ttett | sinds twee dagen is zij hier en eet |
+| yumayen aqq-et ḏa ttett | sinds twee dagen is zij hier en eet |
 | aqq-awem ṯxaḏent | hier is een ring voor jou |
 | aqq-awem-t | hier is het voor jou |
-| aqqa řexxu tfaq-ed | kijk! nu is zij wakker geworden |
+| aqqa řexxu ṯfaq-ed | kijk! nu is zij wakker geworden |
 | necc, ha aqq-ayi | wat mij betreft, kijk, hier ben ik! |
 
 #### tyir 'it seems'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tɣiř-asen temmut | zij dachten dat zij gestorven was (lett. het leek hun dat zij gestorven was) |
-| tɣiř-ayi d sseḥḥ | ik dacht dat het waar was (lett. het leek mij dat het de waarheid was) |
-| waa dayi-tɣiř bu d sseḥḥ | ik dacht niet dat het waar was |
-| tɣireɣ d sseḥḥ | ik dacht dat het waar was |
-| tɣiren azenna yewda-d | zij dachten dat de hemel naar beneden was gevallen |
+| tɣiř-asen ṯemmuṯ | zij dachten dat zij gestorven was (lett. het leek hun dat zij gestorven was) |
+| tɣiř-ayi ḏ ṣṣeḥḥ | ik dacht dat het waar was (lett. het leek mij dat het de waarheid was) |
+| waa ḏayi-tɣiř ḇu ḏ ṣṣeḥḥ | ik dacht niet dat het waar was |
+| tɣiřeɣ ḏ ṣṣeḥḥ | ik dacht dat het waar was |
+| tɣiřen ajenna yewḍa-d | zij dachten dat de hemel naar beneden was gevallen |
 
 #### ay 'here you are'
 
@@ -748,14 +785,18 @@ Bij het overhandigen van iets, ook altijd met meewerkend voorwerp: `aɣ-am` — 
 
 #### Kernwoorden
 
+- `ajenna` · hemel, lucht · A1 · natuur & weer
 - `necc` · ik · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `řexxu` · nu · A1 · tijd
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
 - `ṯxaḏent` · ring · A1 · kleding & sieraad
 - `aqa` · kijk, hier is · A2 · functiewoorden
-- `d` · hierheen · A2 · functiewoorden
 - `ha` · kijk, hier is · A2 · functiewoorden
+- `ṣṣeḥḥ` · waarheid · A2 · overig
 - `yumayen` · twee dagen · B1 · tijd
+- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
 
 ## Les 11 — Mannelijk & vrouwelijk
 
@@ -796,31 +837,34 @@ De zinnen hieronder tonen het naamwoord in actie binnen de woordgroep — met be
 
 | Tarifit | Nederlands |
 | --- | --- |
-| iyezz-as) ṯřaṯa | (hij liet hem) drie (dingen) na |
+| (yejj-as) ṯřaṯa | (hij liet hem) drie (dingen) na |
 | ijjen ṯnayen n ddqayeq | ongeveer twee minuten, zo'n twee minuten |
 | cwayt n waman | een beetje water |
-| marra fseskqq-nni | al die soldaten |
+| maṛṛa řɛeṣkaa-nni | al die soldaten |
 | yemma-s-enni | die moeder van hem |
-| baba-s n thenjiat | de vader (lett. haar vader) van het meisje |
-| Wenni ameqqṛan | de grote |
+| ḇaḇa-s n ṯḥenjiaṯ | de vader (lett. haar vader) van het meisje |
+| wenni ameqqṛan | de grote |
 | uma-s-enni ameqqṛan | die grote broer van hem |
 | yis-a n Yusef | dit paard van Yousef |
-| tsara ccariɛ-enni marra | zij liep door de hele straat |
-| yessi-s-enni n temza | deze dochters van de menseneetster (lett. deze haar dochters van) |
-| aṛṛzeq nnes marra | zijn hele vermogen |
-| wecma-tsent-enni tameqqrant | deze oudere zus van hen |
-| paṭrun nsen ameqqṛan | hun grote baas |
-| paṭrun ameqqṛan nsen | hun grote baas |
+| ṯsara ccariɛ-enni maṛṛa | zij liep door de hele straat |
+| yessi-s-enni n ṯemẓa | deze dochters van de menseneetster (lett. deze haar dochters van) |
+| aṛṛẓeq nnes maṛṛa | zijn hele vermogen |
+| wečma-ṯsent-enni ṯameqqṛant | deze oudere zus van hen |
+| paṭṛun nsen ameqqṛan | hun grote baas |
+| paṭṛun ameqqṛan nsen | hun grote baas |
 
 #### Kernwoorden
 
 - `ameqqṛan` · groot · A1 · eigenschappen & kleuren
 - `cway` · een beetje · A1 · getallen & hoeveelheid
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `maṛṛa` · allemaal · A1 · functiewoorden
 - `n` · van · A1 · functiewoorden
 - `wenni` · dat, deze · A1 · functiewoorden
 - `ṯnayen` · twee · A1 · getallen & hoeveelheid
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
+- `paṭṛun` · baas · A2 · werk & beroep & ambacht
+- `aṛṛẓeq` · fortuin, rijkdom · B1 · handel & geld
 
 ## Les 12 — Meervoud
 
@@ -856,31 +900,34 @@ In de zinnen hieronder zie je meervouden in hun natuurlijke omgeving — binnen 
 
 | Tarifit | Nederlands |
 | --- | --- |
-| iyezz-as) ṯřaṯa | (hij liet hem) drie (dingen) na |
+| (yejj-as) ṯřaṯa | (hij liet hem) drie (dingen) na |
 | ijjen ṯnayen n ddqayeq | ongeveer twee minuten, zo'n twee minuten |
 | cwayt n waman | een beetje water |
-| marra fseskqq-nni | al die soldaten |
+| maṛṛa řɛeṣkaa-nni | al die soldaten |
 | yemma-s-enni | die moeder van hem |
-| baba-s n thenjiat | de vader (lett. haar vader) van het meisje |
-| Wenni ameqqṛan | de grote |
+| ḇaḇa-s n ṯḥenjiaṯ | de vader (lett. haar vader) van het meisje |
+| wenni ameqqṛan | de grote |
 | uma-s-enni ameqqṛan | die grote broer van hem |
 | yis-a n Yusef | dit paard van Yousef |
-| tsara ccariɛ-enni marra | zij liep door de hele straat |
-| yessi-s-enni n temza | deze dochters van de menseneetster (lett. deze haar dochters van) |
-| aṛṛzeq nnes marra | zijn hele vermogen |
-| wecma-tsent-enni tameqqrant | deze oudere zus van hen |
-| paṭrun nsen ameqqṛan | hun grote baas |
-| paṭrun ameqqṛan nsen | hun grote baas |
+| ṯsara ccariɛ-enni maṛṛa | zij liep door de hele straat |
+| yessi-s-enni n ṯemẓa | deze dochters van de menseneetster (lett. deze haar dochters van) |
+| aṛṛẓeq nnes maṛṛa | zijn hele vermogen |
+| wečma-ṯsent-enni ṯameqqṛant | deze oudere zus van hen |
+| paṭṛun nsen ameqqṛan | hun grote baas |
+| paṭṛun ameqqṛan nsen | hun grote baas |
 
 #### Kernwoorden
 
 - `ameqqṛan` · groot · A1 · eigenschappen & kleuren
 - `cway` · een beetje · A1 · getallen & hoeveelheid
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `maṛṛa` · allemaal · A1 · functiewoorden
 - `n` · van · A1 · functiewoorden
 - `wenni` · dat, deze · A1 · functiewoorden
 - `ṯnayen` · twee · A1 · getallen & hoeveelheid
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
+- `paṭṛun` · baas · A2 · werk & beroep & ambacht
+- `aṛṛẓeq` · fortuin, rijkdom · B1 · handel & geld
 
 ## Les 13 — De staat: vrij & verbonden
 
@@ -923,15 +970,15 @@ Na een voorzetsel ook verbonden: `baba-s n waayaz` — "de vader van de man"; `s
 
 | Tarifit | Nederlands |
 | --- | --- |
-| aayaz-a d ayyaw nnes | deze man (FS) is zijn kleinzoon (FS) |
-| yessawar taspamut | hij spreekt Spaans (FS) |
-| aayaz-enni, yeqqim di ḇarra | die man (FS), hij bleef buiten |
-| yuzzer ar aqidun nnes | hij rende tot zijn tent (FS) |
-| tus-ed ḇřa aayaz nnes | zij kwam zonder haar man (FS) |
-| yeqqim waayaz di ḇarra | de man (AS) bleef buiten |
-| baba-s n waayaz | de vader van de man (AS) |
-| yeccur-it s waman | hij vulde het met water (AS) |
-| d asemmam, uɣi-ɣa | het is zuur, deze melk (AS) |
+| aayaz-a ḏ ayyaw nnes | deze man (FS) is zijn kleinzoon (FS) |
+| yessawař ṯasṗanyut | hij spreekt Spaans (FS) |
+| aayaz-enni, yeqqim ḏi ḇaṛṛa | die man (FS), hij bleef buiten |
+| yuzzeř ař aqiḍun nnes | hij rende tot zijn tent (FS) |
+| ṯus-ed ḇřa aayaz nnes | zij kwam zonder haar man (FS) |
+| yeqqim waayaz ḏi ḇaṛṛa | de man (AS) bleef buiten |
+| ḇaḇa-s n waayaz | de vader van de man (AS) |
+| yeccuṛ-iṯ s waman | hij vulde het met water (AS) |
+| ḏ asemmam, uɣi-ya | het is zuur, deze melk (AS) |
 | s uɣi asemmam | met de karnemelk (lett. zure melk) |
 | n waayaz ameqqṛan | van de grote (FS) man (AS) |
 
@@ -939,19 +986,23 @@ Na een voorzetsel ook verbonden: `baba-s n waayaz` — "de vader van de man"; `s
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ḥennas n Nacima | de (lett.: haar) grootmoeder van Naïma |
-| ayyaw n Nacima | de kleinzoon van Naima |
-| n yayt-sɛid | van de Ayt Said |
+| ḥenna-s n Naɛima | de (lett.: haar) grootmoeder van Naïma |
+| ayyaw n Naɛima | de kleinzoon van Naima |
+| n yayṯ-Sɛiḏ | van de Ayt Said |
 
 #### Kernwoorden
 
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
 - `ameqqṛan` · groot · A1 · eigenschappen & kleuren
 - `n` · van · A1 · functiewoorden
+- `ḇaṛṛa` · buiten · A1 · plaats & richting & geografie
 - `ḇřa` · zonder · A1 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏi` · in · A1 · functiewoorden
+- `aqiḍun` · tent · A2 · overig
 - `asemmam` · zuur · A2 · eten & drinken
 - `ayyaw` · kleinzoon · A2 · familie & mensen
-- `d` · hierheen · A2 · functiewoorden
+- `ař` · tot · A2 · functiewoorden
 
 ## Les 14 — Bezit met n
 
@@ -989,45 +1040,47 @@ De bezitsvormen na een naamwoord horen bij dezelfde familie: `inu` "van mij" (de
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ṯaddaaṯ n temɣaat-enni | het huis van die vrouw |
-| yeği-s n temɣaat-enni | de dochter van die vrouw |
-| aqbea n tfunasin | vier koeien |
+| ṯaddaaṯ n ṯemɣaaṯ-enni | het huis van die vrouw |
+| yeǧi-s n ṯemɣaaṯ-enni | de dochter van die vrouw |
+| aaḇɛa n ṯfunasin | vier koeien |
 
 #### irregular variations of n 'of' and ijjen 'one'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ṯaddaaṯ uzeǧid | het huis van de koning |
-| ameddukeř ama | een vriend van mijn broer |
+| ṯaddaaṯ ujeǧiḏ | het huis van de koning |
+| ameddukeř uma | een vriend van mijn broer |
 | ca imendi | wat gerst |
-| ijj ujeǧid | een koning |
-| cwayt D weysum | een beetje vlees |
+| ijj ujeǧiḏ | een koning |
+| cwayt ŋ weysum | een beetje vlees |
 | m midden | van (andere) mensen |
 | Fadma | van Fadma |
 | p pulisiyya | van de politie |
-| xači | van mijn tante (moederskant) |
-| hḥenna | van mijn grootmoeder |
-| e ɛenti | van mijn tante (vaderskant) |
-| I lalla | van mijn meesteres |
-| n řeḇḥaa > n nebhaa | van de zee |
-| ijjen řeḇḥaa > ijjen nebhaa | een zee |
+| x xači | van mijn tante (moederskant) |
+| ḥ ḥenna | van mijn grootmoeder |
+| ɛ ɛenti | van mijn tante (vaderskant) |
+| l lalla | van mijn meesteres |
+| n řeḇḥaa > n neḇḥaa | van de zee |
+| ijjen řeḇḥaa > ijjen neḇḥaa | een zee |
 
 #### Kernwoorden
 
+- `aaḇɛa` · vier · A1 · getallen & hoeveelheid
 - `ameddukeř` · vriend · A1 · familie & mensen
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cway` · een beetje · A1 · getallen & hoeveelheid
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `n` · van · A1 · functiewoorden
 - `pulisiyya` · politie · A1 · samenleving & volken
+- `x` · op · A1 · functiewoorden
 - `xači` · tante (moederskant) · A1 · familie & mensen
 - `řeḇḥaa` · zee · A1 · natuur & weer
 - `ɛenti` · tante (vaderskant) · A1 · familie & mensen
-- `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `d` · hierheen · A2 · functiewoorden
-- `i` · aan, voor · A2 · functiewoorden
+- `ḥenna` · oma · A1 · familie & mensen
 
+- `ṯaddaaṯ` · huis · A1 · huis & huishouden
 - `midden` · mensen (anderen) · A2 · familie & mensen
+- `uma` · broer · A2 · familie & mensen
 - `imendi` · gerst · B1 · landbouw & veeteelt & visserij
 - `lalla` · tante (vrouw van oom), mevrouw · B2 · familie & mensen
 
@@ -1061,8 +1114,8 @@ Aanwijzen kan ook met nadruk op de persoon — "ik zélf, hij zélf". Daarvoor h
 
 | Tarifit | Nederlands |
 | --- | --- |
-| a t-awyeɣ nniṭ | ik zal haar zelf trouwen |
-| insi tuɣa ixemmer ṯaḏunt-enni nniṭ | de Egel had het vet zelf verstopt |
+| a t-awyeɣ nniṯ | ik zal haar zelf trouwen |
+| insi tuɣa ixemmeř ṯaḏunt-enni nniṯ | de Egel had het vet zelf verstopt |
 | usiɣ-d necc simant inu | ik kwam zelf |
 
 #### Kernwoorden
@@ -1072,6 +1125,7 @@ Aanwijzen kan ook met nadruk op de persoon — "ik zélf, hij zélf". Daarvoor h
 - `inu` · mijn · A2 · functiewoorden
 - `insi` · egel · B1 · dieren
 - `simant` · zelf · B1 · functiewoorden
+- `nniṯ` · juist die, zelf · B2 · functiewoorden
 - `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
 
 ## Les 16 — Bijvoeglijke naamwoorden
@@ -1118,32 +1172,33 @@ Veel eigenschappen drukt Tarifit uit als werkwoord + betrekkelijke bijzin: `quci
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tameqqrant (FS) | de grote (vrouwelijk) |
-| n tmeqqrant (AS) | van de grote (vrouwelijk) |
-| n tmuat tameqqrant | van het grote land |
-| ṯammuaṯ tameqqrant | het grote land |
-| tammuqt-a tameqqrant | dit grote land |
-| ijjen weɣyur d ameqqṛan | een grote ezel |
-| aɣyuř d ameqqṛan | een grote ezel |
-| qama n jjdiḏ | het nieuwe bed |
-| ijjen qama d jjdiḏ | een nieuw bed |
+| ṯameqqṛant (FS) | de grote (vrouwelijk) |
+| n ṯmeqqṛant (AS) | van de grote (vrouwelijk) |
+| n ṯmuaṯ ṯameqqṛant | van het grote land |
+| ṯammuaṯ ṯameqqṛant | het grote land |
+| ṯammuaṯ-a ṯameqqṛant | dit grote land |
+| ijjen weɣyuř ḏ ameqqṛan | een grote ezel |
+| aɣyuř ḏ ameqqṛan | een grote ezel |
+| qama n jjḏiḏ | het nieuwe bed |
+| ijjen qama ḏ jjḏiḏ | een nieuw bed |
 | aayaz-a nneɣni | deze andere man |
-| w-enneyni | de andere (ev, mnl) |
-| t-enneyni | de andere (ev, vrl) |
+| w-enneɣni | de andere (ev, mnl) |
+| ṯ-enneɣni | de andere (ev, vrl) |
 | i-nneɣni | de anderen (mv, mnl) |
-| ti-nneɣni | de anderen (mv, vrl) |
-| quci-nni yeɣran | de dure auto (lett. de auto die duur is) |
+| ṯi-nneɣni | de anderen (mv, vrl) |
+| quči-nni yeɣřan | de dure auto (lett. de auto die duur is) |
 
 #### Kernwoorden
 
 - `ameqqṛan` · groot · A1 · eigenschappen & kleuren
 - `as` · komen (met d hierheen: yus-d) · A1 · handelingen
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `jjḏiḏ` · nieuw · A1 · eigenschappen & kleuren
 - `n` · van · A1 · functiewoorden
 - `nneḍni` · ander · A1 · functiewoorden
 - `qama` · bed · A1 · huis & huishouden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
 - `aɣyuř` · ezel · A2 · dieren
-- `d` · hierheen · A2 · functiewoorden
 - `ṯammuaṯ` · land · A2 · natuur & weer
 
 ## Les 17 — Telwoorden 1–10 en ijjen
@@ -1193,30 +1248,30 @@ Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoo
 | --- | --- |
 | ijjen sseǧum | één ladder, een ladder |
 | ijjen waayaz | één man, een man |
-| ijjen temɣaat ~ ist temɣaat | één vrouw, een vrouw |
-| ijjen ɣaḇyuta | één meeuw, een meeuw |
-| ist temɣaat | één vrouw |
-| tasebnest n temɣaat | de sjaal van de vrouw |
-| tamɣaat nnes wiss aaḇɛa | zijn vierde vrouw |
+| ijjen ṯemɣaaṯ ~ ict temɣaaṯ | één vrouw, een vrouw |
+| ijjen ɣaḇyuṭa | één meeuw, een meeuw |
+| ict temɣaaṯ | één vrouw |
+| ṯaseḇnect n ṯemɣaaṯ | de sjaal van de vrouw |
+| ṯamɣaaṯ nnes wiss aaḇɛa | zijn vierde vrouw |
 
 #### irregular variations of n 'of' and ijjen 'one'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ṯaddaaṯ uzeǧid | het huis van de koning |
-| ameddukeř ama | een vriend van mijn broer |
+| ṯaddaaṯ ujeǧiḏ | het huis van de koning |
+| ameddukeř uma | een vriend van mijn broer |
 | ca imendi | wat gerst |
-| ijj ujeǧid | een koning |
-| cwayt D weysum | een beetje vlees |
+| ijj ujeǧiḏ | een koning |
+| cwayt ŋ weysum | een beetje vlees |
 | m midden | van (andere) mensen |
 | Fadma | van Fadma |
 | p pulisiyya | van de politie |
-| xači | van mijn tante (moederskant) |
-| hḥenna | van mijn grootmoeder |
-| e ɛenti | van mijn tante (vaderskant) |
-| I lalla | van mijn meesteres |
-| n řeḇḥaa > n nebhaa | van de zee |
-| ijjen řeḇḥaa > ijjen nebhaa | een zee |
+| x xači | van mijn tante (moederskant) |
+| ḥ ḥenna | van mijn grootmoeder |
+| ɛ ɛenti | van mijn tante (vaderskant) |
+| l lalla | van mijn meesteres |
+| n řeḇḥaa > n neḇḥaa | van de zee |
+| ijjen řeḇḥaa > ijjen neḇḥaa | een zee |
 
 #### Kernwoorden
 
@@ -1224,21 +1279,26 @@ Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoo
 - `ameddukeř` · vriend · A1 · familie & mensen
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cway` · een beetje · A1 · getallen & hoeveelheid
+- `ict` · één (v) · A1 · getallen & hoeveelheid
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `n` · van · A1 · functiewoorden
 - `pulisiyya` · politie · A1 · samenleving & volken
+- `x` · op · A1 · functiewoorden
 - `xači` · tante (moederskant) · A1 · familie & mensen
 - `řeḇḥaa` · zee · A1 · natuur & weer
 - `ɛenti` · tante (vaderskant) · A1 · familie & mensen
-- `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `d` · hierheen · A2 · functiewoorden
 
-- `i` · aan, voor · A2 · functiewoorden
+- `ḥenna` · oma · A1 · familie & mensen
+- `ṯaddaaṯ` · huis · A1 · huis & huishouden
+- `ṯamɣaaṯ` · vrouw · A1 · familie & mensen
 - `midden` · mensen (anderen) · A2 · familie & mensen
 - `sseǧum` · ladder · A2 · gereedschap & materiaal
+- `uma` · broer · A2 · familie & mensen
 - `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `ɣaḇyuṭa` · meeuw · B1 · dieren
 - `lalla` · tante (vrouw van oom), mevrouw · B2 · familie & mensen
 - `wiss` · -de (rangtelwoord) · B2 · functiewoorden
+- `ṯaseḇnect` · traditionele hoofddoek · B2 · kleding & sieraad
 
 ## Les 18 — Alles, veel, weinig, niets
 
@@ -1282,65 +1342,65 @@ Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen`
 
 | Tarifit | Nederlands |
 | --- | --- |
-| jmeɛ marra arruḏ nnem | verzamel al je kleren! |
-| yejmeɛ-d aysum-enni marra | hij verzamelde al dat vlees |
-| marra iɣezran ssneɣ-ten | alle rivieren, ik ken ze |
-| marra a daɣ-ineɣ | hij zal ons allemaal doden |
-| yiwy-iten marra | hij nam hen allemaal mee |
-| marra a d-tasent | jullie moeten allemaal komen |
-| deḥcent marra | zij lachten allemaal |
-| tḥaay marra min ɣaas di ṯaddaaṯ | zij maalde alles wat zij thuis had |
-| itegg marra mayen texsed | hij doet alles wat jij wilt |
-| mařa tugid qaɛ | als je helemaal weigert |
-| cḥar qaɛ? | hoeveel in totaal? |
+| jmeɛ maṛṛa aṛṛuḍ nnem | verzamel al je kleren! |
+| yejmeɛ-d aysum-enni maṛṛa | hij verzamelde al dat vlees |
+| maṛṛa iɣezṛan ssneɣ-ṯen | alle rivieren, ik ken ze |
+| maṛṛa a ḏaɣ-ineɣ | hij zal ons allemaal doden |
+| yiwy-iṯen maṛṛa | hij nam hen allemaal mee |
+| maṛṛa a d-ṯasent | jullie moeten allemaal komen |
+| ḍeḥcent maṛṛa | zij lachten allemaal |
+| ṯḥaay maṛṛa min ɣaas ḏi ṯaddaaṯ | zij maalde alles wat zij thuis had |
+| itegg maṛṛa mayen ṯexseḏ | hij doet alles wat jij wilt |
+| mařa ṯugiḏ qaɛ | als je helemaal weigert |
+| cḥař qaɛ? | hoeveel in totaal? |
 | mi c ɣa yegg qaɛ? | wat kan hij jou eigenlijk aandoen? |
-| qa waa yaakent bu familya qaɛ | jij hebt helemaal geen familie |
+| qa waa ɣaakent ḇu familya qaɛ | jij hebt helemaal geen familie |
 | waa ssinen qaɛ | zij weten het helemaal niet |
 | aneggaru qaɛ | de allerlaatste |
-| Wenni daysen ameqqṛan qaɛ | degene die de allergrootste was |
-| qaɛ waa dasen-yenni ca | hij vertelde hun helemaal niets |
+| wenni ḏaysen ameqqṛan qaɛ | degene die de allergrootste was |
+| qaɛ waa ḏasen-yenni ca | hij vertelde hun helemaal niets |
 | kuř aɛecci | elke avond |
-| kuř ijjen yiwi tamɣaat nnes | ieder nam zijn vrouw daarheen mee |
+| kuř ijjen yiwi ṯamɣaaṯ nnes | ieder nam zijn vrouw daarheen mee |
 
 #### non universal quantifiers and indefinites
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ṯřaṯa n temɣarin | drie vrouwen (lett. drie van vrouwen) |
-| attas n yewdan | veel mensen |
+| ṯřaṯa n ṯemɣarin | drie vrouwen (lett. drie van vrouwen) |
+| aṭṭas n yewḏan | veel mensen |
 | cwayt n waman | een beetje water |
 | ca n waman | wat water |
-| ṯaḥebbucṯ n watay | een korreltje thee |
-| txancet n arriš | een zak (vol) veren |
-| ṯřaṯa itneɣ | wij drieën |
-| marra itsen | allemaal (zij) |
-| attas itsen | veel van hen |
-| ḏrus itsen | weinig van hen |
+| ṯaḥebbuct n watay | een korreltje thee |
+| ṯxancet n arric | een zak (vol) veren |
+| ṯřaṯa iṯneɣ | wij drieën |
+| maṛṛa iṯsen | allemaal (zij) |
+| aṭṭaṣ iṯsen | veel van hen |
+| ḏrus iṯsen | weinig van hen |
 
 #### other non universal quantifiers and indefinites
 
 | Tarifit | Nederlands |
 | --- | --- |
-| attas n waman | veel water |
-| attas n temɣarin | veel vrouwen |
+| aṭṭas n waman | veel water |
+| aṭṭas n ṯemɣarin | veel vrouwen |
 | ḏrus n waman | weinig water |
-| ḏrus n temɣarin | weinig vrouwen |
+| ḏrus n ṯemɣarin | weinig vrouwen |
 | cwayt n waman | een klein beetje water |
-| cwayt ibawen | wat bonen |
-| řebɛaḏ n temɣarin | een paar vrouwen |
-| řebɛaḏ n nekrasa (< fekrasa) | een paar stoelen |
+| cwayt iḇawen | wat bonen |
+| řeḇɛaḍ n ṯemɣarin | een paar vrouwen |
+| řeḇɛaḍ n nekrasa (< řekrasa) | een paar stoelen |
 | ca n waman | wat water |
-| ca n nhajet (< fhazet) | iets |
+| ca n nḥajeṯ (< řḥajeṯ) | iets |
 | ca n yijjen | iemand |
-| ca n tḥenjirin | wat meisjes |
+| ca n ṯḥenjirin | wat meisjes |
 
 #### 'whoever', 'wherever', etc.
 
 | Tarifit | Nederlands |
 | --- | --- |
-| řexxu ḇḏa mani mma texsed | begin nu waar je maar wilt |
-| awyem-t-id waha mamec mma tegga | breng haar hierheen, hoe ze ook is |
-| kuř mma yus-d wuccen itaf-it ttaaf nnes | telkens wanneer Jakhals aankwam, vond hij hem naast zich |
+| řexxu ḇḏa mani mma ṯexseḏ | begin nu waar je maar wilt |
+| awyem-t-id waha mamec mma ṯegga | breng haar hierheen, hoe ze ook is |
+| kuř mma yus-d wuccen itaf-iṯ ṭṭaaf nnes | telkens wanneer Jakhals aankwam, vond hij hem naast zich |
 
 #### Kernwoorden
 
@@ -1348,31 +1408,42 @@ Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen`
 - `ameqqṛan` · groot · A1 · eigenschappen & kleuren
 - `aneggaa` · laatste · A1 · tijd
 - `aɛecci` · namiddag · A1 · tijd
+- `aṛṛuḍ` · kleren · A1 · kleding & sieraad
+- `aṭṭaṣ` · veel · A1 · tijd
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cway` · een beetje · A1 · getallen & hoeveelheid
 - `familya` · familie · A1 · familie & mensen
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `kuř` · elke · A1 · functiewoorden
 - `mamec` · hoe · A1 · functiewoorden
+
 - `mani` · waar · A1 · functiewoorden
 - `mayen` · wat · A1 · functiewoorden
-
 - `maǧa` · als · A1 · functiewoorden
+- `maṛṛa` · allemaal · A1 · functiewoorden
 - `n` · van · A1 · functiewoorden
 - `nnec` · jouw · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `waha` · alleen maar, gewoon · A1 · functiewoorden
 - `wenni` · dat, deze · A1 · functiewoorden
 - `řexxu` · nu · A1 · tijd
+- `řeḇɛaḍ` · een paar · A1 · getallen & hoeveelheid
+- `řḥajeṯ` · ding · A1 · overig
 - `ḇḏa` · beginnen · A1 · handelingen
+- `ḏi` · in · A1 · functiewoorden
 - `ḏrus` · weinig · A1 · getallen & hoeveelheid
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
+- `ṯamɣaaṯ` · vrouw · A1 · familie & mensen
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
 - `jmeɛ` · verzamelen · A2 · huis & huishouden
+- `arric` · vacht, veren · B1 · dieren
 - `mi` · toen, wanneer · B1 · functiewoorden
 - `qaɛ` · helemaal · B1 · functiewoorden
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ṯaḥebbuct` · korrel, puistje · B1 · landbouw & veeteelt & visserij
+- `ṯxancet` · zak · B1 · huis & huishouden
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
 
 ## Les 19 — Volgorde: het werkwoord voorop
 
@@ -1415,24 +1486,25 @@ Uit les 03 ken je ze al: `d uma` "het is mijn broer", `necc ammu` "ik ben zo". O
 
 | Tarifit | Nederlands |
 | --- | --- |
-| d uma | het is mijn broer |
-| d necc | ik ben het |
+| ḏ uma | het is mijn broer |
+| ḏ necc | ik ben het |
 | inu | het is van mij (lett. van mij) |
 | n yemma | het is van mijn moeder (lett. van mijn moeder) |
 | ammu | het is zo |
-| netta d uma | hij is mijn broer |
+| netta ḏ uma | hij is mijn broer |
 | necc ammu | ik ben zo |
-| qa-t di ṯaddaaṯ | hij is thuis |
-| tuɣa-ayi d ameḥḏaa | ik was vroeger student |
+| qa-ṯ ḏi ṯaddaaṯ | hij is thuis |
+| tuɣa-ayi ḏ ameḥḍaa | ik was vroeger student |
 | yus-d | hij is aangekomen |
-| qa yewca baba ttmenyaṯ i Mimun | mijn vader heeft geld aan Mimoun gegeven |
-| yeɛbaa xaneɣ nhar-a yinsi | Egel heeft ons vandaag (nhar-a) voor de gek gehouden |
-| yiwi-d aṛṛebbi nhar-a tyazitt | de Heer heeft ons vandaag een kip gebracht |
-| yeqqim netta dinni itenned itenned | hij (netta) bleef daar en draaide en draaide |
-| tamɣaat-enni nneɣni, tecca nettaṯ tayaazist-enni | wat de andere vrouw betreft, zij (nettat) at de haas |
+| qa yewca ḇaḇa ttmenyaṯ i Mimun | mijn vader heeft geld aan Mimoun gegeven |
+| yeɛḇaa xaneɣ nhaṛ-a yinsi | Egel heeft ons vandaag (nhar-a) voor de gek gehouden |
+| yiwi-d aṛṛebbi nhaṛ-a ṯyaẓiṭṭ | de Heer heeft ons vandaag een kip gebracht |
+| yeqqim netta ḏinni itenneḍ itenneḍ | hij (netta) bleef daar en draaide en draaide |
+| ṯamɣaaṯ-enni nneɣni, ṯecca nettaṯ ṯayaaẓiṣt-enni | wat de andere vrouw betreft, zij (nettat) at de haas |
 
 #### Kernwoorden
 
+- `ameḥḍaa` · leerling, student · A1 · taal & school & communicatie
 - `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
@@ -1440,12 +1512,16 @@ Uit les 03 ken je ze al: `d uma` "het is mijn broer", `necc ammu` "ik ben zo". O
 - `nneḍni` · ander · A1 · functiewoorden
 - `ttmenyaṯ` · geld · A1 · handel & geld
 - `yemma` · mijn moeder · A1 · familie & mensen
+- `ḇaḇa` · vader · A1 · familie & mensen
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏi` · in · A1 · functiewoorden
+- `ḏin` · daar · A1 · plaats & richting & geografie
+
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
+- `ṯyaẓiṭṭ` · kip · A1 · dieren
 - `ammu` · zo, op deze manier · A2 · functiewoorden
 - `aṛṛebbi` · God, de Heer · A2 · religie & leven-dood
-- `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
-
 - `inu` · mijn · A2 · functiewoorden
 - `uma` · broer · A2 · familie & mensen
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
@@ -1487,38 +1563,39 @@ Het omgekeerde kan ook — je zet het benadrukte deel juist achteraan, als naged
 
 | Tarifit | Nederlands |
 | --- | --- |
-| necc (,) wsiɣ-as landris inu i Fatima | wat mij betreft, ik gaf mijn adres aan Fatima |
-| landris inu, wsiɣ-as-t,- i Fatima | wat mijn adres betreft, ik gaf het aan Fatima |
-| Fatima, wsiɣ-as landris inu | wat Fatima betreft, ik gaf haar mijn adres |
-| nhar-a, wsiɣ-as landris inu i Fatima | vandaag gaf ik mijn adres aan Fatima |
-| lkitab-a, dayes landris n Fatima | wat dit boek betreft, het adres van Fatima staat erin |
-| netta, min yexdem wuccen? | wat hem betreft, wat deed de jakhals? |
-| nettaṯ qa-t t taḥenjiat | wat haar betreft, zij is een meisje |
-| tamɣaat-enni ɣaas ijjen mmi-s | deze vrouw heeft een zoon (lett. deze vrouw, bij haar is een zoon van haar) |
-| nhar-a, necc wsiɣ-as landris inu i Fatima | vandaag, wat mij betreft, gaf ik mijn adres aan Fatima |
+| necc (,) wciɣ-as landris inu i Faṭima | wat mij betreft, ik gaf mijn adres aan Fatima |
+| landris inu, wciɣ-as-ṯ i Faṭima | wat mijn adres betreft, ik gaf het aan Fatima |
+| Faṭima, wciɣ-as landris inu | wat Fatima betreft, ik gaf haar mijn adres |
+| nhaṛ-a, wciɣ-as landris inu i Faṭima | vandaag gaf ik mijn adres aan Fatima |
+| lkitaḇ-a, ḏayes landris n Faṭima | wat dit boek betreft, het adres van Fatima staat erin |
+| netta, min yexḏem wuccen? | wat hem betreft, wat deed de jakhals? |
+| nettaṯ qa-t t taḥenjiaṯ | wat haar betreft, zij is een meisje |
+| ṯamɣaaṯ-enni ɣaas ijjen mmi-s | deze vrouw heeft een zoon (lett. deze vrouw, bij haar is een zoon van haar) |
+| nhaṛ-a, necc wciɣ-as landris inu i Faṭima | vandaag, wat mij betreft, gaf ik mijn adres aan Fatima |
 | necc, yemma waa ɣari ca | wat mij betreft, ik heb geen moeder |
 | netta mucc, yeqqim ifetteḥ | hij, de kat, begon te zwemmen |
-| qa tisinaf waa das-ggint walu | (qa) wat de naalden betreft, zij deden haar helemaal geen pijn |
+| qa ṯisinaf waa ḏas-ggint walu | (qa) wat de naalden betreft, zij deden haar helemaal geen pijn |
 | qa necc waa zemmaaɣ | (qa) wat mij betreft, ik kan het niet (of: wat mij betreft, ik ben ziek) |
 | necc qa a cemm-awyeɣ | wat mij betreft, (qa) ik zal met je trouwen |
-| qa necc d ɛenti-twem | ik ben jouw tante |
-| necc qa d ɛenti-twem | wat mij betreft, ik ben jouw tante |
+| qa necc ḏ ɛenti-ṯwem | ik ben jouw tante |
+| necc qa ḏ ɛenti-ṯwem | wat mij betreft, ik ben jouw tante |
 
 #### post topic
 
 | Tarifit | Nederlands |
 | --- | --- |
-| mařa waa ffiɣent ad ffɣeɣ necc | als zij niet naar buiten gaan, zal ik naar buiten gaan, ik |
-| d asemmam, uɣi-ɣa | het is zuur, deze melk (verbonden staat van ayi) |
-| qa d aḥenjia, win | het is een jongen, die daarginds |
-| řeḇḏa dayes ṯaḥraymecṯ, netta | hij is altijd sluw, hij (lett. er is altijd sluwheid in hem, hij) |
-| d Wenni netta | zo is het nu eenmaal; oké |
-| tenni qa iwyex-t, necc | die, ik ben met haar getrouwd, ik |
+| mařa waa ffiɣent aḏ ffɣeɣ necc | als zij niet naar buiten gaan, zal ik naar buiten gaan, ik |
+| ḏ asemmam, uɣi-ya | het is zuur, deze melk (verbonden staat van ayi) |
+| qa ḏ aḥenjia, win | het is een jongen, die daarginds |
+| řeḇḏa ḏayes ṯaḥraymect, netta | hij is altijd sluw, hij (lett. er is altijd sluwheid in hem, hij) |
+| ḏ wenni netta | zo is het nu eenmaal; oké |
+| ṯenni qa iwyex-t, necc | die, ik ben met haar getrouwd, ik |
 | hwa cekk | ga naar beneden! |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `aḥenjia` · jongen · A1 · familie & mensen
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cek` · jij (m) · A1 · functiewoorden
@@ -1529,20 +1606,21 @@ Het omgekeerde kan ook — je zet het benadrukte deel juist achteraan, als naged
 - `mucc` · kat · A1 · dieren
 - `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
-- `netta` · hij · A1 · functiewoorden
 
+- `netta` · hij · A1 · functiewoorden
 - `nettaṯ` · zij (ev) · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `walu` · niets · A1 · functiewoorden
 - `wenni` · dat, deze · A1 · functiewoorden
 - `yemma` · mijn moeder · A1 · familie & mensen
 - `řeḇḏa` · altijd · A1 · tijd
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
 - `asemmam` · zuur · A2 · eten & drinken
-- `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
 - `inu` · mijn · A2 · functiewoorden
 - `hwa` · naar beneden gaan, afdalen · B1 · handelingen
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `ṯaḥraymect` · sluwheid · B2 · eigenschappen & kleuren
 
 ## Les 21 — Vragen stellen
 
@@ -1588,33 +1666,33 @@ Dezelfde woorden dienen als voegwoord in een indirecte vraag: `ad xzaaɣ ma a d-
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ma ɣaak ca n ṯxaḏent am ta? | heb jij een ring zoals deze? |
-| ma d cekk? | ben jij het? |
-| ma iwden-d | zijn zij aangekomen? |
-| d wa? | is het deze? |
+| ma ɣaak ca n ṯxaḏent am ṯa? | heb jij een ring zoals deze? |
+| ma ḏ cekk? | ben jij het? |
+| ma iwḍen-d | zijn zij aangekomen? |
+| ḏ wa? | is het deze? |
 | mliḥ ca? | gaat het goed met je? |
 
 #### content questions
 
 | Tarifit | Nederlands |
 | --- | --- |
-| wi dawem-t-yennan? | wie heeft het je verteld? |
-| wi yewta uḥenjia-nni? | wie heeft de jongen geslagen? |
-| min das-tennid i Mimun? | wat heb je tegen Mimoun gezegd? |
-| min taazzud? | wat zoek je? |
-| mayen texsed? | wat wil je? |
-| mi cem-ibeddren? | wat heeft jou veranderd? |
-| mani ttirid? | waar woon je? (lett. waar ben je gewoonlijk?) |
-| manis ɣa tadfed? | langs welke weg zal je binnengaan? |
-| manis d-tiwyed manay-a? | vanwaar heb je dit gebracht? |
-| meřmi ttettsed? | wanneer slaap je gewoonlijk? |
+| wi ḏawem-t-yennan? | wie heeft het je verteld? |
+| wi yewṯa uḥenjia-nni? | wie heeft de jongen geslagen? |
+| min ḏas-ṯenniḏ i Mimun? | wat heb je tegen Mimoun gezegd? |
+| min ṯaazzuḏ? | wat zoek je? |
+| mayen ṯexseḏ? | wat wil je? |
+| mi cem-iḇeddřen? | wat heeft jou veranderd? |
+| mani ttiřiḏ? | waar woon je? (lett. waar ben je gewoonlijk?) |
+| manis ɣa ṯaḏfeḏ? | langs welke weg zal je binnengaan? |
+| manis d-ṯiwyeḏ manay-a? | vanwaar heb je dit gebracht? |
+| meřmi tteṭṭseḏ? | wanneer slaap je gewoonlijk? |
 | mecḥař iwezzen? | hoeveel weegt het? |
-| mayemmi tetrud? | waarom huil je? |
+| mayemmi ṯetruḏ? | waarom huil je? |
 | mamec yegga manay-a? | hoe heeft hij dat gedaan? |
-| min zi tuḥḥred? | waarvan ben je moe geworden? |
-| mi xef ɣa teqqimed? | waarop ga je zitten? |
-| wi ked d-tusid? | met wie ben je hierheen gekomen? |
-| maɣaa waa d-tusid | waarom ben je niet gekomen? |
+| min zi ṯuḥḥřeḏ? | waarvan ben je moe geworden? |
+| mi xef ɣa ṯeqqimeḏ? | waarop ga je zitten? |
+| wi keḏ d-ṯusiḏ? | met wie ben je hierheen gekomen? |
+| maɣaa waa d-ṯusiḏ | waarom ben je niet gekomen? |
 
 #### interrogation on nouns
 
@@ -1628,22 +1706,24 @@ Dezelfde woorden dienen als voegwoord in een indirecte vraag: `ad xzaaɣ ma a d-
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ad xzaaɣ ma a d-yas | ik zal zien of hij komt |
+| aḏ xzaaɣ ma a d-yas | ik zal zien of hij komt |
 | mani ɣa naf a nessens | waar we (een plek) vinden, zullen we overnachten |
 
 #### question word questions
 
 | Tarifit | Nederlands |
 | --- | --- |
-| wi dawem-t-yennan? | wie heeft het je verteld? |
+| wi ḏawem-t-yennan? | wie heeft het je verteld? |
 | min d-yesɣa zi ssuq? | wat heeft hij van de markt gekocht? |
-| meřmi d ɣa tawdent? | wanneer ga je hier aankomen? |
+| meřmi d ɣa ṯawḍent? | wanneer ga je hier aankomen? |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
+- `ak` · met (samen) · A1 · functiewoorden
 - `am` · als, zoals · A1 · functiewoorden
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cek` · jij (m) · A1 · functiewoorden
 - `mamec` · hoe · A1 · functiewoorden
@@ -1651,9 +1731,9 @@ Dezelfde woorden dienen als voegwoord in een indirecte vraag: `ad xzaaɣ ma a d-
 - `mani` · waar · A1 · functiewoorden
 - `mayemmi` · waarom · A1 · functiewoorden
 - `mayen` · wat · A1 · functiewoorden
+
 - `mecḥař` · hoeveel · A1 · functiewoorden
 - `meřmi` · wanneer · A1 · functiewoorden
-
 - `mliḥ` · goed · A1 · eigenschappen & kleuren
 - `n` · van · A1 · functiewoorden
 - `ssuq` · markt · A1 · handel & geld
@@ -1661,6 +1741,7 @@ Dezelfde woorden dienen als voegwoord in een indirecte vraag: `ad xzaaɣ ma a d-
 - `wi` · wie · A1 · functiewoorden
 - `x` · op · A1 · functiewoorden
 - `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
 - `ṯxaḏent` · ring · A1 · kleding & sieraad
 - `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
@@ -1712,71 +1793,73 @@ Voor het ontkennen van een zin zonder werkwoord (les 03) gebruik je `waaǧi`: `c
 
 | Tarifit | Nederlands |
 | --- | --- |
-| wiř ssawar = waa ssawar | spreek niet! (l) |
-| waa issiwir ca | hij spreekt niet (Nl) |
+| wiř ssawař = waa ssawař | spreek niet! (l) |
+| waa issiwiř ca | hij spreekt niet (Nl) |
 
 #### the negative stem forms of the verb and negation of non verbal sentences
 
 | Tarifit | Nederlands |
 | --- | --- |
-| cem waaǧi bu d yemma | jij bent mijn moeder niet |
-| ma waaǧi t ṯaddaaṯ n ca n yijjen? | is het niet het huis van iemand? |
-| inin, ibawen waaǧi bu nnes | die, de bonen, waren niet van haar |
-| waaǧi bu amenni | het is niet zo |
-| waa dayes walu | er zat niets in |
-| qa waa ɣaas bu idaan | zij heeft geen benen (lett. er zijn niet bij haar benen) |
+| cem waaǧi ḇu ḏ yemma | jij bent mijn moeder niet |
+| ma waaǧi t taddaaṯ n ca n yijjen? | is het niet het huis van iemand? |
+| inin, iḇawen waaǧi ḇu nnes | die, de bonen, waren niet van haar |
+| waaǧi ḇu amenni | het is niet zo |
+| waa ḏayes walu | er zat niets in |
+| qa waa ɣaas ḇu iḍaan | zij heeft geen benen (lett. er zijn niet bij haar benen) |
 
 #### the postverbal negative element bu
 
 | Tarifit | Nederlands |
 | --- | --- |
-| waa das-teggen bu wexxam | zij zullen geen huis voor hem maken |
-| waa dasen-isexsaa bu řxaḏaa | hij verpestte (bu) hun stemming niet |
-| waa tezrid bu baba-tneɣ? | heb je (bu) onze vader niet gezien? |
-| aqzin-enni waaǧi bu d aqzin | die hond was geen (echte) hond |
-| waa dawem bu tɣennjeɣ | ik zing niet voor jou |
-| waa ɣaas bu temɣaat | hij heeft geen vrouw |
-| waa dinni bu řfaaq qaɛ | daar zit geen verschil in |
+| waa ḏas-teggen ḇu wexxam | zij zullen geen huis voor hem maken |
+| waa ḏasen-isexṣaa ḇu řxaḍaa | hij verpestte (bu) hun stemming niet |
+| waa ṯeẓṛiḏ ḇu ḇaḇa-ṯneɣ? | heb je (bu) onze vader niet gezien? |
+| aqzin-enni waaǧi ḇu ḏ aqzin | die hond was geen (echte) hond |
+| waa ḏawem ḇu tɣennjeɣ | ik zing niet voor jou |
+| waa ɣaas ḇu ṯemɣaaṯ | hij heeft geen vrouw |
+| waa ḏinni ḇu řfaaq qaɛ | daar zit geen verschil in |
 
 #### other postverbal negative elements
 
 | Tarifit | Nederlands |
 | --- | --- |
 | waa ssineɣ ca | ik weet het niet |
-| waa t-yufi ca dinni | hij vond haar daar niet |
-| waa tgeɛɛed ca x wuatu | zij klom niet in de vijgenboom |
+| waa t-yufi ca ḏinni | hij vond haar daar niet |
+| waa ṯgeɛɛeḏ ca x wuaṯu | zij klom niet in de vijgenboom |
 | necc waa t-tiwyeɣ ca | ik ga niet met haar trouwen |
-| waa tewci ca aɣi-nni | zij had die melk niet gegeven |
-| Wenni waa ɣaas ca | die, hij had niets |
+| waa ṯewci ca aɣi-nni | zij had die melk niet gegeven |
+| wenni waa ɣaas ca | die, hij had niets |
 | waa ccin waa swin | zij aten of dronken niet |
-| ssiɣ waa jjiwneɣ | ik at, maar ik was niet verzadigd |
-| waa tufi wi das-d-izemmɛen arruḏ | zij vond niemand die (regelmatig) de kleren voor haar zou verzamelen |
-| waa teggwed | wees niet bang |
-| waa teggwed ca | wees niet bang |
-| waa t-yezri ḥedd | niemand zag hem |
-| waa das-nnin walu | zij zeiden hem niets |
-| waa ɣari uřa d ijjen | ik heb niemand (lett. er is zelfs niemand bij mij) |
-| waa itifi ɣia di rxadrr nwem | het zal alleen zijn zoals jij wilt (lett. het zal niet anders zijn dan naar jouw wens) |
-| waa ɣaawem ra yemma-twem ra ɛenti-twem | jij hebt noch een moeder noch een tante (vaderskant) |
+| cciɣ waa jjiwneɣ | ik at, maar ik was niet verzadigd |
+| waa ṯufi wi ḏas-d-ijemmɛen aṛṛuḍ | zij vond niemand die (regelmatig) de kleren voor haar zou verzamelen |
+| waa teggʷeḏ | wees niet bang |
+| waa teggʷeḏ ca | wees niet bang |
+| waa ṯ-yeẓṛi ḥedd | niemand zag hem |
+| waa ḏas-nnin walu | zij zeiden hem niets |
+| waa ɣari uřa ḏ ijjen | ik heb niemand (lett. er is zelfs niemand bij mij) |
+| waa itiři ɣia ḏi řxaḍaa nwem | het zal alleen zijn zoals jij wilt (lett. het zal niet anders zijn dan naar jouw wens) |
+| waa ɣaawem řa yemma-ṯwem řa ɛenti-ṯwem | jij hebt noch een moeder noch een tante (vaderskant) |
 
 #### negative constructions with ma
 
 | Tarifit | Nederlands |
 | --- | --- |
-| welleh ma ɣaas řḥeqq | bij God, hij heeft geen gelijk! |
-| aḥḥq-aṛṛebbi ma d necc | bij de Waarheid van God, ik ben het niet |
-| a welleh huma ssiɣ-t | ik zal het zeker opeten! |
-| welleh ma ssiɣ-t | ik heb het absoluut niet gegeten |
+| weḷḷeh ma ɣaas řḥeqq | bij God, hij heeft geen gelijk! |
+| aḥḥq-aṛṛebbi ma ḏ necc | bij de Waarheid van God, ik ben het niet |
+| a weḷḷeh ḥuma cciɣ-ṯ | ik zal het zeker opeten! |
+| weḷḷeh ma cciɣ-ṯ | ik heb het absoluut niet gegeten |
 | ɛemmaas ma yus-ed | hij is nooit gekomen |
 | ɛemmaas waa d-yusi | hij is nooit gekomen |
-| uca yuḥer ma ad yesbaa | toen werd hij het wachten beu |
-| yuḥer wuccen ma ad yefhem | Jakhals probeerde tevergeefs te begrijpen |
+| uca yuḥeř ma aḏ yeṣḇaa | toen werd hij het wachten beu |
+| yuḥeř wuccen ma aḏ yefhem | Jakhals probeerde tevergeefs te begrijpen |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `amenni` · zo, op die manier · A1 · functiewoorden
 - `aqzin` · hond · A1 · dieren
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
+- `aṛṛuḍ` · kleren · A1 · kleding & sieraad
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cem` · jij (v) · A1 · functiewoorden
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
@@ -1784,25 +1867,29 @@ Voor het ontkennen van een zin zonder werkwoord (les 03) gebruik je `waaǧi`: `c
 - `necc` · ik · A1 · functiewoorden
 - `uřa` · ook, ook niet (+ ḏ) · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
+
 - `walu` · niets · A1 · functiewoorden
 - `wenni` · dat, deze · A1 · functiewoorden
-
 - `wi` · wie · A1 · functiewoorden
 - `x` · op · A1 · functiewoorden
 - `yemma` · mijn moeder · A1 · familie & mensen
 - `řfaaq` · verschil · A1 · overig
 - `ɛemmaas` · nooit · A1 · tijd
-- `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `d` · hierheen · A2 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏi` · in · A1 · functiewoorden
+- `ḏin` · daar · A1 · plaats & richting & geografie
 - `uca` · toen, dan · A2 · functiewoorden
+- `řa` · ook · A2 · functiewoorden
+- `řxaḍaa` · wens, zin · A2 · gevoel & denken
 - `řḥeqq` · recht · A2 · eigenschappen & kleuren
 - `ɣia` · jaloers zijn · A2 · gevoel & denken
-- `cceɛ` · aansteken, aandoen · B1 · handelingen
+- `ḥama` · zodat, om te · A2 · functiewoorden
 - `qaɛ` · helemaal · B1 · functiewoorden
 - `waaǧi` · is niet (geen ww.) · B1 · functiewoorden
 - `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 - `wi` · niet! (verbod) · B2 · functiewoorden
+- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
 - `ḥedd` · beperken · B2 · plaats & richting & geografie
 
 ## Les 23 — Voorzetsels I: di, x, zi, ɣaa, s
@@ -1851,65 +1938,64 @@ Tarifit kent geen werkwoord "hebben". In plaats daarvan zeg je "bij X is Y", met
 
 | Tarifit | Nederlands |
 | --- | --- |
-| di ssuq | op de markt |
-| deggw draa ~ ggw draa | op de berg |
-| degg iri ~ gg iri | op de nek |
-| dayi, dayes | in mij', 'in hem/haar |
-| axxam i di yetɣima | de kamer waarin hij zit |
-| min di ɣa tadfed? | waarin zal je binnengaan |
+| ḏi ssuq | op de markt |
+| ḏeggʷ ḏraa ~ ggʷ ḏraa | op de berg |
+| ḏegg iri ~ gg iri | op de nek |
+| ḏayi, ḏayes | in mij', 'in hem/haar |
+| axxam i ḏi yetɣima | de kamer waarin hij zit |
+| min ḏi ɣa ṯaḏfeḏ? | waarin zal je binnengaan |
 
 #### di 'in'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| qa-t di ṯaddaaṯ | hij is in het huis |
-| di nnhaa-nni | op diezelfde dag |
-| a ngeɛɛed di tsejjaat | laten we in de boom klimmen |
-| dayes ṯiɣiṯ | hij is slim |
+| qa-ṯ ḏi ṯaddaaṯ | hij is in het huis |
+| ḏi nnhaa-nni | op diezelfde dag |
+| a ngeɛɛeḏ ḏi ṯsejjaaṯ | laten we in de boom klimmen |
+| ḏayes ṯiɣiṯ | hij is slim |
 
 #### x 'on'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yedwer x uyis nnes | hij kwam terug op zijn paard |
-| yewda x weɣyur | hij viel van de ezel |
+| yeḏweř x uyis nnes | hij kwam terug op zijn paard |
+| yewḍa x weɣyuř | hij viel van de ezel |
 | yekk-ed x yijj ugezzaa | hij kwam langs een slager |
-| yessawar xafi | hij praat over mij |
+| yessawař xafi | hij praat over mij |
 
 #### zi 'from'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yessijj-ed zi thuajet | hij gluurde uit het raam |
-| yus-ed zeggw zayyu | hij kwam uit Zaio. |
+| yessijj-ed zi ṯbuajet | hij gluurde uit het raam |
+| yus-ed zeggʷ zayyu | hij kwam uit Zaio. |
 
 #### ghaa 'towards, at'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tessekk ɣaas mmi-s-enni | zij stuurde hem deze zoon van haar |
-| xeddmen ɣaa ṯamza | zij werken bij het huis van een menseneetster |
+| ṯessekk ɣaas mmi-s-enni | zij stuurde hem deze zoon van haar |
+| xeddmen ɣaa ṯamẓa | zij werken bij het huis van een menseneetster |
 | ɣaa wezyen n nnhaa | 's middags, lett. in het midden van de dag |
-| ɣaa tmeddit | in de namiddag |
+| ɣaa ṯmeddiṯ | in de namiddag |
 | nettaṯ ɣaas ijj uma-s | zij heeft een broer |
-| ijjen temɣaat ɣaas aaḇiḇ | een vrouw had een stiefzoon (lett. een vrouw, bij haar [was] een stiefzoon) |
+| ijjen ṯemɣaaṯ ɣaas aaḇiḇ | een vrouw had een stiefzoon (lett. een vrouw, bij haar [was] een stiefzoon) |
 
 #### s 'with (instrumental)'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| iqess aysum-enni s txedmect | hij sneed dat vlees met een mes |
-| iɛemmaa txansett-enni s yijdi | hij vulde die zak met zand |
+| iqess aysum-enni s ṯxeḏmecṯ | hij sneed dat vlees met een mes |
+| iɛemmaa ṯxancett-enni s yijdi | hij vulde die zak met zand |
 | s řeḥria | (gemaakt) van zijde |
-| s tmazixt | in het Berber |
-| s ǧiret, s nnhaa | 's nachts', 'overdag |
-| udfen s seḇɛa | zij zevenen gingen naar binnen |
+| s ṯmazixt | in het Berber |
+| s ǧiřeṯ, s nnhaa | 's nachts', 'overdag |
+| uḏfen s seḇɛa | zij zevenen gingen naar binnen |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `gg` · doen, maken, lijken op · A1 · handelingen
-- `ggw` · bakken · A1 · eten & drinken
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `mayen` · wat · A1 · functiewoorden
 - `n` · van · A1 · functiewoorden
@@ -1918,17 +2004,23 @@ Tarifit kent geen werkwoord "hebben". In plaats daarvan zeg je "bij X is Y", met
 - `ssuq` · markt · A1 · handel & geld
 - `x` · op · A1 · functiewoorden
 - `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ǧiřeṯ` · nacht · A1 · tijd
 - `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 
+- `ḏi` · in · A1 · functiewoorden
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
 - `ṯiɣiṯ` · wijsheid · A1 · eigenschappen & kleuren
 - `axxam` · kamer · A2 · huis & huishouden
 - `i` · aan, voor · A2 · functiewoorden
 - `iri` · nek, hals · A2 · lichaam
 - `nnhaa` · dag · A2 · tijd
+- `ṯmazixt` · Berberse vrouw, Berbers (taal) · A2 · samenleving & volken
 - `aaḇiḇ` · stiefzoon · B1 · familie & mensen
+- `ggʷ` · kneden (brood) · B1 · eten & drinken
 - `řeḥria` · zijde · B1 · kleding & sieraad
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ṯamẓa` · vrouwelijk monster, heks · B2 · religie & leven-dood
+- `ṯbuajet` · raampje · B2 · huis & huishouden
 
 ## Les 24 — Voorzetsels II: de rest & samengesteld
 
@@ -1977,7 +2069,7 @@ Voor preciezere plaatsbepalingen combineert Tarifit een naamwoord met `n` of `i`
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yeggua akides | hij loopt samen met hem |
+| yeggua akiḏes | hij loopt samen met hem |
 | yetmenɣa akeḏ uma-s | hij vecht altijd met zijn broer |
 
 #### jaa 'between'
@@ -1985,68 +2077,68 @@ Voor preciezere plaatsbepalingen combineert Tarifit een naamwoord met `n` of `i`
 | Tarifit | Nederlands |
 | --- | --- |
 | tmenɣant jarasent | zij vechten de hele tijd (onderling) |
-| jar iduraa | tussen de bergen |
+| jar iḏuraa | tussen de bergen |
 
 #### i 'to' (dative)
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yewc-it i weɣyur nnes | hij gaf het aan zijn ezel |
-| yewc-as-t i weɣyur nnes | hij gaf het (aan hem) aan zijn ezel |
-| yewc-as-t | hij gaf het aan hem |
-| yewc-it i netta | hij gaf het aan hem |
-| yewc-as-t i netta | hij gaf het (aan hem) aan hem |
-| d yenni umi yenɣa uccen | zij waren degenen voor wie hij de jakhals gedood had |
-| mecdeɣɣ-as i mmi | ik kamde mijn zoon |
-| Iɣaas-as i tfunast | hij slachtte de koe |
-| yenɣ-am baba-m | hij doodde (tot jouw nadeel) jouw vader |
-| sɣiɣ-am ijjen ttumubin | ik heb een auto voor je gekocht |
-| sriɣ-as i mmi | ik hoorde mijn zoon |
+| yewc-iṯ i weɣyuř nnes | hij gaf het aan zijn ezel |
+| yewc-as-ṯ i weɣyuř nnes | hij gaf het (aan hem) aan zijn ezel |
+| yewc-as-ṯ | hij gaf het aan hem |
+| yewc-iṯ i netta | hij gaf het aan hem |
+| yewc-as-ṯ i netta | hij gaf het (aan hem) aan hem |
+| ḏ yenni umi yenɣa uccen | zij waren degenen voor wie hij de jakhals gedood had |
+| mecḍeɣɣ-as i mmi | ik kamde mijn zoon |
+| iɣaas-as i ṯfunast | hij slachtte de koe |
+| yenɣ-am ḇaḇa-m | hij doodde (tot jouw nadeel) jouw vader |
+| sɣiɣ-am ijjen ṭṭumuḇin | ik heb een auto voor je gekocht |
+| sřiɣ-as i mmi | ik hoorde mijn zoon |
 
 #### adu ~ sadu 'under'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| adu tefrewt = sadu tefrewt | onder het hout |
+| adu ṯefrewt = sadu ṯefrewt | onder het hout |
 | adu nn-es = sadu nn-es | eronder |
 
 #### ar 'until'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| teqqim ḏin ar ṯameddiṯ | zij bleef daar tot de avond |
-| uyuan ar amsan-nni waa ssinen qaɛ | zij liepen tot een plek die zij helemaal niet kenden |
+| ṯeqqim ḏin ař ṯameddiṯ | zij bleef daar tot de avond |
+| uyuan ař amcan-nni waa ssinen qaɛ | zij liepen tot een plek die zij helemaal niet kenden |
 
 #### bra ~ mbra 'without'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yus-d mbra tamɣaat nnes | hij kwam zonder zijn vrouw |
-| yus-d mbra nihni | hij kwam zonder hen |
-| yus-d mbra zzay-sen | hij kwam zonder hen |
+| yus-d mbřa ṯamɣaaṯ nnes | hij kwam zonder zijn vrouw |
+| yus-d mbřa nihni | hij kwam zonder hen |
+| yus-d mbřa zzay-sen | hij kwam zonder hen |
 
 #### am 'like' and amecnaw 'like'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| am weɣyur | zoals een ezel |
-| wanita d amesřem am necc | deze is een moslim net als ik |
-| yus-d ḏaniṯa ijjen amecnaw cekk | iemand kwam hier (die eruitzag) net als jij |
+| am weɣyuř | zoals een ezel |
+| wanita ḏ amesřem am necc | deze is een moslim net als ik |
+| yus-d ḏanita ijjen amecnaw cekk | iemand kwam hier (die eruitzag) net als jij |
 
 #### compound prepositions
 
 | Tarifit | Nederlands |
 | --- | --- |
-| zzaṭ i ṯaddaaṯ | voor, heel dicht bij het huis |
-| zzates | ervoor, heel dicht erbij |
+| zzaṯ i ṯaddaaṯ | voor, heel dicht bij het huis |
+| zzaṯes | ervoor, heel dicht erbij |
 | awaan i ṯaddaaṯ | achter het huis |
 | awaanas | erachter |
-| ttaaf i ṯaddaaṯ | naast het huis |
-| ttaaf nnes | ernaast |
-| qibar i / n | voor |
+| ṭṭaaf i ṯaddaaṯ | naast het huis |
+| ṭṭaaf nnes | ernaast |
+| qiḇař i / n | voor |
 | awru-d i / n | naar (hier) |
 | aɣirin i / n | naar (daar) |
-| ajemmad i / n | aan de andere kant van |
+| ajemmaḍ i / n | aan de andere kant van |
 | swadday i / n | onder |
 | sennej i / n | boven |
 
@@ -2062,20 +2154,27 @@ Voor preciezere plaatsbepalingen combineert Tarifit een naamwoord met `n` of `i`
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
 - `niṯni` · zij (mv, m) · A1 · functiewoorden
-- `ttaaf (i) / zzaṭ` · naast · A1 · plaats & richting & geografie
+- `qḇeř` · voor (tijd) · A1 · functiewoorden
 - `umi` · aan wie · A1 · functiewoorden
 
 - `waa` · niet (voor ww.) · A1 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
 - `ḏin` · daar · A1 · plaats & richting & geografie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
 - `ṯameddiṯ` · avond · A1 · tijd
+- `ṯamɣaaṯ` · vrouw · A1 · familie & mensen
 - `amecnaw` · zoals · A2 · functiewoorden
 - `amesřem` · moslim · A2 · religie & leven-dood
+- `ař` · tot · A2 · functiewoorden
 - `aɣirin` · daarheen, daar · A2 · plaats & richting & geografie
-- `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
+- `mbřa` · zonder · A2 · functiewoorden
 - `sennej` · boven · A2 · plaats & richting & geografie
 - `swadday` · beneden · A2 · plaats & richting & geografie
+- `zzaṯ` · voor (plaats) · A2 · plaats & richting & geografie
+- `ṭṭumuḇin` · auto · A2 · vervoer & reizen
+- `ajemmaḍ` · overkant · B1 · plaats & richting & geografie
 - `qaɛ` · helemaal · B1 · functiewoorden
 - `uccen` · jakhals · B2 · dieren
 
@@ -2133,35 +2232,35 @@ In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het v
 
 | Tarifit | Nederlands |
 | --- | --- |
-| qa-ten diha = qa-yen diha | zij zijn daarginds |
-| yessufɣ-it | hij heeft hem naar buiten laten gaan |
+| qa-ṯen ḏiha = qa-yen ḏiha | zij zijn daarginds |
+| yessufɣ-iṯ | hij heeft hem naar buiten laten gaan |
 | yemjaa | hij heeft geoogst |
-| yemjar-it | hij heeft het geoogst |
-| yecc-it | hij heeft het gegeten |
-| yessru-ten | hij deed hen huilen |
-| ssufɣex-t | ik heb hem naar buiten laten gaan |
-| wi dayi-yessufɣen? | wie heeft mij naar buiten laten gaan? |
+| yemjar-iṯ | hij heeft het geoogst |
+| yecc-iṯ | hij heeft het gegeten |
+| yessru-ṯen | hij deed hen huilen |
+| ssufɣex-ṯ | ik heb hem naar buiten laten gaan |
+| wi ḏayi-yessufɣen? | wie heeft mij naar buiten laten gaan? |
 
 #### indirect object pronouns
 
 | Tarifit | Nederlands |
 | --- | --- |
-| wsiɣ-as pabu | ik gaf hem een kalkoen |
-| wi das-yewsin pabu | wie gaf hem een kalkoen? |
-| wsiɣ pabu i Mimun | ik heb een kalkoen aan Mimoun gegeven |
-| wsiɣ-as pabu i Mimun | ik heb (aan hem) de kalkoen aan Mimoun gegeven |
+| wciɣ-as ṗaḇu | ik gaf hem een kalkoen |
+| wi ḏas-yewcin ṗaḇu | wie gaf hem een kalkoen? |
+| wciɣ ṗaḇu i Mimun | ik heb een kalkoen aan Mimoun gegeven |
+| wciɣ-as ṗaḇu i Mimun | ik heb (aan hem) de kalkoen aan Mimoun gegeven |
 
 #### the deictic clitic d 'hither'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yedwer-d ɣaa Nnadua | hij is teruggekomen naar Nador |
-| yedwer ɣaa Nnadua | hij is teruggegaan naar Nador |
+| yeḏweř-d ɣaa Nnaḍua | hij is teruggekomen naar Nador |
+| yeḏweř ɣaa Nnaḍua | hij is teruggegaan naar Nador |
 | min d-yesɣa zzi ssuq? | wat heeft hij (hierheen) van de markt gekocht? |
-| tessqaaqeh-d ijjen temɣaat | een vrouw klopte (hierheen) op de deur |
-| yessiwd-it-id | hij heeft hem (hierheen) gebracht |
-| yessiwd-icent-id | hij heeft jullie (vr. mv.) (hierheen) gebracht |
-| yessiwd-itent-id | hij heeft hen (vr. mv.) (hierheen) gebracht |
+| ṯessqaaqeḇ-d ijjen ṯemɣaaṯ | een vrouw klopte (hierheen) op de deur |
+| yeṣṣiwḍ-iṯ-id | hij heeft hem (hierheen) gebracht |
+| yeṣṣiwḍ-icent-id | hij heeft jullie (vr. mv.) (hierheen) gebracht |
+| yeṣṣiwḍ-iṯent-id | hij heeft hen (vr. mv.) (hierheen) gebracht |
 | yus-ed | hij is gekomen |
 
 #### Verdieping: Verdieping
@@ -2170,8 +2269,8 @@ In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het v
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yiwy-ac-t-id | hij heeft hem (t) hierheen (id) naar jou (as) gebracht |
-| waa dac-t-id-yiwiy | hij heeft hem (t) niet hierheen (id) naar jou (as) gebracht |
+| yiwy-ac-ṯ-id | hij heeft hem (t) hierheen (id) naar jou (as) gebracht |
+| waa ḏac-ṯ-id-yiwiy | hij heeft hem (t) niet hierheen (id) naar jou (as) gebracht |
 
 #### combination of preverbal clitics
 
@@ -2187,7 +2286,10 @@ In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het v
 - `wi` · wie · A1 · functiewoorden
 - `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 - `i` · aan, voor · A2 · functiewoorden
+- `ḏiha` · daar · A2 · functiewoorden
+- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
 - `zzi` · melken · B1 · landbouw & veeteelt & visserij
+- `ṗaḇu` · kalkoen · B1 · dieren
 
 ## Les 26 — Wanneer clitica naar voren springen
 
@@ -2231,35 +2333,35 @@ Nadrukzinnen van het type "het is X die…" (les 31) lokken de sprong eveneens u
 
 | Tarifit | Nederlands |
 | --- | --- |
-| a t zzayes yawi | hij zal hem ermee brengen |
-| a t-yawi zzayes | hij zal hem ermee brengen |
-| a ssenni nekk? | zullen we daarlangs gaan? |
-| a nekk ssenni? | zullen we daarlangs gaan? |
-| a dam-t-id zzayes yawi | hij zal hem (t) hierheen (d) naar jou (am) ermee (zzayes) brengen |
+| a ṯ zzayes yawi | hij zal hem ermee brengen |
+| a ṯ-yawi zzayes | hij zal hem ermee brengen |
+| a ssenni nekk | zullen we daarlangs gaan? |
+| a nekk ssenni | zullen we daarlangs gaan? |
+| a ḏam-ṯ-id zzayes yawi | hij zal hem (t) hierheen (d) naar jou (am) ermee (zzayes) brengen |
 | a cem-awyeɣ | ik zal met je trouwen |
 | waa cem-tiwyeɣ ca | ik zal niet met je trouwen |
 | aayaz d-yusin | de man die hierheen gekomen is |
 | aayaz i d-iwyeɣ | de man die ik hierheen gebracht heb |
-| d baba i d-yiwden | het is mijn vader die hier is aangekomen |
+| ḏ ḇaḇa i d-yiwḍen | het is mijn vader die hier is aangekomen |
 | wi d-yusin? | wie is hier gekomen? |
 | umi d-yusa | toen hij hier kwam |
-| ar d-tased | totdat jij (hier) komt |
+| ař d-ṯaseḏ | totdat jij (hier) komt |
 | meɛlik d-yusa | als hij gekomen zou zijn |
-| qbeř d ɣa yas | voordat hij komt |
-| arruḏ-enni ɣa niqd | de kleren die we gaan dragen |
+| qḇeř d ɣa yas | voordat hij komt |
+| aṛṛuḍ-enni ɣa niaḍ | de kleren die we gaan dragen |
 | mamec ɣa negg? | wat gaan we doen? |
-| Wenni d ɣa yasen | degene die hier zal komen |
-| necc i t ɣa yawyen | ik ben het die met hem gaat trouwen |
-| mayemmi t ɣa tenɣed? | waarom ga je haar doden? |
-| xemmi d ɣa tas yemma-tneɣ | wanneer onze moeder zal komen |
-| mayemmi waa d-tusid? | waarom ben je niet gekomen? |
-| d necc i waa t-yezrin | ik ben het die hem niet zag |
+| wenni d ɣa yasen | degene die hier zal komen |
+| necc i ṯ ɣa yawyen | ik ben het die met hem gaat trouwen |
+| mayemmi t ɣa ṯenɣeḏ? | waarom ga je haar doden? |
+| xemmi d ɣa ṯas yemma-ṯneɣ | wanneer onze moeder zal komen |
+| mayemmi waa d-ṯusiḏ? | waarom ben je niet gekomen? |
+| ḏ necc i waa ṯ-yeẓṛin | ik ben het die hem niet zag |
 
 #### moveable clitics
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yiwy-am-t-id zzayes | hij bracht hem (t) hierheen (d) naar jou (am) ermee (zzayes) (bv. met de auto) |
+| yiwy-am-ṯ-id zzayes | hij bracht hem (t) hierheen (d) naar jou (am) ermee (zzayes) (bv. met de auto) |
 
 #### Kernwoorden
 
@@ -2273,9 +2375,13 @@ Nadrukzinnen van het type "het is X die…" (les 31) lokken de sprong eveneens u
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `wenni` · dat, deze · A1 · functiewoorden
 - `wi` · wie · A1 · functiewoorden
+- `ḇaḇa` · vader · A1 · familie & mensen
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+
+- `ař` · tot · A2 · functiewoorden
 - `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
-
+- `qḇeř` · accepteren · A2 · gevoel & denken
 - `xemmi` · wanneer, als · A2 · functiewoorden
 - `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
 - `senni` · daarvandaan · B1 · functiewoorden
@@ -2317,32 +2423,32 @@ Het werkt ook als dreigement of aansporing: `ḏebbaa xasent niɣ ad uyuaɣ necc
 
 | Tarifit | Nederlands |
 | --- | --- |
-| netta d umedduker nnes | hij en zijn vriend |
-| imendi d farina d yaaden | gerst, zachte tarwe en tarwe |
-| yewta ggw keccud-enni ammu, ak umi ɣa yewmet ggw keccud-enni... | hij sloeg zo op het stuk hout, en toen hij op het stuk hout geslagen had... |
-| min ɣa tecced, ma aɣrum imendi niɣ Wenni n farina? | wat ga je eten, brood gemaakt van gerst, of dat gemaakt van zachte tarwe? |
-| manis ɣa tadfed, ma zi rmejra niɣ zi tewwaat? | waarlangs zal je naar buiten gaan, door de greppel of door de deur? |
-| ma d azeggwaɣ niɣ d acemřař? | is het rood of is het wit? |
-| ḏebbaa xasent niɣ ad uyuaɣ necc | ruim ze op of ik ga zelf! |
-| ma yettef mliḥ niɣ lla? | houdt het goed of niet? |
-| baba-twem ma ɣaas accawen, niɣ? | jouw vader, heeft hij horens, of (niet)? |
-| qa ɣari mmi d waabib inu maca waa ssineɣ mmi zeggw aaḇiḇ inu | ik heb een zoon en een stiefzoon, maar ik zie het verschil niet tussen mijn zoon en mijn stiefzoon (lett. maar ik ken mijn zoon niet van mijn stiefzoon) |
-| neccin netɣir a t-id-yawi yemmut, seɛɛa yiwi-t-id yeddaa | wij dachten dat hij hem dood zou brengen, maar hij bracht hem levend! |
-| waa ɣaawem fa yemma-twem ra ɛenti-twem | jij hebt noch een moeder noch een tante (vaderskant) |
+| netta ḏ umeddukeř nnes | hij en zijn vriend |
+| imendi ḏ farina ḏ yaaḍen | gerst, zachte tarwe en tarwe |
+| yewṯa ggʷ keccuḍ-enni ammu, ak umi ɣa yewweṯ ggʷ keccuḍ-enni... | hij sloeg zo op het stuk hout, en toen hij op het stuk hout geslagen had... |
+| min ɣa ṯecceḏ, ma aɣrum imendi niɣ wenni n farina? | wat ga je eten, brood gemaakt van gerst, of dat gemaakt van zachte tarwe? |
+| manis ɣa ṯaḏfeḏ, ma zi řmejṛa niɣ zi ṯewwaaṯ? | waarlangs zal je naar buiten gaan, door de greppel of door de deur? |
+| ma ḏ azeggʷaɣ niɣ ḏ acemřař? | is het rood of is het wit? |
+| ḍebbaa xasent niɣ aḏ uyuaɣ necc | ruim ze op of ik ga zelf! |
+| ma yeṭṭef mliḥ niɣ lla? | houdt het goed of niet? |
+| ḇaḇa-ṯwem ma ɣaas accawen, niɣ? | jouw vader, heeft hij horens, of (niet)? |
+| qa ɣari mmi ḏ waaḇiḇ inu maca waa ssineɣ mmi zeggʷ aaḇiḇ inu | ik heb een zoon en een stiefzoon, maar ik zie het verschil niet tussen mijn zoon en mijn stiefzoon (lett. maar ik ken mijn zoon niet van mijn stiefzoon) |
+| neccin netɣiř a ṯ-id-yawi yemmuṯ, seɛɛa yiwi-t-id yeddaa | wij dachten dat hij hem dood zou brengen, maar hij bracht hem levend! |
+| waa ɣaawem řa yemma-ṯwem řa ɛenti-ṯwem | jij hebt noch een moeder noch een tante (vaderskant) |
 
 #### d 'and'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| necc d yayetma | ik en mijn broers |
-| necc d netta | hij en ik |
+| necc ḏ yayeṯma | ik en mijn broers |
+| necc ḏ netta | hij en ik |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `acemřař` · wit · A1 · eigenschappen & kleuren
 - `ak` · met (samen) · A1 · functiewoorden
-- `ggw` · bakken · A1 · eten & drinken
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `lla` · nee · A1 · functiewoorden
 - `maca` · maar · A1 · functiewoorden
 - `mayen` · wat · A1 · functiewoorden
@@ -2358,17 +2464,22 @@ Het werkt ook als dreigement of aansporing: `ḏebbaa xasent niɣ ad uyuaɣ necc
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `wenni` · dat, deze · A1 · functiewoorden
 - `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
 - `ammu` · zo, op deze manier · A2 · functiewoorden
-- `d` · hierheen · A2 · functiewoorden
+- `azeggʷaɣ` · rood · A2 · eigenschappen & kleuren
 - `inu` · mijn · A2 · functiewoorden
 - `manis` · waarvandaan · A2 · functiewoorden
+- `řa` · ook · A2 · functiewoorden
+- `ḍebbaa` · regelen, heersen · A2 · handelingen
 - `aaḇiḇ` · stiefzoon · B1 · familie & mensen
+- `ggʷ` · kneden (brood) · B1 · eten & drinken
 - `imendi` · gerst · B1 · landbouw & veeteelt & visserij
 - `seɛɛa` · echter · B1 · functiewoorden
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
 - `farina` · zachte tarwe · B2 · landbouw & veeteelt & visserij
 - `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `řmejṛa` · afvoer, riool · B2 · landbouw & veeteelt & visserij
 
 ## Les 28 — Als, wanneer, omdat
 
@@ -2421,74 +2532,85 @@ Merk op hoe vaak `ɣa` en `ad` opduiken in die bijzinnen — na een voegwoord ve
 
 | Tarifit | Nederlands |
 | --- | --- |
-| nitni umi ɣa awyen ibawen-ni waa ten-arrin ca | zij, toen zij deze bonen met zich meegenomen hadden, plantten ze niet |
-| umi I t-yenɣa, tbedd | toen hij hem gedood had, stond zij op |
-| xemmi traggwahen ɣaa ṯaddaaṯ teqqar-asen attas | wanneer (of: terwijl) zij naar huis gaan, vertelt zij hun altijd veel |
-| xmi d ɣa treḥḥgent ɣaa ṯaddaaṯ, deḥcent marra | wanneer (of: terwijl) jullie bij het huis aankomen, moeten jullie allemaal lachen! |
-| ɛefseɣ x uma amen yettes | ik stapte op mijn broer terwijl hij sliep |
+| niṯni umi ɣa awyen iḇawen-ni waa ṯen-arrin ca | zij, toen zij deze bonen met zich meegenomen hadden, plantten ze niet |
+| umi i ṯ-yenɣa, ṯḇedd | toen hij hem gedood had, stond zij op |
+| xemmi tṛaggʷaḥen ɣaa ṯaddaaṯ ṯeqqaṛ-asen aṭṭas | wanneer (of: terwijl) zij naar huis gaan, vertelt zij hun altijd veel |
+| xmi d ɣa ṯřeḥḥgent ɣaa ṯaddaaṯ, ḍeḥcent maṛṛa | wanneer (of: terwijl) jullie bij het huis aankomen, moeten jullie allemaal lachen! |
+| ɛefseɣ x uma amen yeṭṭeṣ | ik stapte op mijn broer terwijl hij sliep |
 | yeggua amen itett | hij liep en at tegelijkertijd |
-| nedweɣ x yijjen weɣyur amen xafes iqubac degg ɣaaynen | ik sprong op een ezel terwijl er waterkruiken op hem zaten in zijn zadeltassen |
+| neḍweɣ x yijjen weɣyuř amen xafes iqubac ḏegg ɣaaynen | ik sprong op een ezel terwijl er waterkruiken op hem zaten in zijn zadeltassen |
 | yeggua itett | hij liep en at (tegelijkertijd) |
-| uca ruḥeɣ ad ttseɣ zar yayetma, amen teggeɣ řeḇḏa | toen ging ik slapen tussen mijn broers zoals ik altijd deed |
-| jj ar ɣa kkseɣ recjur-a | laat (het) totdat ik deze bomen zal nemen |
-| yeqqim ifetteḥ arami yeua ijjen wesrem | hij bleef zwemmen, totdat hij een vis zag |
-| necc waa tettseɣ ḥama yaasa wezru-yin | ik zal niet slapen totdat die steen daarginds neergezet is |
-| qbeř ɣa xerqeɣ usin-d lwaliḏin inu ɣaa Hulanḏa | voordat ik geboren was, kwamen mijn ouders naar Nederland |
-| qbeř ma a d-asen tuɣa ixeǧes | voordat zij kwamen, had hij al betaald |
-| zegga d-yusa, ihrec | sinds hij gekomen is, is hij ziek |
-| zeggwami swiy pastiyya-nni ggenfiɣ | sinds ik deze pil genomen heb, ben ik hersteld |
-| awaani umi ixreq aaḥren ɣaa Nnadua | nadat hij geboren was, verhuisden zij naar Nador |
+| uca ṛuḥeɣ aḏ ṭṭṣeɣ jar yayeṯma, amen teggeɣ řeḇḏa | toen ging ik slapen tussen mijn broers zoals ik altijd deed |
+| jj ař ɣa kkseɣ řecjuṛ-a | laat (het) totdat ik deze bomen zal nemen |
+| yeqqim ifetteḥ ařami yeẓṛa ijjen wesřem | hij bleef zwemmen, totdat hij een vis zag |
+| necc waa teṭṭseɣ ḥama yaasa weẓṛu-yin | ik zal niet slapen totdat die steen daarginds neergezet is |
+| qḇeř ɣa xeřqeɣ usin-d lwalidin inu ɣaa Hulanḍa | voordat ik geboren was, kwamen mijn ouders naar Nederland |
+| qḇeř ma a d-asen tuɣa ixeǧeṣ | voordat zij kwamen, had hij al betaald |
+| zegga d-yusa, ihřec | sinds hij gekomen is, is hij ziek |
+| zeggʷami swiɣ ṗaṣṭiyya-nni ggenfiɣ | sinds ik deze pil genomen heb, ben ik hersteld |
+| awaani umi ixřeq aaḥřen ɣaa Nnaḍua | nadat hij geboren was, verhuisden zij naar Nador |
 
 #### hypothetical and counterfactual
 
 | Tarifit | Nederlands |
 | --- | --- |
-| mařa texsed a dam-t-newc | als je wilt, zullen we hem aan je geven |
-| mařa waa ffiɣent ad ffɣeɣ necc | als zij niet naar buiten gaan, zal ik zelf naar buiten gaan |
-| mařa t taḥenjiat, jj-it | als het een meisje is, laat haar met rust |
-| mri d-usiɣ iri ssiɣ | als ik gekomen was, zou ik gegeten hebben |
-| meɛlik c-tuɣa d uma iri aqq-es akidi | als jij mijn broer geweest was, zou je bij mij geweest zijn |
-| waxxa dayi-t ɣa tewced t tameǧac, a t-qebreɣ | zelfs als je haar in de vorm van een ei geeft, zal ik haar accepteren |
-| waxxa d Nunja nneɣ a t-awyeɣ | zelfs als het onze Nunja is, zal ik met haar trouwen |
-| waxxa temmut waa nzemmaa a t-necc | zelfs als zij dood was, konden we haar niet opeten |
+| mařa ṯexseḏ a ḏam-ṯ-newc | als je wilt, zullen we hem aan je geven |
+| mařa waa ffiɣent aḏ ffɣeɣ necc | als zij niet naar buiten gaan, zal ik zelf naar buiten gaan |
+| mařa t taḥenjiaṯ, jj-it | als het een meisje is, laat haar met rust |
+| mři d-usiɣ iři cciɣ | als ik gekomen was, zou ik gegeten hebben |
+| meɛlik c-tuɣa ḏ uma iři aqq-ec akiḏi | als jij mijn broer geweest was, zou je bij mij geweest zijn |
+| waxxa ḏayi-t ɣa ṯewceḏ t tameǧač, a t-qeḇřeɣ | zelfs als je haar in de vorm van een ei geeft, zal ik haar accepteren |
+| waxxa ḏ Nunja nneɣ a t-awyeɣ | zelfs als het onze Nunja is, zal ik met haar trouwen |
+| waxxa ṯemmuṯ waa nzemmaa a t-necc | zelfs als zij dood was, konden we haar niet opeten |
 
 #### other subordinations and coordinations
 
 | Tarifit | Nederlands |
 | --- | --- |
-| uma ifaaḥ puřki yezr-it | mijn broer is blij, omdat hij haar gezien heeft |
-| teggen řfaxaa huma ad ssengwen lmakla | zij legden houtskool neer om het eten te koken |
-| tennuffaa huma waa t-id-yetwiri | zij verstopte zich zodat hij haar niet zou zien |
+| uma ifaaḥ puřki yeẓṛ-it | mijn broer is blij, omdat hij haar gezien heeft |
+| teggen řfaxaa ḥuma aḏ sseŋwen lmakla | zij legden houtskool neer om het eten te koken |
+| ṯennuffaa ḥuma waa t-id-yetwiři | zij verstopte zich zodat hij haar niet zou zien |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `Hulanḍa` · Nederland · A1 · plaats & richting & geografie
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `lwalidin` · ouders · A1 · familie & mensen
 - `maǧa` · als · A1 · functiewoorden
+- `maṛṛa` · allemaal · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
+- `niṯni` · zij (mv, m) · A1 · functiewoorden
 - `puřki` · omdat · A1 · functiewoorden
 - `umi` · aan wie · A1 · functiewoorden
+
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `x` · op · A1 · functiewoorden
 - `řeḇḏa` · altijd · A1 · tijd
 - `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏi` · in · A1 · functiewoorden
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-
 - `amen` · geloven · A2 · gevoel & denken
+- `ař` · tot · A2 · functiewoorden
 - `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
 - `inu` · mijn · A2 · functiewoorden
-- `iri` · nek, hals · A2 · lichaam
+- `iři` · zijn · A2 · overig
 - `jj` · laten, achterlaten · A2 · handelingen
 - `lmakla` · eten · A2 · eten & drinken
+- `qḇeř` · accepteren · A2 · gevoel & denken
 - `uca` · toen, dan · A2 · functiewoorden
 - `uma` · broer · A2 · familie & mensen
 - `waxxa` · ook al; oké · A2 · functiewoorden
 - `xemmi` · wanneer, als · A2 · functiewoorden
 - `ḥama` · zodat, om te · A2 · functiewoorden
-- `cceɛ` · aansteken, aandoen · B1 · handelingen
+- `ařami` · totdat · B1 · functiewoorden
 - `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
+- `mři` · als (onwerkelijk) · B1 · functiewoorden
+- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
 - `řfaxaa` · houtskool · B1 · natuur & weer
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
 - `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
@@ -2541,33 +2663,36 @@ Bij twijfel neemt `ma` het over (zie ook les 21): `waa ssineɣ ma yus-d` — "ik
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yebda yetxemmem | hij begon na te denken (lett. hij begon hij is aan het nadenken) |
-| xseɣ ad merseɣ | ik wil trouwen (lett. ik wil ik zal trouwen) |
-| yuf-it yetxemmem | hij vond hem nadenkend (Imperfectief) |
-| yuf-it yeffeɣ | hij ontdekte dat hij naar buiten gegaan was (Perfectief) |
-| qa yedwer d aḏḇiḇ | hij is dokter geworden |
-| yedwer qaɛ yeggenfa | hij werd volledig genezen |
-| yessen illa ad ariɣ | hij weet dat ik zal schrijven |
-| qa tessned illa d mmi-m | jij weet dat het jouw zoon is |
-| qa tessned illa uma-c yeddaa | jij weet dat jouw broer leeft (lett. leeft) |
-| lmuhimm tɛeqr-it illa d mmi-s | welnu, zij herkende (hem) dat hij haar zoon was |
-| tufa illa walu | zij ontdekte dat er niets was |
-| yessen ad yessiwer | hij weet (hoe) te spreken |
+| yeḇḏa yetxemmem | hij begon na te denken (lett. hij begon hij is aan het nadenken) |
+| xseɣ aḏ meřceɣ | ik wil trouwen (lett. ik wil ik zal trouwen) |
+| yuf-iṯ yetxemmem | hij vond hem nadenkend (Imperfectief) |
+| yuf-iṯ yeffeɣ | hij ontdekte dat hij naar buiten gegaan was (Perfectief) |
+| qa yeḏweř ḏ aḍḇiḇ | hij is dokter geworden |
+| yeḏweř qaɛ yeggenfa | hij werd volledig genezen |
+| yessen illa aḏ ariɣ | hij weet dat ik zal schrijven |
+| qa ṯessneḏ illa ḏ mmi-m | jij weet dat het jouw zoon is |
+| qa ṯessneḏ illa uma-c yeddaa | jij weet dat jouw broer leeft (lett. leeft) |
+| lmuhimm ṯɛeqř-iṯ illa ḏ mmi-s | welnu, zij herkende (hem) dat hij haar zoon was |
+| ṯufa illa walu | zij ontdekte dat er niets was |
+| yessen aḏ yessiweř | hij weet (hoe) te spreken |
 | waa ssineɣ ma yus-d | ik weet niet of hij gekomen is |
 | waa-ssi a d-yas niɣ lla | ik weet niet of hij zal komen of niet |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aḍḇiḇ` · dokter · A1 · gezondheid
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `lla` · nee · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `walu` · niets · A1 · functiewoorden
-- `d` · hierheen · A2 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
 - `waa-ssi` · ik weet het niet · A2 · taal & school & communicatie
 - `lmuhimm` · hoe dan ook · B1 · functiewoorden
 - `qaɛ` · helemaal · B1 · functiewoorden
 - `illa` · dat (voegwoord) · B2 · functiewoorden
+
 - `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
@@ -2619,39 +2744,39 @@ Zie ook hoe de voornaamwoorden in `dayi-yewca` en `das-yewsin` vóór het werkwo
 
 | Tarifit | Nederlands |
 | --- | --- |
-| qa yewt-ayi ijjen sseyyed [usaaɣ-as aysum] | een heer van wie ik vlees gestolen had, heeft mij geslagen |
-| ḏin ijjen tqedduḥt [dayes řeḥrua] | er was daar een blikken doos waar kruiden in zaten |
-| iwden ɣaa ijjen ṯaddaaṯ [texra] | zij kwamen aan bij een huis dat verlaten was |
+| qa yewṯ-ayi ijjen sseyyed [ucaaɣ-as aysum] | een heer van wie ik vlees gestolen had, heeft mij geslagen |
+| ḏin ijjen ṯqedduḥṯ [ḏayes řeḥṛua] | er was daar een blikken doos waar kruiden in zaten |
+| iwḍen ɣaa ijjen ṯaddaaṯ [ṯexřa] | zij kwamen aan bij een huis dat verlaten was |
 
 #### subject relatives
 
 | Tarifit | Nederlands |
 | --- | --- |
-| marra reɣbar-a [yeffɣen] a d-yeɛqeb da ɛaweḏ | al deze mest die naar buiten is gegaan (over het land verspreid) moet teruggehaald worden |
-| aayaz-enni [d ɣa yasen] d Mimun | de man die gaat komen is Mimoun |
-| Wenni [ixeddmen řeḇḏa] ad yedwer d tajaa | wie de hele tijd werkt zal rijk worden |
-| Wenni [waa ixeddmen ca] ad yeqqim d rmeskin | wie niet werkt zal arm blijven |
-| aayaz [ i das-yewsin ttmenyaṯ] d tajaa = aayaz [das-yewsin ttmenyaṯ] d tajaa | de man die hem het geld gaf is rijk |
+| maṛṛa řeɣḇar-a [yeffɣen] a d-yeɛqeḇ ḏa ɛaweḏ | al deze mest die naar buiten is gegaan (over het land verspreid) moet teruggehaald worden |
+| aayaz-enni [d ɣa yasen] ḏ Mimun | de man die gaat komen is Mimoun |
+| wenni [ixeddmen řeḇḏa] aḏ yeḏweř ḏ tajaa | wie de hele tijd werkt zal rijk worden |
+| wenni [waa ixeddmen ca] aḏ yeqqim ḏ řmeskin | wie niet werkt zal arm blijven |
+| aayaz [ i ḏas-yewcin ttmenyaṯ] ḏ tajaa = aayaz [ḏas-yewcin ttmenyaṯ] ḏ tajaa | de man die hem het geld gaf is rijk |
 
 #### direct object relatives
 
 | Tarifit | Nederlands |
 | --- | --- |
-| zeǧseɣ s ttmenyaṯ [i dayi-yewca baba] | ik betaalde met het geld dat mijn vader mij gegeven had |
+| xeǧṣeɣ s ttmenyaṯ [i ḏayi-yewca ḇaḇa] | ik betaalde met het geld dat mijn vader mij gegeven had |
 
 #### indirect object relatives
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tenni [umi ɣa yegg ṯiggesṯ] yessexsar-it | ieder aan wie hij een tatoeage maakte, verpestte hij haar |
-| aayaz [umi t-wsiɣ] d ameddukeř inu | de man aan wie ik het gaf is mijn vriend |
+| ṯenni [umi ɣa yegg ṯiggest] yessexṣaṛ-it | ieder aan wie hij een tatoeage maakte, verpestte hij haar |
+| aayaz [umi t-wciɣ] ḏ ameddukeř inu | de man aan wie ik het gaf is mijn vriend |
 
 #### prepositional relatives
 
 | Tarifit | Nederlands |
 | --- | --- |
-| missa [i x ssaaseɣ řkas-nni] t tameqqrant | de tafel waarop ik dit glas zette is groot |
-| taḥenjiat [i ɣaa ǧa umedduker] | een meisje dat een vriend heeft |
+| missa [i x ssaaseɣ řkas-nni] t tameqqṛant | de tafel waarop ik dit glas zette is groot |
+| ṯaḥenjiaṯ [i ɣaa ǧa umeddukeř] | een meisje dat een vriend heeft |
 
 #### Kernwoorden
 
@@ -2659,25 +2784,34 @@ Zie ook hoe de voornaamwoorden in `dayi-yewca` en `das-yewsin` vóór het werkwo
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
 - `ameddukeř` · vriend · A1 · familie & mensen
 - `aysum` · vlees · A1 · eten & drinken
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `maṛṛa` · allemaal · A1 · functiewoorden
 - `missa` · tafel · A1 · huis & huishouden
 - `ttmenyaṯ` · geld · A1 · handel & geld
 - `umi` · aan wie · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
+
 - `wenni` · dat, deze · A1 · functiewoorden
 - `x` · op · A1 · functiewoorden
-
 - `řeḇḏa` · altijd · A1 · tijd
 - `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ḇaḇa` · vader · A1 · familie & mensen
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
 - `ḏin` · daar · A1 · plaats & richting & geografie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
 - `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
 - `inu` · mijn · A2 · functiewoorden
 - `sseyyed` · meneer, heilige · A2 · samenleving & volken
+- `řeḥṛua` · kruiden, specerijen · A2 · eten & drinken
 - `ɛaweḏ` · vertellen · A2 · taal & school & communicatie
+- `řmeskin` · stakker · B1 · samenleving & volken
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ṯaḥenjiaṯ` · meisje · B1 · familie & mensen
+- `ṯiggest` · tatoeage · B1 · lichaam
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 31 — Het is X die…
@@ -2724,22 +2858,22 @@ De twee lijken op elkaar, maar in een vraag vervalt zowel de `d` als de `i`. Ver
 
 | Tarifit | Nederlands |
 | --- | --- |
-| (d) cemm i t-yenɣin | jij bent degene die haar gedood heeft |
-| (d) řqaḏi i xam ɣa iḥekmen | het is de rechter die jou zal beoordelen |
+| (ḏ) cemm i t-yenɣin | jij bent degene die haar gedood heeft |
+| (ḏ) řqaḍi i xam ɣa iḥekmen | het is de rechter die jou zal beoordelen |
 | zzayes i tettaaɣ | het is hiermee (een trommel) dat ik bedel |
-| ammu i dayi-yegga yinsi | zo heeft Egel het mij aangedaan |
-| waaǧi bu d necc i ten-d-ijemɛen | ik ben niet degene die ze bij elkaar heeft gezet |
-| waaǧi amenni i das-tennid? | is het niet zo dat je het hem verteld hebt? |
-| necc, imendi, necc i t ɣa yeccin | wat mij betreft, het graan, ik ben degene die het gaat nemen |
-| qa d necc i yeǧan d lmalik | ik ben degene die de koning is |
-| tuɣa d cekk i t-iɛedren? | was jij degene die het gerepareerd heeft? |
+| ammu i ḏayi-yegga yinsi | zo heeft Egel het mij aangedaan |
+| waaǧi ḇu ḏ necc i ṯen-d-ijemɛen | ik ben niet degene die ze bij elkaar heeft gezet |
+| waaǧi amenni i ḏas-ṯenniḏ? | is het niet zo dat je het hem verteld hebt? |
+| necc, imendi, necc i ṯ ɣa yeccin | wat mij betreft, het graan, ik ben degene die het gaat nemen |
+| qa ḏ necc i yeǧan ḏ lmalik | ik ben degene die de koning is |
+| tuɣa ḏ cekk i ṯ-iɛeḏřen? | was jij degene die het gerepareerd heeft? |
 
 #### cleft constructions
 
 | Tarifit | Nederlands |
 | --- | --- |
-| (d) netta i d-yusin nhar-a | hij is degene die vandaag gekomen is |
-| (d) Mimun i zriɣ | het is Mimoun die ik zag |
+| (ḏ) netta i d-yusin nhaṛ-a | hij is degene die vandaag gekomen is |
+| (ḏ) Mimun i ẓṛiɣ | het is Mimoun die ik zag |
 
 #### Kernwoorden
 
@@ -2748,16 +2882,18 @@ De twee lijken op elkaar, maar in een vraag vervalt zowel de `d` als de `i`. Ver
 - `lmalik` · koning · A1 · samenleving & volken
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
 - `ammu` · zo, op deze manier · A2 · functiewoorden
 - `cemm` · ruiken · A2 · lichaam
-- `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
+- `řqaḍi` · rechter · A2 · samenleving & volken
 - `imendi` · gerst · B1 · landbouw & veeteelt & visserij
 - `waaǧi` · is niet (geen ww.) · B1 · functiewoorden
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
 
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 - `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
 
 ## Les 32 — Causatief ss-
 
@@ -2814,24 +2950,24 @@ Zelfde werkwoordsvorm, maar de verbonden staat maakt van de kruik het onderwerp 
 | ssizzeř | laten rennen |
 | cc | eten |
 | ssecc | voeden |
-| iaḏ | dragen |
-| ssiaḏ | aankleden (iemand) |
+| iaḍ | dragen |
+| ssiaḍ | aankleden (iemand) |
 | ffeɣ | naar buiten gaan |
 | ssufeɣ | naar buiten laten gaan |
 | kkaa | opstaan |
 | sekkaa | laten opstaan |
 | aḏef | naar binnen gaan |
-| ssidef | naar binnen laten gaan |
+| ssiḏef | naar binnen laten gaan |
 
 #### transitivity and valency
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yeswia aman | hij heeft water gedronken |
+| yeswa aman | hij heeft water gedronken |
 | yeswa | hij heeft gedronken |
-| yesra i wawar | hij hoorde de woorden (meewerkend voorwerp) |
-| iɛemmaa aqbuc nnes | hij heeft zijn waterkruik gevuld |
-| iɛemmaa weqbuc nnes | zijn waterkruik is gevuld |
+| yesřa i wawař | hij hoorde de woorden (meewerkend voorwerp) |
+| iɛemmaa aqḇuc nnes | hij heeft zijn waterkruik gevuld |
+| iɛemmaa weqḇuc nnes | zijn waterkruik is gevuld |
 
 #### Kernwoorden
 
@@ -2839,15 +2975,18 @@ Zelfde werkwoordsvorm, maar de verbonden staat maakt van de kruik het onderwerp 
 - `azzeř` · rennen · A1 · handelingen
 - `cc` · eten · A1 · eten & drinken
 - `kkaa` · opstaan · A1 · handelingen
-- `ssiaḏ` · wassen · A1 · huis & huishouden
 - `aḏef` · binnengaan · A2 · handelingen
 - `ffeɣ` · uitgaan, naar buiten gaan · A2 · handelingen
 - `i` · aan, voor · A2 · functiewoorden
+- `iaḍ` · zich aankleden · A2 · kleding & sieraad
 - `ssufeɣ` · naar buiten brengen, uitlaten · A2 · handelingen
 - `ggenfa` · genezen · B1 · gezondheid
 - `sgenfa` · beter maken, genezen · B1 · gezondheid
 - `ssecc` · voeden, te eten geven · B1 · landbouw & veeteelt & visserij
 
+- `ssiaḍ` · aankleden (iemand) · B1 · kleding & sieraad
+- `ssiḏef` · binnenlaten · B1 · handelingen
+- `aqḇuc` · waterkruik · B2 · huis & huishouden
 - `ssizzeř` · laten rennen · B2 · handelingen
 
 ## Les 33 — mm- en twa-
@@ -2910,37 +3049,37 @@ De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten r
 | mřaɣa | elkaar roepen |
 | nɣ | doden |
 | mneɣ | vechten (lett. elkaar doden) |
-| ndaa | gooien |
+| nḍaa | gooien |
 | mmenḍaa | gegooid worden |
 | aani | toevoegen |
 | mmaani | toegevoegd worden |
-| temmenz ttumuhin-nni | de auto is verkocht |
-| tetmenza ttumubin-nni | de auto is verkoopbaar |
-| yewta ixef nnes | hij sloeg zichzelf |
-| nraja ayawya | wij wachtten op elkaar |
-| nraja ijjen d wenneyni | wij wachtten op elkaar |
+| ṯemmenz ṭṭumuḇin-nni | de auto is verkocht |
+| ṯetmenza ṭṭumuḇin-nni | de auto is verkoopbaar |
+| yewṯa ixef nnes | hij sloeg zichzelf |
+| nṛaja ayawya | wij wachtten op elkaar |
+| nṛaja ijjen ḏ wenneɣni | wij wachtten op elkaar |
 | aḏes | dichtbij zijn |
 | mřaḏas | dicht bij elkaar zijn |
 | wweṯ | slaan |
 | mřewṯa | elkaar slaan |
-| ḏfes | vouwen |
+| ḍfes | vouwen |
 | nneḍfes | gevouwen worden |
-| aazem | openen, open zijn |
+| aaẓem | openen, open zijn |
 | nnuaẓem | geopend worden |
 | ffaa | verstoppen (iets/zichzelf) |
-| nnujfaa | verstopt worden |
-| qṛeb | (iets) omdraaien |
-| nneqreb | zichzelf omdraaien |
+| nnuffaa | verstopt worden |
+| qřeḇ | (iets) omdraaien |
+| nneqřeḇ | zichzelf omdraaien |
 
 #### the passive prefix twa
 
 | Tarifit | Nederlands |
 | --- | --- |
 | ẓẓu | planten |
-| ṯwazzu | geplant worden |
+| twaẓẓu | geplant worden |
 | cc | eten |
-| ṯwacc | gegeten worden |
-| icaaz ufeǧah iyyaa | de boer ploegde het veld |
+| twacc | gegeten worden |
+| icaaz ufeǧaḥ iyyaa | de boer ploegde het veld |
 | icaaz yiyyaa | het veld is geploegd |
 | yetwacaaz yiyyaa | het veld is geploegd |
 
@@ -2951,15 +3090,16 @@ De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten r
 | neɣ | doden |
 | mneɣ | vechten |
 | ssemneɣ | laten vechten |
-| ṛqa | ontmoeten |
+| řqa | ontmoeten |
 | mseřqa | elkaar ontmoeten |
-| semserqa | elkaar laten ontmoeten |
+| semseřqa | elkaar laten ontmoeten |
 | azzeř | rennen |
 | ssizzeř | laten rennen |
-| ṯwasizzeř | gemaakt worden om te rennen |
+| twasizzeř | gemaakt worden om te rennen |
 
 #### Kernwoorden
 
+- `aaẓem` · openen · A1 · handelingen
 - `ayawya` · elkaar · A1 · functiewoorden
 - `azzeř` · rennen · A1 · handelingen
 - `aḏes` · dichtbij zijn · A1 · plaats & richting & geografie
@@ -2968,15 +3108,21 @@ De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten r
 - `ixef` · zelf · A1 · functiewoorden
 - `mseřqa` · elkaar ontmoeten · A1 · samenleving & volken
 - `řaɣa` · roepen · A1 · taal & school & communicatie
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
 - `aani` · toevoegen · A2 · handelingen
-- `d` · hierheen · A2 · functiewoorden
 - `ffaa` · verstoppen · A2 · handelingen
-- `iyyaa` · veld, akker · A2 · landbouw & veeteelt & visserij
 
+- `iyyaa` · veld, akker · A2 · landbouw & veeteelt & visserij
 - `mneɣ` · vechten, (elkaar) doden · A2 · samenleving & volken
 - `neɣ` · doden · A2 · samenleving & volken
+- `nneqřeḇ` · omdraaien, omkeren · A2 · handelingen
+- `nḍaa` · gooien · A2 · handelingen
+- `qřeḇ` · omdraaien, proberen, proeven · A2 · handelingen
 - `wweṯ` · slaan, raken · A2 · handelingen
+- `řqa` · tegenkomen, botsen · A2 · handelingen
+- `ḍfes` · vouwen · A2 · handelingen
 - `ẓẓu` · planten · A2 · landbouw & veeteelt & visserij
+- `nnuffaa` · zich verstoppen · B1 · handelingen
 - `mmaani` · toenemen · B2 · handelingen
 - `mmenḍaa` · weggegooid worden · B2 · handelingen
 - `mřaɣa` · elkaar roepen · B2 · taal & school & communicatie
@@ -2984,8 +3130,12 @@ De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten r
 - `mřewṯa` · elkaar slaan · B2 · handelingen
 - `nneḍfes` · gevouwen worden · B2 · handelingen
 - `nnuaẓem` · geopend worden · B2 · handelingen
+- `semseřqa` · laten ontmoeten · B2 · samenleving & volken
 - `ssemneɣ` · laten vechten · B2 · handelingen
 - `ssizzeř` · laten rennen · B2 · handelingen
+- `twacc` · gegeten worden · B2 · eten & drinken
+- `twasizzeř` · aan het rennen gezet worden · B2 · handelingen
+- `twaẓẓu` · geplant worden · B2 · landbouw & veeteelt & visserij
 
 ## Les 34 — Keelklanken & emfatische medeklinkers
 
@@ -3031,27 +3181,27 @@ Dat lipronden ontstaat vaak uit een samensmelting met een naburig woord — `gwa
 
 | Tarifit | Nederlands |
 | --- | --- |
-| nzum | wij vastten |
+| nẓum | wij vastten |
 
 #### back consonants
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yegwa | het kookte |
-| gwaman < n waman | van het water |
+| yeŋwa | het kookte |
+| ŋwaman < n waman | van het water |
 
 #### labialized consonants
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yeddakkwaf | hij gaat altijd terug |
+| yeddakkʷař | hij gaat altijd terug |
 
 #### stops and spirantized consonants
 
 | Tarifit | Nederlands |
 | --- | --- |
 | yeddaa | hij woont |
-| yendu | hij sprong |
+| yenḍu | hij sprong |
 | gewweḏ | leiden |
 | uyua | loop! |
 
@@ -3059,17 +3209,17 @@ Dat lipronden ontstaat vaak uit een samensmelting met een naburig woord — `gwa
 
 | Tarifit | Nederlands |
 | --- | --- |
-| zrixt (< *zriɣ-t) | ik zag hem |
-| yiwyast (< yiwy-as-t) | hij bracht het naar hem |
+| ẓṛixṯ (< *ẓṛiɣ-ṯ) | ik zag hem |
+| yiwyasṯ (< yiwy-as-ṯ) | hij bracht het naar hem |
 
 #### lack of spirantization after alveolar nasals
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tyennzen dinni | zij zingen daar |
-| a kisen tecc | zij zou met hen eten |
-| ijjen tmettut > izzentmettut | een vrouw |
-| haha-s n thenjiat > baba-s n thenjiat | de vader van het meisje |
+| tɣennjen ḏinni | zij zingen daar |
+| a kisen ṯecc | zij zou met hen eten |
+| ijjen ṯmeṭṭuṯ > ijjen tmeṭṭuṯ | een vrouw |
+| ḇaḇa-s n ṯḥenjiaṯ > ḇaḇa-s n tḥenjiaṯ | de vader van het meisje |
 
 #### Kernwoorden
 
@@ -3077,6 +3227,7 @@ Dat lipronden ontstaat vaak uit een samensmelting met een naburig woord — `gwa
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `n` · van · A1 · functiewoorden
 - `uyua` · lopen · A1 · handelingen
+- `ḏin` · daar · A1 · plaats & richting & geografie
 - `gewweḏ` · leiden · B1 · handelingen
 
 ## Les 35 — Verdubbeling & versmelting
@@ -3131,48 +3282,53 @@ Zie je in die laatste twee de lipronding uit les 34 terugkomen? De u en w van he
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yezdeɣ | hij woont |
+| yezḏeɣ | hij woont |
 | izeddeɣ | hij woont altijd |
-| tessfehmedd-as | jij deed hem begrijpen |
-| yendu | hij sprong |
-| inettu | hij springt altijd |
-| yedwer | hij werd |
-| yeddakk^ar | hij wordt altijd |
+| ṯessfehmeḏḏ-as | jij deed hem begrijpen |
+| yenḍu | hij sprong |
+| ineṭṭu | hij springt altijd |
+| yeḏweř | hij werd |
+| yeddakkʷař | hij wordt altijd |
 | yenɣa | hij doodde |
 | ineqq | hij doodt altijd |
-| yemfes | hij trouwde |
-| imedzes | hij trouwt altijd |
-| weddqq | verloren zijn |
+| yemřec | hij trouwde |
+| imeǧec | hij trouwt altijd |
+| weḍḍaa | verloren zijn |
 
 #### assimilations with t and t
 
 | Tarifit | Nederlands |
 | --- | --- |
-| zrixt (< *zriɣ-t) | ik zag hem |
-| t tamɣaat (< d tamɣaat) | het is een vrouw |
-| attawi (< *a d-tawi) | zij zal hierheen brengen |
+| ẓṛixṯ (< *ẓṛiɣ-ṯ) | ik zag hem |
+| t tamɣaaṯ (< ḏ ṯamɣaaṯ) | het is een vrouw |
+| attawi (< *a d-ṯawi) | zij zal hierheen brengen |
 
 #### other consonant assimilations
 
 | Tarifit | Nederlands |
 | --- | --- |
-| n necc d necc | ik ben het |
-| a teffeɣ < ad tejfeɣ | zij zal naar buiten gaan |
-| a nejfeɣ < ad nejfeɣ | wij zullen naar buiten gaan |
-| yiwy-az-d ^yiwy-as-d | hij bracht naar hem hierheen |
-| degg ifri (< *di yifri) | in de grot |
-| zzegg duraa (< zzi iduraa) | van de bergen |
-| deggwfunas (< *di ufunas) | in de os |
-| zeggwdraa (< *zi wedraa) | van de berg |
+| n necc ~ ḏ necc | ik ben het |
+| a teffeɣ < aḏ ṯeffeɣ | zij zal naar buiten gaan |
+| a neffeɣ < aḏ neffeɣ | wij zullen naar buiten gaan |
+| yiwy-az-d ~ yiwy-as-d | hij bracht naar hem hierheen |
+| ḏegg ifri (< *ḏi yifri) | in de grot |
+| zzegg ḏuraa (< zzi iḏuraa) | van de bergen |
+| ḏeggʷ funas (< *ḏi ufunas) | in de os |
+| zeggʷ ḏraa (< *zi weḏraa) | van de berg |
 | igg ffɣen | dat naar buiten is gegaan |
 | wigg nnan | wie zei |
 
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
-- `d` · hierheen · A2 · functiewoorden
+- `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏi` · in · A1 · functiewoorden
+- `ṯamɣaaṯ` · vrouw · A1 · familie & mensen
+- `weḍḍaa` · verdwalen, kwijtraken · A2 · handelingen
 - `ifri` · grot · B1 · natuur & weer
 - `zzi` · melken · B1 · landbouw & veeteelt & visserij
 
@@ -3200,143 +3356,143 @@ Let ook op de gespreksvulling die in geen enkele grammatica staat maar overal op
 
 Lees eerst alleen de Tarifit-kolom en kijk hoe ver je komt. Dek daarna de Tarifit af en probeer vanuit het Nederlands terug te bouwen. De dialogen zijn kort genoeg om uit je hoofd te leren — en dat is precies wat je nodig hebt om je eerste echte gesprek te voeren.
 
-- familya marra mliḥ? — gaat het goed met je familie?
+- familya maṛṛa mliḥ? — gaat het goed met je familie?
 
-- marra mliḥ, l-hamdu li-lah, barek llahu fik — het gaat goed met hen allemaal, geprezen zij de Heer, dank je.
+- maṛṛa mliḥ, l-ḥamdu li-lah, barek llahu fik — het gaat goed met hen allemaal, geprezen zij de Heer, dank je.
 
-- min ttɛawaded? — wat ben je aan het doen? (lett. 'wat vertel je')
+- min ttɛawaḏeḏ? — wat ben je aan het doen? (lett. 'wat vertel je')
 
-- iwa, qa ttwarid... — nou, je weet wel...
+- iwa, qa ttwařiḏ... — nou, je weet wel...
 
-- waxxa, ad uyuaɣ řexxu, ɣari ca n ccɣeṛ — oké, ik ga nu, ik moet iets doen.
+- waxxa, aḏ uyuaɣ řexxu, ɣari ca n ccɣeř — oké, ik ga nu, ik moet iets doen.
 
-- waxxa, d Wenni netta, b-eslama — goed, dat is prima, doei.
+- waxxa, ḏ wenni netta, b-eslama — goed, dat is prima, doei.
 
-- d Wenni netta, b-eslama — dat is prima, doei.
+- ḏ wenni netta, b-eslama — dat is prima, doei.
 
-- tessawared tmazixt? — spreek je Berber?
+- ṯessawařeḏ ṯmazixt? — spreek je Berber?
 
-- wah, ssawareɣ tmazixt — ja, ik spreek Berber.
+- wah, ssawařeɣ ṯmazixt — ja, ik spreek Berber.
 
-- mliḥ, mani teɣrid tmazixt? — goed, waar heb je Berber geleerd?
+- mliḥ, mani ṯeɣṛiḏ ṯmazixt? — goed, waar heb je Berber geleerd?
 
-- ɣrix-t di ljamiɛa — ik heb het geleerd aan de universiteit.
+- ɣrix-t ḏi ljamiɛa — ik heb het geleerd aan de universiteit.
 
-- mliḥ, mamec das-qqaan? — goed, hoe heet je? (lett. 'hoe noemen ze je')
+- mliḥ, mamec ḏac-qqaan? — goed, hoe heet je? (lett. 'hoe noemen ze je')
 
-- mliḥ, mamec dam-qqaan? — goed, hoe heet je? (lett. 'hoe noemen ze je')
+- mliḥ, mamec ḏam-qqaan? — goed, hoe heet je? (lett. 'hoe noemen ze je')
 
 - (necc) qqaan-ayi Patrik (Mariya) — (ik), ik heet Patrick (Maria). (lett. 'ze noemen mij Patrick')
 
-- waxxa, necc qqaan-ayi Mimun (Fatima) — oké, ik heet Mimoun (Fatima).
+- waxxa, necc qqaan-ayi Mimun (Faṭima) — oké, ik heet Mimoun (Fatima).
 
 - manis cekk? — waar kom je vandaan?
 
 - manis cemm? — waar kom je vandaan?
 
-- necc zi Hulanḏa, maca zeddɣeɣ di tanja řexxu, i cekk (cemm)? — ik kom uit Nederland, maar ik woon nu in Tanger, en jij?
+- necc zi Hulanḍa, maca zeddɣeɣ ḏi ṭanja řexxu, i cekk (cemm)? — ik kom uit Nederland, maar ik woon nu in Tanger, en jij?
 
-- necc zeddɣeɣ ḏaniṯa, di nnadua — ik woon hier in Nador.
+- necc zeddɣeɣ ḏanita, ḏi Nnaḍua — ik woon hier in Nador.
 
 - mecḥař ɣaak men sna? — hoe oud ben je?
 
 - mecḥař ɣaam men sna? — hoe oud ben je?
 
-- necc ɣari ṯřaṯa-w-ṯřatin sna, i cekk (cemm)? — ik ben drieëndertig jaar oud, en jij?
+- necc ɣari ṯřaṯa-w-ṯřaṯin sna, i cekk (cemm)? — ik ben drieëndertig jaar oud, en jij?
 
-- necc ɣari tnayn-u-ɛisrin sna — ik ben tweeëntwintig jaar oud.
+- necc ɣari ṯnayn-u-ɛicrin sna — ik ben tweeëntwintig jaar oud.
 
-- waxxa, ad uyuaɣ a nemzaa ɛad in-caɛ-ellah — oké, ik ga, we zien elkaar wel, als God het wil.
+- waxxa, aḏ uyuaɣ a nemẓaa ɛaḏ in-caɛ-eḷḷah — oké, ik ga, we zien elkaar wel, als God het wil.
 
-- waxxa, in-caɛ-ellah. d Wenni netta b-eslama — oké, als God het wil, dat is het dan, doei
+- waxxa, in-caɛ-eḷḷah, ḏ wenni netta b-eslama — oké, als God het wil, dat is het dan, doei
 
-- nhar-a řeḥmu niɣ lla? — het is warm vandaag, niet?
+- nhaṛ-a řeḥmu niɣ lla? — het is warm vandaag, niet?
 
-- wah, řeḥmu attas — ja, het is erg warm.
+- wah, řeḥmu aṭṭas — ja, het is erg warm.
 
-- ṯfucṯ nhar-a — het is zonnig vandaag.
+- ṯfuct nhaṛ-a — het is zonnig vandaag.
 
-- wah ṯfucṯ, anzaa waa yewti ca — ja, het is zonnig, het heeft (vandaag) niet geregend.
+- wah ṯfuct, anẓaa waa yewṯi ca — ja, het is zonnig, het heeft (vandaag) niet geregend.
 
-- wah, maca iḏennaḏ yewta wenzaa — ja, maar gisteren regende het.
+- wah, maca iḏennaḏ yewṯa wenzaa — ja, maar gisteren regende het.
 
-- in-caɛ-ellah ad yewwet ɛaweḏ — het zal weer regenen, als God het wil.
+- in-caɛ-eḷḷah aḏ yewweṯ ɛaweḏ — het zal weer regenen, als God het wil.
 
-- mařa yexs aṛṛebbi in-caɛ-ellah — als God het wil.
+- mařa yexs aṛṛebbi in-caɛ-eḷḷah — als God het wil.
 
-- in-caɛ-ellah — als God het wil.
+- in-caɛ-eḷḷah — als God het wil.
 
-- a nraḥ a necc? — zullen we gaan eten?
+- a nṛaḥ a necc? — zullen we gaan eten?
 
-- waxxa, mani ɣa nraḥ? — oké, waar zullen we heen gaan?
+- waxxa, mani ɣa nṛaḥ? — oké, waar zullen we heen gaan?
 
-- min texsed a tecced? — wat wil je eten?
+- min ṯexseḏ a tecceḏ? — wat wil je eten?
 
-- xseɣ ad cceɣ iserman — ik zou graag vis eten.
+- xseɣ aḏ cceɣ iseřman — ik zou graag vis eten.
 
-- waxxa, a nraḥ ɣaa arristuran umedduker inu. — oké, we gaan naar een restaurant van een vriend van mij.
+- waxxa, a nṛaḥ ɣaa arristuran umeddukeř inu. — oké, we gaan naar een restaurant van een vriend van mij.
 
 - waxxa mliḥ — oké, dat is goed.
 
-- lmakla nnes tiɣra? — is het eten duur?
+- lmakla nnes ṯiɣřa? — is het eten duur?
 
-- lla, kuřci yaaxes — nee, alles is goedkoop.
-
-- b-ism-illah — in de naam van God.
+- lla, kuřci yaaxeṣ — nee, alles is goedkoop.
 
 - b-ism-illah — in de naam van God.
 
-- wc-ayi-d ṯaɣenjacṯ (fuřcita / řmus / aɣrum) — geef me een lepel (vork / mes / brood).
+- b-ism-illah — in de naam van God.
+
+- wc-ayi-d ṯaɣenjact (furciṭa / řmus / aɣṛum) — geef me een lepel (vork / mes / brood).
 
 - aɣ-ac — alsjeblieft.
 
 - ɛafak — dank je.
 
-- xseɣ ad sweɣ, ffudeɣ — ik zou graag willen drinken, ik heb dorst.
+- xseɣ aḏ sweɣ, ffuḏeɣ — ik zou graag willen drinken, ik heb dorst.
 
-- uřa d necc ffudeɣ — ik heb ook dorst.
+- uřa ḏ necc ffuḏeɣ — ik heb ook dorst.
 
-- min texsed a teswed? — wat wil je drinken?
+- min ṯexseḏ a tesweḏ? — wat wil je drinken?
 
-- awi-d kuka t tasemmat — breng me een koude cola.
+- awi-d kuka t taṣemmaṭ — breng me een koude cola.
 
-- waxxa, necc ad sweɣ atay — oké, ik zal thee drinken.
+- waxxa, necc aḏ sweɣ atay — oké, ik zal thee drinken.
 
 - a nuyua? — zullen we gaan?
 
 - waxxa, zid, ttar-as řeḥsaḇ. — oké, vraag hem om de rekening.
 
-- awy-aneɣ-d řeḥsaḇ llah yehdi-k — zou je ons alsjeblieft de rekening kunnen brengen?
+- awy-aneɣ-d řeḥsaḇ ḷḷah yehdi-k — zou je ons alsjeblieft de rekening kunnen brengen?
 
 - b-eslama — tot ziens (tegen de ober)
 
-- d Wenni netta, llah iɛawen — dat is het, tot ziens. (tegen de ober)
+- ḏ wenni netta, ḷḷah iɛawen — dat is het, tot ziens. (tegen de ober)
 
 - s-salamu ɛlikum — hallo.
 
 - wa ɛlikum s-salam — hallo.
 
-- tezrid laksiḏa-nni yewqɛen? — heb je het (auto)ongeluk gezien dat gebeurd is?
+- ṯeẓṛiḏ lakṣiḍa-nni yewqɛen? — heb je het (auto)ongeluk gezien dat gebeurd is?
 
-- lla, sriɣ xac waha — nee, ik heb er alleen over gehoord.
+- lla, sřiɣ xas waha — nee, ik heb er alleen over gehoord.
 
-- tewqeɛ deggw brid n wezɣenɣan — het gebeurde op de weg naar Zeghanghane.
+- ṯewqeɛ ḏeggʷ ḇriḏ n wezɣenɣan — het gebeurde op de weg naar Zeghanghane.
 
-- wah, laksiḏa t tameqqrant — ja, het was een groot (auto)ongeluk.
+- wah, lakṣiḍa t tameqqṛant — ja, het was een groot (auto)ongeluk.
 
-- aḇriḏ ibelleɛ marra — de hele weg is afgesloten.
+- aḇriḏ iḇelleɛ maṛṛa — de hele weg is afgesloten.
 
 - immut ḏin ca n yijjen? — is daar iemand omgekomen?
 
-- wah, yemmut ijjen waayaz d mmi-s, msakin. — ja, een man en zijn zoon zijn omgekomen, de arme mannen.
+- wah, yemmuṯ ijjen waayaz ḏ mmi-s, msakin. — ja, een man en zijn zoon zijn omgekomen, de arme mannen.
 
-- mamec temsaa? — hoe is het gebeurd?
+- mamec ṯemsaa? — hoe is het gebeurd?
 
-- yesḥaaq ṣṣṭupp uca tudef daysen ijjen ttumubin — hij reed door rood en toen raakte een auto hen.
+- yesḥaaq ssṭupp uca ṯuḏef ḏaysen ijjen ṭṭumuḇin — hij reed door rood en toen raakte een auto hen.
 
-- tuɣa itazzer ɛini. iwa, a ten-yaaḥem siḏi aabbi. — hij reed waarschijnlijk te hard. nou, moge zij rusten in vrede.
+- tuɣa itazzeř ɛini. iwa, a ṯen-yaaḥem siḏi aabbi. — hij reed waarschijnlijk te hard. nou, moge zij rusten in vrede.
 
-- ttḥawar waha, ḏin attas n ttumubinat — wees gewoon voorzichtig. er zijn veel auto's.
+- ttḥawař waha, ḏin aṭṭas n ṭṭumuḇinaṯ — wees gewoon voorzichtig. er zijn veel auto's.
 
 - a wah, yewseɛ uqedduḥ — ja, er zijn veel blikken dozen (d.w.z. auto's).
 
@@ -3344,17 +3500,22 @@ Lees eerst alleen de Tarifit-kolom en kijk hoe ver je komt. Dek daarna de Tarifi
 
 - `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `aabbi` · God, de Heer · A1 · religie & leven-dood
+- `anẓaa` · regen · A1 · natuur & weer
 - `arristuran` · restaurant · A1 · eten & drinken
 - `atay` · thee · A1 · eten & drinken
+- `aɣṛum` · brood · A1 · eten & drinken
 - `aḇriḏ` · weg, pad · A1 · vervoer & reizen
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `b-eslama` · tot ziens, doei · A1 · taal & school & communicatie
 - `b-ism-illah` · in de naam van God (voor het eten) · A1 · religie & leven-dood
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cek` · jij (m) · A1 · functiewoorden
-- `familya` · familie · A1 · familie & mensen
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `iwa` · nou, goed · A1 · functiewoorden
 
+- `familya` · familie · A1 · familie & mensen
+- `Hulanḍa` · Nederland · A1 · plaats & richting & geografie
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `in-caɛ-eḷḷah` · als God het wil · A1 · religie & leven-dood
+- `iwa` · nou, goed · A1 · functiewoorden
 - `kuka` · cola · A1 · eten & drinken
 - `kuřci` · alles · A1 · functiewoorden
 - `ljamiɛa` · universiteit · A1 · taal & school & communicatie
@@ -3364,6 +3525,7 @@ Lees eerst alleen de Tarifit-kolom en kijk hoe ver je komt. Dek daarna de Tarifi
 - `mani` · waar · A1 · functiewoorden
 - `mayen` · wat · A1 · functiewoorden
 - `maǧa` · als · A1 · functiewoorden
+- `maṛṛa` · allemaal · A1 · functiewoorden
 - `mecḥař` · hoeveel · A1 · functiewoorden
 - `mliḥ` · goed · A1 · eigenschappen & kleuren
 - `n` · van · A1 · functiewoorden
@@ -3381,20 +3543,32 @@ Lees eerst alleen de Tarifit-kolom en kijk hoe ver je komt. Dek daarna de Tarifi
 - `řmus` · mes · A1 · eten & drinken
 - `ɛafak` · alstublieft · A1 · taal & school & communicatie
 - `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
+- `ḏi` · in · A1 · functiewoorden
 - `ḏin` · daar · A1 · plaats & richting & geografie
+- `ṯaɣenjact` · lepel · A1 · eten & drinken
+- `ṯfuct` · zon · A1 · natuur & weer
 - `aṛṛebbi` · God, de Heer · A2 · religie & leven-dood
 - `cemm` · ruiken · A2 · lichaam
-- `d` · hierheen · A2 · functiewoorden
 - `i` · aan, voor · A2 · functiewoorden
 - `inu` · mijn · A2 · functiewoorden
+- `lakṣiḍa` · ongeluk · A2 · overig
 - `lmakla` · eten · A2 · eten & drinken
 - `manis` · waarvandaan · A2 · functiewoorden
 - `siḏi` · meneer · A2 · samenleving & volken
+- `ssṭupp` · verkeerslicht · A2 · vervoer & reizen
 - `uca` · toen, dan · A2 · functiewoorden
 - `waxxa` · ook al; oké · A2 · functiewoorden
 - `zid` · ga door! · A2 · taal & school & communicatie
 - `řeḥmu` · hitte · A2 · natuur & weer
 - `ɛaweḏ` · vertellen · A2 · taal & school & communicatie
+- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
+- `ḷḷa` · God · A2 · religie & leven-dood
+- `ṭṭumuḇin` · auto · A2 · vervoer & reizen
+- `ṯmazixt` · Berberse vrouw, Berbers (taal) · A2 · samenleving & volken
+- `ccɣeř` · bezigheid · B1 · overig
+- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
 - `sna` · jaar · B1 · tijd
 - `ɛini` · waarschijnlijk · B1 · functiewoorden
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
@@ -3439,197 +3613,197 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 
 > **Lees het als een verhaal** — probeer niet elk woord te ontleden. Lees een alinea door, pak de draad, en kijk pas daarna naar de details. Verhalen leren je taal op een andere manier dan tabellen dat doen.
 
-- Am neccin am wattas n yewdan mammec i ɛeqreɣ — ik, zoals veel mensen, zoals ik het me herinner,
+- Am neccin am waṭṭas n yewḏan mammec i ɛeqřeɣ — ik, zoals veel mensen, zoals ik het me herinner,
 
-- tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam — wanneer ik in de kamer ging slapen
+- tuɣa xminni i ɣa ṛaḥeɣ aḏ ṭṭṣeɣ ḏeggʷ xxam — wanneer ik in de kamer ging slapen
 
-- jaa yayetma d yemma, — tussen mijn broers en mijn moeder,
+- jaa yayeṯma ḏ yemma, — tussen mijn broers en mijn moeder,
 
-- yemma tuɣa ɣaa a tessexsi ṯaftic n fqendif — mijn moeder doofde gewoon de pit van de olielamp
+- yemma tuɣa ɣaa a tessexsi ṯafṯič n řqendiř — mijn moeder doofde gewoon de pit van de olielamp
 
-- niɣ a tsud x teftic n tsumeet a t-tessexsi, — of blies op de pit van de kaars om hem te doven,
+- niɣ a tṣuḍ x ṯefṯič n ṯcumɛet a t-tessexsi, — of blies op de pit van de kaars om hem te doven,
 
-- uca a tessenta a daneɣ-d-ṯini ijjen tḥajit zi tinni yessaggwaden attas — en dan begon zij ons een van de heel enge verhalen te vertellen,
+- uca a tessenta a ḏaneɣ-d-ṯini ijjen ṯḥajit zi ṯinni yessaggʷaḏen aṭṭas — en dan begon zij ons een van de heel enge verhalen te vertellen,
 
-- ḥima a nesqaa, niɣ ḥima a daneɣ-yawi yides ḏeɣya. — zodat wij stil zouden zijn, of zodat wij meteen in slaap zouden vallen (lett. zodat de slaap ons meteen zou meevoeren).
+- ḥima a nesqaa, niɣ ḥima a ḏaneɣ-yawi yiḍeṣ ḏeɣya. — zodat wij stil zouden zijn, of zodat wij meteen in slaap zouden vallen (lett. zodat de slaap ons meteen zou meevoeren).
 
-- Mammec tuɣa kidneɣ ttnus ḥenna ca n twafatin — zoals wanneer mijn grootmoeder soms bij ons sliep,
+- Mammec tuɣa kiḏneɣ ttnus ḥenna ca n ṯwařaṯin — zoals wanneer mijn grootmoeder soms bij ons sliep,
 
-- uřa d nettaṯ tuɣa teqqar-aneɣ-d tiḥuja zi tinni yessaggwaden attas. — vertelde zij ons ook heel enge verhalen.
+- uřa ḏ nettaṯ tuɣa ṯeqqaṛ-aneɣ-d ṯiḥuja zi ṯinni yessaggʷaḏen aṭṭas. — vertelde zij ons ook heel enge verhalen.
 
-- Amecnaw tḥajit n wemziw niɣ amecnaw tḥajit-enni n tenni yeccin mmi-s — zoals het verhaal van de menseneter, of zoals het verhaal van de vrouw die haar zoon opat,
+- Amecnaw ṯḥajit n wemẓiw niɣ amecnaw ṯḥajit-enni n ṯenni yeccin mmi-s — zoals het verhaal van de menseneter, of zoals het verhaal van de vrouw die haar zoon opat,
 
-- niɣ n tenni i tuɣa yetraḥen s ǧiret ɣaa imedran — of van de vrouw die 's nachts naar het kerkhof ging
+- niɣ n ṯenni i tuɣa yetṛaḥen s ǧiřeṯ ɣaa imeḍřan — of van de vrouw die 's nachts naar het kerkhof ging
 
-- tfetter dinni seysu s ufus umettin. — en daar couscous rolde met de hand van een dode.
+- ṯfetteř ḏinni seysu s ufus umettin. — en daar couscous rolde met de hand van een dode.
 
-- ḥenna tuɣa tessen ijjen wattas n tḥuza — mijn grootmoeder kende veel verhalen
+- Ḥenna tuɣa ṯessen ijjen waṭṭas n ṯḥuja — mijn grootmoeder kende veel verhalen
 
-- uca tuɣa xminni i daneɣ-d-teqqar ca n tḥajit — dan, wanneer zij ons een verhaal vertelde
+- uca tuɣa xminni i ḏaneɣ-d-ṯeqqaṛ ca n ṯḥajit — dan, wanneer zij ons een verhaal vertelde
 
-- a teqqaa a teqqaa a daneɣ-d-tɛawed tḥajit-enni — vertelde en vertelde en vertelde zij ons het verhaal,
+- a teqqaa a teqqaa a ḏaneɣ-d-ṯɛaweḏ ṯḥajit-enni — vertelde en vertelde en vertelde zij ons het verhaal,
 
-- ar daneɣ-tesra marra neccuxrut, — totdat zij ons allemaal hoorde snurken.
+- ař ḏaneɣ-tesřa maṛṛa neccuxṛuṯ, — totdat zij ons allemaal hoorde snurken.
 
-- xenni i ɣa tessen ḥenna belli yiwy-aneɣ yides — wanneer mijn grootmoeder wist dat wij in slaap gevallen waren
+- xenni i ɣa ṯessen ḥenna belli yiwy-aneɣ yiḍeṣ — wanneer mijn grootmoeder wist dat wij in slaap gevallen waren
 
-- uca a tesqaa ḥima uřa d nettaṯ a tettes. — stopte zij met praten zodat zij ook kon slapen.
+- uca a tesqaa ḥima uřa ḏ nettaṯ a teṭṭeṣ. — stopte zij met praten zodat zij ook kon slapen.
 
-- maca ca n twaratin tesriɣ-as i ḥenna ttraɣa-ayi-d — maar soms hoorde ik mijn grootmoeder mij roepen:
+- Maca ca n ṯwařaṯin tesřiɣ-as i ḥenna ttřaɣa-ayi-d — maar soms hoorde ik mijn grootmoeder mij roepen:
 
-- ‘A ɛli inu, a ɛli inu, ma tettsed niɣ ɛad waa tettised?’ — 'Ali, mijn Ali, slaap je, of slaap je nog niet?'
+- ‘A Ɛři inu, a Ɛři inu, ma ṯeṭṭṣeḏ niɣ ɛaḏ waa ṯeṭṭiṣeḏ?’ — 'Ali, mijn Ali, slaap je, of slaap je nog niet?'
 
-- A das-iniɣ necc: ‘A ḥenna, necc ɛad waa ttiseɣ ca.' — ik antwoordde dan: 'Grootmoeder, ik slaap nog niet.'
+- A ḏas-iniɣ necc: ‘A ḥenna, necc ɛaḏ waa ṭṭiṣeɣ ca.’ — ik antwoordde dan: 'Grootmoeder, ik slaap nog niet.'
 
-- Uca a tsiɣi ḥenna a dayi-d-teqqar tḥajit-enni. — dan ging mijn grootmoeder verder met mij het verhaal te vertellen.
+- Uca a tsiɣi ḥenna a ḏayi-d-ṯeqqaṛ ṯḥajit-enni. — dan ging mijn grootmoeder verder met mij het verhaal te vertellen.
 
-- uca tuɣa ḥenna kuř ṯwaṛa a tesqaa, — dan stopte mijn grootmoeder keer op keer met praten,
+- Uca tuɣa ḥenna kuř ṯwařa a tesqaa, — dan stopte mijn grootmoeder keer op keer met praten,
 
-- uca a dayi-d-traɣa — en riep mij:
+- uca a ḏayi-d-ṯřaɣa — en riep mij:
 
-- ‘A ɛli inu, a ɛli inu, ma tettsed niɣ ɛad? Waa tettised ca?’ — 'Ali, mijn Ali, slaap je of nog niet? Slaap je niet?'
+- ‘A Ɛři inu, a Ɛři inu, ma ṯeṭṭṣeḏ niɣ ɛaḏ? Waa ṯeṭṭiṣeḏ ca?’ — 'Ali, mijn Ali, slaap je of nog niet? Slaap je niet?'
 
-- kuř ṯwaṛa a dayi-d-traɣa, — zij vroeg het mij keer op keer,
+- Kuř ṯwařa a ḏayi-d-ṯřaɣa, — zij vroeg het mij keer op keer,
 
-- txezzar-ayi ma yiwy-ayi yides niɣ ɛad. — kijkend of ik in slaap gevallen was of nog niet.
+- ṯxezzar-ayi ma yiwy-ayi yiḍeṣ niɣ ɛaḏ. — kijkend of ik in slaap gevallen was of nog niet.
 
-- ruḥ xac, a xac nraḥ waa nteggwed! ḥazit-ek! — 'wij zullen erdoorheen gaan zonder angst.'
+- Ṛuḥ xas, a xas nṛaḥ waa nteggʷeḏ! Ḥajit-ek! — 'wij zullen erdoorheen gaan zonder angst.'
 
-- Yekkaa ijj ujeǧid ɣaas ijjen yiyyaa n yaaden yemaɣa. — er was eens een koning die een groot tarweveld had.
+- Yekkaa ijj ujeǧiḏ ɣaas ijjen yiyyaa n yaaḍen yemɣaa. — er was eens een koning die een groot tarweveld had.
 
-- uca yus-d zeɛma yemsennad. uca kkint ccin tmeḥtac, — toen hing het over. toen kwamen er wat vrouwen voorbij die het gras maaiden.
+- Uca yus-d zeɛma yemsennaḏ. Uca kkint ssin ṯmeḥṯac, — toen hing het over. toen kwamen er wat vrouwen voorbij die het gras maaiden.
 
 - tuɣa waa-ssi seḇɛa uřa ṯřaṯa, — zij waren, ik weet niet, zeven of drie,
 
-- necc muhimm ssneɣ ṯřaṯa, ad iniɣ ṯřaṯa. — (nou, ik weet drie, dus ik zeg drie.)
+- necc muhimm ssneɣ ṯřaṯa, aḏ iniɣ ṯřaṯa. — (nou, ik weet drie, dus ik zeg drie.)
 
-- Tenn-as tmezwarut: — de eerste zei:
+- Ṯenn-as ṯmezwarut: — de eerste zei:
 
-- - Mri dayi ɣa yawi bab n yiyyar-a, — - als de meester van dit veld met mij zou trouwen,
+- - Mři ḏayi ɣa yawi ḇaḇ n yiyyar-a, — - als de meester van dit veld met mij zou trouwen,
 
-- a das-ggeɣ ajeǧab s yijj uɣeydu. — zou ik hem een gewaad maken met één rolag (wolrol).
+- ‘a ḏac-ggeɣ ajeǧaḇ s yijj uɣeyḏu’. — zou ik hem een gewaad maken met één rolag (wolrol).
 
-- Tɛawd-as tenneɣni, tenn-as: — de andere zei:
+- Ṯɛawḏ-as ṯenneɣni, ṯenn-as: — de andere zei:
 
-- - mařa yiwy-ayi bab n yiyyar-a, — - als de meester van dit veld met mij trouwt,
+- - mařa yiwy-ayi ḇaḇ n yiyyar-a, — - als de meester van dit veld met mij trouwt,
 
-- a das-ggeɣ seksu s yijjen ṯiḏaatṯ. — zal ik hem couscous maken van één aar graan.
+- a ḏas-ggeɣ seḵsu s yijjen ṯiḏaatt. — zal ik hem couscous maken van één aar graan.
 
-- Tenni taneggarut tenn-as: — de laatste zei:
+- Ṯenni ṯaneggarut ṯenn-as: — de laatste zei:
 
-- - mařa yiwy-ayi bab n yiyyar-a, — - als de meester van dit veld met mij trouwt,
+- - mařa yiwy-ayi ḇaḇ n yiyyar-a, — - als de meester van dit veld met mij trouwt,
 
-- a das-d-jjeɣ mmi-s ɣaas ṯiyuqiṯ n wuaɣ di tenyiat. — zal ik hem een zoon geven met een gouden parel op zijn voorhoofd.
+- a ḏas-d-jjeɣ mmi-s ɣaas ṯiyuqit n wuaɣ ḏi ṯenyiaṯ. — zal ik hem een zoon geven met een gouden parel op zijn voorhoofd.
 
-- netta tuɣa-t dinni, tuɣa yetɛesses, tuɣa yennuffaa yesḥessa ɣaasent. — hij was daar, hij bewaakte, hij had zich verstopt en luisterde naar hen.
+- Netta tuɣa-ṯ ḏinni, tuɣa yetɛesses, tuɣa yennuffaa yesḥessa ɣaasent. — hij was daar, hij bewaakte, hij had zich verstopt en luisterde naar hen.
 
-- Yekkaa iruḥ yexdeb tamezwarut, — hij vroeg de hand van de eerste,
+- Yekkaa iṛuḥ yexḍeḇ ṯamezwarut, — hij vroeg de hand van de eerste,
 
-- tenni' das-yennan: ‘a dac-ggeɣ ajeǧab s yijj uɣeydu’. — degene die gezegd had: 'ik zal je een gewaad maken van één rolag'
+- ṯenni ḏas-yennan: ‘a ḏac-ggeɣ ajeǧaḇ s yijj uɣeyḏu’. — degene die gezegd had: 'ik zal je een gewaad maken van één rolag'
 
-- Ixedb-it, yiwy-it, yiwy-az-d ṯrist, — hij vroeg haar hand, hij trouwde met haar, hij bracht haar een vacht,
+- Ixeḍḇ-it, yiwy-it, yiwy-az-d ṯřist, — hij vroeg haar hand, hij trouwde met haar, hij bracht haar een vacht,
 
-- ṯrist uhuri amen tekmer. — een hele ramsvacht.
+- ṯřist uḥuři amen ṯekmeř. — een hele ramsvacht.
 
-- Teǧm-it tqaadc-it, hay hay, ca iruḥ diha, ca tzery-it, — zij spon het, zij kaardde het, ho ho! een deel ging hierheen, een deel liet zij wegrollen,
+- Ṯeǧm-it ṯqaadc-it, hay hay, ca iṛuḥ ḏiha, ca ṯzeřy-iṯ, — zij spon het, zij kaardde het, ho ho! een deel ging hierheen, een deel liet zij wegrollen,
 
-- waa das-t-teggi ca, waa das-teggi hu uqubbu. — zij maakte het niet voor hem, zij maakte geen mantel voor hem,
+- waa ḏas-ṯ-ṯeggi ca, waa ḏas-ṯeggi ḇu uqubbu. — zij maakte het niet voor hem, zij maakte geen mantel voor hem,
 
-- Waa das-teggi ra d ṛqebb. — zij maakte zelfs geen kap voor hem.
+- Waa ḏas-ṯeggi řa ḏ řqebb. — zij maakte zelfs geen kap voor hem.
 
-- lɛawed i tenneɣni. — hij deed hetzelfde bij de andere.
+- Iɛaweḏ i ṯenneɣni. — hij deed hetzelfde bij de andere.
 
-- Yiwi tenni das-yennan: — hij trouwde met degene die tegen hem gezegd had:
+- Yiwi ṯenni ḏas-yennan: — hij trouwde met degene die tegen hem gezegd had:
 
-- ‘a das-ggeɣ seksu s yijjen ṯiḏaatṯ’. — 'ik zal je couscous maken van één aar graan'
+- ‘a ḏac-ggeɣ seḵsu s yijjen ṯiḏaatt’. — 'ik zal je couscous maken van één aar graan'
 
-- netta yiwy-as-d řmuḏḏ, řmuḏḏ n yiaden. — hij trouwde met haar en bracht haar een mud, een mud tarwe.
+- Netta yiwy-as-d řmudd, řmudd n yiaḏen. — hij trouwde met haar en bracht haar een mud, een mud tarwe.
 
-- Thaay-iten, tssiff-iten, ca iruḥ t ṯanexxač, — zij maalde het, zij zeefde het, een deel werd zemelen,
+- Ṯḥaay-iṯen, ṯssiff-iṯen, ca iṛuḥ t tanexxač, — zij maalde het, zij zeefde het, een deel werd zemelen,
 
-- cway iruḥ d iwzan, cwayt t ṯiwzaṭin, — een deel werd gebroken graan, een deel fijn gebroken graan,
+- cway iṛuḥ ḏ iwzan, cwayt t tiwzaṯin, — een deel werd gebroken graan, een deel fijn gebroken graan,
 
-- cway d aan t taneɣda. — een deel meel als poeder.
+- cway ḏ aan t taneɣḏa. — een deel meel als poeder.
 
-- Waa das-teggi fa t tratac. — zij maakte zelfs geen couscous voor hem.
+- Waa ḏas-ṯeggi řa t tfaṯač. — zij maakte zelfs geen couscous voor hem.
 
-- Taneggarut yiwy-it, tenni das-yennan: — hij trouwde met de laatste, degene die tegen hem gezegd had:
+- Ṯaneggarut yiwy-it, ṯenni ḏas-yennan: — hij trouwde met de laatste, degene die tegen hem gezegd had:
 
-- ‘a das-d-jjeɣ mmi-s ɣaas ṯiyuqiṯ n wuaɣ di tenyiat.’ — 'ik zal je een zoon geven met een gouden parel op zijn voorhoofd.'
+- ‘a ḏac-d-jjeɣ mmi-c ɣaas ṯiyuqit n wuaɣ ḏi ṯenyiaṯ.’ — 'ik zal je een zoon geven met een gouden parel op zijn voorhoofd.'
 
-- Yiwy-it yesbaa, ttak ttak, ɣaas ddiseṭ, yetɛayan. — hij trouwde met haar, hij wachtte geduldig, ttak ttak, zij werd zwanger, hij wachtte,
+- Yiwy-it yeṣḇaa, ttak ttak, ɣaas ḍḍiseṯ, yetɛayan. — hij trouwde met haar, hij wachtte geduldig, ttak ttak, zij werd zwanger, hij wachtte,
 
-- Yetɛayan, nhar-a ṯiwecca, nhar-a ṯiwecca, — hij wachtte, dag na dag, dag na dag.
+- Yetɛayan, nhaṛ-a ṯiwecca, nhaṛ-a ṯiwecca, — hij wachtte, dag na dag, dag na dag.
 
-- yiwed-d xas tsɛe chua, tzeyyed, turu-d, — zij bereikte haar negen maanden (lett. negen maanden bereikten haar), en zij beviel,
+- yiweḍ-d xas tseɛ chua, ṯzeyyeḏ, ṯuṛu-d, — zij bereikte haar negen maanden (lett. negen maanden bereikten haar), en zij beviel,
 
-- turu-d mmi-s ɣaas ṯiyuqiṯ n wuaɣ di tenyiat. — zij baarde een zoon met een gouden parel op zijn voorhoofd.
+- ṯuṛu-d mmi-s ɣaas ṯiyuqit n wuaɣ ḏi ṯenyiaṯ. — zij baarde een zoon met een gouden parel op zijn voorhoofd.
 
-- Tekkaa tacniwin nnes ɣiant zzayes nnant-as: — de andere vrouwen werden jaloers en zeiden:
+- Ṯekkaa ṯacniwin nnes ɣiant zzayes nnant-as: — de andere vrouwen werden jaloers en zeiden:
 
-- - Xyaa taniti tejj-d mmi-s ɣaas ṯiyuqiṯ n wuaɣ di tenyiat, — - oké, zij heeft een zoon gebaard met een gouden parel op haar voorhoofd,
+- - Xyaa ṯaniti ṯejj-d mmi-s ɣaas ṯiyuqit n wuaɣ ḏi ṯenyiaṯ, — - oké, zij heeft een zoon gebaard met een gouden parel op haar voorhoofd,
 
-- neccin min nenna waa neggi ca, taniti a ṯiři tefder xaneɣ?! — wij, wij deden niet wat we beloofd hadden, en zij, zij zou beter moeten zijn dan wij?!
+- neccin min nenna waa neggi ca, ṯaniti a tiři ṯefḍeř xaneɣ?! — wij, wij deden niet wat we beloofd hadden, en zij, zij zou beter moeten zijn dan wij?!
 
-- Tekkaa-d tekk-d senni ijjen tmesɛect, — dus kwam er een bedelvrouw voorbij,
+- Ṯekkaa-d ṯekk-d senni ijjen ṯmesɛect, — dus kwam er een bedelvrouw voorbij,
 
-- neccin neqqar-as ṯameṣɛecṯ, ttettaa. — wij noemen het een bedelvrouw, zij bedelde.
+- neccin neqqaṛ-as ṯamesɛect, ttettaa. — wij noemen het een bedelvrouw, zij bedelde.
 
-- nettaṯ meskina mix d-tejja aḥenjia-nni, tesxef safi. — de arme was helemaal flauwgevallen toen zij de jongen gebaard had.
+- nettaṯ meskina mix d-ṯejja aḥenjia-nni, ṯesxef ṣafi. — de arme was helemaal flauwgevallen toen zij de jongen gebaard had.
 
-- Wsint-as tehru uca sfesyent-as ddhen, — zij gaven het haar, zij dronk, zij smolten boter voor haar,
+- Wcint-as ṯeḥřu uca sfesyent-as ddhen, — zij gaven het haar, zij dronk, zij smolten boter voor haar,
 
-- teggent ddegg-nni, safi teshed, ttekk adu tmuat. — zij deden dat soort dingen, toen viel zij flauw, zij viel flauw (lett. zij ging onder de grond door)
+- teggent ddegg-nni, ṣafi ṯeṣheḍ, ttekk adu ṯmuaṯ. — zij deden dat soort dingen, toen viel zij flauw, zij viel flauw (lett. zij ging onder de grond door)
 
-- Ksint-as aḥenjia-nni nnant-as, tmeɛɛec, tenn-as: — zij namen de jongen van haar weg en zeiden tegen haar, zij bedelde, zij zei tegen haar:
+- Ḵsint-as aḥenjia-nni nnant-as, tmeɛɛec, ṯenn-as: — zij namen de jongen van haar weg en zeiden tegen haar, zij bedelde, zij zei tegen haar:
 
-- - A xači waa ɣaaneɣ da ca, ɣaaneɣ illa icten turn, — - tante, wij hebben hier niets, wij hebben alleen iemand die gebaard heeft,
+- - A xači waa ɣaaneɣ ḏa ca, ɣaaneɣ illa icten ṯuṛu, — - tante, wij hebben hier niets, wij hebben alleen iemand die gebaard heeft,
 
-- tendaa mmi-s tugi a t-tessyem, — en haar zoon weggegooid heeft, zij weigert hem op te voeden.
+- ṯenḍaa mmi-s ṯugi a ṯ-ṯessyem, — en haar zoon weggegooid heeft, zij weigert hem op te voeden.
 
-- mařa texsed a dam-t-newc a t-tesseymed. — als je wilt, zullen we hem aan je geven zodat je hem kunt opvoeden.
+- mařa ṯexseḏ a ḏam-ṯ-newc a ṯ-ṯesseymeḏ. — als je wilt, zullen we hem aan je geven zodat je hem kunt opvoeden.
 
-- Tenn-as: - wah a yessi ewcentt-ayi-t. — zij zei: - oké, mijn dochters, geef hem aan mij.
+- Ṯenn-as: - Wah a yessi ewcent-ayi-ṯ. — zij zei: - oké, mijn dochters, geef hem aan mij.
 
-- Teksi-t nettaṯ. — zij nam hem met zich mee.
+- Ṯeḵsi-ṯ nettaṯ. — zij nam hem met zich mee.
 
-- uca wcint-as, qessent-as tirettett, — dus gaven zij hem aan haar, zij sneden zijn pink af,
+- uca wcint-as, qessent-as ṯiřeṭṭeṭṭ, — dus gaven zij hem aan haar, zij sneden zijn pink af,
 
-- ggint-as-t deg qemmum i yemma-s. — en stopten die in de mond van zijn moeder.
+- ggint-as-t ḏeg qemmum i yemma-s. — en stopten die in de mond van zijn moeder.
 
-- Ggint-as-t deg qemmum, tuyua, — zij stopten het in de mond (van zijn moeder) en zij ging weg,
+- Ggint-as-t ḏeg qemmum, ṯuyua, — zij stopten het in de mond (van zijn moeder) en zij ging weg,
 
-- wcint-as aseymi, sseḥnunndent-t di tsunnad, di tkettanin. — zij gaven haar de baby, zij wikkelden hem in luiers, in doeken.
+- wcint-as aseymi, sseḥnunnḍent-ṯ ḏi ṯṣunnaḍ, ḏi ṯkettanin. — zij gaven haar de baby, zij wikkelden hem in luiers, in doeken.
 
-- Tsseḥnunnd-it di tsunnad nnes teksi-t. — zij wikkelde hem in luiers en nam hem met zich mee.
+- Ṯsseḥnunnḍ-iṯ ḏi ṯṣunnaḍ nnes ṯeḵsi-ṯ. — zij wikkelde hem in luiers en nam hem met zich mee.
 
-- Teksi-t tmesɛect-nni, safi. — de bedelvrouw nam hem mee, dat is het.
+- Ṯeḵsi-ṯ ṯmesɛect-nni, ṣafi. — de bedelvrouw nam hem mee, dat is het.
 
-- kkaa ggint-as tirettett-nni deg qemmum umi tuyua tmesɛect-nni, — dus stopten zij de pink in haar mond toen de bedelvrouw weggegaan was,
+- Kkaa ggint-as ṯiřeṭṭeṭṭ-nni ḏeg qemmum umi ṯuyua ṯmesɛect-nni, — dus stopten zij de pink in haar mond toen de bedelvrouw weggegaan was,
 
-- mbeɛd umi t-twaran ggua a tfaq, sekkaant tɣuyyit; — en toen, toen zij zagen dat zij wakker zou worden, begonnen zij te huilen:
+- mbeɛd umi t-twařan ggua a tfaq, sekkaant ṯɣuyyiṯ: — en toen, toen zij zagen dat zij wakker zou worden, begonnen zij te huilen:
 
-- - Aaaaa qa ta tecca mmi-s, — - oooohhh, zij heeft haar zoon opgegeten!
+- - Aaaaa qa ṯa ṯecca mmi-s, — - oooohhh, zij heeft haar zoon opgegeten!
 
-- neccin nerha kis, neccuds-it ttaaf nnes, nennd-it, — wij, wij zorgden voor hem, wij lieten hem naast haar slapen, wij wikkelden hem in,
+- neccin neřha kis, neṣṣuḍṣ-iṯ ṭṭaaf nnes, nennḍ-iṯ, — wij, wij zorgden voor hem, wij lieten hem naast haar slapen, wij wikkelden hem in,
 
-- a qa tecca mmi-s! — en nu heeft zij haar zoon opgegeten!
+- a qa ṯecca mmi-s! — en nu heeft zij haar zoon opgegeten!
 
-- Ssekkaant xac tɣuyyit. — zij begonnen te huilen.
+- Ssekkaant xas ṯɣuyyiṯ. — zij begonnen te huilen.
 
-- Yqqggweḥ-d waayaz, nnant-as: — de man kwam thuis en zij vertelden hem:
+- Yaaggʷeḥ-d waayaz, nnant-as: — de man kwam thuis en zij vertelden hem:
 
-- - a siḏi, a qa tamɣaat nnes i dac-d-yejjin mmi-c — - o meneer, uw vrouw die u een zoon gegeven heeft
+- - a siḏi, a qa ṯamɣaaṯ nnec i ḏac-d-yejjin mmi-c — - o meneer, uw vrouw die u een zoon gegeven heeft
 
-- ɣaas ṯiyuqiṯ n wuaɣ di tenyiat, a qa tecc-it! — met een gouden parel op zijn voorhoofd, zij heeft hem opgegeten!
+- ɣaas ṯiyuqit n wuaɣ ḏi ṯenyiaṯ, a qa ṯecc-iṯ! — met een gouden parel op zijn voorhoofd, zij heeft hem opgegeten!
 
-- Yekkaa netta yessekk abarraḥ ɣaa udewwaa-nni. — hij stuurde een boodschapper naar het dorp.
+- Yekkaa netta yessekk aḇarraḥ ɣaa uḍewwaa-nni. — hij stuurde een boodschapper naar het dorp.
 
-- Yenna: - a qa mamec das ɣa ggeɣ. — hij zei: - dit is wat ik haar zal aandoen.
+- Yenna: - a qa mamec ḏas ɣa ggeɣ. — hij zei: - dit is wat ik haar zal aandoen.
 
-- Iɣaas i yijj ufunas yekhs-as irem-nni — hij slachtte een os, hij trok de huid eraf
+- Iɣaas i yijj ufunas yekks-as iřem-nni — hij slachtte een os, hij trok de huid eraf
 
-- yegg-it xas, yesyaad-as-t. — en deed hem haar aan, hij liet haar hem dragen.
+- yegg-iṯ xas, yesyaaḍ-as-ṯ. — en deed hem haar aan, hij liet haar hem dragen.
 
 #### Kernwoorden
 
@@ -3637,6 +3811,7 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 - `adu` · onder · A1 · plaats & richting & geografie
 - `am` · als, zoals · A1 · functiewoorden
 - `aseymi` · baby · A1 · familie & mensen
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `cway` · een beetje · A1 · getallen & hoeveelheid
 - `ggua` · bijna · A1 · functiewoorden
@@ -3644,11 +3819,12 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `kkaa` · opstaan · A1 · handelingen
 - `kuř` · elke · A1 · functiewoorden
-- `maca` · maar · A1 · functiewoorden
 
+- `maca` · maar · A1 · functiewoorden
 - `mamec` · hoe · A1 · functiewoorden
 - `mayen` · wat · A1 · functiewoorden
 - `maǧa` · als · A1 · functiewoorden
+- `maṛṛa` · allemaal · A1 · functiewoorden
 - `mbeɛd` · later, daarna · A1 · tijd
 - `muhimm` · belangrijk · A1 · eigenschappen & kleuren
 - `n` · van · A1 · functiewoorden
@@ -3657,7 +3833,9 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 - `netta` · hij · A1 · functiewoorden
 - `nettaṯ` · zij (ev) · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
+- `nnec` · jouw · A1 · functiewoorden
 - `seḇɛa` · zeven · A1 · getallen & hoeveelheid
+- `tesɛa` · negen · A1 · getallen & hoeveelheid
 - `umi` · aan wie · A1 · functiewoorden
 - `uřa` · ook, ook niet (+ ḏ) · A1 · functiewoorden
 - `waa` · niet (voor ww.) · A1 · functiewoorden
@@ -3666,16 +3844,25 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 - `xači` · tante (moederskant) · A1 · familie & mensen
 - `yemma` · mijn moeder · A1 · familie & mensen
 - `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ǧiřeṯ` · nacht · A1 · tijd
 - `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
 - `ḏeɣya` · snel · A1 · eigenschappen & kleuren
+- `ḏi` · in · A1 · functiewoorden
+- `ḏin` · daar · A1 · plaats & richting & geografie
 - `ḥenna` · oma · A1 · familie & mensen
+- `ṣafi` · genoeg, klaar · A1 · taal & school & communicatie
+- `ṯamɣaaṯ` · vrouw · A1 · familie & mensen
 - `ṯiwecca` · morgen · A1 · tijd
+- `ṯwařa` · keer · A1 · tijd
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
 - `aan` · meel, bloem · A2 · eten & drinken
+- `ajeǧaḇ` · gewaad, djellaba · A2 · kleding & sieraad
 - `amecnaw` · zoals · A2 · functiewoorden
 - `amen` · geloven · A2 · gevoel & denken
+- `ař` · tot · A2 · functiewoorden
 - `belli` · dat (voegwoord) · A2 · functiewoorden
-- `d` · hierheen · A2 · functiewoorden
 - `ddhen` · boter · A2 · eten & drinken
 - `i` · aan, voor · A2 · functiewoorden
 - `inu` · mijn · A2 · functiewoorden
@@ -3686,19 +3873,34 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 - `xemmi` · wanneer, als · A2 · functiewoorden
 - `xenni` · toen, dan · A2 · functiewoorden
 - `xyaa` · aha, goed · A2 · taal & school & communicatie
+- `řa` · ook · A2 · functiewoorden
+- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
+- `ḏiha` · daar · A2 · functiewoorden
 - `ḥama` · zodat, om te · A2 · functiewoorden
-- `ṯiři` · schaduw · A2 · natuur & weer
 - `mix` · waarop, waarvoor · B1 · functiewoorden
+- `mři` · als (onwerkelijk) · B1 · functiewoorden
 - `senni` · daarvandaan · B1 · functiewoorden
+- `tiři` · waarschijnlijk · B1 · functiewoorden
+- `řqebb` · capuchon · B1 · kleding & sieraad
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ṯanexxač` · kaf (graan) · B1 · landbouw & veeteelt & visserij
+- `ḇaḇ` · eigenaar · B1 · functiewoorden
+- `ṯiyuqit` · parel · B1 · kleding & sieraad
+- `ṯɣuyyiṯ` · schreeuw · B1 · taal & school & communicatie
+- `ṯḥajit` · verhaal, sprookje · B1 · taal & school & communicatie
+- `aḇarraḥ` · omroeper op de markt · B2 · handel & geld
 - `illa` · dat (voegwoord) · B2 · functiewoorden
 - `iwzan` · grof gemalen tarwe · B2 · eten & drinken
 - `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 - `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
 - `zeɛma` · alsof, zogenaamd · B2 · functiewoorden
-- `ṯrist` · schapenvacht · B2 · landbouw & veeteelt & visserij
+- `řmudd` · graanmaat · B2 · landbouw & veeteelt & visserij
+- `řqendiř` · olielamp · B2 · huis & huishouden
+- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
+- `ṯafṯič` · lont · B2 · overig
+- `ṯamesɛect` · bedelares · B2 · samenleving & volken
+- `ṯiřeṭṭeṭṭ` · pink · B2 · lichaam
+- `ṯiḏaatt` · aar (graan) · B2 · landbouw & veeteelt & visserij
 
 ## Les 38 — Izran: Riffijnse liederen
 
@@ -3728,97 +3930,97 @@ Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok
 
 > **Poëzie speelt met de regels** — in liederen wordt de woordvolgorde vrijer en verdwijnen woordjes die in gewoon proza verplicht zijn. Verbaas je niet als een regel de grammatica uit deze cursus oprekt; dat hoort erbij.
 
-- bismillah a nebda, bismillah a nenteq — in Gods naam zullen wij beginnen, in Gods naam zullen wij spreken,
+- bismillah a neḇḏa, bismillah a nenṭeq — in Gods naam zullen wij beginnen, in Gods naam zullen wij spreken,
 
-- bismillah a nekkes zeggw uř nneɣ axeyyeq — in Gods naam zullen wij ons verdriet wegnemen.
+- bismillah a nekkes zeggʷ uř nneɣ axeyyeq — in Gods naam zullen wij ons verdriet wegnemen.
 
-- bismillah a nebda ɛad waa nebdi zi ca — in Gods naam zullen wij beginnen, wij zijn nog niet begonnen.
+- bismillah a neḇḏa ɛaḏ waa neḇḏi zi ca — in Gods naam zullen wij beginnen, wij zijn nog niet begonnen.
 
 - a nexzaa ma ntawy-it-d niɣ waa t-id-ntiwi ca — wij zullen zien of wij er goed in zijn of niet.
 
-- ad truɣ ad truɣ wi ɣa rqiɣ a t-ssruɣ — ik zal huilen en huilen, wie ik ook tegenkom, ik zal hem laten huilen.
+- aḏ truɣ aḏ truɣ wi ɣa řqiɣ a ṯ-ssruɣ — ik zal huilen en huilen, wie ik ook tegenkom, ik zal hem laten huilen.
 
-- mami leɛziz inu i ma ɛad a t-ttuɣ? — mijn liefste, zal ik hem kunnen vergeten?
-
-
-
-- kkiɣ sadu wuatu ḥesbeɣ ṯifray nnes — ik liep onder de vijgenboom door en telde zijn bladeren
-
-- mmerqiɣ ak llif min iru wuř nnes — ik ontmoette mijn liefste, zijn hart huilde veel.
-
-- mařa truḥed Aliman qqbbi waa das-isemmeh — als je naar Duitsland gaat, moge de Heer je niet vergeven
-
-- tejjid fesqef inu deggw brid iseyyeh — je liet mijn geest verspreid achter over de hele weg.
-
-- mařa truḥed Aliman gg-ayi di rbar nnec — als je naar Duitsland gaat, houd mij in je gedachten
-
-- awi-d arriɣalu ɛemmaa-d řejbub nnec — breng mij een cadeau, vul je zakken.
-
-- a řeḇḥaa a řeḇḥaa ayaṛṛabu sennej — o zee, o zee met een boot erop,
-
-- wi ɣa iraḥen Aliman a leɛziz a cem-yejj? — wie kan naar Duitsland gaan en jou achterlaten?
-
-- a itran ujenna sennej i ṯaddaaṯ trun — o sterren aan de hemel, huilend boven het huis,
-
-- ruḥ siwdem-as ssram i ten dayi-yettun — ga en doe de groeten aan het meisje dat mij vergeten is.
-
-- iḍes walu walu a ttebriɣ s kukayin — ik kan niet slapen. ik ben verslaafd aan cocaïne
+- ṃaṃi leɛziz inu i ma ɛaḏ a ṯ-ttuɣ? — mijn liefste, zal ik hem kunnen vergeten?
 
 
 
-- min xafi icedden tinni n ccayatin? — wat heeft mij verslaafd gemaakt aan het werk van de duivel?
+- kkiɣ sadu wuaṯu ḥesḇeɣ ṯifray nnes — ik liep onder de vijgenboom door en telde zijn bladeren
 
-- aya ṛalla yemma, a yemma inu qettiɣ — o mijn lieve moeder, ik val af.
+- mmeřqiɣ ak llif min iru wuř nnes — ik ontmoette mijn liefste, zijn hart huilde veel.
 
-- iwḏan ssawaren di ddat inu tesriɣ — mensen praten en in mijn lichaam voel ik het.
+- mařa ṯṛuḥeḏ Aliman aabbi waa ḏac-isemmeḥ — als je naar Duitsland gaat, moge de Heer je niet vergeven
 
-- siḏi ɛri n nnadua a rmaasa n teḥramin — Sidi Ali van Nador, o haven van meisjes,
+- ṯejjiḏ řeɛqeř inu ḏeggʷ brid iseyyeḥ — je liet mijn geest verspreid achter over de hele weg.
 
-- ad isebbaa arebbi uř inu meskin — moge God mijn arme hart van geduld voorzien.
+- mařa ṯṛuḥeḏ Aliman gg-ayi ḏi řḇař nnec — als je naar Duitsland gaat, houd mij in je gedachten
+
+- awi-d arriɣalu ɛemmaa-d řejḇuḇ nnec — breng mij een cadeau, vul je zakken.
+
+- a řeḇḥaa a řeḇḥaa aɣaṛṛaḇu sennej — o zee, o zee met een boot erop,
+
+- wi ɣa iṛaḥen Aliman a leɛziz a cem-yejj? — wie kan naar Duitsland gaan en jou achterlaten?
+
+- a iṯran ujenna sennej i ṯaddaaṯ trun — o sterren aan de hemel, huilend boven het huis,
+
+- ṛuḥ siwḍem-as ssřam i ṯen ḏayi-yettun — ga en doe de groeten aan het meisje dat mij vergeten is.
+
+- iḍeṣ walu walu a tteḇřiɣ s kukayin — ik kan niet slapen. ik ben verslaafd aan cocaïne
+
+
+
+- min xafi icedden ṯinni n ccayaṭin? — wat heeft mij verslaafd gemaakt aan het werk van de duivel?
+
+- aya řalla yemma, a yemma inu qeṭṭiɣ — o mijn lieve moeder, ik val af.
+
+- iwḏan ssawařen ḏi ddat inu tesřiɣ — mensen praten en in mijn lichaam voel ik het.
+
+- siḏi Ɛři n Nnaḍua a řmaaṣa n ṯeḥramin — Sidi Ali van Nador, o haven van meisjes,
+
+- aḏ iṣebbaa aṛebbi uř inu meskin — moge God mijn arme hart van geduld voorzien.
 
 - yexs-icem wuř inu yexs-icem zi ṯemẓi — mijn hart houdt van je, het houdt van je sinds de kindertijd
 
-- mayemmi dayi-tejjid, tejjid-ayi da wehd-i? — waarom heb je mij verlaten, mij hier alleen achtergelaten?
+- mayemmi ḏayi-ṯejjiḏ, ṯejjiḏ-ayi ḏa weḥḏ-i? — waarom heb je mij verlaten, mij hier alleen achtergelaten?
 
 - aya muřay nneɣ a uma inu sseɛḏ nnec — o onze bruidegom, mijn geliefde broeder, wat heb jij geluk,
 
-- wellah illa tiwyed tenni yexs wuř nnec — ik zweer dat je met degene getrouwd bent die je hart verlangt.
+- weḷḷah illa ṯiwyeḏ ṯenni yexs wuř nnec — ik zweer dat je met degene getrouwd bent die je hart verlangt.
 
-- aya muřay nneɣ a zzin d arifi — o onze bruidegom, o Rifse schoonheid,
+- aya muřay nneɣ a zzin ḏ arifi — o onze bruidegom, o Rifse schoonheid,
 
-- zzin am wanita i mani ɣa yiri? — zo'n schoonheid, zou die ergens anders kunnen bestaan?
+- zzin am wanita i mani ɣa yiři? — zo'n schoonheid, zou die ergens anders kunnen bestaan?
 
 
 
 - awi-d aǧun-nni tuɣa nniɣ nehřa — geef mij die tamboerijn die ik niet wilde hebben,
 
-- amcum-a n wuř inu yugi a dayi-yehna — dit vervloekte hart van mij is rusteloos.
+- amcum-a n wuř inu yugi a ḏayi-yehna — dit vervloekte hart van mij is rusteloos.
 
-- ṛalla ṯasřiṯ nneɣ mebruk a wecma — onze bruid, gefeliciteerd o zus,
+- řalla ṯasřiṯ nneɣ mebṛuk a wečma — onze bruid, gefeliciteerd o zus,
 
-- neccin ntedɛa akidem s řehna — wij bidden dat je vrede vindt.
+- neccin ntedɛa akiḏem s řehna — wij bidden dat je vrede vindt.
 
-- ṛalla ṯasřiṯ nneɣ taqedduḥt n danun — onze bruid, o blikje Danone (een yoghurtmerk)
+- řalla ṯasřiṯ nneɣ ṯaqedduḥt n danun — onze bruid, o blikje Danone (een yoghurtmerk)
 
-- aabbi yewc-am zzin waa dam-t-yewci s řqanun — God heeft je overvloedig schoonheid gegeven.
+- aabbi yewc-am zzin waa ḏam-ṯ-yewci s řqanun — God heeft je overvloedig schoonheid gegeven.
 
-- a talimaniyyet, ma ammu i yexs wuř nnem? — o Duitse vrouw, is dit je hartsverlangen?
+- a ṯalimaniyyet, ma ammu i yexs wuř nnem? — o Duitse vrouw, is dit je hartsverlangen?
 
-- sellm-as a d-yaaggweh, char inu aan nnem. — laat hem naar huis gaan, één maand is hij van mij, de rest van het jaar is hij van jou.
+- sellm-as a d-yaaggʷeḥ, cḥaṛ inu ɛam nnem. — laat hem naar huis gaan, één maand is hij van mij, de rest van het jaar is hij van jou.
 
-- mayen yuɣin uř inu, ibedd waa ixeddem. — wat is er met mijn hart gebeurd, het staat stil en werkt niet
+- mayen yuɣin uř inu, iḇedd waa ixeddem. — wat is er met mijn hart gebeurd, het staat stil en werkt niet
 
-- yenna-ayi wedbib: d lḥubb i dayem. — de dokter vertelde mij: het is dat je verliefd bent.
+- yenna-ayi weḍḇiḇ: ḏ lḥubb i ḏayem. — de dokter vertelde mij: het is dat je verliefd bent.
 
-- tus-ed tenna-ayi: llif nnem isekkaa. — zij kwam naar mij toe en zei: jouw liefste wordt altijd dronken
+- ṯus-ed ṯenna-ayi: llif nnem isekkaa. — zij kwam naar mij toe en zei: jouw liefste wordt altijd dronken
 
 
 
-- mařa netta yescaa, necc ad sweɣ kṯaa — als hij dronken wordt, zal ik (nog) meer drinken.
+- mařa netta yescaa, necc aḏ sweɣ ktaa — als hij dronken wordt, zal ik (nog) meer drinken.
 
-- waa ɣari bu řeɛḏu zeggw ɣarrabu n Mřič — ik heb geen vijand behalve de boot naar Melilla
+- waa ɣari ḇu řeɛḏu zeggʷ ɣaṛṛaḇu n Mřič — ik heb geen vijand behalve de boot naar Melilla
 
-- yiwy-ayi mami ynu, yejj-ayi t tayujic — hij nam mijn liefde weg, en liet mij achter (als) een wees.
+- yiwy-ayi ṃaṃi ynu, yejj-ayi t tayujič — hij nam mijn liefde weg, en liet mij achter (als) een wees.
 
 #### Kernwoorden
 
@@ -3828,13 +4030,17 @@ Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok
 - `ak` · met (samen) · A1 · functiewoorden
 - `Aliman` · Duitsland, Duitser · A1 · plaats & richting & geografie
 - `am` · als, zoals · A1 · functiewoorden
+- `aɣaṛṛaḇu` · boot · A1 · vervoer & reizen
+- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
 - `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `ddat` · lichaam · A1 · lichaam
+- `iḍeṣ` · slaap · A1 · lichaam
+- `ktaa` · meer · A1 · functiewoorden
+
 - `lḥubb` · liefde · A1 · gevoel & denken
 - `mani` · waar · A1 · functiewoorden
 - `mayemmi` · waarom · A1 · functiewoorden
 - `mayen` · wat · A1 · functiewoorden
-
 - `maǧa` · als · A1 · functiewoorden
 - `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
@@ -3842,21 +4048,27 @@ Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok
 - `netta` · hij · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
 - `nnec` · jouw · A1 · functiewoorden
+- `učma` · zus · A1 · familie & mensen
 - `uř` · hart · A1 · lichaam
 - `waa` · niet (voor ww.) · A1 · functiewoorden
 - `walu` · niets · A1 · functiewoorden
 - `wi` · wie · A1 · functiewoorden
 - `yemma` · mijn moeder · A1 · familie & mensen
 - `zi` · van, uit, vanaf · A1 · functiewoorden
+- `řalla` · mevrouw, tante (vrouw van oom) · A1 · taal & school & communicatie
 - `řeḇḥaa` · zee · A1 · natuur & weer
+- `ɛam` · jaar · A1 · tijd
+- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
+- `ḏa` · hier · A1 · plaats & richting & geografie
+- `ḏi` · in · A1 · functiewoorden
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `aan` · meel, bloem · A2 · eten & drinken
 - `ammu` · zo, op deze manier · A2 · functiewoorden
 - `arriɣalu` · cadeau · A2 · overig
-- `d` · hierheen · A2 · functiewoorden
+- `chaa` · maand (één maand) · A2 · tijd
 - `i` · aan, voor · A2 · functiewoorden
 - `inu` · mijn · A2 · functiewoorden
 - `iwḏan` · mensen · A2 · familie & mensen
+- `iḇedd` · rechtop · A2 · plaats & richting & geografie
 - `muřay` · bruidegom · A2 · familie & mensen
 - `sennej` · boven · A2 · plaats & richting & geografie
 - `siḏi` · meneer · A2 · samenleving & volken
@@ -3864,14 +4076,24 @@ Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok
 - `uma` · broer · A2 · familie & mensen
 - `zzin` · schoonheid · A2 · eigenschappen & kleuren
 - `řehna` · rust, kalmte · A2 · gevoel & denken
+- `řejḇuḇ` · zakken (meervoud van jjiḇ) · A2 · handelingen
+- `řeɛqeř` · verstand · A2 · gevoel & denken
 - `řeɛḏu` · vijand · A2 · samenleving & volken
 - `řqanun` · wet · A2 · samenleving & volken
+- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
+- `ṃaṃi` · liefje · A2 · functiewoorden
 - `arifi` · Riffijn · B1 · samenleving & volken
 - `kukayin` · cocaïne · B1 · samenleving & volken
 - `leɛziz` · geliefde · B1 · familie & mensen
 - `llif` · liefje · B1 · gevoel & denken
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
+- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
+- `weḷḷah` · bij God! · B1 · religie & leven-dood
+- `řmaaṣa` · haven · B1 · vervoer & reizen
+- `řḇař` · gedachten, aandacht · B1 · gevoel & denken
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ṯalimaniyyet` · Duitse vrouw · B1 · samenleving & volken
+- `ṯaqedduḥt` · blik, plastic bak · B1 · huis & huishouden
 - `ṯasřiṯ` · bruid · B1 · familie & mensen
 - `ṯemẓi` · jeugd, kindertijd · B1 · tijd
 - `illa` · dat (voegwoord) · B2 · functiewoorden
@@ -3879,3 +4101,4 @@ Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok
 - `meskin` · arm, zielig (v: meskina) · B2 · overig
 - `nehřa` · niet nodig · B2 · gevoel & denken
 - `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden

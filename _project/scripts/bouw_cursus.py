@@ -777,10 +777,12 @@ def main() -> int:
             rij[les_kolom] = min(kaart_claims[zin_id])
         elif context == "text":
             rij[les_kolom] = "leesboek"
+        elif "gemaakt" in {p.strip() for p in rij[tags_kolom].split(";")}:
+            rij[les_kolom] = ""
         else:
             rij[les_kolom] = "buiten-cursus"
     with ZINNEN_CSV.open("w", encoding="utf-8", newline="") as f:
-        schrijver = csv.writer(f, quoting=csv.QUOTE_MINIMAL, lineterminator="\r\n")
+        schrijver = csv.writer(f, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
         schrijver.writerow(header)
         schrijver.writerows(csv_rijen)
     print(f"geschreven: {ZINNEN_CSV.relative_to(REPO_ROOT)} (kolom 'les' bijgewerkt)")
