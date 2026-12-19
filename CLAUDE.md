@@ -1,88 +1,57 @@
 # CLAUDE.md — Tarifit-cursus (berbers)
 
-Statische, tweetalige (NL/EN) taalcursus-website. Geen buildstap voor de site zelf; afgeleide
-AI-context wordt met Python-generatoren gemaakt. Dit bestand stuurt elke Claude Code-sessie. Houd
-het kort.
-
-## Huidig plan
-Het huidige plan is `plan/REVAMP-ANTIGRAVITY.md`. Oudere plannen in `plan/` gelden niet meer.
+Statische, tweetalige (NL/EN) taalcursus. Geen buildstap voor de site zelf: Python-scripts maken
+de pagina's en CSV's, Vercel publiceert `main` direct. Huidig plan: `plan/REVAMP-ANTIGRAVITY.md`.
+Open vragen voor Idries: `plan/VRAGEN.md`.
 
 ## Hardste regel
-1. **Typ nooit zelf Tarifit.** Elk Tarifit-woord komt letterlijk uit een bestand in `bron/nieuw/`
-   (vanaf nu de enige canonieke bron voor Tarifit). Nieuwe zinnen maak je alleen met een script
-   dat `bron/nieuw/zinpatronen.md` invult met vormen uit `bron/nieuw/`. Ontbreekt een vorm of
-   twijfel je, zet het in `plan/VRAGEN.md` — gok nooit.
-2. **Je mag wel:** HTML, CSS, JS en Python schrijven, Nederlandse uitleg schrijven en Nederlands
-   naar Engels vertalen.
+1. **Typ nooit zelf Tarifit.** Elk Tarifit-woord komt letterlijk uit `bron/nieuw/`. Nieuwe zinnen
+   alleen via `maak_zinnen.py` (vult `bron/nieuw/zinpatronen.md` in). Ontbreekt een vorm of
+   twijfel je: zet het in `plan/VRAGEN.md`, gok nooit.
+2. **Wel toegestaan:** HTML, CSS, JS, Python, Nederlandse uitleg, vertalen NL → EN.
+3. Andere versies van een woord (`andere_versies`, gescheiden door ` / `) mogen nooit wegvallen.
 
-## Bron-model (single source of truth)
-| Inhoud | Canonieke bron (bewerk hier) | Afgeleide (gegenereerd, niet met de hand) |
-|---|---|---|
-| Woorden | `assets/woordenlijst/woordenlijst.csv` (NL+EN-kolommen) | `_ai/woordenlijst.md` |
-| Lessen | `nl/cursus.html` + `en/course.html` | `_ai/cursus.md` |
-| Grammatica | `nl/uitleg.html` + `en/grammar.html` | `_ai/grammatica.md` |
-| Oefeningen | `assets/oefeningen/exercises-nl.json` + `-en.json` | — |
-| Zinnen | `assets/zinnen/zinnen.csv` (handmatig gecureerd, geattesteerd) | `_ai/zinnen.md`, `nl/en zinnen.html` + "Uit het boek"-blokken in cursus.html (laden runtime, niet gegenereerd) |
-| AI-systeemprompt | sjabloon in `_project/scripts/gen_index_md.py` | `_ai/index.md` |
+## Waar staat wat
+| Inhoud | Bron (bewerk hier) | Gemaakt door | Uitvoer (niet met de hand bewerken) |
+|---|---|---|---|
+| Woorden | `bron/nieuw/woorden.csv`, `woorden-en.csv`, `oude-site-woorden.csv` | `zet_woordenlijst.py` | `assets/woordenlijst/woordenlijst.csv` |
+| Vormen | `bron/nieuw/vervoegingen.csv`, `werkwoorden.csv`, `naamwoorden.csv`, `bijvoeglijk.csv` | — | gebruikt door de scripts |
+| Zinnen | `bron/nieuw/zinnen.csv` (boek + gemaakt) + `zinpatronen.md` | `maak_zinnen.py` | `assets/zinnen/zinnen.csv` |
+| Grammatica | `bron/nieuw/grammatica.md`, `grammatica-en.md` | `bouw_grammatica.py` | `nl/uitleg.html`, `en/grammar.html` |
+| Lessen (38) | `bron/lessen/*.md`, `bron/lessen/en/*.md`, `bron/kaarten/`, `bron/selecties/` | `bouw_cursus.py` | `nl|en/blok-*.html`, `cursus/course.html`, `lezen.html`, `kaarten.html` |
+| Menu + voettekst | `_project/scripts/menu.py` | `menu.py` | kop en voet van alle pagina's in `nl/` en `en/` |
+| Paginasjabloon | `bron/sjablonen/pagina-{nl,en}.html` | `bouw_cursus.py` | lespagina's |
+| AI-context | alles hierboven | `gen_*_md.py` | `_ai/*.md` |
 
-`_ai/*.md` zijn context voor een taaloefen-chatbot en zijn volledig gegenereerd. Bewerk ze nooit
-met de hand (ze beginnen met een banner). Bewerk de bron en draai `make build`.
+Met de hand gemaakte pagina's (alleen de inhoud, niet kop/voet): `index.html` (taalkeuze),
+`nl|en/index.html`, `woordenlijst`/`wordlist`, `zinnen`, `boek`/`book`, `woord-inzenden`/`suggest-word`.
+Gemaakte zinnen hebben `bron` = `gemaakt (patroon)` en tag `gemaakt`; de site toont dat label.
 
-De kolommen `les`/`hoofdstuk` in `zinnen.csv` zijn deels machinaal geclassificeerd (tag `auto` in
-`tags`, PLAN-ZINNEN-WEBSITE.md fase 3.1) op basis van de `context`-tag uit de boek-OCR. Handmatige
-correctie: waarde aanpassen én de `auto`-tag verwijderen — anders overschrijft een latere
-classificatieronde hem weer.
+## Commando's
+| Commando | Wat |
+|---|---|
+| `make woordenlijst` | woordenlijst-CSV opnieuw maken |
+| `make zinnen-maken` | zinnen-CSV opnieuw maken |
+| `make grammatica` | grammatica-pagina's opnieuw maken (+ menu) |
+| `make cursus` | ankers + lespagina's + menu opnieuw maken |
+| `make menu` | alleen menu en voettekst op alle pagina's |
+| `make check` | alles opnieuw maken + controles (pariteit NL/EN strikt, zinnen, cursus, links); faalt als `_ai/` achterloopt |
 
-## CSV-schema
-6 kolommen met koprij: `tarifit,nl,en,cefr,woordsoort,tags`. Parsers mappen op **kolomnaam**, niet
-op vaste index. De Tarifit-vorm staat in kolom `tarifit` en wordt letterlijk overgenomen.
-
-## NL/EN-pariteit
-De Tarifit-tekst in `nl/cursus.html` en `en/course.html` (idem `uitleg`/`grammar`) hoort identiek te
-zijn; alleen de uitleg-taal verschilt. `make parity` bewaakt dit. **Status:** gekalibreerd op
-*waarschuwen* — er is nog één bekend verschil (`uyi` staat alleen in `en/grammar.html`). Zet
-`PARITY_MODE = "strict"` in `_project/scripts/check_parity.py` zodra de paren gelijk zijn.
-
-## Bronmodel cursus
-
-De 38-lessen cursus (`nl/blok-*.html`, `en/blok-*.html`, `nl/lezen.html`, `en/lezen.html`,
-`nl/cursus.html`, `en/course.html`) is **volledig gegenereerd**. Bewerk nooit een `blok-N.html`,
-`lezen.html` of `cursus.html`/`course.html` met de hand — draai `make cursus` opnieuw.
-
-| Inhoud | Canonieke bron | Genereert via |
-|---|---|---|
-| Lesmanifests (38) | `bron/lessen/*.md` | `_project/scripts/bouw_cursus.py` |
-| Kaarten (3) | `bron/kaarten/*.md` | idem |
-| EN-lestekst (optioneel, per les) | `bron/lessen/en/{id}.md` | idem — ontbreekt dit bestand, dan toont de EN-pagina de NL-body met een "vertaling volgt"-banner |
-| Selectie-defaults | `bron/selecties/*.txt`, `bron/besluiten/*.txt` | idem |
-| Sjablonen (head/footer/scripts) | `bron/sjablonen/pagina-{nl,en}.html` | hand-onderhouden bron, geen kopie meer |
-| §-ankers in `nl/uitleg.html`/`en/grammar.html` | idempotent toegevoegd | `_project/scripts/gen_ankers.py` |
-| `zinnen.csv` kolom `les` | afgeleid uit de claims in `bron/lessen/` | `bouw_cursus.py` (schrijft **alleen** die kolom terug) |
-
-Validators: `check_bronnen.py` (manifests, ankers, Tarifit-in-proza), `check_register.py`
-(canonieke spelling, waarschuwmodus zolang `bron/register-spelling.csv` ontbreekt),
-`check_dekking.py` (dekkingsrapport → `_project/dekking.md`). Makefile: `make cursus` (ankers +
-bouw), `make check-cursus` (cursus + alle drie validators), zit in `make check`.
-
-**Oude ankerlinks** (`cursus.html#les-NN` met de nummering van vóór de herstructurering, o.a.
-vanuit `nl/oefeningen.html`/`en/exercises.html`) worden client-side omgeleid: een inline script
-op `nl/cursus.html`/`en/course.html` (`OUD_NAAR_NIEUW`-tabel in `bouw_cursus.py`) herkent het
-oude hash-fragment en stuurt door naar `blok-N.html#les-NN` (nieuwe nummering). Dit **moet**
-client-side — een `#hash` wordt nooit naar de server verstuurd, dus `vercel.json` kan zo'n
-redirect niet uitdrukken. De oude `nl/cursus.html`/`en/course.html` staan gearchiveerd in
-`_project/archief/cursus-oud-{nl,en}.html`.
-
-Het huidige plan is `plan/REVAMP-ANTIGRAVITY.md`; oudere plannen in `plan/` gelden niet meer.
+Zonder `python3`: `make check PYTHON=python`.
 
 ## Werkwijze
-1. Bewerk de canonieke bron.
-2. `make build` (regenereert `_ai/`). Op een systeem zonder `python3`-binary: `make build PYTHON=python`.
-3. `make check` (regenereert + drift-check + NL/EN-pariteit).
-4. Commit pas als `make check` slaagt.
-Voor het maken van wijzigingen, volg `WIJZIGINGEN.md`.
+1. Bewerk de bron, nooit de uitvoer.
+2. Draai het passende `make`-commando en daarna `make check`.
+3. Commit en push naar `main` pas als `make check` slaagt (Vercel zet het meteen live).
+   Bij grotere klussen eerst een tag `voor-<klus>`, zodat alles terug te draaien is.
+4. Zet in een paar regels in `WIJZIGINGEN.md` wat er veranderd is.
 
-## Mapstructuur
-- Root + `nl/ en/ assets/` = de gepubliceerde site.
-- `_ai/` = gegenereerde AI-context.
-- `_project/` = werkplaats (scripts, docs, archief, bronnen, generated); nooit door de site geladen,
-  uitgesloten via `.vercelignore`.
+## Mappen
+- Root, `nl/`, `en/`, `assets/` = de gepubliceerde site. JS in `assets/js/` (gewone globals, geen modules).
+- `bron/` = alle bronnen. `bron/nieuw/` is de canonieke Tarifit-bron.
+- `_ai/` = gegenereerde AI-context. `_project/` = scripts, rapporten, archief; nooit op de site
+  (`.vercelignore`). Gedeelde scripthulp in `_project/scripts/gemeen.py`.
+- Gearchiveerd (niet meer gebruikt): oude plannen, eenmalige scripts en de oefenopdrachten in
+  `_project/archief/`.
+- Oude ankerlinks `cursus.html#les-NN` worden in de browser omgeleid naar `blok-N.html#les-NN`
+  (`OUD_NAAR_NIEUW` in `bouw_cursus.py`); dat kan niet via `vercel.json`.

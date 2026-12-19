@@ -1,38 +1,10 @@
-# WIJZIGINGEN — hoe je iets aanpast zonder de boel uit sync te halen
+# WIJZIGINGEN — recept en logboek
 
-> Verwijs naar dit bestand bij elke inhoudelijke wijziging. Het zegt per soort wijziging wat je
-> bewerkt en hoe alles up-to-date blijft. `CLAUDE.md` is de passieve achtergrondregel die altijd
-> meedraait; dit is het actieve recept dat je per wijziging aanroept.
+**Recept:** welke bron je bewerkt en welk commando je daarna draait, staat in `CLAUDE.md`
+(tabel "Waar staat wat" en "Commando's"). Kort: bewerk de bron, draai het `make`-commando,
+dan `make check`, en push pas naar `main` als dat slaagt. Typ nooit zelf Tarifit.
 
-## Voor de agent (lees dit als dit bestand wordt aangeroepen)
-1. Bewerk **alleen de canonieke bron** (tabel hieronder). Bewerk **nooit** `_ai/*.md` — gegenereerd.
-2. Verzin of wijzig **nooit** een Tarifit-woord. Alleen bestaande vormen; ontbreekt iets, vraag het.
-3. Draai na de wijziging **`make build`** en **`make check`**.
-4. Faalt `make check`, **fix de bron** (niet het gegenereerde bestand) en draai opnieuw.
-5. Commit pas als `make check` slaagt.
-
-## Canonieke bron per wijziging
-| Wijzigen… | Bewerk dit | Regenereert | Sync-let-op |
-|---|---|---|---|
-| Een **woord** | `assets/woordenlijst/woordenlijst.csv` | `_ai/woordenlijst.md`, `_ai/index.md` | NL+EN in één bestand → automatisch synchroon |
-| Een **les** | `nl/cursus.html` **én** `en/course.html` | `_ai/cursus.md`, `_ai/index.md` | Tarifit in beide identiek; alleen uitleg-taal verschilt |
-| **Grammatica** | `nl/uitleg.html` **én** `en/grammar.html` | `_ai/grammatica.md`, `_ai/index.md` | idem |
-| **Oefeningen** | `assets/oefeningen/exercises-nl.json` **én** `-en.json` | (niets) | beide talen gelijk opbouwen |
-| Een **zin** | `assets/zinnen/zinnen.csv` | `_ai/zinnen.md`, `_ai/index.md` | NL+EN in één bestand → automatisch synchroon |
-
-## Concreet
-- **Woord:** pas de rij in `woordenlijst.csv` aan (kolommen `tarifit, nl, en, cefr, woordsoort,
-  tags`). De Tarifit-vorm staat in kolom `tarifit` — uit een bestaande/eigen lijst, nooit verzonnen.
-  `make build` → `make check` → commit.
-- **Les / grammatica:** pas NL én EN aan; Tarifit-voorbeelden in beide exact gelijk. `make build` →
-  `make check`. De round-trip-check faalt als een Tarifit-token uit de HTML niet in de gegenereerde
-  markdown terugkomt; de pariteitscheck waarschuwt als NL/EN uit elkaar lopen. → commit.
-- **Oefening:** pas `exercises-nl.json` en `exercises-en.json` allebei aan, test de oefenpagina,
-  commit.
-- **Zin:** een zin komt letterlijk uit het boek of uit een geverifieerde bron; noteer de vindplaats
-  in `bron`. Verzin nooit een zin, ook niet "als voorbeeld". `make build` → `make check` → commit.
-  De site (`zinnen.html`, "Uit het boek"-blokken in `cursus.html`) leest `zinnen.csv` runtime uit
-  — een nieuwe rij pushen is genoeg, geen HTML-wijziging nodig.
+Hieronder het logboek: per klus een paar regels over wat er veranderd is.
 
 ## Spellingharmonisatie zinnenbank (2026-07-19)
 `assets/zinnen/zinnen.csv` kwam uit boek-OCR en week op 205 tokens (376 zinnen) af van de
@@ -43,19 +15,6 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 `_project/rapporten/spelling-kandidaten.csv` (beoordeeld, alle 205 op `status=ja`),
 `spelling-ambigu.csv` (10 dubbelzinnige tokens, 9 met de hand opgelost, `ɛri` bewust ongewijzigd),
 `onbekende-tokens.csv` (werklijst voor woordenlijst-uitbreiding, apart traject).
-
-## Bekende afwijking (pariteit)
-`make parity` staat op *waarschuwen* omdat er nog één bewust/onbedoeld verschil is: het token `uyi`
-(AS-vorm van `aɣi` "milk") staat alleen in `en/grammar.html`, niet in `nl/uitleg.html`. Los je dit op
-(voeg het NL-voorbeeld toe of haal het EN-voorbeeld weg), zet dan `PARITY_MODE = "strict"` in
-`_project/scripts/check_parity.py` zodat de check voortaan hard faalt bij elk NL/EN-verschil.
-
-## Waarom dit standhoudt, ook bij iemand anders
-- Elk gegenereerd bestand begint met "NIET met de hand bewerken".
-- Bewerkt iemand tóch een `_ai/`-bestand, dan regenereert de pre-commit hook het en **faalt de
-  commit** (`git diff --exit-code _ai/`).
-- `CLAUDE.md` zorgt dat elke Claude Code-sessie deze regels automatisch meekrijgt.
-- De GitHub-workflow `check-generated.yml` draait dezelfde `make check` bij elke push/PR.
 
 ## Revamp fase 0 (2026-12-19)
 - `CLAUDE.md` bijgewerkt met de regels uit `plan/REVAMP-ANTIGRAVITY.md` (`bron/nieuw/` is de enige canonieke Tarifit-bron).
@@ -156,3 +115,10 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - Alle 13 scripts + `_ai/`-driftcheck slagen met nul diff in `nl/`, `en/`, `assets/`, `styles.css` en `_ai/`; 6 voor/na-schermafbeeldingen vergeleken (4 exact byte-identiek, `zinnen` 0,0% diff, `index` zelfde afmeting met max 11/255 compositing-verschil). Tabel `Stand` bijgewerkt naar `sessie 6a klaar`.
 
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.
+
+## Revamp fase 6b (2026-12-19)
+- `styles.css`: 88 ongebruikte regels weg (oude oefenopdrachten, kruislinks, ongebruikte thema's); 1817 → 1458 regels. Geen dubbele selectors meer.
+- `assets/cursus/cursus.js` (oefenmotor, nergens meer geladen) naar `_project/archief/oefeningen/`; oefeningen-header uit `vercel.json`. Overige JS-functies worden allemaal gebruikt.
+- Nieuw `_project/scripts/menu.py`: één bron voor menu en voettekst op alle 36 pagina's, met de juiste actieve knop en NL/EN-wissel per pagina. Draait mee in `make bouw`, `make grammatica` en `make menu`. Sjablonen bevatten nu alleen een lege kop/voet.
+- Zichtbaar verschil: op de startpagina licht "Cursus" niet meer ten onrechte op; woordenlijst, zinnen en boek hebben de gewone voettekst i.p.v. een ontwikkelaarsnotitie. Voor/na-schermafbeeldingen van 10 pagina's (desktop + telefoon) verder gelijk.
+- `CLAUDE.md` en dit bestand herschreven naar de huidige werkwijze. Bestanden buiten het archief: 198 → 198 (één script erbij, één gearchiveerd). `make check` en `check_links.py` slagen.

@@ -18,7 +18,7 @@
 PYTHON ?= python3
 SCRIPTS := _project/scripts
 
-.PHONY: build check parity zinnen ankers bouw grammatica woordenlijst zinnen-maken cursus check-cursus links
+.PHONY: menu build check parity zinnen ankers bouw grammatica woordenlijst zinnen-maken cursus check-cursus links
 
 build: bouw
 	$(PYTHON) $(SCRIPTS)/gen_woordenlijst_md.py
@@ -41,9 +41,11 @@ ankers:
 
 bouw:
 	$(PYTHON) $(SCRIPTS)/bouw_cursus.py
+	$(PYTHON) $(SCRIPTS)/menu.py
 
 grammatica:
 	$(PYTHON) $(SCRIPTS)/bouw_grammatica.py
+	$(PYTHON) $(SCRIPTS)/menu.py
 
 woordenlijst:
 	$(PYTHON) $(SCRIPTS)/zet_woordenlijst.py
@@ -60,3 +62,7 @@ check-cursus: cursus
 
 links:
 	$(PYTHON) $(SCRIPTS)/check_links.py
+
+# menu en voettekst op alle pagina's uit één bron (_project/scripts/menu.py)
+menu:
+	$(PYTHON) $(SCRIPTS)/menu.py
