@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _bron_data import laad_morfemen, tarifit_tokens  # noqa: E402
+from _bron_data import laad_gemaakte_zinnen, laad_morfemen, tarifit_tokens  # noqa: E402
 from _manifest import Manifest, ManifestError, load_manifest  # noqa: E402
 from _grammatica_ankers import map_anker  # noqa: E402
 
@@ -236,11 +236,12 @@ def resolve_zinnen(
     alle_contexts: list[str],
     fouten: Fouten,
     zinnen_veld: str = "zinnen",
+    gemaakt_index: dict[str, list[dict]] | None = None,
 ) -> list[dict]:
     resolved: list[dict] = []
     for item in m.raw.get(zinnen_veld, []) or []:
         if not isinstance(item, dict) or len(item) != 1:
-            fouten.add(f"{m.path.name}: ongeldig {zinnen_veld}-item {item!r} (verwacht context/selectie/ids)")
+            fouten.add(f"{m.path.name}: ongeldig {zinnen_veld}-item {item!r} (verwacht context/selectie/ids/gemaakt)")
             continue
         (soort, waarde), = item.items()
         if soort == "context":
@@ -271,6 +272,38 @@ def resolve_zinnen(
                     fouten.add(f"{m.path.name}: onbekend zin-id '{zin_id}' in ids-lijst")
                     continue
                 resolved.append(row)
+        elif soort == "gemaakt":
+            if gemaakt_index is None:
+                gemaakt_index = laad_gemaakte_zinnen()
+            if not isinstance(waarde, list):
+                fouten.add(f"{m.path.name}: gemaakt moet een lijst zijn, kreeg {waarde!r}")
+                continue
+            for spec in waarde:
+                spec_s = str(spec).strip()
+                if ":" in spec_s:
+                    wid, _, idx_str = spec_s.partition(":")
+                    wid = wid.strip()
+                    kandidaten = gemaakt_index.get(wid)
+                    if not kandidaten:
+                        fouten.add(f"{m.path.name}: geen gemaakte zinnen voor woord-id '{wid}' (spec '{spec_s}')")
+                        continue
+                    try:
+                        idx = int(idx_str.strip()) - 1
+                    except ValueError:
+                        fouten.add(f"{m.path.name}: ongeldige gemaakt-index '{spec_s}'")
+                        continue
+                    if not (0 <= idx < len(kandidaten)):
+                        fouten.add(
+                            f"{m.path.name}: gemaakt-spec '{spec_s}' buiten bereik (1..{len(kandidaten)})"
+                        )
+                        continue
+                    resolved.append(kandidaten[idx])
+                else:
+                    kandidaten = gemaakt_index.get(spec_s)
+                    if not kandidaten:
+                        fouten.add(f"{m.path.name}: geen gemaakte zinnen voor woord-id '{spec_s}'")
+                        continue
+                    resolved.extend(kandidaten)
         else:
             fouten.add(f"{m.path.name}: onbekend zinnen-itemtype '{soort}'")
     return resolved
@@ -286,12 +319,10 @@ def pas_les36_uitsluiting_toe(m: Manifest, resolved: list[dict], context_index: 
     return [r for r in resolved if r.get("id") not in uitgesloten]
 
 
-def check_tarifit_in_proza(m: Manifest, toegestane_tokens: set[str], fouten: Fouten) -> None:
-    """§4.4: elke regel van de lesbody die buiten {{...}}-placeholders, buiten
-    ::: verdieping-koppen en buiten `backticks` een TAR_CHARS-teken bevat, faalt. In
-    backticks is Tarifit alleen toegestaan als het token in toegestane_tokens zit
-    (woordenlijst-varianten ∪ tokens van geclaimde zinnen ∪ morfemen.csv)."""
-    for regelnr, regel in enumerate(m.body.split("\n"), start=m.body_start_line):
+def _check_proza_regels(
+    label: str, body: str, start_line: int, toegestane_tokens: set[str], fouten: Fouten
+) -> None:
+    for regelnr, regel in enumerate(body.split("\n"), start=start_line):
         gestript = regel.strip()
         if gestript in PLACEHOLDER_TOKENS or VERDIEPING_KOP_RE.match(gestript) or gestript == ":::":
             continue
@@ -306,12 +337,20 @@ def check_tarifit_in_proza(m: Manifest, toegestane_tokens: set[str], fouten: Fou
                     and token.lower() not in toegestane_tokens
                 ):
                     fouten.add(
-                        f"{m.path.name} regel {regelnr}: vrij Tarifit in proza "
+                        f"{label} regel {regelnr}: vrij Tarifit in proza "
                         f"(backtick-token '{token_schoon}' niet in woordenlijst/zinnen/morfemen)"
                     )
         buiten_backticks = BACKTICK_RE.sub("", regel)
         if any(ch in TAR_CHARS for ch in buiten_backticks):
-            fouten.add(f"{m.path.name} regel {regelnr}: vrij Tarifit in proza")
+            fouten.add(f"{label} regel {regelnr}: vrij Tarifit in proza")
+
+
+def check_tarifit_in_proza(m: Manifest, toegestane_tokens: set[str], fouten: Fouten) -> None:
+    """§4.4: elke regel van de lesbody die buiten {{...}}-placeholders, buiten
+    ::: verdieping-koppen en buiten `backticks` een TAR_CHARS-teken bevat, faalt. In
+    backticks is Tarifit alleen toegestaan als het token in toegestane_tokens zit
+    (woordenlijst-varianten ∪ tokens van geclaimde zinnen ∪ morfemen.csv)."""
+    _check_proza_regels(m.path.name, m.body, m.body_start_line, toegestane_tokens, fouten)
 
 
 def check_kernwoorden(m: Manifest, lemma_set: set[str], fouten: Fouten) -> None:
@@ -342,6 +381,7 @@ def main() -> int:
             fouten.add(str(e))
 
     context_index, id_index = laad_zinnen()
+    gemaakt_index = laad_gemaakte_zinnen()
     alle_contexts = sorted(context_index.keys())
     # Overgang fase 3 -> fase 5: oude lesbestanden verwijzen soms nog naar OCR-spelling
     # uit zinnen-oud.csv voor dezelfde zin-id's.
@@ -363,12 +403,13 @@ def main() -> int:
     for m in manifests + kaarten:
         check_manifest_basis(m, fouten, gezien_ids)
         check_grammatica(m, ankers, fouten)
-        resolved = resolve_zinnen(m, context_index, id_index, alle_contexts, fouten)
+        resolved = resolve_zinnen(m, context_index, id_index, alle_contexts, fouten, gemaakt_index=gemaakt_index)
         resolved = pas_les36_uitsluiting_toe(m, resolved, context_index)
         verdieping_resolved: list[dict] = []
         if m.raw.get("verdieping_zinnen"):
             verdieping_resolved = resolve_zinnen(
-                m, context_index, id_index, alle_contexts, fouten, zinnen_veld="verdieping_zinnen"
+                m, context_index, id_index, alle_contexts, fouten,
+                zinnen_veld="verdieping_zinnen", gemaakt_index=gemaakt_index,
             )
         if m.type != "kaart" and m.status != "dun" and len(resolved) < 3:
             fouten.add(f"{m.path.name}: slechts {len(resolved)} zin(nen), minimaal 3 vereist (tenzij status: dun)")
@@ -382,6 +423,10 @@ def main() -> int:
                 geclaimde_tokens |= {t.lower() for t in tarifit_tokens(oud_zinnen_by_id[zin_id])}
         toegestane_tokens = lemma_set | morfemen_vormen | geclaimde_tokens
         check_tarifit_in_proza(m, toegestane_tokens, fouten)
+        if m.type != "kaart":
+            en_pad = LESSEN_DIR / "en" / f"{m.id}.md"
+            if en_pad.exists():
+                _check_proza_regels(f"en/{en_pad.name}", en_pad.read_text(encoding="utf-8"), 1, toegestane_tokens, fouten)
 
         totaal_zinnen += len(resolved)
 

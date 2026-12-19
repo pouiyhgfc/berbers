@@ -37,7 +37,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bron_data import (  # noqa: E402
     ZINNEN_CSV,
     boekpagina,
-    kernwoorden_auto,
+    kernwoorden_voor_les,
+    laad_gemaakte_zinnen,
     laad_morfemen,
     laad_woordenlijst,
     laad_zinnen,
@@ -54,7 +55,7 @@ LESSEN_EN_DIR = REPO_ROOT / "bron" / "lessen" / "en"
 KAARTEN_DIR = REPO_ROOT / "bron" / "kaarten"
 SJABLONEN_DIR = REPO_ROOT / "bron" / "sjablonen"
 
-KERNWOORDEN_ZICHTBAAR = 12
+KERNWOORDEN_ZICHTBAAR = 15
 VOID_ELEMENTS = {
     "area", "base", "br", "col", "embed", "hr", "img", "input",
     "link", "meta", "param", "source", "track", "wbr",
@@ -77,6 +78,11 @@ LABELS = {
         "woordenlijst_bestand": "woordenlijst.html",
         "kernwoorden_kop": "Kernwoorden",
         "meer_kernwoorden": "Meer kernwoorden",
+        "gemaakt_kop": "Extra voorbeeldzinnen",
+        "gemaakt_badge": "gemaakt, niet uit het boek",
+        "label_ook": "ook",
+        "label_mv": "mv",
+        "label_vr": "vr",
         "vorige_les": "← Vorige les",
         "volgende_les": "Volgende les",
         "boek_prefix": "boek p.",
@@ -100,6 +106,11 @@ LABELS = {
         "woordenlijst_bestand": "wordlist.html",
         "kernwoorden_kop": "Key words",
         "meer_kernwoorden": "More key words",
+        "gemaakt_kop": "Extra example sentences",
+        "gemaakt_badge": "generated, not from the book",
+        "label_ook": "also",
+        "label_mv": "pl",
+        "label_vr": "f",
         "vorige_les": "← Previous lesson",
         "volgende_les": "Next lesson",
         "boek_prefix": "book p.",
@@ -200,15 +211,23 @@ WEERGAVE_PER_SLUG = {
 
 
 def render_zinnenblok(m: Manifest, groepen: list[tuple[str, str, list[dict]]], taal: str) -> str:
+    labels = LABELS[taal]
     speciaal = WEERGAVE_PER_SLUG.get(m.slug)
     if speciaal:
         rijen = [r for _s, _w, rows in groepen for r in rows]
         return speciaal(rijen, taal)
+    boek_groepen = [g for g in groepen if g[0] != "gemaakt"]
+    gemaakt_groepen = [g for g in groepen if g[0] == "gemaakt"]
     delen = ['<div class="zinnenblok">']
-    for soort, waarde, rows in groepen:
+    for soort, waarde, rows in boek_groepen + gemaakt_groepen:
         if soort == "context":
             kop = humaniseer_context(waarde)
             delen.append(f"<h3>{kop}</h3>")
+        elif soort == "gemaakt":
+            delen.append(
+                f'<h3>{labels["gemaakt_kop"]} '
+                f'<span class="badge badge-gemaakt">{labels["gemaakt_badge"]}</span></h3>'
+            )
         delen.append(render_zinnen_tabel(rows, taal))
     delen.append("</div>")
     return "\n".join(delen)
@@ -219,8 +238,15 @@ def render_zinnenblok(m: Manifest, groepen: list[tuple[str, str, list[dict]]], t
 # ---------------------------------------------------------------------------
 
 def render_kernwoord_li(r: dict, taal: str) -> str:
+    labels = LABELS[taal]
+    vormen: list[str] = []
+    for col, lbl_key in (("andere_versies", "label_ook"), ("meervoud", "label_mv"), ("vrouwelijk", "label_vr")):
+        val = (r.get(col) or "").strip()
+        if val:
+            vormen.append(f'{labels[lbl_key]}: <span class="tar">{val}</span>')
+    vormen_html = f' · <span class="kernwoord-vormen">{" · ".join(vormen)}</span>' if vormen else ""
     return (
-        f'<li><span class="tar">{r["tarifit"]}</span> · {r[taal]} · '
+        f'<li><span class="tar">{r["tarifit"]}</span> · {r[taal]}{vormen_html} · '
         f'<span class="cefr-badge">{r["cefr"]}</span> · {r["thema"]}</li>'
     )
 
@@ -431,19 +457,20 @@ def render_les_sectie(
 
     nav_delen = ['<div class="lesson-nav">']
     if vorige:
-        nav_delen.append(f'<a href="#les-{vorige.id}"><span class="label">{labels["vorige_les"]}</span><span class="title">{vorige.titel}</span></a>')
+        nav_delen.append(f'<a href="#les-{vorige.id}"><span class="label">{labels["vorige_les"]}</span><span class="title">{vorige.titel_voor(taal)}</span></a>')
     if volgende:
-        nav_delen.append(f'<a href="#les-{volgende.id}" class="next"><span class="label">{labels["volgende_les"]}</span><span class="title">{volgende.titel} →</span></a>')
+        nav_delen.append(f'<a href="#les-{volgende.id}" class="next"><span class="label">{labels["volgende_les"]}</span><span class="title">{volgende.titel_voor(taal)} →</span></a>')
     nav_delen.append("</div>")
     nav_html = "\n".join(nav_delen)
 
     delen = [
         '<section class="lesson">',
         f'<div class="eyebrow">{eyebrow}{badge}</div>',
-        f'<h2 id="les-{m.id}">{m.titel}</h2>',
+        f'<h2 id="les-{m.id}">{m.titel_voor(taal)}</h2>',
     ]
-    if m.doel:
-        delen.append(f'<p class="lead">{m.doel}</p>')
+    doel = m.doel_voor(taal)
+    if doel:
+        delen.append(f'<p class="lead">{doel}</p>')
     if pagina:
         delen.append(f'<p class="source">{pagina}</p>')
     if m.grammatica:
@@ -467,14 +494,14 @@ def render_les_sectie(
 # Sidebar + blokpagina
 # ---------------------------------------------------------------------------
 
-def render_sidebar(lessen_per_blok: dict[str, list[Manifest]], kaarten: list[Manifest], labels: dict) -> str:
+def render_sidebar(lessen_per_blok: dict[str, list[Manifest]], kaarten: list[Manifest], labels: dict, taal: str) -> str:
     delen = [f'<div class="sidebar-title">{labels["sidebar_titel"]}</div>']
     for blok in sorted(lessen_per_blok, key=lambda b: int(b)):
         delen.append('<div class="sidebar-section">')
         delen.append(f'<div class="sidebar-section-label">{labels["blok"]} {blok}</div>')
         for m in lessen_per_blok[blok]:
             badge = f' <span class="badge badge-{m.status}">{m.status}</span>' if m.status != "af" else ""
-            delen.append(f'<a href="blok-{blok}.html#les-{m.id}"><span class="num">{m.id}</span> {m.titel}{badge}</a>')
+            delen.append(f'<a href="blok-{blok}.html#les-{m.id}"><span class="num">{m.id}</span> {m.titel_voor(taal)}{badge}</a>')
         delen.append("</div>")
     if kaarten:
         delen.append('<div class="sidebar-section">')
@@ -531,6 +558,7 @@ def render_overzicht(
     kaarten: list[Manifest],
     context_index: dict[str, list[dict]],
     id_index: dict[str, dict],
+    gemaakt_index: dict[str, list[dict]],
     taal: str,
     labels: dict,
 ) -> str:
@@ -538,7 +566,7 @@ def render_overzicht(
     totaal_zinnen = 0
     for blok_lessen in lessen_per_blok.values():
         for m in blok_lessen:
-            for _s, _w, rows in resolve_zinnen_grouped(m, context_index, id_index):
+            for _s, _w, rows in resolve_zinnen_grouped(m, context_index, id_index, gemaakt_index=gemaakt_index):
                 totaal_zinnen += len(rows)
 
     delen: list[str] = [render_redirect_script({m.id: m.blok for v in lessen_per_blok.values() for m in v})]
@@ -559,7 +587,7 @@ def render_overzicht(
             badge = f' <span class="badge badge-{m.status}">{m.status}</span>' if m.status != "af" else ""
             delen.append(
                 f'<li><a href="blok-{blok}.html#les-{m.id}" class="overzicht-les-link">'
-                f'<span class="num">{m.id}</span> {m.titel}{badge}</a></li>'
+                f'<span class="num">{m.id}</span> {m.titel_voor(taal)}{badge}</a></li>'
             )
         delen.append("</ul>")
         delen.append("</section>")
@@ -635,6 +663,7 @@ def bouw_taal(
     kaarten: list[Manifest],
     context_index: dict[str, list[dict]],
     id_index: dict[str, dict],
+    gemaakt_index: dict[str, list[dict]],
     lemma_index: dict[str, dict],
     geclaimde_ids: set[str],
 ) -> None:
@@ -645,19 +674,28 @@ def bouw_taal(
     taal_dir = REPO_ROOT / labels["dir"]
     taal_dir.mkdir(parents=True, exist_ok=True)
 
-    sidebar_html = render_sidebar(lessen_per_blok, kaarten, labels)
+    sidebar_html = render_sidebar(lessen_per_blok, kaarten, labels, taal)
 
     for blok, blok_lessen in sorted(lessen_per_blok.items(), key=lambda kv: int(kv[0])):
         secties = []
         for i, m in enumerate(blok_lessen):
-            groepen = resolve_zinnen_grouped(m, context_index, id_index)
+            groepen = resolve_zinnen_grouped(m, context_index, id_index, gemaakt_index=gemaakt_index)
             resolved = [r for _s, _w, rows in groepen for r in rows]
-            kernwoorden = kernwoorden_auto(resolved, lemma_index)
+            getoonde_ids = {r.get("id") for r in resolved if r.get("id")}
+            kernwoorden = kernwoorden_voor_les(m, resolved, lemma_index)
             vorige = blok_lessen[i - 1] if i > 0 else None
             volgende = blok_lessen[i + 1] if i + 1 < len(blok_lessen) else None
             verdieping_groepen = None
             if m.raw.get("verdieping_zinnen"):
-                verdieping_groepen = resolve_zinnen_grouped(m, context_index, id_index, zinnen_veld="verdieping_zinnen")
+                ruwe_vg = resolve_zinnen_grouped(
+                    m, context_index, id_index, zinnen_veld="verdieping_zinnen", gemaakt_index=gemaakt_index
+                )
+                gefilterd = []
+                for s, w, rows in ruwe_vg:
+                    nieuwe_rows = [r for r in rows if not r.get("id") or r.get("id") not in getoonde_ids]
+                    if nieuwe_rows:
+                        gefilterd.append((s, w, nieuwe_rows))
+                verdieping_groepen = gefilterd or None
             secties.append(render_les_sectie(m, groepen, kernwoorden, vorige, volgende, verdieping_groepen, taal, labels))
         inhoud_html = "\n\n<!-- ============================================ -->\n\n".join(secties)
         titel = labels["titel_blok"].format(blok=blok)
@@ -715,7 +753,7 @@ def bouw_taal(
         print(f"geschreven: {labels['dir']}/kaarten.html ({len(kaarten)} kaart(en))")
 
     # §9 F8 — cutover: nl/cursus.html + en/course.html worden het gegenereerde overzicht.
-    overzicht_inhoud = render_overzicht(lessen_per_blok, kaarten, context_index, id_index, taal, labels)
+    overzicht_inhoud = render_overzicht(lessen_per_blok, kaarten, context_index, id_index, gemaakt_index, taal, labels)
     overzicht_html = render_pagina(sjabloon_pad, labels["sidebar_titel"], sidebar_html, overzicht_inhoud)
     overzicht_pad = taal_dir / labels["overzicht_bestand"]
     controleer_html(f"{labels['dir']}/{labels['overzicht_bestand']}", overzicht_html)
@@ -731,6 +769,7 @@ def main() -> int:
     lessen = load_lessen(LESSEN_DIR) if LESSEN_DIR.exists() else []
     kaarten = load_kaarten(KAARTEN_DIR)
     context_index, id_index = laad_zinnen()
+    gemaakt_index = laad_gemaakte_zinnen()
     laad_morfemen()  # ingelezen conform §6 stap 1; gebruikt vanaf fase F5
     woordenlijst_rows = laad_woordenlijst()
     lemma_index = woordenlijst_lemma_index(woordenlijst_rows)
@@ -751,7 +790,7 @@ def main() -> int:
     for m in lessen:
         velden = ["zinnen"] + (["verdieping_zinnen"] if m.raw.get("verdieping_zinnen") else [])
         for veld in velden:
-            for _s, _w, rows in resolve_zinnen_grouped(m, context_index, id_index, zinnen_veld=veld):
+            for _s, _w, rows in resolve_zinnen_grouped(m, context_index, id_index, zinnen_veld=veld, gemaakt_index=gemaakt_index):
                 for r in rows:
                     if r.get("id"):
                         les_claims.setdefault(r["id"], set()).add(m.id)
@@ -765,7 +804,7 @@ def main() -> int:
 
     # Stap 4+5, per taal.
     for taal in ("nl", "en"):
-        bouw_taal(taal, lessen_per_blok, kaarten, context_index, id_index, lemma_index, geclaimde_ids)
+        bouw_taal(taal, lessen_per_blok, kaarten, context_index, id_index, gemaakt_index, lemma_index, geclaimde_ids)
 
     # Stap 6 — zinnen.csv terugschrijven: alléén de kolom 'les' wijzigt (§4.5).
     with ZINNEN_CSV.open(encoding="utf-8-sig", newline="") as f:
@@ -797,12 +836,12 @@ def main() -> int:
     print()
     print("bouwrapport:")
     for m in sorted(lessen, key=lambda m: m.id):
-        groepen = resolve_zinnen_grouped(m, context_index, id_index)
+        groepen = resolve_zinnen_grouped(m, context_index, id_index, gemaakt_index=gemaakt_index)
         resolved = [r for _s, _w, rows in groepen for r in rows]
-        kernwoorden = kernwoorden_auto(resolved, lemma_index)
+        kernwoorden = kernwoorden_voor_les(m, resolved, lemma_index)
         extra = ""
         if m.raw.get("verdieping_zinnen"):
-            vg = resolve_zinnen_grouped(m, context_index, id_index, zinnen_veld="verdieping_zinnen")
+            vg = resolve_zinnen_grouped(m, context_index, id_index, zinnen_veld="verdieping_zinnen", gemaakt_index=gemaakt_index)
             extra = f" (+{sum(len(rows) for _s, _w, rows in vg)} verdieping)"
         en_status = "vertaald" if (LESSEN_EN_DIR / f"{m.id}.md").exists() else "vertaling volgt"
         print(f"  les {m.id} ({m.slug}): {len(resolved)} zin(nen){extra}, {len(kernwoorden)} kernwoord(en), status {m.status}, EN: {en_status}")

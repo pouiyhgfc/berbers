@@ -92,4 +92,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `check_parity.py` op `strict`-modus gezet: alle 9 NL/EN-paren (inclusief `uitleg ↔ grammar`) zijn nu exact gelijk.
 - `gen_grammatica_md.py` schrijft LF; tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `klaar`.
 
+## Revamp fase 5, blok 1 (2026-12-19)
+- `_manifest.py`, `_bron_data.py`, `bouw_cursus.py`, `check_bronnen.py`, `check_dekking.py` en `styles.css` uitgebreid voor Engelse titels/doelen, expliciete kernwoorden (met `ook`/`mv`/`vr`), `gemaakt`-zinnen met badge en ontdubbelde verdieping.
+- Lessen 01–05 (`bron/lessen/01-begroeten.md` t/m `05-familie.md`) herschreven in gewone taal met spelling uit `bron/nieuw/`, 9–15 kernwoorden en 12–15 voorbeeldzinnen (boekzinnen eerst, daarna gemaakte); les 04 is nu `status: af`.
+- Engelse versies aangemaakt in `bron/lessen/en/01.md` t/m `05.md` met identieke Tarifit-tokens voor strikte pariteit.
+- `plan/VRAGEN.md` aangemaakt met open punten uit blok 1 (begroetingen, `ari`/`aři` en drie patroonfoutjes in gemaakte familiezinnen).
+- Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 1/8 klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

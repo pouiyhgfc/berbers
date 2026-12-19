@@ -77,6 +77,8 @@ class Manifest:
     type: str = "les"
     blok: str | None = None
     doel: str | None = None
+    titel_en: str | None = None
+    doel_en: str | None = None
     grammatica: list[str] = field(default_factory=list)
     zinnen: list[dict] = field(default_factory=list)
     kernwoorden: object = "auto"
@@ -87,6 +89,12 @@ class Manifest:
     @property
     def bestandsnaam(self) -> str:
         return self.path.name
+
+    def titel_voor(self, taal: str) -> str:
+        return self.titel_en if taal == "en" and self.titel_en else self.titel
+
+    def doel_voor(self, taal: str) -> str | None:
+        return self.doel_en if taal == "en" and self.doel_en else self.doel
 
 
 def load_manifest(path: Path) -> Manifest:
@@ -118,6 +126,8 @@ def load_manifest(path: Path) -> Manifest:
         type=data.get("type", "les"),
         blok=data.get("blok"),
         doel=data.get("doel"),
+        titel_en=data.get("titel_en"),
+        doel_en=data.get("doel_en"),
         grammatica=data.get("grammatica", []) or [],
         zinnen=data.get("zinnen", []) or [],
         kernwoorden=data.get("kernwoorden", "auto"),

@@ -2,39 +2,45 @@
 id: 05
 slug: familie
 blok: 1
-titel: "Familie & 'mijn/jouw'"
-doel: "Over je familie praten met bezitsuitgangen."
-grammatica: [s5-2]
+titel: "Familie en bezit"
+titel_en: "Family and possession"
+doel: "Familieleden noemen en zeggen van wie iemand of iets is."
+doel_en: "Name family members and say whose family member or thing someone is."
+grammatica: [h6]
 zinnen:
-  - context: "bound-pronouns"
-kernwoorden: auto
+  - ids: [p31-02, p36-02, p46-01, p83-04, p84-03, p86-01, p95-06, p106-06]
+  - gemaakt: [w0369:2, w1806:1, w1799:2, w0997:1, w1896:2, w0788:1, w1984:1]
+kernwoorden: [ḇaḇa, yemma, uma, učma, mmi, yeǧi, jeddi, ḥenna, ɛzizi, ɛenti]
 status: af
 ---
-Familiewoorden zijn de dankbaarste woorden om mee te beginnen — je gebruikt ze dagelijks, en ze hebben een cadeautje ingebouwd: "mijn" zit er al in.
+Bij naaste familie hoef je geen "mijn" te zeggen, want dat zit al in het woord zelf.
 
-### "Mijn" zit er al in
-
-Familiewoorden vormen in Tarifit een eigen klasse (Klasse III, zie de uitleg §3.6). Ze betekenen automatisch *mijn* X — je hoeft er niets aan toe te voegen:
+### Naaste familie
 
 | Tarifit | Betekenis |
 | --- | --- |
-| `baba` | (mijn) vader |
-| `yemma` | (mijn) moeder |
-| `uma` | (mijn) broer |
-| `učma` | (mijn) zus |
-| `mmi` | (mijn) zoon |
-| `jeddi` | (mijn) opa |
-| `ḥenna` | (mijn) oma |
-| `ɛzizi` | (mijn) oom (vaderskant) |
-| `ɛenti` | (mijn) tante (vaderskant) |
+| `ḇaḇa` | mijn vader |
+| `yemma` | mijn moeder |
+| `uma` | mijn broer |
+| `učma` | mijn zus |
+| `mmi` | mijn zoon |
+| `yeǧi` | mijn dochter |
+| `jeddi` | mijn opa |
+| `ḥenna` | mijn oma |
+| `ɛzizi` | mijn oom (vaderskant) |
+| `ɛenti` | mijn tante (vaderskant) |
 
-> **Let op** — `baba` betekent **mijn** vader, niet "vader" in het algemeen. Voor andere bezitters ("jouw vader", "zijn broer") plak je een bezitsuitgang aan het woord; de volledige reeks uitgangen leer je in les 25.
+### Van iemand anders
 
-Combineren met les 03 kan meteen: `netta ḏ uma` — "hij is mijn broer".
+`ḇaḇa` betekent dus **mijn** vader, niet zomaar "vader". Voor "zijn" of "haar" plak je `-s` achter het woord: `ḇaḇa-s` ("zijn/haar vader"), `uma-s` ("zijn/haar broer"), `yeǧi-s` ("zijn/haar dochter"), `ḥenna-s` ("zijn/haar oma").
 
-### Aanplakwoordjes: een eerste blik
+Ook "de vader van het meisje" zeg je zo — letterlijk "haar vader van het meisje": `ḇaḇa-s n ṯḥenjiaṯ`. Hetzelfde geldt voor `yeǧi-s n ṯemɣaaṯ-enni` ("de dochter van die vrouw").
 
-Diezelfde korte uitgangen bestaan ook bij werkwoorden: "hem", "het" en "hen" hangen als een staartje achter de werkwoordsvorm. De zinnen hieronder laten dat alvast zien — let op *-it* ("hem/het") en *-ten* ("hen") achter het werkwoord:
+> **Gewone dingen** — Bij woorden die geen naaste familie zijn, zet je een los bezitswoord achteraan, zoals `inu` ("van mij") of `nnec` ("van jou"). De hele tabel staat in hoofdstuk 6 van de uitleg.
+
+### Meteen combineren
+
+Met les 3 maak je zo hele zinnen: `netta ḏ jeddi` ("hij is mijn opa"), `netta ḏ ɛzizi` ("hij is mijn oom") of `ḇaḇa qa yeggua-d` ("mijn vader komt eraan").
 
 {{zinnen}}
 

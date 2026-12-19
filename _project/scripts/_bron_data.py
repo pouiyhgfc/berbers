@@ -94,8 +94,33 @@ def laad_morfemen() -> list[dict]:
         return list(csv.DictReader(f))
 
 
+def laad_gemaakte_zinnen() -> dict[str, list[dict]]:
+    """Indexeert enkelvoudige `gemaakt (patroon)`-zinnen met niet-lege NL en EN op woord-id."""
+    if not ZINNEN_CSV.exists():
+        sys.exit(f"FOUT: {ZINNEN_CSV} ontbreekt")
+    index: dict[str, list[dict]] = {}
+    with ZINNEN_CSV.open(encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            if row.get("bron") != "gemaakt (patroon)":
+                continue
+            if not (row.get("nl") or "").strip() or not (row.get("en") or "").strip():
+                continue
+            woord_tags = [
+                p.strip().split(":", 1)[1].strip()
+                for p in (row.get("tags") or "").split(";")
+                if p.strip().startswith("woord:")
+            ]
+            if len(woord_tags) == 1 and woord_tags[0]:
+                index.setdefault(woord_tags[0], []).append({**row, "id": None, "context": None})
+    return index
+
+
 def resolve_zinnen_grouped(
-    m, context_index: dict[str, list[dict]], id_index: dict[str, dict], zinnen_veld: str = "zinnen"
+    m,
+    context_index: dict[str, list[dict]],
+    id_index: dict[str, dict],
+    zinnen_veld: str = "zinnen",
+    gemaakt_index: dict[str, list[dict]] | None = None,
 ) -> list[tuple[str, str, list[dict]]]:
     """Simpele, harde-fout-variant van claim-resolutie (geen suggesties — dat is het
     werk van check_bronnen.py, dat vóór de build hoort te draaien). Geeft per
@@ -134,6 +159,36 @@ def resolve_zinnen_grouped(
                 rows.append(row)
             rows.sort(key=zin_sorteersleutel)
             groepen.append((soort, waarde, rows))
+        elif soort == "gemaakt":
+            if gemaakt_index is None:
+                gemaakt_index = laad_gemaakte_zinnen()
+            rows = []
+            gezien_tar: set[str] = set()
+            for spec in waarde:
+                spec_s = str(spec).strip()
+                if ":" in spec_s:
+                    wid, _, idx_str = spec_s.partition(":")
+                    wid = wid.strip()
+                    kandidaten = gemaakt_index.get(wid)
+                    if not kandidaten:
+                        sys.exit(f"FOUT: {m.path.name}: geen gemaakte zinnen voor woord-id '{wid}'")
+                    try:
+                        idx = int(idx_str.strip()) - 1
+                    except ValueError:
+                        sys.exit(f"FOUT: {m.path.name}: ongeldige gemaakt-index '{spec_s}'")
+                    if not (0 <= idx < len(kandidaten)):
+                        sys.exit(f"FOUT: {m.path.name}: gemaakt-spec '{spec_s}' buiten bereik (1..{len(kandidaten)})")
+                    gekozen = [kandidaten[idx]]
+                else:
+                    gekozen = gemaakt_index.get(spec_s)
+                    if not gekozen:
+                        sys.exit(f"FOUT: {m.path.name}: geen gemaakte zinnen voor woord-id '{spec_s}'")
+                for row in gekozen:
+                    tar = (row.get("tarifit") or "").strip()
+                    if tar and tar not in gezien_tar:
+                        gezien_tar.add(tar)
+                        rows.append(row)
+            groepen.append(("gemaakt", "", rows))
         else:
             sys.exit(f"FOUT: {m.path.name}: onbekend zinnen-itemtype '{soort}'")
     return groepen
@@ -226,3 +281,18 @@ def kernwoorden_auto(resolved: list[dict], lemma_index: dict[str, dict]) -> list
         gevonden.values(),
         key=lambda r: (CEFR_RANG.get(r["cefr"], 99), r["tarifit"].lower()),
     )
+
+
+def kernwoorden_voor_les(m, resolved: list[dict], lemma_index: dict[str, dict]) -> list[dict]:
+    """Expliciete `kernwoorden`-lijst uit het manifest heeft voorrang (in opgegeven
+    volgorde, ontdubbeld); anders valt terug op `kernwoorden_auto`."""
+    if isinstance(m.kernwoorden, list) and m.kernwoorden:
+        out: list[dict] = []
+        gezien: set[int] = set()
+        for lemma in m.kernwoorden:
+            row = lemma_index.get(str(lemma).strip().lower())
+            if row is not None and id(row) not in gezien:
+                gezien.add(id(row))
+                out.append(row)
+        return out
+    return kernwoorden_auto(resolved, lemma_index)

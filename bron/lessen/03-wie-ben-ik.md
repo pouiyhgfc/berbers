@@ -2,41 +2,45 @@
 id: 03
 slug: wie-ben-ik
 blok: 1
-titel: "Zeggen wie je bent"
-doel: "Jezelf voorstellen: naam, herkomst, beroep."
-grammatica: [s13-4, s5-1]
+titel: "Wie ben ik? Ik, jij, hij en 'zijn'"
+titel_en: "Who am I? I, you, he, and 'to be'"
+doel: "Jezelf en anderen voorstellen met ik, jij, hij, zij en eenvoudige zinnen met 'is' maken."
+doel_en: "Introduce yourself and others with I, you, he, she and make simple sentences with 'is'."
+grammatica: [h8, h12]
 zinnen:
-  - context: "'be'-constructions"
   - context: "free-pronouns"
-kernwoorden: auto
+  - ids: [p109-01, p109-04, p109-05, p109-06, p110-01, p111-01, p111-03]
+  - gemaakt: [w1525:1, w0120:1, w0299:1]
+verdieping_zinnen:
+  - context: "'be'-constructions"
+kernwoorden: [necc, cek, cem, netta, nettaṯ, neccin, kenniw, kennint, niṯni, niṯenti, iři, qa, aayaz, ṯamɣaaṯ, aḍḇiḇ]
 status: af
 ---
-Het mooie aan Tarifit: voor "ik ben X" heb je geen werkwoord nodig. Met de vrije voornaamwoorden en één klein partikel stel je jezelf meteen voor.
+In de tegenwoordige tijd heeft "is" geen apart werkwoord. Met de losse voornaamwoorden en `ḏ` stel je jezelf en anderen meteen voor.
 
-### De vrije voornaamwoorden
+### Losse voornaamwoorden
 
-Dit zijn de zelfstandige, "losse" voornaamwoorden — zoals het Nederlandse *ik, jij, hij*:
+| Enkelvoud | | Meervoud | |
+| --- | --- | --- | --- |
+| `necc` | ik | `neccin` | wij |
+| `cekk` | jij (man) | `kenniw` | jullie (mannen) |
+| `cem` (`cemm`) | jij (vrouw) | `kennint` | jullie (vrouwen) |
+| `netta` | hij | `niṯni` | zij (mannen of gemengd) |
+| `nettaṯ` | zij | `niṯenti` | zij (vrouwen) |
 
-| Persoon | Tarifit |
-| --- | --- |
-| ik | `necc` |
-| jij (tegen een man) | `cekk` |
-| jij (tegen een vrouw) | `cem` |
-| hij | `netta` |
-| zij | `nettaṯ` |
-| wij | `neccin` |
+Let op: Tarifit maakt verschil tussen man en vrouw bij "jij", "jullie" en "zij". In gewone werkwoordzinnen laat je deze woorden meestal weg, omdat de persoon al in het werkwoord zit.
 
-> **Belangrijk verschil met Nederlands** — Tarifit maakt onderscheid tussen "jij (M)" en "jij (V)": tegen een man zeg je `cekk`, tegen een vrouw `cem`. De volledige reeks, ook de meervoudsvormen, staat in de uitleg (§5.1).
+### "Is" met `ḏ`
 
-In gewone werkwoordzinnen laat je deze voornaamwoorden meestal weg — de werkwoordsvorm zelf zegt al wie iets doet (zoals in het Spaans). Je gebruikt ze vooral in zinnen zónder werkwoord en voor nadruk.
+Zet `ḏ` vóór het woord dat zegt wie of wat iemand is: `necc ḏ Mimun` ("ik ben Mimoun"), `ḏ necc` ("ik ben het"), `netta ḏ aḍḇiḇ` ("hij is dokter").
 
-### "X is Y" met het partikel *d*
+Begint het woord erna met `ṯ`, dan smelten `ḏ` en `ṯ` samen tot `t t`: `t tamɣaaṯ` ("het is een vrouw"), `cem t tameẓẓyant` ("jij bent jong").
 
-Voor "X is Y" zeg je simpelweg **X · d · Y**: `necc d Mimun` "ik ben Mimoun", `d necc` "ik ben het". Het kleine partikel `d` doet hier het werk van het werkwoord "zijn".
+> **Is of en?** — `ḏ` betekent ook "en". Je hoort het verschil aan de vorm van het woord erachter: `netta ḏ aḍḇiḇ` ("hij **is** dokter") maar `netta ḏ weḍḇiḇ` ("hij **en** de dokter").
 
-### Wanneer géén *d*?
+### Zeggen waar iemand is, of "wees!"
 
-Volgt er geen naamwoord, dan vervalt het partikel: `wanita nnes` — "dit hier is van hem". En voor "zijn" op een plaats ("waar is…?", "hij is thuis") gebruikt Tarifit andere middelen, zoals het werkwoord `iri` en het partikel `qa` — je ziet ze allebei in de zinnen hieronder; les 09 gaat er dieper op in.
+Wil je zeggen **waar** iemand is, gebruik dan `qa`, geen `ḏ`: `uma-s qa-ṯ ḏi ṯaddaaṯ` ("zijn broer is thuis"). Voor een bevel of toekomst gebruik je het werkwoord `iři`: `iři ḏ aayaz` ("wees een man!").
 
 {{zinnen}}
 

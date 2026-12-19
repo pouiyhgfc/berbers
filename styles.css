@@ -1688,6 +1688,7 @@ button,
   gap: 6px;
 }
 .kernwoorden-lijst li { margin: 0; font-size: 15px; }
+.kernwoord-vormen { color: var(--ink-mute); font-size: 14px; }
 .cefr-badge {
   display: inline-block;
   font-family: var(--f-mono);
@@ -1729,6 +1730,7 @@ details.verdieping[open] summary { margin-bottom: 14px; }
 }
 .badge-dun { color: var(--ink-mute); border: 1px solid var(--rule-strong); }
 .badge-concept { color: var(--rif-red); border: 1px solid var(--rif-red); }
+.badge-gemaakt { color: var(--ink-mute); border: 1px solid var(--rule-strong); font-weight: 400; vertical-align: middle; margin-left: 6px; }
 .sidebar a .badge { font-size: 9px; padding: 0 4px; }
 
 /* Voortgangsbolletje per les in de sidebar (cursus-ui.js). */

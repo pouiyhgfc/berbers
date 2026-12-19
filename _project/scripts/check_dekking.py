@@ -23,7 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bron_data import (  # noqa: E402
     ZINNEN_CSV,
-    kernwoorden_auto,
+    kernwoorden_voor_les,
     laad_woordenlijst,
     laad_zinnen,
     resolve_zinnen_grouped,
@@ -89,7 +89,7 @@ def main() -> int:
     regels.append("|---|---|---|---|---|---|---|")
     for m in sorted(lessen, key=lambda m: m.id):
         n_zin = len(les_resolved[m.id])
-        n_kern = len(kernwoorden_auto(les_resolved[m.id], lemma_index))
+        n_kern = len(kernwoorden_voor_les(m, les_resolved[m.id], lemma_index))
         n_oef = oefeningen_aantal(m.id)
         gd = ", ".join(gedeeld_met(m.id)) or "—"
         regels.append(f"| {m.id} | {m.slug} | {n_zin} | {n_kern} | {n_oef} | {m.status} | {gd} |")

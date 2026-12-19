@@ -1,0 +1,17 @@
+# Open vragen aan Idries
+
+Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij het best kunt beoordelen.
+
+## Fase 5, blok 1 (lessen 01–05)
+
+1. **Begroetingsuitdrukkingen in `woorden.csv` (les 01):**
+   `s-salamu ɛlikum`, `wa ɛlikum s-salam`, `l-ḥamdu li-lah` en `b-eslama` staan wel in `bron/nieuw/zinnen.csv` (`p168-04` t/m `p169-10`), maar niet als losse rijen in `bron/nieuw/woorden.csv`. Zo laten (alleen als zinnen) of later als losse uitdrukkingen toevoegen?
+
+2. **`ari` in les 04 (`p27-04`):**
+   Boekzin `p27-04` geeft `ari` = "ga omhoog!", terwijl `bron/nieuw/woorden.csv` `aři` ("omhoog gaan") en `ari` ("schrijven") onderscheidt. Laten staan zoals in het boek (`p27-04`)?
+
+3. **Kleine patroonfoutjes in gemaakte zinnen (`assets/zinnen/zinnen.csv`, uit fase 3):**
+   - `nettaṯ t ḥenna`, `nettaṯ t učma` en `nettaṯ t ɛenti` gebruiken `t` in plaats van `ḏ` (de regel `ḏ` + `ṯ` → `t t` geldt alleen voor woorden die met `ṯ` beginnen).
+   - `ẓṛiɣ yemma` heeft als NL-vertaling "ik zag een mijn moeder" (EN: "I saw a my mother").
+   - `netta ḏ ḇaḇa` en `mani yeǧa ḇaḇa?` vertalen `ḇaḇa` als "een/de vader", terwijl `ḇaḇa` eigenlijk "mijn vader" betekent.
+   - In les 05 zijn deze zinnen bewust overgeslagen. Wil je dat we `maak_zinnen.py` hiervoor bijwerken (tussendoor of in fase 6)?

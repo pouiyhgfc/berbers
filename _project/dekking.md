@@ -4,11 +4,11 @@
 
 | les | slug | zinnen | kernwoorden | oefeningen | status | gedeeld met |
 |---|---|---|---|---|---|---|
-| 01 | begroeten | 10 | 8 | 0 | af | — |
-| 02 | klank-1 | 18 | 3 | 0 | af | — |
-| 03 | wie-ben-ik | 39 | 36 | 0 | af | — |
-| 04 | klank-2 | 6 | 1 | 0 | dun | — |
-| 05 | familie | 8 | 2 | 0 | af | 25 |
+| 01 | begroeten | 15 | 9 | 0 | af | — |
+| 02 | klank-1 | 14 | 10 | 0 | af | — |
+| 03 | wie-ben-ik | 15 | 15 | 0 | af | — |
+| 04 | klank-2 | 12 | 10 | 0 | af | — |
+| 05 | familie | 15 | 10 | 0 | af | — |
 | 06 | vervoeging | 22 | 2 | 0 | af | — |
 | 07 | aspect | 17 | 30 | 0 | af | — |
 | 08 | ad-toekomst | 21 | 21 | 0 | af | — |
@@ -28,7 +28,7 @@
 | 22 | ontkenning | 39 | 35 | 0 | af | — |
 | 23 | voorzetsels-1 | 28 | 26 | 0 | af | — |
 | 24 | voorzetsels-2 | 37 | 32 | 0 | af | — |
-| 25 | object-suffixen | 20 | 10 | 0 | af | 05 |
+| 25 | object-suffixen | 20 | 10 | 0 | af | — |
 | 26 | fronting | 24 | 20 | 0 | af | — |
 | 27 | en-of-maar | 14 | 34 | 0 | af | — |
 | 28 | als-wanneer | 28 | 43 | 0 | af | — |
@@ -47,7 +47,6 @@
 
 | contextstring | geclaimd door |
 |---|---|
-| 'be'-constructions | 03 |
 | 'whoever',-'wherever',-etc. | 18 |
 | adjectives | 16 |
 | adu-~-sadu-'under' | 24 |
@@ -58,7 +57,7 @@
 | assimilations-with-t-and-t | 35 |
 | ay-'here-you-are' | 10 |
 | back-consonants | 34 |
-| bound-pronouns | 05, 25 |
+| bound-pronouns | 25 |
 | bra-~-mbra-'without' | 24 |
 | cleft-constructions | 31 |
 | clitic-fronting | 26 |
@@ -110,7 +109,6 @@
 | question-words-as-subordinators | 21 |
 | r-and-rr | 04 |
 | s-'with-(instrumental)' | 23 |
-| semivowels-and-high-vowels | 02 |
 | songs-(izran) | 38 |
 | state | 13 |
 | stops-and-spirantized-consonants | 34 |
@@ -139,13 +137,11 @@
 
 ## Gedeelde claims
 
-- `bound-pronouns` — lessen 05, 25
 - `irregular-variations-of-n-'of'-and-ijjen-'one'` — lessen 14, 17
 - `the-structure-of-the-noun-phrase` — lessen 11, 12
 
 ## Dunne / concept-lessen
 
-- les 04 (klank-2): status dun
 - les 15 (aanwijzen): status dun
 - les 37 (sprookje): status concept
 
