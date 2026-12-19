@@ -2,39 +2,44 @@
 id: 07
 slug: aspect
 blok: 2
-titel: "Afgerond of bezig: perfectief & imperfectief"
-doel: "Zeggen of iets gebeurd is of aan de gang is."
-grammatica: [s4-3, s13-1]
+titel: "Gebeurd of bezig: verleden en nu-stam"
+titel_en: "Done or ongoing: past and present stems"
+doel: "Met de juiste werkwoordsstam zeggen of iets gebeurd is, nu bezig is of steeds gebeurt."
+doel_en: "Use the right verb stem to say whether something happened, is ongoing, or happens regularly."
+grammatica: [h10]
 zinnen:
+  - ids: [p103-03, p103-08, p104-02, p104-03, p104-04, p104-06, p105-01, p105-02, p105-03, p105-04]
+  - gemaakt: [w1133:1, w1133:2, w0619:1, w0619:2]
+verdieping_zinnen:
   - context: "the-imperfective"
   - context: "the-perfective"
-kernwoorden: auto
+kernwoorden: [gg, wc, ini, ssen, xs, aḏes, ɛemmaa, aɣaṛṛaf, aqzin, asřem, asaaḏun]
 status: af
 ---
-Het grootste verschil met het Nederlands: Tarifit-werkwoorden draaien niet om *wanneer* iets gebeurt (tijd), maar om *hoe de handeling ervoor staat* (aspect). Eenmaal begrepen, klopt ineens alles.
+Elk werkwoord heeft een paar stammen. Met de juiste stam laat je zien of iets al gebeurd is, nu gebeurt of nog komt; de persoonsstukjes uit les 6 blijven gelijk.
 
-### Tijd vs. aspect
+### De drie hoofdstammen
 
-Nederlands kiest tussen verleden, heden en toekomst. Tarifit kiest tussen:
-
-| Aspect | Wanneer gebruik je 'm? |
+| Stam | Wanneer gebruik je hem? |
 | --- | --- |
-| **Perfectief** (afgerond) | afgeronde handelingen en geldende toestanden |
-| **Imperfectief** (lopend) | gewoontes, lopende en herhaalde handelingen |
-| **Aorist** (basis) | met het partikel `ad` voor "nog niet gebeurd" — zie les 08 |
+| **basisstam** | bij een opdracht, en in de toekomst met `aḏ` (zie les 8) |
+| **verledenstam** | als iets al gebeurd is, of bij een toestand |
+| **nu-stam** | als iets nu bezig is, of steeds weer gebeurt (gewoonte) |
 
-Daarnaast hebben veel werkwoorden aparte negatieve stamvormen — die komen in les 22.
+### Verledenstam: gebeurd, of zo is het
 
-### Perfectief: afgerond, of "zo is het"
+De verledenstam gebruik je voor iets dat klaar is, en ook voor toestanden die nu gelden: `Mřič ṯuḏes` ("Melilla is dichtbij"), `iɛemmaa uɣaṛṛaf s waman` ("de kruik is vol water"). Ook "weten" (`ssen`) en "willen" (`xs`) staan in de verledenstam, alsof je zegt: ik heb het geleerd, dus nu weet ik het.
 
-`iɛemmaa aɣarraf s waman` betekent "hij vulde de kruik met water" — een afgeronde handeling. Maar bij toestanden beschrijft de perfectief hoe iets *ís*: `Mřič tudes` — "Melilla is dichtbij", en `iɛemmaa uɣarraf s waman` — "de kruik is vol water". Afgeronde handeling óf geldend resultaat: dat is de kern.
+### Nu-stam: bezig of een gewoonte
 
-### Imperfectief: gewoonte en bezig zijn
+De nu-stam gebruik je voor gewoontes en voor wat bezig is: `ijjen yetkeyyaf ssbasa` ("iemand rookt gewoonlijk hasjpijpen"), `min ḏa tteggeḏ?` ("wat doe je hier?"). Je herkent hem vaak aan een *t-* vooraan of een dubbele letter in het midden:
 
-De imperfectief heeft vaak een eigen stamvorm (met verdubbeling of een *t*-voorvoegsel): `ijjen yetkeyyaf ssbasa` — "iemand rookt gewoonlijk hasjpijpen". Ook herhaling hoort hier: verhalen rijgen imperfectieven aaneen als `yeggua yeggua yetseqsa` — "hij ging en ging en vroeg".
+- `ṯeggiḏ` ("je deed") ↔ `teggeɣ` ("ik doe elke dag")
+- `ṯeqqimeḏ` ("je zat") ↔ `tɣimiɣ` ("ik zit elke dag")
 
-> **Eerlijk gezegd** — de imperfectief-stam is het meest onregelmatige stuk van de taal. Er zijn patronen, maar geen sluitende regel. Leer per werkwoord de vormen samen, zoals je in het Engels *go/went/gone* als drieling leert.
+> **Tip** — De nu-stam kun je niet altijd voorspellen. Kijk hem bij een nieuw werkwoord meteen even na in de woordenlijst.
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

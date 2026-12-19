@@ -2,33 +2,43 @@
 id: 08
 slug: ad-toekomst
 blok: 2
-titel: "Toekomst en wens: ad + aorist"
-doel: "Zeggen wat je gaat doen of wilt dat gebeurt."
-grammatica: [s7-1]
+titel: "Straks en zeker weten: aḏ, ɣa en xa"
+titel_en: "Future and certainty: aḏ, ɣa, and xa"
+doel: "Zeggen wat er gaat gebeuren, wat je wilt doen en hoe zeker het is."
+doel_en: "Say what is going to happen, what you want to do, and how certain it is."
+grammatica: [h10]
 zinnen:
+  - ids: [p101-01, p101-03, p101-04, p102-01, p102-04, p102-05, p102-07, p72-01, p72-02, p72-05, p73-01]
+  - gemaakt: [w0015:2, w0268:4, w1143:4, w1313:1]
+verdieping_zinnen:
   - context: "the-aorist"
   - context: "modal-preverbal-clitics"
-kernwoorden: auto
+kernwoorden: [aḏ, ɣa, xaḏ, aaggʷeḥ, ggenfa, as, ṛaḥ, ṯiwecca, seḵsu, lmakla]
 status: af
 ---
-Voor "ik zal…", "ik ga…" en "moge het…" heeft Tarifit één klein woord: `ad`, gevolgd door de aorist — de basisvorm uit les 07.
+Voor de toekomst gebruik je `aḏ` vóór de basisstam: `aḏ yaaggʷeḥ` ("hij zal naar huis gaan"), `ṯiwecca aḏ yiři ḏ ssefṯ` ("morgen is het zaterdag").
 
-### De regel
+### `aḏ` verandert soms van vorm
 
-Zet `ad` vóór het vervoegde werkwoord in de aorist: `ad yaaggweh` — "hij zal naar huis gaan". Vóór een *t-* of *n-* smelt `ad` vaak af tot `a`: `ad teggenfa` wordt `a teggenfa` — "zij zal herstellen", en "laten we gaan" is `a naaḥet`.
+| Vorm | Wanneer? | Voorbeeld |
+| --- | --- | --- |
+| `aḏ` | voor ik, hij, zij (mv.) | `aḏ yaaggʷeḥ` ("hij zal naar huis gaan") |
+| `a` | voor *t-* of *n-* (jij, zij, wij, jullie) | `aḏ ṯeggenfa` → `a teggenfa` ("zij zal herstellen"), `a naaḥet` ("laten we gaan") |
+| `ɣa` | na een vraagwoord, of na "toen" / "wanneer" | `min ɣa negg` ("wat zullen we doen?") |
 
 ### Niet alleen toekomst
 
-`ad` betekent eigenlijk "nog niet gerealiseerd" — en dat dekt meer dan toekomst:
+`aḏ` gebruik je ook voor dingen die nog niet gebeurd zijn:
 
-- **Verwachting of mogelijkheid:** `a d-yas ɛad` — "hij zal komen (denk ik), hij zou kunnen komen"
-- **Doel ("om te / zodat"):** `tewv-asen ad arren ibawen` — "zij gaf ze, zodat zij bonen zouden planten"
-- **Na een vraagwoord wordt het `ɣa`:** `min ɣa negg` — "wat zullen we doen?"
+- **Verwachting of mogelijkheid:** `a d-yas ɛaḏ` ("hij zal wel komen")
+- **Na "willen":** `xseɣ aḏ cceɣ seḵsu` ("ik wil couscous eten")
+- **Doel ("zodat"):** `ṯewc-asen aḏ arren iḇawen` ("zij gaf ze zodat zij bonen zouden planten")
 
-### Meer zekerheid: *xa*
+### Zeker weten: `xa` / `xaḏ`
 
-Wil je een stelliger toekomst, gebruik dan `xa`: `xa d-yas ɛad` — "hij zal zeker komen", `xa tdu` — "zij zal (zeker) wegvliegen".
+Ben je heel zeker dat iets gaat gebeuren, dan gebruik je `xa` (ook `xaḏ`): `xa d-yas ɛaḏ` ("hij komt zeker"), `xa tḍu` ("zij zal zeker wegvliegen").
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

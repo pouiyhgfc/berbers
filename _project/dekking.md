@@ -9,11 +9,11 @@
 | 03 | wie-ben-ik | 15 | 15 | 0 | af | — |
 | 04 | klank-2 | 12 | 10 | 0 | af | — |
 | 05 | familie | 15 | 10 | 0 | af | — |
-| 06 | vervoeging | 22 | 2 | 0 | af | — |
-| 07 | aspect | 17 | 30 | 0 | af | — |
-| 08 | ad-toekomst | 21 | 21 | 0 | af | — |
-| 09 | qa-tugha | 29 | 33 | 0 | af | — |
-| 10 | aqqa-tyir | 14 | 12 | 0 | af | — |
+| 06 | vervoeging | 14 | 10 | 0 | af | — |
+| 07 | aspect | 14 | 11 | 0 | af | — |
+| 08 | ad-toekomst | 15 | 10 | 0 | af | — |
+| 09 | qa-tugha | 14 | 10 | 0 | af | — |
+| 10 | aqqa-tyir | 15 | 10 | 0 | af | — |
 | 11 | mannelijk-vrouwelijk | 15 | 10 | 0 | af | 12 |
 | 12 | meervoud | 15 | 10 | 0 | af | 11 |
 | 13 | staat | 14 | 11 | 0 | af | — |
@@ -52,10 +52,8 @@
 | adu-~-sadu-'under' | 24 |
 | aked-~-ak-'with-(comitative)' | 24 |
 | am-'like'-and-amecnaw-'like' | 24 |
-| aqqa-'presentative' | 10 |
 | ar-'until' | 24 |
 | assimilations-with-t-and-t | 35 |
-| ay-'here-you-are' | 10 |
 | back-consonants | 34 |
 | bound-pronouns | 25 |
 | bra-~-mbra-'without' | 24 |
@@ -63,7 +61,6 @@
 | clitic-fronting | 26 |
 | combined-derivations | 33 |
 | compound-prepositions | 24 |
-| conjugation | 06 |
 | content-questions | 21 |
 | coordination | 27 |
 | d-'and' | 27 |
@@ -88,7 +85,6 @@
 | labialized-consonants | 34 |
 | lack-of-spirantization-after-alveolar-nasals | 34 |
 | lack-of-spirantization-in-word-final-consonant-clusters | 34 |
-| modal-preverbal-clitics | 08 |
 | moveable-clitics | 26 |
 | n-'of' | 14 |
 | negative-constructions-with-ma | 22 |
@@ -104,7 +100,6 @@
 | pre-nominal-elements | 13 |
 | prepositional-relatives | 30 |
 | prepositions | 23 |
-| qa-'present-relevance' | 09 |
 | question-word-questions | 21 |
 | question-words-as-subordinators | 21 |
 | r-and-rr | 04 |
@@ -114,21 +109,16 @@
 | stops-and-spirantized-consonants | 34 |
 | subject-relatives | 30 |
 | temporal-subordination | 28 |
-| the-aorist | 08 |
 | the-causative-prefix-ss- | 32 |
 | the-deictic-clitic-d-'hither' | 25 |
-| the-imperfective | 07 |
 | the-middle-prefix-mm- | 33 |
 | the-negative-stem-forms-of-the-verb-and-negation-of-non-verbal-sentences | 22 |
 | the-passive-prefix-twa- | 33 |
-| the-perfective | 07 |
 | the-postverbal-negative-element-bu | 22 |
 | the-preverbal-negative-particles | 22 |
 | the-structure-of-the-noun-phrase | 11, 12 |
 | topicalization | 20 |
 | transitivity-and-valency | 32 |
-| tugha-'past' | 09 |
-| tyir-'it-seems' | 10 |
 | universal-quantifiers | 18 |
 | vowels | 02 |
 | x-'on' | 23 |

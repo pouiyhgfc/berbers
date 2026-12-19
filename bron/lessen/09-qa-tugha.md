@@ -2,38 +2,44 @@
 id: 09
 slug: qa-tugha
 blok: 2
-titel: "Nu en vroeger: qa en ṯuɣa"
-doel: "Heden benadrukken en over vroeger praten."
-grammatica: [s8-1, s8-2]
+titel: "Nu en vroeger: qa en tuɣa"
+titel_en: "Now and in the past: qa and tuɣa"
+doel: "Laten merken dat iets nu van belang is (qa) en vertellen over vroeger (tuɣa)."
+doel_en: "Show that something matters right now (qa) and talk about the past (tuɣa)."
+grammatica: [h10, h12]
 zinnen:
+  - ids: [p77-01, p106-06, p106-08, p107-01, p107-03, p77-02, p77-03, p77-04, p108-04, p108-09]
+  - gemaakt: [w0157:2, w1462:1, w1313:2, w0268:4]
+verdieping_zinnen:
   - context: "qa-'present-relevance'"
   - context: "tugha-'past'"
-kernwoorden: auto
+kernwoorden: [qa, tuɣa, řexxu, řexdenni, zzman, ṯiwecca, ḏiha, ṯaddaaṯ, ameddukeř, aɣaṛṛaf]
 status: af
 ---
-Twee kleine woorden die overal opduiken: `qa` maakt iets relevant voor nú, `tuɣa` zet het in vroeger.
+Twee korte woorden die je in bijna elk gesprek hoort: `qa` voor wat nu telt, en `tuɣa` voor vroeger.
 
-### *qa* — "huidige relevantie"
+### `qa`: dit is nu van belang
 
-`qa` gedraagt zich als een werkwoord zonder vervoeging: het neemt voornaamwoord-uitgangen, maar heeft geen aspectvormen. Drie hoofdgebruiken:
+1. **Waar iemand is:** `qa-ṯ ḏiha` ("hij is daarginds").
+2. **Nu bezig (met de nu-stam):** `ḇaḇa qa yeggua-d` ("mijn vader komt eraan").
+3. **Net gebeurd en nu van belang (met de verledenstam):** `qa iɛemmaa aɣaṛṛaf s waman` ("hij heeft de kruik met water gevuld").
 
-1. Zeggen waar iets of iemand is: `qa-t diha` — "hij is daarginds"
-2. Met imperfectief, voor "aan het … zijn": `baba qa yeggua-d` — "mijn vader komt eraan"
-3. Met perfectief, voor "net gebeurd en nú relevant": `qa iɛemmaa aɣarraf s waman` — "hij heeft de kruik met water gevuld"
+In een vraag met een vraagwoord laat je `qa` weg.
 
-> **Beperking** — `qa` kan niet in bijzinnen, niet na vraagwoorden en niet ontkend worden.
+### `tuɣa`: vroeger ("was" / "had")
 
-### `tuɣa` — "verleden"
+`tuɣa` zet de zin terug in de tijd: `tuɣa-ayi ḏi ṯaddaaṯ` ("ik was thuis"), `tuɣa-c ḏ ameddukeř inu` ("jij was vroeger mijn vriend"), `mani c-tuɣa?` ("waar ben je geweest?").
 
-`tuɣa` zet een toestand of situatie in het verleden, vaak met de bijklank "toen wel, nu niet meer": `tuɣa-c d ameddukeř inu` — "jij was vroeger mijn vriend"; `tuɣa-ayi di ṯaddaaṯ` — "ik was thuis"; `mani c-tuɣa?` — "waar ben je geweest?". Ontkend: `waa c-tuyi ca d ameddukeř inu` — "jij was mijn vriend niet".
+Zeg je dat iets **niet** zo was, dan verandert het einde van het woord in *-i*: `waa c-tuɣi ca ḏ ameddukeř inu` ("jij was mijn vriend niet").
 
-### Tijdwoorden om mee te combineren
+### Vier handige tijdwoorden
 
 - `řexxu` — nu
-- `řexḏenni` — toen, in die tijd
-- `zzman` — vroeger, in de oude tijd
+- `řexdenni` — toen, op dat moment
+- `zzman` — vroeger
 - `ṯiwecca` — morgen
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

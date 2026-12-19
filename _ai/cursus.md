@@ -437,48 +437,46 @@ Met les 3 maak je zo hele zinnen: `netta ḏ jeddi` ("hij is mijn opa"), `netta 
 - `ɛzizi` · oom (vaderskant) · mv: `ɛmumi ~ ɛwazizi` · A1 · familie & mensen
 - `ɛenti` · tante (vaderskant) · mv: `ɛwanti` · A1 · familie & mensen
 
-## Les 06 — De vervoeging: alle personen
+## Les 06 — Werkwoorden: wie doet het?
 
 *Blok 2 · Les 06 · af*
 
-Een werkwoord vervoegen voor ik t/m zij-mv.
+Een werkwoord vervoegen voor alle personen, van ik tot zij.
 
 ---
 
-boek p.48–50
+boek p.48
 
 Uitleg: Hoofdstuk 9 (uitleg.html#h9)
 
-Eén patroon, alle werkwoorden. Wie deze les kent, kan elk werkwoord in deze cursus vervoegen.
+Eén stukje vóór of achter de stam zegt wie het doet. Die stukjes zijn bij alle werkwoorden en in alle tijden hetzelfde.
 
-#### Eerst: hoe ziet een werkwoord eruit?
+#### De basisvorm in de woordenlijst
 
-In Nederlandse woordenboeken staat de infinitief ("zitten"); in Tarifit is de basisvorm de gebiedende wijs — de kale stam: `qqim` "zit!", `cc` "eet!", `ari` "schrijf!", `ru` "huil!". Vanuit die stam bouw je alle personen, met voorvoegsels én achtervoegsels — Nederlands plakt alleen achteraan, Tarifit gebruikt beide kanten.
+In de woordenlijst staat elk werkwoord als opdracht aan één persoon (de kale basisstam): `qqim` ("ga zitten!"), `cc` ("eet!"), `ari` ("schrijf!"), `ru` ("huil!").
 
-#### Het volledige patroon: zitten
+#### Alle personen bij `qqim` ("zitten")
 
-| Persoon | Vorm | Patroon |
+| Persoon | Vorm | Stukje ervoor / erachter |
 | --- | --- | --- |
-| ik | `qqimeɣ` | stam + `-eɣ` |
-| jij | `teqqimed` | t- + stam + -ed |
-| hij | `yeqqim` | y- + stam |
-| zij | `teqqim` | t- + stam |
-| wij | `neqqim` | n- + stam |
-| jullie (M/gemengd) | `teqqimem` | t- + stam + -em |
-| jullie (V) | `teqqiment` | t- + stam + -ent |
-| zij (M/gemengd) | `qqimen` | stam + -en |
-| zij (V) | `qqiment` | stam + -ent |
+| ik | `qqimeɣ` | `-eɣ` |
+| jij (man en vrouw) | `ṯeqqimeḏ` | `ṯe-` … -e `ḏ` |
+| hij | `yeqqim` | ye- |
+| zij | `ṯeqqim` | `ṯe-` |
+| wij | `neqqim` | ne- |
+| jullie (mannen) | `ṯeqqimem` | `ṯe-` … -em |
+| jullie (vrouwen) | `ṯeqqiment` | `ṯe-` … -ent |
+| zij (mannen) | `qqimen` | `-en` |
+| zij (vrouwen) | `qqiment` | -ent |
 
-#### Wat valt op?
+Ezelsbruggetje: `ɣ` = ik, y- = hij, `n` vooraan = wij, `n` achteraan = zij (meer personen).
 
-- "jij" krijgt een voorvoegsel én een achtervoegsel: t- … -ed.
-- "hij" en "zij" verschillen alleen in het voorvoegsel: y- tegenover t-.
-- De vrouwelijke meervoudsvormen ( -ent ) gebruik je alleen als de groep volledig uit vrouwen bestaat; is er één man bij, dan geldt de M-vorm — net als in het Frans.
-- Voor "laten we…" bestaat een eigen vorm: `neqqimet` — "laten we zitten".
+#### Handig om te weten
 
-> **Onthoud** — in de woordenlijst staat elk werkwoord als gebiedende wijs (de kale stam). Zie je een vervoegde vorm, pel dan de voor- en achtervoegsels eraf om de stam terug te vinden.
-
-#### conjugation
+- Vormen op -ent gebruik je alleen als de hele groep uit vrouwen bestaat.
+- "Laten we zitten" is `neqqimeṯ`.
+- Begint de stam met een klinker, dan vervalt de extra e vóór de stam: `yuḏef` ("hij ging naar binnen").
+- Komt er iets achter de stam, dan kan de hulp- e opschuiven: `cnef` ("rooster!") wordt `cenfeɣ` ("ik roosterde").
 
 | Tarifit | Nederlands |
 | --- | --- |
@@ -492,6 +490,22 @@ In Nederlandse woordenboeken staat de infinitief ("zitten"); in Tarifit is de ba
 | ṯeqqiment | jullie (vrouwen) zitten |
 | qqimen | zij (mannen) zitten |
 | qqiment | zij (vrouwen) zitten |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| mayemmi ṯxeḏmeḏ? | waarom heb je gewerkt? |
+| xeddmeɣ kuř nhaa | ik werk elke dag |
+| mayemmi ṯecciḏ? | waarom heb je gegeten? |
+| tetteɣ kuř nhaa | ik eet elke dag |
+
+#### Verdieping: Verdieping
+
+#### conjugation
+
+| Tarifit | Nederlands |
+| --- | --- |
 | neqqimeṯ | laten we zitten |
 | neqqiment | laten we zitten (vrouwen) |
 | yeqqimen | (die/dat) zit(ten) |
@@ -508,13 +522,21 @@ In Nederlandse woordenboeken staat de infinitief ("zitten"); in Tarifit is de ba
 #### Kernwoorden
 
 - `qqim` · zitten, blijven · A1 · handelingen
+- `xḏem` · werken · A1 · werk & beroep & ambacht
+- `cc` · eten · A1 · eten & drinken
+- `su` · drinken · A1 · eten & drinken
+- `ari` · schrijven · A1 · taal & school & communicatie
+- `ru` · huilen · A1 · gevoel & denken
+- `aḏef` · binnengaan · A2 · handelingen
 - `cnef` · roosteren, grillen · ook: `ccwa` · B1 · eten & drinken
+- `aaweř` · vluchten · B1 · handelingen
+- `ḵsi` · optillen, pakken · ook: `csi / ysi` · A1 · handelingen
 
-## Les 07 — Afgerond of bezig: perfectief & imperfectief
+## Les 07 — Gebeurd of bezig: verleden en nu-stam
 
 *Blok 2 · Les 07 · af*
 
-Zeggen of iets gebeurd is of aan de gang is.
+Met de juiste werkwoordsstam zeggen of iets gebeurd is, nu bezig is of steeds gebeurt.
 
 ---
 
@@ -522,136 +544,151 @@ boek p.103–105
 
 Uitleg: Hoofdstuk 10 (uitleg.html#h10)
 
-Het grootste verschil met het Nederlands: Tarifit-werkwoorden draaien niet om wanneer iets gebeurt (tijd), maar om hoe de handeling ervoor staat (aspect). Eenmaal begrepen, klopt ineens alles.
+Elk werkwoord heeft een paar stammen. Met de juiste stam laat je zien of iets al gebeurd is, nu gebeurt of nog komt; de persoonsstukjes uit les 6 blijven gelijk.
 
-#### Tijd vs. aspect
+#### De drie hoofdstammen
 
-Nederlands kiest tussen verleden, heden en toekomst. Tarifit kiest tussen:
-
-| Aspect | Wanneer gebruik je 'm? |
+| Stam | Wanneer gebruik je hem? |
 | --- | --- |
-| Perfectief (afgerond) | afgeronde handelingen en geldende toestanden |
-| Imperfectief (lopend) | gewoontes, lopende en herhaalde handelingen |
-| Aorist (basis) | met het partikel `ad` voor "nog niet gebeurd" — zie les 08 |
+| basisstam | bij een opdracht, en in de toekomst met `aḏ` (zie les 8) |
+| verledenstam | als iets al gebeurd is, of bij een toestand |
+| nu-stam | als iets nu bezig is, of steeds weer gebeurt (gewoonte) |
 
-Daarnaast hebben veel werkwoorden aparte negatieve stamvormen — die komen in les 22.
+#### Verledenstam: gebeurd, of zo is het
 
-#### Perfectief: afgerond, of "zo is het"
+De verledenstam gebruik je voor iets dat klaar is, en ook voor toestanden die nu gelden: `Mřič ṯuḏes` ("Melilla is dichtbij"), `iɛemmaa uɣaṛṛaf s waman` ("de kruik is vol water"). Ook "weten" ( `ssen` ) en "willen" ( `xs` ) staan in de verledenstam, alsof je zegt: ik heb het geleerd, dus nu weet ik het.
 
-`iɛemmaa aɣarraf s waman` betekent "hij vulde de kruik met water" — een afgeronde handeling. Maar bij toestanden beschrijft de perfectief hoe iets ís: `Mřič tudes` — "Melilla is dichtbij", en `iɛemmaa uɣarraf s waman` — "de kruik is vol water". Afgeronde handeling óf geldend resultaat: dat is de kern.
+#### Nu-stam: bezig of een gewoonte
 
-#### Imperfectief: gewoonte en bezig zijn
+De nu-stam gebruik je voor gewoontes en voor wat bezig is: `ijjen yetkeyyaf ssbasa` ("iemand rookt gewoonlijk hasjpijpen"), `min ḏa tteggeḏ?` ("wat doe je hier?"). Je herkent hem vaak aan een t- vooraan of een dubbele letter in het midden:
 
-De imperfectief heeft vaak een eigen stamvorm (met verdubbeling of een t -voorvoegsel): `ijjen yetkeyyaf ssbasa` — "iemand rookt gewoonlijk hasjpijpen". Ook herhaling hoort hier: verhalen rijgen imperfectieven aaneen als `yeggua yeggua yetseqsa` — "hij ging en ging en vroeg".
+- `ṯeggiḏ` ("je deed") ↔ `teggeɣ` ("ik doe elke dag")
+- `ṯeqqimeḏ` ("je zat") ↔ `tɣimiɣ` ("ik zit elke dag")
 
-> **Eerlijk gezegd** — de imperfectief-stam is het meest onregelmatige stuk van de taal. Er zijn patronen, maar geen sluitende regel. Leer per werkwoord de vormen samen, zoals je in het Engels go/went/gone als drieling leert.
+> **Tip** — De nu-stam kun je niet altijd voorspellen. Kijk hem bij een nieuw werkwoord meteen even na in de woordenlijst.
+
+| Tarifit | Nederlands |
+| --- | --- |
+| ijjen yetkeyyaf ssbasa | iemand rookt gewoonlijk (l) hasjpijpen |
+| amenni yeggua yeggua yeggua yetseqsa yetseqsa | zo ging hij (l) en ging (l) en ging (l) en vroeg (l) en vroeg (l) |
+| qa ḇaḇa qa iteddez ari, aqzin qa yetzu | (qa) mijn vader is espartogras aan het stampen (qa l) en de hond is aan het blaffen (qa l) |
+| min ḏa tteggeḏ? | wat doe je (l) hier? |
+| yeḇḏa usaaḏun nnes itett-it | zijn muildier begon het te eten (l) |
+| ijjen nnhaa yenna-as yinsi i wuccen | op een dag zei Egel (P) tegen Jakhals |
+| iɛemmaa uɣaṛṛaf s waman | hij vulde [P] de kruik met water |
+| Mřič ṯuḏes | Melilla is dichtbij [P] |
+| iɛemmaa uɣaṛṛaf s waman | de kruik is vol water |
+| mařa ṯeggiḏ-ṯen a ḏac-wceɣ yeǧi | als je ze uitvoert (P) (nl. bepaalde opdrachten), zal ik je mijn dochter geven (ad + A) |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| mayemmi ṯeqqimeḏ? | waarom heb je gezeten? |
+| tɣimiɣ kuř nhaa | ik zit elke dag |
+| mayemmi ṯeggiḏ? | waarom heb je gedaan? |
+| teggeɣ kuř nhaa | ik doe elke dag |
+
+#### Verdieping: Verdieping
 
 #### the imperfective
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ijjen yetkeyyaf ssbasa | iemand rookt gewoonlijk (l) hasjpijpen |
 | asřem xmi yetmetta ḏi řeḇḥaa, ineṭṭar-iṯ-id řeḇḥaa | een vis, wanneer hij sterft (l) in de zee, gooit de zee (l) hem eruit (op het land) |
 | a kic d-iřeḥḥeg jjenn itegg qaɛ mayen ṯexseḏ | een geest zal naar buiten komen (ad + A) naar jou die (l) alles doet wat je wilt |
 | yetqeǧaḇ i ṯeḥramin uřa ḏ icten ma ṯus-az-d | hij paste (de schoen) (l) bij de meisjes (één voor één), maar hij paste (P) geen van hen |
 | a ḏac-ntic min zi ɣa ṯɛiceḏ | wij zullen je altijd geven (l) waarvan je zult leven (ad + A) |
-| amenni yeggua yeggua yeggua yetseqsa yetseqsa | zo ging hij (l) en ging (l) en ging (l) en vroeg (l) en vroeg (l) |
 | aḏ gguan aḏ gguan aḏ gguan | zij gingen (ad+1) en gingen (ad+1) en gingen (ad+1) (keer op keer) |
-| qa ḇaḇa qa iteddez ari, aqzin qa yetzu | (qa) mijn vader is espartogras aan het stampen (qa l) en de hond is aan het blaffen (qa l) |
-| min ḏa tteggeḏ? | wat doe je (l) hier? |
-| yeḇḏa usaaḏun nnes itett-it | zijn muildier begon het te eten (l) |
 | yeqqim yeccaṯ-iṯ itazzeř xas | hij begon hem te slaan (l) en achter hem aan te rennen (l) (en ging hier een tijdje mee door) |
 
 #### the perfective
 
 | Tarifit | Nederlands |
 | --- | --- |
-| ijjen nnhaa yenna-as yinsi i wuccen | op een dag zei Egel (P) tegen Jakhals |
-| iɛemmaa uɣaṛṛaf s waman | hij vulde [P] de kruik met water |
-| Mřič ṯuḏes | Melilla is dichtbij [P] |
-| iɛemmaa uɣaṛṛaf s waman | de kruik is vol water |
-| mařa ṯeggiḏ-ṯen a ḏac-wceɣ yeǧi | als je ze uitvoert (P) (nl. bepaalde opdrachten), zal ik je mijn dochter geven (ad + A) |
 | mři ṯeɣṛiḏ iři ṯufiḏ řxeḏmeṯ ṯesḇeḥ | als je gestudeerd had (P), zou je een goede baan gevonden hebben (P) |
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `amenni` · zo, op die manier · A1 · functiewoorden
+- `gg` · doen, maken, lijken op · A1 · handelingen
+- `wc` · geven · A1 · handelingen
+- `ini` · zeggen · A1 · taal & school & communicatie
+- `ssen` · weten, kennen · A1 · gevoel & denken
+- `xs` · willen, houden van · A1 · gevoel & denken
+- `aḏes` · dichtbij zijn · A1 · plaats & richting & geografie
+- `ɛemmaa` · vullen · A1 · eigenschappen & kleuren
+- `aɣaṛṛaf` · waterkan · mv: `iɣaṛṛafen` · B1 · huis & huishouden
 - `aqzin` · hond · mv: `iqzinen` · A1 · dieren
-- `ari` · schrijven · A1 · taal & school & communicatie
 - `asřem` · vis · mv: `iseřman` · A1 · dieren
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `ict` · één (v) · ook: `icten` · A1 · getallen & hoeveelheid
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-- `maǧa` · als · ook: `mařa` · A1 · functiewoorden
-- `uřa` · ook, ook niet (+ ḏ) · ook: `rented` · A1 · functiewoorden
-- `yeǧi` · dochter · mv: `issi` · A1 · familie & mensen
-- `zi` · van, uit, vanaf · ook: `zzi / zeg / zegg / zeggʷ / zzay-` · A1 · functiewoorden
-- `řeḇḥaa` · zee · mv: `řeḇḥuṛaṯ` · A1 · natuur & weer
-- `řxeḏmeṯ` · werk · mv: `řexḏayem` · A1 · werk & beroep & ambacht
+- `asaaḏun` · muildier · mv: `isaaḏan` · B2 · dieren
 
-- `ḇaḇa` · vader · mv: `iḇaḇaṯen` · A1 · familie & mensen
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏa` · hier · ook: `ḏanita / ḏaniti` · A1 · plaats & richting & geografie
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `i` · aan, voor · A2 · functiewoorden
-- `iři` · zijn · A2 · overig
-- `nnhaa` · dag · mv: `nnhuṛa ~ ussan` · A2 · tijd
-- `xemmi` · wanneer, als · ook: `xemminni / xmi / xminni` · A2 · functiewoorden
-- `jjenn` · geest, djinn · mv: `jjnun` · B1 · religie & leven-dood
-- `mři` · als (onwerkelijk) · B1 · functiewoorden
-- `Mřič` · Melilla · B1 · plaats & richting & geografie
-- `qaɛ` · helemaal · B1 · functiewoorden
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
-
-## Les 08 — Toekomst en wens: ad + aorist
+## Les 08 — Straks en zeker weten: aḏ, ɣa en xa
 
 *Blok 2 · Les 08 · af*
 
-Zeggen wat je gaat doen of wilt dat gebeurt.
+Zeggen wat er gaat gebeuren, wat je wilt doen en hoe zeker het is.
 
 ---
 
-boek p.72–103
+boek p.72–102
 
 Uitleg: Hoofdstuk 10 (uitleg.html#h10)
 
-Voor "ik zal…", "ik ga…" en "moge het…" heeft Tarifit één klein woord: `ad`, gevolgd door de aorist — de basisvorm uit les 07.
+Voor de toekomst gebruik je `aḏ` vóór de basisstam: `aḏ yaaggʷeḥ` ("hij zal naar huis gaan"), `ṯiwecca aḏ yiři ḏ ssefṯ` ("morgen is het zaterdag").
 
-#### De regel
+#### `aḏ` verandert soms van vorm
 
-Zet `ad` vóór het vervoegde werkwoord in de aorist: `ad yaaggweh` — "hij zal naar huis gaan". Vóór een t- of n- smelt `ad` vaak af tot `a`: `ad teggenfa` wordt `a teggenfa` — "zij zal herstellen", en "laten we gaan" is `a naaḥet`.
+| Vorm | Wanneer? | Voorbeeld |
+| --- | --- | --- |
+| `aḏ` | voor ik, hij, zij (mv.) | `aḏ yaaggʷeḥ` ("hij zal naar huis gaan") |
+| `a` | voor t- of n- (jij, zij, wij, jullie) | `aḏ ṯeggenfa` → `a teggenfa` ("zij zal herstellen"), `a naaḥet` ("laten we gaan") |
+| `ɣa` | na een vraagwoord, of na "toen" / "wanneer" | `min ɣa negg` ("wat zullen we doen?") |
 
 #### Niet alleen toekomst
 
-`ad` betekent eigenlijk "nog niet gerealiseerd" — en dat dekt meer dan toekomst:
+`aḏ` gebruik je ook voor dingen die nog niet gebeurd zijn:
 
-- Verwachting of mogelijkheid: `a d-yas ɛad` — "hij zal komen (denk ik), hij zou kunnen komen"
-- Doel ("om te / zodat"): `tewv-asen ad arren ibawen` — "zij gaf ze, zodat zij bonen zouden planten"
-- Na een vraagwoord wordt het `ɣa`: `min ɣa negg` — "wat zullen we doen?"
+- Verwachting of mogelijkheid: `a d-yas ɛaḏ` ("hij zal wel komen")
+- Na "willen": `xseɣ aḏ cceɣ seḵsu` ("ik wil couscous eten")
+- Doel ("zodat"): `ṯewc-asen aḏ arren iḇawen` ("zij gaf ze zodat zij bonen zouden planten")
 
-#### Meer zekerheid: xa
+#### Zeker weten: `xa` / `xaḏ`
 
-Wil je een stelliger toekomst, gebruik dan `xa`: `xa d-yas ɛad` — "hij zal zeker komen", `xa tdu` — "zij zal (zeker) wegvliegen".
+Ben je heel zeker dat iets gaat gebeuren, dan gebruik je `xa` (ook `xaḏ` ): `xa d-yas ɛaḏ` ("hij komt zeker"), `xa tḍu` ("zij zal zeker wegvliegen").
+
+| Tarifit | Nederlands |
+| --- | --- |
+| aḏ yaaggʷeḥ | hij zal naar huis gaan, hij zou naar huis kunnen gaan, hij zou naar huis moeten gaan |
+| aḏ ṯeggenfa > a teggenfa | zij zal herstellen |
+| min ɣa negg | wat zullen we doen? |
+| xa tḍu | zij zal (zeker) wegvliegen |
+| aḏef-d | kom binnen! |
+| a d-yas ɛaḏ | hij zal komen (denk ik), hij zou kunnen komen |
+| xa d-yas ɛaḏ | hij zal zeker / ongetwijfeld komen |
+| ṯiwecca aḏ yiři ḏ ssefṯ | morgen is het zaterdag |
+| uḍaabbi a d-yas | hij zal waarschijnlijk komen |
+| ṯewc-asen aḏ arren iḇawen | zij gaf ze zodat zij bonen zouden planten (ad + A) (d.w.z. zij gaf hun bonen die zij moesten planten) |
+| a naaḥet | laten we gaan |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| ṯiwecca aḏ aaggʷḥeɣ | morgen ga ik naar huis gaan |
+| ṯiwecca aḏ aseɣ | morgen ga ik komen |
+| ṯiwecca aḏ ṛaḥeɣ | morgen ga ik gaan |
+| xseɣ aḏ cceɣ seḵsu | ik wil couscous eten |
+
+#### Verdieping: Verdieping
 
 #### the aorist
 
 | Tarifit | Nederlands |
 | --- | --- |
-| aḏef-d | kom binnen! |
 | gg ixef nnem ṯheřceḏ, ṯeẓẓřeḏ ḏi ṯmuaṯ, ṯeggeḏ ijjen ṯẓewḍa ḏayes řḥenni | doe alsof je ziek bent, ga op de grond liggen, en zet een bord met henna neer |
-| a d-yas ɛaḏ | hij zal komen (denk ik), hij zou kunnen komen |
-| xa d-yas ɛaḏ | hij zal zeker / ongetwijfeld komen |
-| ṯiwecca aḏ yiři ḏ ssefṯ | morgen is het zaterdag |
 | ḏi yum-lqiyama, aḏ yeḥkem aṛṛebbi x yewḏan | op de Oordeelsdag zal de Heer over de mensen oordelen |
 | a d-yas ɛaḏ | hij zal komen, hij zou kunnen komen |
-| uḍaabbi a d-yas | hij zal waarschijnlijk komen |
-| ṯewc-asen aḏ arren iḇawen | zij gaf ze zodat zij bonen zouden planten (ad + A) (d.w.z. zij gaf hun bonen die zij moesten planten) |
 | teggen řfaxaa ḇac aḏ sseŋwen lmakla | zij legden houtskool neer om (has) eten te koken (ad + A) |
-| a naaḥet | laten we gaan |
 | aḏ aazun x yemma-ṯsen aḏ sseqsan | zij zochten (de hele tijd) (ad + A) naar hun moeder, zij vroegen (de hele tijd) (ad + A) |
 | itawi ṯixsi-nni a t-yessiḏef, a t-id-yarr | hij bracht (l) de hele tijd het(zelfde) schaap, hij liet (ad + A) het naar binnen en bracht (ad + A) het terug |
 | umi ɣa yemɣaa iqess-ayi ifassen | toen hij groot geworden was (ad + A), sneed hij mijn handen af |
@@ -660,91 +697,94 @@ Wil je een stelliger toekomst, gebruik dan `xa`: `xa d-yas ɛad` — "hij zal ze
 
 | Tarifit | Nederlands |
 | --- | --- |
-| aḏ yaaggʷeḥ | hij zal naar huis gaan, hij zou naar huis kunnen gaan, hij zou naar huis moeten gaan |
-| aḏ ṯeggenfa > a teggenfa | zij zal herstellen |
 | a ṯ-yesgenfa | hij zal hem genezen |
 | a c-yesgenfa | hij zal jou genezen |
-| min ɣa negg | wat zullen we doen? |
 | umi ɣa yemmeṯ... | toen hij gestorven was... |
-| xa tḍu | zij zal (zeker) wegvliegen |
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
 - `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `gg` · doen, maken, lijken op · A1 · handelingen
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `ixef` · zelf · A1 · functiewoorden
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-- `nnec` · jouw · ook: `nnem` · A1 · functiewoorden
-- `umi` · aan wie · A1 · functiewoorden
-- `x` · op · ook: `xef / xaf-` · A1 · functiewoorden
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `ṯiwecca` · morgen · A1 · tijd
-- `aṛṛebbi` · God, de Heer · A2 · religie & leven-dood
-- `lmakla` · eten · A2 · eten & drinken
-- `xaḏ` · zeker zullen · ook: `xa` · A2 · functiewoorden
-
-- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
-- `řfaxaa` · houtskool · B1 · natuur & weer
 - `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ḇac` · zodat, om te · B1 · functiewoorden
-- `yawm-lqiyyama` · Oordeelsdag · ook: `yum-lqiyama` · B2 · religie & leven-dood
-- `řḥenni` · henna · B2 · kleding & sieraad
+- `xaḏ` · zeker zullen · ook: `xa` · A2 · functiewoorden
+- `aaggʷeḥ` · naar huis gaan · A2 · handelingen
+- `ggenfa` · genezen · B1 · gezondheid
+- `as` · komen (met d hierheen: yus-d) · A1 · handelingen
+- `ṛaḥ` · gaan · A1 · handelingen
+- `ṯiwecca` · morgen · A1 · tijd
+- `seḵsu` · couscous · ook: `seysu` · A2 · eten & drinken
+- `lmakla` · eten · A2 · eten & drinken
 
-## Les 09 — Nu en vroeger: qa en ṯuɣa
+## Les 09 — Nu en vroeger: qa en tuɣa
 
 *Blok 2 · Les 09 · af*
 
-Heden benadrukken en over vroeger praten.
+Laten merken dat iets nu van belang is (qa) en vertellen over vroeger (tuɣa).
 
 ---
 
 boek p.77–108
 
-Uitleg: Hoofdstuk 10 (uitleg.html#h10)
+Uitleg: Hoofdstuk 10 (uitleg.html#h10) · Hoofdstuk 12 (uitleg.html#h12)
 
-Twee kleine woorden die overal opduiken: `qa` maakt iets relevant voor nú, `tuɣa` zet het in vroeger.
+Twee korte woorden die je in bijna elk gesprek hoort: `qa` voor wat nu telt, en `tuɣa` voor vroeger.
 
-#### qa — "huidige relevantie"
+#### `qa`: dit is nu van belang
 
-`qa` gedraagt zich als een werkwoord zonder vervoeging: het neemt voornaamwoord-uitgangen, maar heeft geen aspectvormen. Drie hoofdgebruiken:
+1. Waar iemand is: `qa-ṯ ḏiha` ("hij is daarginds").
+2. Nu bezig (met de nu-stam): `ḇaḇa qa yeggua-d` ("mijn vader komt eraan").
+3. Net gebeurd en nu van belang (met de verledenstam): `qa iɛemmaa aɣaṛṛaf s waman` ("hij heeft de kruik met water gevuld").
 
-1. Zeggen waar iets of iemand is: `qa-t diha` — "hij is daarginds"
-2. Met imperfectief, voor "aan het … zijn": `baba qa yeggua-d` — "mijn vader komt eraan"
-3. Met perfectief, voor "net gebeurd en nú relevant": `qa iɛemmaa aɣarraf s waman` — "hij heeft de kruik met water gevuld"
+In een vraag met een vraagwoord laat je `qa` weg.
 
-> **Beperking** — `qa` kan niet in bijzinnen, niet na vraagwoorden en niet ontkend worden.
+#### `tuɣa`: vroeger ("was" / "had")
 
-#### `tuɣa` — "verleden"
+`tuɣa` zet de zin terug in de tijd: `tuɣa-ayi ḏi ṯaddaaṯ` ("ik was thuis"), `tuɣa-c ḏ ameddukeř inu` ("jij was vroeger mijn vriend"), `mani c-tuɣa?` ("waar ben je geweest?").
 
-`tuɣa` zet een toestand of situatie in het verleden, vaak met de bijklank "toen wel, nu niet meer": `tuɣa-c d ameddukeř inu` — "jij was vroeger mijn vriend"; `tuɣa-ayi di ṯaddaaṯ` — "ik was thuis"; `mani c-tuɣa?` — "waar ben je geweest?". Ontkend: `waa c-tuyi ca d ameddukeř inu` — "jij was mijn vriend niet".
+Zeg je dat iets niet zo was, dan verandert het einde van het woord in -i: `waa c-tuɣi ca ḏ ameddukeř inu` ("jij was mijn vriend niet").
 
-#### Tijdwoorden om mee te combineren
+#### Vier handige tijdwoorden
 
 - `řexxu` — nu
-- `řexḏenni` — toen, in die tijd
-- `zzman` — vroeger, in de oude tijd
+- `řexdenni` — toen, op dat moment
+- `zzman` — vroeger
 - `ṯiwecca` — morgen
+
+| Tarifit | Nederlands |
+| --- | --- |
+| qa-ṯ ḏiha | hij is daarginds |
+| tuɣa-c ḏ ameddukeř inu | jij was vroeger mijn vriend |
+| mani c-tuɣa? | waar ben je geweest? |
+| waa c-tuɣi ca ḏ ameddukeř inu | jij was mijn vriend niet |
+| ḇaḇa qa yeggua-d | mijn vader komt eraan |
+| qa iɛemmaa aɣaṛṛaf s waman | hij heeft [qa P] de kruik met water gevuld |
+| Mřič qa ṯuḏes | Melilla is dichtbij |
+| qa waa ssineɣ ca | ik weet het (echt) niet |
+| tuɣa-ayi ḏi ṯaddaaṯ | ik was thuis |
+| tuɣa waa yessin | hij wist het niet |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| mani yeǧa ameddukeř? | waar is de vriend? |
+| sɣiɣ ṯaddaaṯ | ik heb een huis gekocht |
+| sɣiɣ seḵsu | ik heb couscous gekocht |
+| ṯiwecca aḏ aseɣ | morgen ga ik komen |
+
+#### Verdieping: Verdieping
 
 #### qa 'present relevance'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| qa-ṯ ḏiha | hij is daarginds |
 | aaweř, qa a d-yas ḇaḇa, qa a c-ineɣ | vlucht! mijn vader zal komen [qa ad + A] en hij zal je doden [qa ad + A]! |
 | qa a taaḥeḏ ɣaa ḇaṛṛa | pas op met naar buiten gaan!, ga niet naar buiten! |
 | qa aḏ iṛaḥ ɣaa ḇaṛṛa | pas op dat hij niet naar buiten gaat! |
 | qa a tṛaḥeḏ! | ga niet! |
 | qa a tṛaḥeḏ a t-tafeḏ ḏinni | je zal gaan, en hem daar vinden |
-| ḇaḇa qa yeggua-d | mijn vader komt eraan |
 | qa yetṣeḍḍaɛ-aneɣ | hij stoort ons altijd (l) (en dat zorgt ervoor dat ik actie onderneem) |
-| qa iɛemmaa aɣaṛṛaf s waman | hij heeft [qa P] de kruik met water gevuld |
 | qa yenna-am ujeǧiḏ | de koning heeft [qa P] je verteld... |
-| Mřič qa ṯuḏes | Melilla is dichtbij |
 | ṯamẓa qa waa ttwiři, ṭṭřam | de menseneetster kon niet zien [dit verklaart de situatie en is dus direct relevant voor de luisteraar], het was donker |
-| qa waa ssineɣ ca | ik weet het (echt) niet |
 | qa tuɣa-yen ɣaam | jij had ze vroeger (lett. vroeger waren ze bij jou) |
 | neccin qa netɛic ḏi hulanḍa | wij, (qa) wij wonen in Nederland |
 | qa azyen ujenna yewḍa-d | (qa) de helft van de hemel is naar beneden gevallen |
@@ -754,61 +794,32 @@ Twee kleine woorden die overal opduiken: `qa` maakt iets relevant voor nú, `tu�
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tuɣa-c ḏ ameddukeř inu | jij was vroeger mijn vriend |
-| mani c-tuɣa? | waar ben je geweest? |
-| waa c-tuɣi ca ḏ ameddukeř inu | jij was mijn vriend niet |
 | zzman tuɣa ṯnayen n ḍuṛu ṯsekkʷa | vroeger was een dirham (lett. twee douro) veel waard |
 | itaaḥ ɣaa ṯuaṯuṯ-enni tuɣa yarra | hij ging vroeger naar de vijgenboom die hij (eerder) geplant had |
 | tuɣa-ṯ ḏ ameddukeř inu | hij was vroeger mijn vriend (maar is dat niet meer, bv. omdat hij overleden is) |
-| tuɣa-ayi ḏi ṯaddaaṯ | ik was thuis |
 | ṯinin, tuɣa sswejḏent seḵsu | die (vrouwen), (tugha) zij hadden couscous klaargemaakt |
 | maɛlik c-tuɣa ḏ uma... | als jij mijn broer geweest was... |
 | mani c-tuɣa? | waar was jij? |
 | xzaa mamec ḏaɣ-tuɣa yeqqaa | kijk wat hij vroeger tegen ons zei! |
-| tuɣa waa yessin | hij wist het niet |
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `ameddukeř` · vriend · mv: `imeddukař` · A1 · familie & mensen
-- `azyen` · helft, half · A1 · getallen & hoeveelheid
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `Hulanḍa` · Nederland · A1 · plaats & richting & geografie
-- `mamec` · hoe · ook: `mammec` · A1 · functiewoorden
-- `mani` · waar · A1 · functiewoorden
-- `n` · van · A1 · functiewoorden
-- `neccin` · wij · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `xzaa` · kijken · A1 · lichaam
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
-- `ḇaḇa` · vader · mv: `iḇaḇaṯen` · A1 · familie & mensen
-- `ḇaṛṛa` · buiten · A1 · plaats & richting & geografie
-
-- `ḍuṛu` · halve dirham · mv: `iḍuṛuṯen` · A1 · getallen & hoeveelheid
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `ḏin` · daar · ook: `ḏinni` · A1 · plaats & richting & geografie
-- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
-- `ṯnayen` · twee · A1 · getallen & hoeveelheid
-- `inu` · mijn · A2 · functiewoorden
-- `seḵsu` · couscous · ook: `seysu` · A2 · eten & drinken
-- `uma` · broer · mv: `ayeṯma ~ awmaṯen` · A2 · familie & mensen
-- `ḏiha` · daar · A2 · functiewoorden
-- `aaweř` · vluchten · B1 · handelingen
-- `aɣaṛṛaf` · waterkan · mv: `iɣaṛṛafen` · B1 · huis & huishouden
-- `Mřič` · Melilla · B1 · plaats & richting & geografie
-- `ṭṭřam` · duisternis · ook: `ḥḏeq` · B1 · natuur & weer
 - `qa` · (nu van belang), namelijk · B2 · functiewoorden
 - `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `řexxu` · nu · A1 · tijd
+- `řexdenni` · toen, op dat moment · A1 · functiewoorden
 - `zzman` · vroeger, verleden · B2 · tijd
-- `ṯamẓa` · vrouwelijk monster, heks · mv: `ṯamẓiwin` · B2 · religie & leven-dood
+- `ṯiwecca` · morgen · A1 · tijd
+- `ḏiha` · daar · A2 · functiewoorden
+- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
+- `ameddukeř` · vriend · mv: `imeddukař` · A1 · familie & mensen
+- `aɣaṛṛaf` · waterkan · mv: `iɣaṛṛafen` · B1 · huis & huishouden
 
-## Les 10 — Kijk! Lijkt! Alsjeblieft: aqqa, tɣiř, aɣ
+## Les 10 — Kijk! Ik dacht… Alsjeblieft: aqqa, tɣiř en aɣ-
 
 *Blok 2 · Les 10 · af*
 
-Presenteren, schijnen en aanreiken.
+Iets aanwijzen (aqqa), zeggen wat je dacht (tɣiř) en iets aangeven (aɣ-).
 
 ---
 
@@ -816,63 +827,69 @@ boek p.78–79
 
 Uitleg: Hoofdstuk 12 (uitleg.html#h12)
 
-Drie presenteer-woordjes: iets aanwijzen ( `aqqa` ), zeggen hoe iets lijkt ( `tɣiř` ), en iets aanreiken ( `aɣ` ). Ze vervoegen niet, maar nemen wél voornaamwoord-uitgangen — vergelijk het Franse voici: geen werkwoord, en toch le voici "hier is hij".
+Drie korte aanwijs- en gevoelswoordjes. Je vervoegt ze niet als gewone werkwoorden, maar je plakt er wel een kort persoonsstukje aan vast.
 
-#### aqqa — "kijk, hier is…"
+#### `aqqa`: kijk, hier is…
 
-Om iets of iemand te presenteren: `aqqa ṯxaḏent` — "hier is de ring". Met uitgang: `aqq-et` "hier is het", `aqq-ayi` "hier ben ik", `aqq-awem-t` "hier is het voor jou". Vaak met `ha` "kijk!" ervoor: `necc, ha aqq-ayi` — "wat mij betreft: kijk, hier ben ik!"
+Om iets aan te wijzen: `aqqa ṯxaḏent` ("hier is de ring"), `aqqa fus inu` ("dit is mijn hand"). Met een persoon erachter wordt het iets korter: `aqq-et` ("hier is het"), `aqq-awem-t` ("hier is het voor jou"), `necc, ha aqq-ayi` ("kijk, hier ben ik!").
 
-#### `tɣiř` — "het lijkt (mij)"
+#### `tɣiř`: ik dacht, het leek mij
 
-Altijd met een meewerkend-voorwerp-uitgang — het lijkt aan iemand: `tɣiř-ayi d sseḥḥ` — "ik dacht dat het waar was" (letterlijk: "het leek mij de waarheid"); `tɣiř-asen temmut` — "zij dachten dat zij gestorven was".
+Hier plak je achter wie iets dacht ("aan mij", "aan hen"): `tɣiř-ayi ḏ ṣṣeḥḥ` ("ik dacht dat het waar was"), `tɣiř-asen ṯemmuṯ` ("zij dachten dat zij gestorven was"). Ontkend: `waa ḏayi-tɣiř ḇu ḏ ṣṣeḥḥ` ("ik dacht niet dat het waar was").
 
-#### `aɣ` — "hier, pak aan"
+#### `aɣ-`: alsjeblieft, pak aan
 
-Bij het overhandigen van iets, ook altijd met meewerkend voorwerp: `aɣ-am` — "hier heb je het!"
-
-#### aqqa 'presentative'
+Dit gebruik je als je iemand iets overhandigt: `aɣ-am` ("hier heb je het!").
 
 | Tarifit | Nederlands |
 | --- | --- |
 | aqqa ṯxaḏent | hier is de ring |
 | aqq-et | hier is het |
-| yumayen aqq-et ḏa ttett | sinds twee dagen is zij hier en eet |
 | aqq-awem ṯxaḏent | hier is een ring voor jou |
 | aqq-awem-t | hier is het voor jou |
 | aqqa řexxu ṯfaq-ed | kijk! nu is zij wakker geworden |
 | necc, ha aqq-ayi | wat mij betreft, kijk, hier ben ik! |
+| tɣiř-asen ṯemmuṯ | zij dachten dat zij gestorven was (lett. het leek hun dat zij gestorven was) |
+| tɣiř-ayi ḏ ṣṣeḥḥ | ik dacht dat het waar was (lett. het leek mij dat het de waarheid was) |
+| waa ḏayi-tɣiř ḇu ḏ ṣṣeḥḥ | ik dacht niet dat het waar was |
+| tɣiřeɣ ḏ ṣṣeḥḥ | ik dacht dat het waar was |
+| aɣ-am | hier ben je! |
+| aɣ-am | hier heb je het! |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| aqqa fus inu | dit is mijn hand |
+| aqqa azeǧif inu | dit is mijn hoofd |
+| aqqa ḍaḍ inu | dit is mijn vinger |
+
+#### Verdieping: Verdieping
+
+#### aqqa 'presentative'
+
+| Tarifit | Nederlands |
+| --- | --- |
+| yumayen aqq-et ḏa ttett | sinds twee dagen is zij hier en eet |
 
 #### tyir 'it seems'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| tɣiř-asen ṯemmuṯ | zij dachten dat zij gestorven was (lett. het leek hun dat zij gestorven was) |
-| tɣiř-ayi ḏ ṣṣeḥḥ | ik dacht dat het waar was (lett. het leek mij dat het de waarheid was) |
-| waa ḏayi-tɣiř ḇu ḏ ṣṣeḥḥ | ik dacht niet dat het waar was |
-| tɣiřeɣ ḏ ṣṣeḥḥ | ik dacht dat het waar was |
 | tɣiřen ajenna yewḍa-d | zij dachten dat de hemel naar beneden was gevallen |
-
-#### ay 'here you are'
-
-| Tarifit | Nederlands |
-| --- | --- |
-| aɣ-am | hier ben je! |
-| aɣ-am | hier heb je het! |
 
 #### Kernwoorden
 
-- `ajenna` · hemel, lucht · mv: `ijenwan` · A1 · natuur & weer
-- `necc` · ik · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `řexxu` · nu · A1 · tijd
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏa` · hier · ook: `ḏanita / ḏaniti` · A1 · plaats & richting & geografie
-- `ṯxaḏent` · ring · mv: `ṯixuḏam` · A1 · kleding & sieraad
 - `aqa` · kijk, hier is · ook: `aqqa / aq- / aqq-` · A2 · functiewoorden
-- `ha` · kijk, hier is · A2 · functiewoorden
+- `tɣiř` · denken, menen (onveranderlijk, + meewerkend vnw.) · A2 · gevoel & denken
+- `aɣ-` · hier heb je, alsjeblieft (+ meewerkend vnw.) · B2 · functiewoorden
+- `ṯxaḏent` · ring · mv: `ṯixuḏam` · A1 · kleding & sieraad
 - `ṣṣeḥḥ` · waarheid · A2 · overig
-- `yumayen` · twee dagen · B1 · tijd
-- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
+- `faq` · wakker zijn · A1 · lichaam
+- `mmeṯ` · doodgaan, sterven · A2 · religie & leven-dood
+- `ajenna` · hemel, lucht · mv: `ijenwan` · A1 · natuur & weer
+- `fus` · hand · mv: `ifassen` · A1 · lichaam
+- `azeǧif` · hoofd · ook: `ajeǧif` · mv: `izeǧifen ~ ijeǧifen` · A1 · lichaam
 
 ## Les 11 — Mannelijk & vrouwelijk
 

@@ -15,3 +15,16 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
    - `ẓṛiɣ yemma` heeft als NL-vertaling "ik zag een mijn moeder" (EN: "I saw a my mother").
    - `netta ḏ ḇaḇa` en `mani yeǧa ḇaḇa?` vertalen `ḇaḇa` als "een/de vader", terwijl `ḇaḇa` eigenlijk "mijn vader" betekent.
    - In les 05 zijn deze zinnen bewust overgeslagen. Wil je dat we `maak_zinnen.py` hiervoor bijwerken (tussendoor of in fase 6)?
+
+## Fase 5, blok 2 (lessen 06–10)
+
+1. **`p105-01` vs. `p106-08` (les 07 / 09):**
+   `p105-01` heeft `iɛemmaa uɣaṛṛaf s waman` met vertaling "hij vulde de kruik met water". De verbonden vorm `uɣaṛṛaf` staat normaal bij het onderwerp ("de kruik is vol", `p105-03`), terwijl `p106-08` `aɣaṛṛaf` gebruikt voor het lijdend voorwerp. Laten staan zoals in het boek, of later controleren?
+
+2. **Kleine spellingverschillen tussen boekzin en `woorden.csv`:**
+   - `uḍaabbi` (`p102-04`) tegenover `uḍḍaabbi` (`w1801`).
+   - `řexḏenni` (oude les 09) tegenover `řexdenni` (`w1195`).
+   - In de lesuitleg en kernwoorden volgen we `woorden.csv`. Welke vorm wil je overal aanhouden?
+
+3. **Engels foutje in gemaakte zinnen bij `su` (`w1434`, `assets/zinnen/zinnen.csv`):**
+   De Engelse vertalingen bevatten `"I drinks"` en `"why did you drinks?"`. In les 06 zijn ze bewust overgeslagen. Meenemen als we `maak_zinnen.py` bijwerken?

@@ -99,4 +99,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `plan/VRAGEN.md` aangemaakt met open punten uit blok 1 (begroetingen, `ari`/`aři` en drie patroonfoutjes in gemaakte familiezinnen).
 - Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 1/8 klaar`.
 
+## Revamp fase 5, blok 2 (2026-12-19)
+- Lessen 06–10 (`bron/lessen/06-vervoeging.md` t/m `10-aqqa-tyir.md`) herschreven in gewone taal (aansluitend op hoofdstuk 9, 10 en 12 van `bron/nieuw/grammatica.md`), zonder onverklaarde vaktermen en met spelling uit `bron/nieuw/`.
+- Per les 10–11 kernwoorden (inclusief `ook:`/`mv:`) en 14–15 voorbeeldzinnen (boekzinnen eerst, daarna `gemaakt`), met de overige boekzinnen ontdubbeld in het inklapblok **Verdieping**.
+- Engelse versies aangemaakt in `bron/lessen/en/06.md` t/m `10.md` met Engelse titels/doelen in de frontmatter en identieke Tarifit-tokens voor strikte pariteit.
+- `plan/VRAGEN.md` aangevuld met 3 punten uit blok 2 (`p105-01` `uɣaṛṛaf`, `uḍaabbi`/`uḍḍaabbi` & `řexḏenni`/`řexdenni`, en Engelse `"drinks"`-typo bij `w1434`).
+- Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 2/8 klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.
