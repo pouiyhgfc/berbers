@@ -2,28 +2,35 @@
 id: 15
 slug: aanwijzen
 blok: 3
-titel: "Deze & die"
-doel: "Aanwijzen wat dichtbij of ver is."
-grammatica: [s6-1]
+titel: "Deze, die en zelf"
+titel_en: "This, that, and myself"
+doel: "Iets aanwijzen (dichtbij, ver weg of eerder genoemd) en nadruk leggen met 'zelf'."
+doel_en: "Point to things (near, far, or already mentioned) and add emphasis with 'self'."
+grammatica: [h6]
 zinnen:
   - context: "emphasizers"
-kernwoorden: auto
-status: dun
+  - ids: [p35-01, p35-03, p36-04, p63-03, p96-01, p97-02]
+  - gemaakt: [w0166:1, w0166:2, w0178:1, w0059:1]
+kernwoorden: [a, wenni, ḏa, ḏin, nniṯ, simant, aayaz, ṯaddaaṯ, ṯammuaṯ, aɣi]
+status: af
 ---
-Iets aanwijzen doet Tarifit met achtervoegsels — en het kent drie afstanden in plaats van twee.
+"Deze" en "die" plak je achter het naamwoord. Het Tarifit maakt onderscheid tussen drie soorten.
 
-### Drie achtervoegsels
+### Drie uitgangen achter het naamwoord
 
-- *-a* — "deze": dichtbij de spreker
-- *-in* — "die": verder weg, of bij de luisteraar
-- *-enni* — "die we al noemden": eerder in het gesprek genoemd
+- *-a* (na een klinker *-ya*) — deze, dichtbij: `aayaz-a` ("deze man"), `uɣi-ya` ("deze melk").
+- *-in* (na een klinker *-yin*) — die daar, wat verder weg.
+- *-enni* (na een klinker *-nni*) — die waar we het al over hadden: `aayaz-enni` ("die man"), `ṯaḏunt-enni` ("dat vet").
 
-Die derde is het buitenbeentje: het Nederlands moet omschrijven ("die X waar we het over hadden"), Tarifit plakt gewoon *-enni* aan het woord: `ṯaḏunt-enni` — "het vet (dat al ter sprake kwam)". Zelfstandig: `wa` "deze". En voor plaats: `ḏa` "hier", `ḏin` "daar". Het volledige overzicht van alle vormen staat in de uitleg (§6.1–6.3).
+### Los gebruikt, en plaats
 
-### "Zelf"
+Zonder naamwoord gebruik je bijvoorbeeld `wa` of `wanita` ("deze") en `wenni` ("die, degene"). Voor plaats zeg je `ḏa` ("hier") en `ḏin` ("daar").
 
-Aanwijzen kan ook met nadruk op de persoon — "ik zélf, hij zélf". Daarvoor heeft Tarifit `nniṭ` en `simant`: `usiɣ-d necc simant inu` — "ik kwam zelf"; `a t-awyeɣ nniṭ` — "ik zal haar zelf trouwen". Dat zie je in de zinnen hieronder.
+### Nadruk met "zelf"
+
+Wil je zeggen "ik zelf" of "zij zelf", dan gebruik je `nniṯ` of `simant`: `a t-awyeɣ nniṯ` ("ik zal haar zelf trouwen"), `usiɣ-d necc simant inu` ("ik kwam zelf").
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

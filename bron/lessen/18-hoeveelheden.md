@@ -2,43 +2,49 @@
 id: 18
 slug: hoeveelheden
 blok: 3
-titel: "Alles, veel, weinig, niets"
-doel: "Hoeveelheden en 'iedereen/niemand' uitdrukken."
-grammatica: [s10-3]
+titel: "Veel, weinig, alles en iets"
+titel_en: "Much, little, all, and something"
+doel: "Hoeveelheden noemen met aṭṭaṣ, ḏrus, cwayt, maṛṛa, qaɛ en kuř."
+doel_en: "Express quantities with aṭṭaṣ, ḏrus, cwayt, maṛṛa, qaɛ, and kuř."
+grammatica: [h15]
 zinnen:
+  - ids: [p89-02, p89-03, p89-04, p89-09, p89-10, p92-04, p92-08, p92-11, p92-12, p93-01, p93-07, p94-03, p94-06]
+  - gemaakt: [w0261:1, w0327:1]
+verdieping_zinnen:
   - context: "universal-quantifiers"
   - context: "non-universal-quantifiers-and-indefinites"
   - context: "other-non-universal-quantifiers-and-indefinites"
   - context: "'whoever',-'wherever',-etc."
-kernwoorden: auto
+kernwoorden: [aṭṭaṣ, ḏrus, cway, ca, řeḇɛaḍ, maṛṛa, qaɛ, kuř, walu, aṛṛuḍ, aysum]
 status: af
 ---
-Veel, weinig, alles, iets, niets — met een handvol woordjes zeg je elke hoeveelheid.
+De meeste hoeveelheidswoorden werken net als de telwoorden uit les 17: hoeveelheid + `n` + de verbonden vorm.
 
-### Het patroon: hoeveelheid + *n* + naamwoord
-
-De meeste hoeveelheidswoorden werken als telwoorden (les 17): met `n` en de verbonden staat erachter.
+### Veel, weinig, wat
 
 | Tarifit | Betekenis |
 | --- | --- |
-| `attas n yewdan` | veel mensen |
+| `aṭṭas n yewḏan` | veel mensen |
 | `ḏrus n waman` | weinig water |
 | `cwayt n waman` | een beetje water |
 | `ca n waman` | wat water |
-| `řebɛaḏ n temɣarin` | een paar vrouwen |
+| `řeḇɛaḍ n ṯemɣarin` | een paar vrouwen |
 
-Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen` — "weinig van hen", en zelfs `ṯřaṯa itneɣ` — "wij drieën".
+Met een persoon erachter: `aṭṭaṣ iṯsen` ("veel van hen"), `ḏrus iṯsen` ("weinig van hen"), `ṯřaṯa iṯneɣ` ("wij drieën").
 
-### *marra* — "alles, allemaal"
+### Alle, helemaal, elke
 
-`marra` is flexibel: het kan vóór of achter datgene staan waar het bij hoort. `jmeɛ marra arruḏ nnem` — "verzamel al je kleren!"; `marra iɣezran ssneɣ-ten` — "alle rivieren, ik ken ze"; `deḥcent marra` — "zij lachten allemaal". Sterker nog is `qaɛ` — "helemaal, totaal".
+- `maṛṛa` (alle, heel) mag ervoor of erachter: `jmeɛ maṛṛa aṛṛuḍ nnem` ("verzamel al je kleren"), `ḍeḥcent maṛṛa` ("zij lachten allemaal").
+- `qaɛ` ("helemaal") staat erachter: `aneggaru qaɛ` ("de allerlaatste").
+- `kuř` ("elke") staat ervoor, met enkelvoud: `kuř aɛecci` ("elke avond").
 
-### "Iemand", "iets", "niets"
+### Iemand, iets, niets
 
-- `ca n yijjen` — iemand (letterlijk: "wat van één")
-- `ca n nhajet` — iets
-- `walu` — niets, geen
+- `ca n yijjen` — iemand
+- `ca n nḥajeṯ` — iets
+- `walu` — niets
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

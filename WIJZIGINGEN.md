@@ -106,4 +106,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `plan/VRAGEN.md` aangevuld met 3 punten uit blok 2 (`p105-01` `uɣaṛṛaf`, `uḍaabbi`/`uḍḍaabbi` & `řexḏenni`/`řexdenni`, en Engelse `"drinks"`-typo bij `w1434`).
 - Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 2/8 klaar`.
 
+## Revamp fase 5, blok 3 (2026-12-19)
+- `_project/scripts/_bron_data.py` uitgebreid zodat ook 2-woord `gemaakt`-zinnen (telwoord + meervoud) via `wXXXX+wYYYY` in lessen gebruikt kunnen worden.
+- Lessen 11–18 (`bron/lessen/11-mannelijk-vrouwelijk.md` t/m `18-hoeveelheden.md`) herschreven in gewone taal (hoofdstuk 4, 5, 6, 7 en 15 van `bron/nieuw/grammatica.md`) met nieuwe spelling, 10–12 kernwoorden en 13–15 hoofdzinnen; les 15 is nu `status: af`.
+- Engelse versies aangemaakt in `bron/lessen/en/11.md` t/m `18.md` met Engelse titels/doelen en identieke Tarifit-tokens voor strikte pariteit.
+- `plan/VRAGEN.md` aangevuld met punten uit blok 3 (`aṭṭas`/`aṭṭaṣ`, `ṯasṗanyut`/`ṯaṣṗanyut`, en patroonfoutjes `w1064` en `w0796:2`).
+- Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 3/8 klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

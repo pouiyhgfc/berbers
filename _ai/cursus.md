@@ -891,11 +891,11 @@ Dit gebruik je als je iemand iets overhandigt: `aɣ-am` ("hier heb je het!").
 - `fus` · hand · mv: `ifassen` · A1 · lichaam
 - `azeǧif` · hoofd · ook: `ajeǧif` · mv: `izeǧifen ~ ijeǧifen` · A1 · lichaam
 
-## Les 11 — Mannelijk & vrouwelijk
+## Les 11 — Mannelijk en vrouwelijk
 
 *Blok 3 · Les 11 · af*
 
-Het geslacht van naamwoorden herkennen.
+Het geslacht van een naamwoord herkennen en van een mannelijk woord een vrouwelijk woord maken.
 
 ---
 
@@ -903,28 +903,50 @@ boek p.95–96
 
 Uitleg: Hoofdstuk 4 (uitleg.html#h4)
 
-Net als Frans of Duits heeft Tarifit twee geslachten. Fijn nieuws: je kunt het bijna altijd aan de vorm zien.
+Tarifit heeft twee geslachten: mannelijk en vrouwelijk. Meestal zie je meteen aan het woord zelf welk geslacht het is.
 
-#### De gouden regel
-
-Vrouwelijk = mannelijk + `ṯ-` aan het begin én `-ṯ` aan het einde.
+#### Mannelijk a- → vrouwelijk `ṯa-` … -t / `ṯ`
 
 | Mannelijk | Vrouwelijk | Betekenis |
 | --- | --- | --- |
-| `afunas` "stier" | `ṯafunasṯ` | koe |
-| `ayyaw` "kleinzoon" | `ṯayyawṯ` | kleindochter |
-| `aqbuc` "waterkruik" | `ṯaqbucṯ` | kleine waterkruik |
+| `afunas` | `ṯafunast` | stier / koe |
+| `ayyaw` | `ṯayyawt` | kleinzoon / kleindochter |
+| `aqḇuc` | `ṯaqḇuct` | waterkruik / kleine waterkruik |
 
-#### Soms zijn het andere woorden
+#### Waar staat het geslacht voor?
 
-Net als Nederlands "stier" en "koe" hebben sommige paren een eigen stam: `aayaz` "man" naast `ṯamɣārṯ` "vrouw", `icarri` "ram" naast `ṯixsi` "ooi".
+- Mensen en grote dieren: man of vrouw ( `aḥenjia` jongen, `ṯaḥenjiaṯ` meisje).
+- Dingen: groot of klein ( `akeccuḍ` stok, `ṯakeccuṭṭ` stokje).
+- Fruit en planten: de soort of één stuk ( `tteffaḥ` appels, `ṯateffaḥt` één appel).
+- Talen: altijd vrouwelijk ( `ṯmazixt` Berbers, `ṯaṣṗanyut` Spaans, `ṯaɛraft` Arabisch).
 
-#### Twee weetjes
+#### Soms twee andere woorden, en geen "de"
 
-- Talen zijn altijd vrouwelijk: `ṯaɛrabṯ` is zowel "Arabische vrouw" als "het Arabisch", `ṯaspanyuṯ` zowel "Spaanse" als "het Spaans".
-- M = groot, V = klein. Bij voorwerpen gebruikt Tarifit het geslacht vaak voor formaat: `attaw` is een gróót oog, `ṯaqbucṯ` een kléíne kruik.
+Sommige paren zijn twee heel andere woorden: `aayaz` ("man") naast `ṯamɣaaṯ` ("vrouw"), en `icarri` ("ram") naast `ṯixsi` ("ooi"). Een apart woord voor "de" bestaat niet: `aayaz` betekent zowel "man" als "de man".
 
-De zinnen hieronder tonen het naamwoord in actie binnen de woordgroep — met bezit, aanwijzers en bijvoeglijke naamwoorden eromheen; de losse onderdelen leer je in les 14–16.
+| Tarifit | Nederlands |
+| --- | --- |
+| yemma-s-enni | die moeder van hem |
+| ḇaḇa-s n ṯḥenjiaṯ | de vader (lett. haar vader) van het meisje |
+| wenni ameqqṛan | de grote |
+| uma-s-enni ameqqṛan | die grote broer van hem |
+| yis-a n Yusef | dit paard van Yousef |
+| ṯsara ccariɛ-enni maṛṛa | zij liep door de hele straat |
+| yessi-s-enni n ṯemẓa | deze dochters van de menseneetster (lett. deze haar dochters van) |
+| wečma-ṯsent-enni ṯameqqṛant | deze oudere zus van hen |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| mani yeǧa afunas? | waar is de stier? |
+| ẓṛiɣ ṯafunast | ik zag een koe |
+| ẓṛiɣ ayyaw | ik zag een kleinzoon |
+| nettaṯ t tayyawt | zij is een kleindochter |
+| netta ḏ aḥenjia | hij is een jongen |
+| nettaṯ t tamɣaaṯ | zij is een vrouw |
+
+#### Verdieping: Verdieping
 
 #### the structure of the noun phrase
 
@@ -934,36 +956,30 @@ De zinnen hieronder tonen het naamwoord in actie binnen de woordgroep — met be
 | ijjen ṯnayen n ddqayeq | ongeveer twee minuten, zo'n twee minuten |
 | cwayt n waman | een beetje water |
 | maṛṛa řɛeṣkaa-nni | al die soldaten |
-| yemma-s-enni | die moeder van hem |
-| ḇaḇa-s n ṯḥenjiaṯ | de vader (lett. haar vader) van het meisje |
-| wenni ameqqṛan | de grote |
-| uma-s-enni ameqqṛan | die grote broer van hem |
-| yis-a n Yusef | dit paard van Yousef |
-| ṯsara ccariɛ-enni maṛṛa | zij liep door de hele straat |
-| yessi-s-enni n ṯemẓa | deze dochters van de menseneetster (lett. deze haar dochters van) |
 | aṛṛẓeq nnes maṛṛa | zijn hele vermogen |
-| wečma-ṯsent-enni ṯameqqṛant | deze oudere zus van hen |
 | paṭṛun nsen ameqqṛan | hun grote baas |
 | paṭṛun ameqqṛan nsen | hun grote baas |
 
 #### Kernwoorden
 
-- `ameqqṛan` · groot · vr: `ṯameqqṛant` · A1 · eigenschappen & kleuren
-- `cway` · een beetje · ook: `cwayt` · A1 · getallen & hoeveelheid
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
-- `n` · van · A1 · functiewoorden
-- `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
-- `ṯnayen` · twee · A1 · getallen & hoeveelheid
-- `ṯřaṯa` · drie · ook: `ṯeřṯ` · A1 · getallen & hoeveelheid
-- `paṭṛun` · baas · mv: `ipaṭṛunen` · A2 · werk & beroep & ambacht
-- `aṛṛẓeq` · fortuin, rijkdom · B1 · handel & geld
+- `afunas` · stier, os · mv: `ifunasen` · A2 · dieren
+- `ṯafunast` · koe · mv: `ṯifunasin` · A1 · dieren
+- `ayyaw` · kleinzoon · mv: `wayyawen` · A2 · familie & mensen
+- `ṯayyawt` · kleindochter, nicht · mv: `ṯayyawin` · A2 · familie & mensen
+- `aqḇuc` · waterkruik · mv: `iquḇac` · B2 · huis & huishouden
+- `ṯaqḇuct` · kleine waterkruik · mv: `ṯiquḇac` · B2 · huis & huishouden
+- `akeccuḍ` · stok · mv: `ikeccuḍen` · A2 · gereedschap & materiaal
+- `ṯakeccuṭṭ` · stokje, tandenstoker · mv: `ṯikeccuḍin` · B1 · gereedschap & materiaal
+- `tteffaḥ` · appel (soort) · mv: `ṯiteffaḥin` · A1 · eten & drinken
+- `ṯateffaḥt` · appel (één) · mv: `ṯiteffaḥin` · A2 · eten & drinken
+- `ṯmazixt` · Berberse vrouw, Berbers (taal) · mv: `ṯimaziɣin` · A2 · samenleving & volken
+- `ṯaṣṗanyut` · Spaanse, Spaans (taal) · mv: `ṯiṣṗunya` · A2 · samenleving & volken
 
 ## Les 12 — Meervoud
 
 *Blok 3 · Les 12 · af*
 
-Meervouden herkennen en vormen.
+De belangrijkste meervoudspatronen herkennen en weten waarom je het meervoud er meteen bij leert.
 
 ---
 
@@ -971,93 +987,101 @@ boek p.95–96
 
 Uitleg: Hoofdstuk 4 (uitleg.html#h4)
 
-Tarifit heeft niet één manier om meervoud te maken — er zijn meerdere patronen. Deze les leert je ze herkennen.
+In het meervoud wordt een mannelijk begin ( a- ) meestal i-, en een vrouwelijk begin ( `ṯa-` ) meestal `ṯi-`.
 
-#### De hoofdpatronen
+#### Twee hoofdmanieren
 
-- Mannelijk: het voorvoegsel a- wordt i-, vaak met -en of -an erachter.
-- Vrouwelijk: `ṯa-` wordt `ṯi-`, met -in erachter.
-- Daarnaast bestaan meervouden met klinkerwissel in de stam en volledig eigen vormen — het volledige overzicht staat in de uitleg (§3.3).
+1. Er komt iets achter ( `-en` of -in ): `afunas` → `ifunasen`, `ṯafunast` → `ṯifunasin`, `fus` → `ifassen`.
+2. De klinkers binnenin veranderen: `aɣyuř` → `iɣyař`, `aẓṛu` → `iẓṛa`.
 
-Een herkenbaar voorbeeld uit de woordenlijst: `ifassen` — "handen" (het i- … -en -patroon).
+#### Uitzonderingen en woorden zonder enkelvoud
 
-#### Altijd meervoud
+Sommige woorden zijn altijd meervoud, zoals `aman` ("water") en `imendi` ("gerst"). Een paar woorden krijgen een heel ander meervoud, zoals `uma` → `ayeṯma` uit les 5.
 
-Sommige woorden bestaan alléén als meervoud, ook al is het één massa: `aman` "water" is grammaticaal altijd meervoud. Ook `imendi` "gerst, graan" hoort bij zo'n massacategorie.
+> **Tip** — Je kunt niet altijd voorspellen welk meervoud een woord krijgt. Leer het meervoud dus meteen mee uit de woordenlijst.
 
-> **Praktisch advies** — leer het meervoud altijd samen met het enkelvoud, zoals je in het Duits der Mann / die Männer als paar leert. Er is geen regel die altijd werkt.
+In de zinnen zie je meervouden binnen een hele woordgroep, zoals `yessi-s-enni n ṯemẓa` ("deze dochters van de menseneetster").
 
-In de zinnen hieronder zie je meervouden in hun natuurlijke omgeving — binnen de woordgroep, met aanwijzers en bezit eromheen: `yessi-s-enni n temza` — "deze dochters van de menseneetster".
+| Tarifit | Nederlands |
+| --- | --- |
+| ijjen ṯnayen n ddqayeq | ongeveer twee minuten, zo'n twee minuten |
+| cwayt n waman | een beetje water |
+| maṛṛa řɛeṣkaa-nni | al die soldaten |
+| yessi-s-enni n ṯemẓa | deze dochters van de menseneetster (lett. deze haar dochters van) |
+| aṛṛẓeq nnes maṛṛa | zijn hele vermogen |
+| paṭṛun nsen ameqqṛan | hun grote baas |
+| paṭṛun ameqqṛan nsen | hun grote baas |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| ṯřaṯa n yaayazen | drie mannen |
+| ṯnayen n ṯemɣaṛin | twee vrouwen |
+| ṯřaṯa n yeɣyař | drie ezels |
+| ṯnayen n ṯuḏrin | twee huizen |
+| xemsa n ṯḥenjirin | vijf meisjes |
+| setta n yeḍḇiḇen | zes dokters |
+
+#### Verdieping: Verdieping
 
 #### the structure of the noun phrase
 
 | Tarifit | Nederlands |
 | --- | --- |
 | (yejj-as) ṯřaṯa | (hij liet hem) drie (dingen) na |
-| ijjen ṯnayen n ddqayeq | ongeveer twee minuten, zo'n twee minuten |
-| cwayt n waman | een beetje water |
-| maṛṛa řɛeṣkaa-nni | al die soldaten |
 | yemma-s-enni | die moeder van hem |
 | ḇaḇa-s n ṯḥenjiaṯ | de vader (lett. haar vader) van het meisje |
 | wenni ameqqṛan | de grote |
 | uma-s-enni ameqqṛan | die grote broer van hem |
 | yis-a n Yusef | dit paard van Yousef |
 | ṯsara ccariɛ-enni maṛṛa | zij liep door de hele straat |
-| yessi-s-enni n ṯemẓa | deze dochters van de menseneetster (lett. deze haar dochters van) |
-| aṛṛẓeq nnes maṛṛa | zijn hele vermogen |
 | wečma-ṯsent-enni ṯameqqṛant | deze oudere zus van hen |
-| paṭṛun nsen ameqqṛan | hun grote baas |
-| paṭṛun ameqqṛan nsen | hun grote baas |
 
 #### Kernwoorden
 
-- `ameqqṛan` · groot · vr: `ṯameqqṛant` · A1 · eigenschappen & kleuren
-- `cway` · een beetje · ook: `cwayt` · A1 · getallen & hoeveelheid
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
-- `n` · van · A1 · functiewoorden
-- `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
-- `ṯnayen` · twee · A1 · getallen & hoeveelheid
-- `ṯřaṯa` · drie · ook: `ṯeřṯ` · A1 · getallen & hoeveelheid
-- `paṭṛun` · baas · mv: `ipaṭṛunen` · A2 · werk & beroep & ambacht
-- `aṛṛẓeq` · fortuin, rijkdom · B1 · handel & geld
+- `afeǧaḥ` · boer · mv: `ifeǧaḥen` · A2 · landbouw & veeteelt & visserij
+- `asřem` · vis · mv: `iseřman` · A1 · dieren
+- `fus` · hand · mv: `ifassen` · A1 · lichaam
+- `ṯiṭṭ` · oog · mv: `ṯiṭṭawin` · A1 · lichaam
+- `anewji` · gast, bezoeker · mv: `inewjiwen` · A2 · samenleving & volken
+- `aɣyuř` · ezel · mv: `iɣyař` · A2 · dieren
+- `aẓṛu` · steen · mv: `iẓṛa` · A1 · natuur & weer
+- `aḏraa` · berg · mv: `iḏuraa` · A1 · natuur & weer
+- `ṯammuaṯ` · land · mv: `ṯimuṛa` · A2 · natuur & weer
+- `aman` · water (mv.) · A1 · eten & drinken
+- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
 
-## Les 13 — De staat: vrij & verbonden
+## Les 13 — Gewone en verbonden vorm
 
 *Blok 3 · Les 13 · af*
 
-Weten wanneer een naamwoord van vorm wisselt.
+Weten wanneer een naamwoord aan het begin verandert (zoals aayaz → waayaz) en waarom dat handig is.
 
 ---
 
-boek p.35–47
+boek p.35–36
 
 Uitleg: Hoofdstuk 5 (uitleg.html#h5)
 
-Het belangrijkste concept van Tarifit dat het Nederlands niet kent: een naamwoord verandert van vorm afhankelijk van waar het in de zin staat.
-
-#### Twee vormen
-
-De meeste naamwoorden (Klasse I) hebben een vrije staat (de basisvorm, "in rust") en een verbonden staat (wanneer het woord ergens aan vastzit — na een voorzetsel, of als onderwerp ná het werkwoord). De vormregels: mannelijk a- wordt wa- of u-; vrouwelijk `ṯa-` wordt `ṯe-` of `ṯ-`.
+Op sommige plekken in de zin verandert het begin van een naamwoord, terwijl de betekenis gelijk blijft: mannelijk a- wordt wa- of u- ( `aayaz` → `waayaz` ), en vrouwelijk `ṯa-` wordt `ṯe-` of `ṯ-`.
 
 #### Zie het verschil
 
-Vergelijk hetzelfde woord `aayaz` "man" in twee zinnen:
-
-| Zin | Vorm | Waarom |
+| Zin | Vorm | Waarom? |
 | --- | --- | --- |
-| `aayaz-enni, yeqqim di ḇarra` — "die man, hij bleef buiten" | `aayaz` (vrij) | onderwerp vóór het werkwoord |
-| `yeqqim waayaz di ḇarra` — "de man bleef buiten" | `waayaz` (verbonden) | onderwerp ná het werkwoord |
+| `aayaz-enni, yeqqim ḏi ḇaṛṛa` ("die man, hij bleef buiten") | `aayaz` (gewoon) | onderwerp staat vooraan |
+| `yeqqim waayaz ḏi ḇaṛṛa` ("de man bleef buiten") | `waayaz` (verbonden) | onderwerp staat achter het werkwoord |
 
-Na een voorzetsel ook verbonden: `baba-s n waayaz` — "de vader van de man"; `s waman` — "met water".
+De verbonden vorm krijg je ook na een voorzetsel en na `n` ("van"): `ḇaḇa-s n waayaz`, `s waman`.
 
-#### Wanneer blijft het vrij?
+#### Wanneer blijft het de gewone vorm?
 
-- Op zichzelf, of als onderwerp vooraan: `aayaz-a d ayyaw nnes` — "deze man is zijn kleinzoon"
-- Als lijdend voorwerp: `yessawar taspamut` — "hij spreekt Spaans"
-- Na `ar` "tot" en `ḇřa` "zonder": `tus-ed ḇřa aayaz nnes` — "zij kwam zonder haar man"
+- Los of vooraan in de zin: `aayaz-a ḏ ayyaw nnes` ("deze man is zijn kleinzoon").
+- Als lijdend voorwerp: `yessawař ṯasṗanyut` ("hij spreekt Spaans"), `xseɣ aḏ sweɣ aman` ("ik wil water drinken").
+- Na `ař` ("tot") en `ḇřa` ("zonder"): `ṯus-ed ḇřa aayaz nnes` ("zij kwam zonder haar man").
 
-> **Uitzonderingen** — Klasse II (Arabische leenwoorden als `ssaḇun` "zeep") en Klasse III (familiewoorden als `baba` ) kennen géén staat-onderscheid. En een bijvoeglijk naamwoord blijft vrij, ook na een voorzetsel: `n waayaz ameqqṛan` — "van de grote man".
+> **Uitzonderingen** — Leenwoorden zoals `ṣṣaḇun` en familiewoorden zoals `ḇaḇa` veranderen nooit. Een bijvoeglijk naamwoord houdt ook altijd de gewone vorm: `n waayaz ameqqṛan` ("van de grote man").
 
 #### state
 
@@ -1075,6 +1099,16 @@ Na een voorzetsel ook verbonden: `baba-s n waayaz` — "de vader van de man"; `s
 | s uɣi asemmam | met de karnemelk (lett. zure melk) |
 | n waayaz ameqqṛan | van de grote (FS) man (AS) |
 
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| xseɣ aḏ sweɣ aman | ik wil water drinken |
+| xseɣ aḏ sweɣ aɣi | ik wil melk drinken |
+| ẓṛiɣ aqiḍun | ik zag een tent |
+
+#### Verdieping: Verdieping
+
 #### pre nominal elements
 
 | Tarifit | Nederlands |
@@ -1086,122 +1120,118 @@ Na een voorzetsel ook verbonden: `baba-s n waayaz` — "de vader van de man"; `s
 #### Kernwoorden
 
 - `aayaz` · man, echtgenoot · mv: `iayazen` · A1 · familie & mensen
-- `ameqqṛan` · groot · vr: `ṯameqqṛant` · A1 · eigenschappen & kleuren
-- `n` · van · A1 · functiewoorden
-- `ḇaṛṛa` · buiten · A1 · plaats & richting & geografie
-- `ḇřa` · zonder · A1 · functiewoorden
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
+- `ṯamɣaaṯ` · vrouw · mv: `ṯimɣaṛin` · A1 · familie & mensen
+- `afunas` · stier, os · mv: `ifunasen` · A2 · dieren
+- `ṯafunast` · koe · mv: `ṯifunasin` · A1 · dieren
+- `aɣyuř` · ezel · mv: `iɣyař` · A2 · dieren
+- `aman` · water (mv.) · A1 · eten & drinken
+- `aɣi` · melk · A1 · eten & drinken
 - `aqiḍun` · tent · mv: `iqiḍan` · A2 · overig
-- `asemmam` · zuur · vr: `ṯasemmant` · A2 · eten & drinken
-- `ayyaw` · kleinzoon · mv: `wayyawen` · A2 · familie & mensen
+- `ḇaṛṛa` · buiten · A1 · plaats & richting & geografie
 - `ař` · tot · A2 · functiewoorden
+- `ḇřa` · zonder · A1 · functiewoorden
+- `ṣṣaḇun` · zeep · mv: `ṯiṣaḇunin` · A1 · huis & huishouden
 
-## Les 14 — Bezit met n
+## Les 14 — Van: bezit met n
 
 *Blok 3 · Les 14 · af*
 
-'De zoon van…' zeggen met n.
+'Het huis van…' zeggen met n en herkennen hoe n soms samensmelt met het woord erna.
 
 ---
 
 boek p.31–86
 
-Uitleg: Hoofdstuk 14 (uitleg.html#h14)
+Uitleg: Hoofdstuk 6 (uitleg.html#h6) · Hoofdstuk 14 (uitleg.html#h14)
 
-"De zoon van de koning", "het huis van die vrouw" — bezit tussen twee naamwoorden gaat met het kleine woordje `n` "van". Klein, maar met verrassend veel gezichten.
+Bezit tussen twee naamwoorden ("het huis van die vrouw") maak je met `n` ("van") en de verbonden vorm erachter: `ṯaddaaṯ n ṯemɣaaṯ-enni`.
 
-#### De basis
+#### Soms verandert of verdwijnt `n`
 
-`n` + naamwoord in de verbonden staat: `ṯaddaaṯ n temɣaat-enni` — "het huis van die vrouw".
+- Vóór u- of w- hoor je `n` vaak niet meer: `ṯaddaaṯ ujeǧiḏ` ("het huis van de koning"), `ameddukeř uma` ("een vriend van mijn broer").
+- Vóór sommige medeklinkers klinkt `n` als die volgende letter: `m midden` ("van andere mensen"), `p pulisiyya` ("van de politie"), `ḥ ḥenna` ("van mijn grootmoeder").
+- Vóór een woord met `ř` wordt die `ř` een n: `n řeḇḥaa` wordt `n neḇḥaa` ("van de zee").
 
-#### n verstopt zich vaak
+#### Van mij, van jou
 
-Vóór een verbonden staat die met een klinker begint, hoor je de `n` vaak niet meer: `ṯaddaaṯ uzeǧid` — "het huis van de koning"; `ameddukeř ama` — "een vriend van mijn broer". En vóór bepaalde medeklinkers versmelt `n` met wat volgt:
-
-- `m midden` — "van (andere) mensen" ( n + m… )
-- `p pulisiyya` — "van de politie" ( n + p… )
-- `hḥenna` — "van mijn grootmoeder" ( n + `ḥ` …)
-
-Je herkent het patroon: de eerste medeklinker van het volgende woord verdubbelt als het ware.
-
-#### "Van mij, van jou"
-
-De bezitsvormen na een naamwoord horen bij dezelfde familie: `inu` "van mij" (de enige onregelmatige!), `nnec` "van jou (M)", `nnem` "van jou (V)". De volledige reeks staat in de uitleg (§9.1); de aanplak-uitgangen bij familiewoorden en werkwoorden komen in les 25.
-
-#### n 'of'
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ṯaddaaṯ n ṯemɣaaṯ-enni | het huis van die vrouw |
-| yeǧi-s n ṯemɣaaṯ-enni | de dochter van die vrouw |
-| aaḇɛa n ṯfunasin | vier koeien |
-
-#### irregular variations of n 'of' and ijjen 'one'
+De losse bezitswoorden zet je achter het naamwoord: `inu` ("van mij"), `nnec` ("van jou, man"), `nnem` ("van jou, vrouw"). De hele tabel staat in hoofdstuk 6 van de uitleg.
 
 | Tarifit | Nederlands |
 | --- | --- |
 | ṯaddaaṯ ujeǧiḏ | het huis van de koning |
 | ameddukeř uma | een vriend van mijn broer |
-| ca imendi | wat gerst |
-| ijj ujeǧiḏ | een koning |
 | cwayt ŋ weysum | een beetje vlees |
 | m midden | van (andere) mensen |
-| Fadma | van Fadma |
 | p pulisiyya | van de politie |
-| x xači | van mijn tante (moederskant) |
 | ḥ ḥenna | van mijn grootmoeder |
 | ɛ ɛenti | van mijn tante (vaderskant) |
-| l lalla | van mijn meesteres |
 | n řeḇḥaa > n neḇḥaa | van de zee |
+| ṯaddaaṯ n ṯemɣaaṯ-enni | het huis van die vrouw |
+| yeǧi-s n ṯemɣaaṯ-enni | de dochter van die vrouw |
+| aaḇɛa n ṯfunasin | vier koeien |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| sɣiɣ ṯaddaaṯ | ik heb een huis gekocht |
+| mani yeǧa ajeǧiḏ? | waar is de koning? |
+| ẓṛiɣ řeḇḥaa | ik zag een zee |
+| sɣiɣ aysum | ik heb vlees gekocht |
+
+#### Verdieping: Verdieping
+
+#### irregular variations of n 'of' and ijjen 'one'
+
+| Tarifit | Nederlands |
+| --- | --- |
+| ca imendi | wat gerst |
+| ijj ujeǧiḏ | een koning |
+| Fadma | van Fadma |
+| x xači | van mijn tante (moederskant) |
+| l lalla | van mijn meesteres |
 | ijjen řeḇḥaa > ijjen neḇḥaa | een zee |
 
 #### Kernwoorden
 
-- `aaḇɛa` · vier · ook: `aaḇeɛ` · A1 · getallen & hoeveelheid
-- `ameddukeř` · vriend · mv: `imeddukař` · A1 · familie & mensen
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `cway` · een beetje · ook: `cwayt` · A1 · getallen & hoeveelheid
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `n` · van · A1 · functiewoorden
-- `pulisiyya` · politie · mv: `pulisiyyaṯ` · A1 · samenleving & volken
-- `x` · op · ook: `xef / xaf-` · A1 · functiewoorden
-- `xači` · tante (moederskant) · mv: `xwači` · A1 · familie & mensen
-- `řeḇḥaa` · zee · mv: `řeḇḥuṛaṯ` · A1 · natuur & weer
-- `ɛenti` · tante (vaderskant) · mv: `ɛwanti` · A1 · familie & mensen
-- `ḥenna` · oma · mv: `ṯiḥennaṯin` · A1 · familie & mensen
+- `inu` · mijn · A2 · functiewoorden
+- `nnec` · jouw · ook: `nnem` · A1 · functiewoorden
 - `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
-- `midden` · mensen (anderen) · A2 · familie & mensen
-- `uma` · broer · mv: `ayeṯma ~ awmaṯen` · A2 · familie & mensen
-
+- `ajeǧiḏ` · koning · mv: `ijeǧiḏen` · A2 · samenleving & volken
+- `ameddukeř` · vriend · mv: `imeddukař` · A1 · familie & mensen
+- `řeḇḥaa` · zee · mv: `řeḇḥuṛaṯ` · A1 · natuur & weer
+- `aysum` · vlees · ook: `aḵsum` · A1 · eten & drinken
 - `imendi` · gerst · B1 · landbouw & veeteelt & visserij
-- `lalla` · tante (vrouw van oom), mevrouw · B2 · familie & mensen
+- `ṯafunast` · koe · mv: `ṯifunasin` · A1 · dieren
 
-## Les 15 — Deze & die
+## Les 15 — Deze, die en zelf
 
-*Blok 3 · Les 15 · dun dun*
+*Blok 3 · Les 15 · af*
 
-Aanwijzen wat dichtbij of ver is.
+Iets aanwijzen (dichtbij, ver weg of eerder genoemd) en nadruk leggen met 'zelf'.
 
 ---
 
-boek p.68
+boek p.35–97
 
 Uitleg: Hoofdstuk 6 (uitleg.html#h6)
 
-Iets aanwijzen doet Tarifit met achtervoegsels — en het kent drie afstanden in plaats van twee.
+"Deze" en "die" plak je achter het naamwoord. Het Tarifit maakt onderscheid tussen drie soorten.
 
-#### Drie achtervoegsels
+#### Drie uitgangen achter het naamwoord
 
-- -a — "deze": dichtbij de spreker
-- -in — "die": verder weg, of bij de luisteraar
-- -enni — "die we al noemden": eerder in het gesprek genoemd
+- -a (na een klinker -ya ) — deze, dichtbij: `aayaz-a` ("deze man"), `uɣi-ya` ("deze melk").
+- -in (na een klinker -yin ) — die daar, wat verder weg.
+- -enni (na een klinker -nni ) — die waar we het al over hadden: `aayaz-enni` ("die man"), `ṯaḏunt-enni` ("dat vet").
 
-Die derde is het buitenbeentje: het Nederlands moet omschrijven ("die X waar we het over hadden"), Tarifit plakt gewoon -enni aan het woord: `ṯaḏunt-enni` — "het vet (dat al ter sprake kwam)". Zelfstandig: `wa` "deze". En voor plaats: `ḏa` "hier", `ḏin` "daar". Het volledige overzicht van alle vormen staat in de uitleg (§6.1–6.3).
+#### Los gebruikt, en plaats
 
-#### "Zelf"
+Zonder naamwoord gebruik je bijvoorbeeld `wa` of `wanita` ("deze") en `wenni` ("die, degene"). Voor plaats zeg je `ḏa` ("hier") en `ḏin` ("daar").
 
-Aanwijzen kan ook met nadruk op de persoon — "ik zélf, hij zélf". Daarvoor heeft Tarifit `nniṭ` en `simant`: `usiɣ-d necc simant inu` — "ik kwam zelf"; `a t-awyeɣ nniṭ` — "ik zal haar zelf trouwen". Dat zie je in de zinnen hieronder.
+#### Nadruk met "zelf"
+
+Wil je zeggen "ik zelf" of "zij zelf", dan gebruik je `nniṯ` of `simant`: `a t-awyeɣ nniṯ` ("ik zal haar zelf trouwen"), `usiɣ-d necc simant inu` ("ik kwam zelf").
 
 #### emphasizers
 
@@ -1211,21 +1241,42 @@ Aanwijzen kan ook met nadruk op de persoon — "ik zélf, hij zélf". Daarvoor h
 | insi tuɣa ixemmeř ṯaḏunt-enni nniṯ | de Egel had het vet zelf verstopt |
 | usiɣ-d necc simant inu | ik kwam zelf |
 
+| Tarifit | Nederlands |
+| --- | --- |
+| aayaz-a ḏ ayyaw nnes | deze man (FS) is zijn kleinzoon (FS) |
+| aayaz-enni, yeqqim ḏi ḇaṛṛa | die man (FS), hij bleef buiten |
+| ḏ asemmam, uɣi-ya | het is zuur, deze melk (AS) |
+| uḍaabbi wanita ḏ arifi am cekk | deze is waarschijnlijk een Rifijn zoals jij |
+| yis-a n Yusef | dit paard van Yousef |
+| ṯammuaṯ-a ṯameqqṛant | dit grote land |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| aḇriḏ-a ḏ ameqqṛan | deze weg is groot |
+| ṯaddaaṯ-a t tameqqṛant | dit huis is groot |
+| aḇriḏ-a ḏ ameẓẓyan | deze weg is klein |
+| aɣṛum-a ḏ acemřař | dit brood is wit |
+
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `inu` · mijn · A2 · functiewoorden
-- `insi` · egel · mv: `insawen` · B1 · dieren
-- `simant` · zelf · B1 · functiewoorden
+- `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
+- `ḏa` · hier · ook: `ḏanita / ḏaniti` · A1 · plaats & richting & geografie
+- `ḏin` · daar · ook: `ḏinni` · A1 · plaats & richting & geografie
 - `nniṯ` · juist die, zelf · B2 · functiewoorden
-- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `simant` · zelf · B1 · functiewoorden
+- `aayaz` · man, echtgenoot · mv: `iayazen` · A1 · familie & mensen
+- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
+- `ṯammuaṯ` · land · mv: `ṯimuṛa` · A2 · natuur & weer
+- `aɣi` · melk · A1 · eten & drinken
 
-## Les 16 — Bijvoeglijke naamwoorden
+## Les 16 — Bijvoeglijke naamwoorden: groot, klein, nieuw
 
 *Blok 3 · Les 16 · af*
 
-Eigenschappen geven aan mensen en dingen.
+Eigenschappen achter een naamwoord zetten en weten wanneer er ḏ of n tussen komt.
 
 ---
 
@@ -1233,40 +1284,25 @@ boek p.96–97
 
 Uitleg: Hoofdstuk 7 (uitleg.html#h7)
 
-"De grote man", "een nieuw huis" — in Tarifit zijn bijvoeglijke naamwoorden eigenlijk een soort naamwoord: ze verbuigen mee in geslacht en getal.
+Het bijvoeglijk naamwoord staat achter het naamwoord en past zich aan in mannelijk/vrouwelijk en meervoud, net als een gewoon naamwoord.
 
-#### Bepaald: gewoon ernaast
+#### "De grote…" of "een grote…"
 
-Voor "het grote X" zet je het bijvoeglijk naamwoord er direct achter, verbogen naar het naamwoord: `ṯammuaṯ tameqqrant` — "het grote land"; `tammuqt-a tameqqrant` — "dit grote land".
+- De grote…: zet het er direct achter: `ṯammuaṯ ṯameqqṛant` ("het grote land"), `ṯammuaṯ-a ṯameqqṛant` ("dit grote land").
+- Een grote…: zet er `ḏ` tussen: `aɣyuř ḏ ameqqṛan`, `ijjen weɣyuř ḏ ameqqṛan` ("een grote ezel").
 
-#### Onbepaald: met d ertussen
+#### Twee woorden die nooit veranderen
 
-Voor "een groot X" komt het partikel `d` (dat je kent uit les 03) ertussen: `aɣyuř d ameqqṛan` — "een grote ezel"; `ijjen weɣyur d ameqqṛan` — idem, met "één" ervoor.
+- `jjḏiḏ` ("nieuw"): `qama n jjḏiḏ` ("het nieuwe bed", met `n` ) en `ijjen qama ḏ jjḏiḏ` ("een nieuw bed").
+- `nneɣni` (ook `nneḍni`, "ander"): `aayaz-a nneɣni` ("deze andere man"). Los gebruikt: `w-enneɣni` (m), `ṯ-enneɣni` (v).
 
-#### Twee onveranderlijke uitzonderingen
+#### Soms een werkwoord
 
-`jjdiḏ` "nieuw" en `nneɣni` "ander" verbuigen niet: `qama n jjdiḏ` — "het nieuwe bed" (let op de `n` ervoor!), `ijjen qama d jjdiḏ` — "een nieuw bed", `aayaz-a nneɣni` — "deze andere man". Zelfstandig krijgt `nneɣni` wél kleine voorzetstukjes: `w-enneyni` "de andere (M)", `t-enneyni` "de andere (V)".
-
-#### Eigenschap als werkwoord
-
-Veel eigenschappen drukt Tarifit uit als werkwoord + betrekkelijke bijzin: `quci-nni yeɣran` — "de dure auto" (letterlijk: "de auto die duur is"). Meer daarover in les 30.
-
-#### Nuttige bijvoeglijke naamwoorden
-
-- `ameqqṛan` — groot
-- `acemřař` — wit
-- `asemmam` — zuur
-- `amezwaru` — eerste
-- `aneggaru` — laatste
-- `jjdiḏ` — nieuw (onveranderlijk)
-- `nneɣni` — ander (onveranderlijk)
-
-#### adjectives
+Sommige eigenschappen zijn in het Tarifit een werkwoord, zoals "duur zijn": `quči-nni yeɣřan` ("de dure auto", letterlijk: de auto die duur is).
 
 | Tarifit | Nederlands |
 | --- | --- |
 | ṯameqqṛant (FS) | de grote (vrouwelijk) |
-| n ṯmeqqṛant (AS) | van de grote (vrouwelijk) |
 | n ṯmuaṯ ṯameqqṛant | van het grote land |
 | ṯammuaṯ ṯameqqṛant | het grote land |
 | ṯammuaṯ-a ṯameqqṛant | dit grote land |
@@ -1276,29 +1312,46 @@ Veel eigenschappen drukt Tarifit uit als werkwoord + betrekkelijke bijzin: `quci
 | ijjen qama ḏ jjḏiḏ | een nieuw bed |
 | aayaz-a nneɣni | deze andere man |
 | w-enneɣni | de andere (ev, mnl) |
+| quči-nni yeɣřan | de dure auto (lett. de auto die duur is) |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| aḇriḏ-a ḏ ameqqṛan | deze weg is groot |
+| ṯaddaaṯ-a t tameqqṛant | dit huis is groot |
+| ṯaddaaṯ-a t tameẓẓyant | dit huis is klein |
+| aḇriḏ-a ḏ jjḏiḏ | deze weg is nieuw |
+
+#### Verdieping: Verdieping
+
+#### adjectives
+
+| Tarifit | Nederlands |
+| --- | --- |
+| n ṯmeqqṛant (AS) | van de grote (vrouwelijk) |
 | ṯ-enneɣni | de andere (ev, vrl) |
 | i-nneɣni | de anderen (mv, mnl) |
 | ṯi-nneɣni | de anderen (mv, vrl) |
-| quči-nni yeɣřan | de dure auto (lett. de auto die duur is) |
 
 #### Kernwoorden
 
 - `ameqqṛan` · groot · vr: `ṯameqqṛant` · A1 · eigenschappen & kleuren
-- `as` · komen (met d hierheen: yus-d) · A1 · handelingen
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `ameẓẓyan` · klein · vr: `ṯameẓẓyant` · A1 · eigenschappen & kleuren
+- `acemřař` · wit · vr: `ṯacemřač` · A1 · eigenschappen & kleuren
+- `asemmam` · zuur · vr: `ṯasemmant` · A2 · eten & drinken
+- `amezwaru` · eerste · vr: `ṯamezwarut` · A1 · getallen & hoeveelheid
+- `aneggaa` · laatste · ook: `aneggaru` · A1 · tijd
 - `jjḏiḏ` · nieuw · A1 · eigenschappen & kleuren
-- `n` · van · A1 · functiewoorden
 - `nneḍni` · ander · ook: `nneɣni` · A1 · functiewoorden
 - `qama` · bed · mv: `qamaṯ` · A1 · huis & huishouden
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `aɣyuř` · ezel · mv: `iɣyař` · A2 · dieren
-- `ṯammuaṯ` · land · mv: `ṯimuṛa` · A2 · natuur & weer
+- `quči` · auto · mv: `iqučiṯen` · A2 · vervoer & reizen
 
-## Les 17 — Telwoorden 1–10 en ijjen
+## Les 17 — Tellen 1–10, één en rangtelwoorden
 
 *Blok 3 · Les 17 · af*
 
-Tellen tot tien en 'één' correct gebruiken.
+Tellen tot tien, ijjen en ict goed gebruiken en zeggen de hoeveelste iets is.
 
 ---
 
@@ -1306,34 +1359,26 @@ boek p.31–92
 
 Uitleg: Hoofdstuk 15 (uitleg.html#h15)
 
-Op één na zijn alle telwoorden geleend uit het Arabisch — ken je Arabisch, dan is dit een cadeautje.
+De getallen 1–10 lijken op het Arabisch, behalve `ijjen` / `ict` ("één"), dat een echt Berbers woord is.
 
-#### De cijfers 1–10
+#### De getallen 1–10
 
-| Cijfer | Tarifit |
-| --- | --- |
-| 1 | `ijjen` (M) / `ist` (V) |
-| 2 | `ṯnayen` |
-| 3 | `ṯřaṯa` |
-| 4 | `aaḇɛa` |
-| 5 | `xemsa` |
-| 6 | `setta` |
-| 7 | `seḇɛa` |
-| 8 | `ṯmenya` |
-| 9 | `tsɛa` |
-| 10 | `ɛecra` |
+| Getal | Tarifit | Getal | Tarifit |
+| --- | --- | --- | --- |
+| 1 | `ijjen` (m) / `ict` (v) | 6 | `setta` |
+| 2 | `ṯnayen` | 7 | `seḇɛa` |
+| 3 | `ṯřaṯa` | 8 | `ṯmenya` |
+| 4 | `aaḇɛa` | 9 | `tesɛa` |
+| 5 | `xemsa` | 10 | `ɛecṛa` |
 
-#### Tellen met n
+#### Eén (geen `n` ) en vanaf twee (met `n` )
 
-Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoord in de verbonden staat — letterlijk zeg je dus "drie van vrouwen". In les 18 (hoeveelheden) zie je ditzelfde patroon volop in actie.
-
-#### Maar "één" werkt anders
-
-`ijjen` is het enige Berberse telwoord én het enige met geslacht — en het gebruikt géén `n`: `ijjen waayaz` — "één man / een man"; `ist temɣaat` — "één vrouw". Het betekent zowel "één" als "een" (onbepaald lidwoord), zoals het Engelse one. Vóór een klinker-beginnende verbonden staat kort het in tot `ijj`: `ijj ujeǧid` — "een koning".
+- Eén / een: `ijjen` (kort: `ijj` ) + verbonden vorm, zonder `n`: `ijjen waayaz` ("een man"), `ijj ujeǧiḏ` ("een koning"). Vrouwelijk mag `ijjen ṯemɣaaṯ` of `ict temɣaaṯ` ("een vrouw").
+- Twee en meer: zet `n` ertussen en gebruik het meervoud in de verbonden vorm: `ṯřaṯa n yeɣyař` ("drie ezels"), `ṯnayen n ṯuḏrin` ("twee huizen").
 
 #### Rangtelwoorden
 
-"De zoveelste" maak je met `wiss`: `tamɣaat nnes wiss aaḇɛa` — "zijn vierde vrouw". De getallen boven de tien staan op de kaart Getallen.
+Voor "vierde" zet je `wiss` vóór het getal: `ṯamɣaaṯ nnes wiss aaḇɛa` ("zijn vierde vrouw"). Grotere getallen staan op de kaart Getallen en in hoofdstuk 15 van de uitleg.
 
 #### numerals
 
@@ -1347,6 +1392,24 @@ Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoo
 | ṯaseḇnect n ṯemɣaaṯ | de sjaal van de vrouw |
 | ṯamɣaaṯ nnes wiss aaḇɛa | zijn vierde vrouw |
 
+| Tarifit | Nederlands |
+| --- | --- |
+| ijj ujeǧiḏ | een koning |
+| ijjen řeḇḥaa > ijjen neḇḥaa | een zee |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| ṯnayen n ṯuḏrin | twee huizen |
+| ṯřaṯa n yeɣyař | drie ezels |
+| aaḇɛa n yejḍaḍ | vier vogels |
+| xemsa n ṯḥenjirin | vijf meisjes |
+| setta n yeḍḇiḇen | zes dokters |
+| ṯmenya n yeɣyař | acht ezels |
+
+#### Verdieping: Verdieping
+
 #### irregular variations of n 'of' and ijjen 'one'
 
 | Tarifit | Nederlands |
@@ -1354,7 +1417,6 @@ Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoo
 | ṯaddaaṯ ujeǧiḏ | het huis van de koning |
 | ameddukeř uma | een vriend van mijn broer |
 | ca imendi | wat gerst |
-| ijj ujeǧiḏ | een koning |
 | cwayt ŋ weysum | een beetje vlees |
 | m midden | van (andere) mensen |
 | Fadma | van Fadma |
@@ -1364,40 +1426,27 @@ Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoo
 | ɛ ɛenti | van mijn tante (vaderskant) |
 | l lalla | van mijn meesteres |
 | n řeḇḥaa > n neḇḥaa | van de zee |
-| ijjen řeḇḥaa > ijjen neḇḥaa | een zee |
 
 #### Kernwoorden
 
-- `aaḇɛa` · vier · ook: `aaḇeɛ` · A1 · getallen & hoeveelheid
-- `ameddukeř` · vriend · mv: `imeddukař` · A1 · familie & mensen
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `cway` · een beetje · ook: `cwayt` · A1 · getallen & hoeveelheid
-- `ict` · één (v) · ook: `icten` · A1 · getallen & hoeveelheid
 - `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `n` · van · A1 · functiewoorden
-- `pulisiyya` · politie · mv: `pulisiyyaṯ` · A1 · samenleving & volken
-- `x` · op · ook: `xef / xaf-` · A1 · functiewoorden
-- `xači` · tante (moederskant) · mv: `xwači` · A1 · familie & mensen
-- `řeḇḥaa` · zee · mv: `řeḇḥuṛaṯ` · A1 · natuur & weer
-- `ɛenti` · tante (vaderskant) · mv: `ɛwanti` · A1 · familie & mensen
-- `ḥenna` · oma · mv: `ṯiḥennaṯin` · A1 · familie & mensen
-- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
-- `ṯamɣaaṯ` · vrouw · mv: `ṯimɣaṛin` · A1 · familie & mensen
-
-- `midden` · mensen (anderen) · A2 · familie & mensen
-- `sseǧum` · ladder · mv: `ssřařem` · A2 · gereedschap & materiaal
-- `uma` · broer · mv: `ayeṯma ~ awmaṯen` · A2 · familie & mensen
-- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
-- `ɣaḇyuṭa` · meeuw · mv: `ɣaḇyuṭaṯ` · B1 · dieren
-- `lalla` · tante (vrouw van oom), mevrouw · B2 · familie & mensen
+- `ict` · één (v) · ook: `icten` · A1 · getallen & hoeveelheid
+- `ṯnayen` · twee · A1 · getallen & hoeveelheid
+- `ṯřaṯa` · drie · ook: `ṯeřṯ` · A1 · getallen & hoeveelheid
+- `aaḇɛa` · vier · ook: `aaḇeɛ` · A1 · getallen & hoeveelheid
+- `xemsa` · vijf · ook: `xems` · A1 · getallen & hoeveelheid
+- `setta` · zes · ook: `sett` · A1 · getallen & hoeveelheid
+- `seḇɛa` · zeven · ook: `sḇeɛ` · A1 · getallen & hoeveelheid
+- `ṯmenya` · acht · ook: `ṯmen` · A1 · getallen & hoeveelheid
+- `tesɛa` · negen · ook: `tsɛa / tseɛ` · A1 · getallen & hoeveelheid
+- `ɛecṛa` · tien · ook: `ɛcaa` · A1 · getallen & hoeveelheid
 - `wiss` · -de (rangtelwoord) · ook: `uss` · B2 · functiewoorden
-- `ṯaseḇnect` · traditionele hoofddoek · mv: `ṯiseḇniyyin` · B2 · kleding & sieraad
 
-## Les 18 — Alles, veel, weinig, niets
+## Les 18 — Veel, weinig, alles en iets
 
 *Blok 3 · Les 18 · af*
 
-Hoeveelheden en 'iedereen/niemand' uitdrukken.
+Hoeveelheden noemen met aṭṭaṣ, ḏrus, cwayt, maṛṛa, qaɛ en kuř.
 
 ---
 
@@ -1405,43 +1454,66 @@ boek p.89–94
 
 Uitleg: Hoofdstuk 15 (uitleg.html#h15)
 
-Veel, weinig, alles, iets, niets — met een handvol woordjes zeg je elke hoeveelheid.
+De meeste hoeveelheidswoorden werken net als de telwoorden uit les 17: hoeveelheid + `n` + de verbonden vorm.
 
-#### Het patroon: hoeveelheid + n + naamwoord
-
-De meeste hoeveelheidswoorden werken als telwoorden (les 17): met `n` en de verbonden staat erachter.
+#### Veel, weinig, wat
 
 | Tarifit | Betekenis |
 | --- | --- |
-| `attas n yewdan` | veel mensen |
+| `aṭṭas n yewḏan` | veel mensen |
 | `ḏrus n waman` | weinig water |
 | `cwayt n waman` | een beetje water |
 | `ca n waman` | wat water |
-| `řebɛaḏ n temɣarin` | een paar vrouwen |
+| `řeḇɛaḍ n ṯemɣarin` | een paar vrouwen |
 
-Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen` — "weinig van hen", en zelfs `ṯřaṯa itneɣ` — "wij drieën".
+Met een persoon erachter: `aṭṭaṣ iṯsen` ("veel van hen"), `ḏrus iṯsen` ("weinig van hen"), `ṯřaṯa iṯneɣ` ("wij drieën").
 
-#### marra — "alles, allemaal"
+#### Alle, helemaal, elke
 
-`marra` is flexibel: het kan vóór of achter datgene staan waar het bij hoort. `jmeɛ marra arruḏ nnem` — "verzamel al je kleren!"; `marra iɣezran ssneɣ-ten` — "alle rivieren, ik ken ze"; `deḥcent marra` — "zij lachten allemaal". Sterker nog is `qaɛ` — "helemaal, totaal".
+- `maṛṛa` (alle, heel) mag ervoor of erachter: `jmeɛ maṛṛa aṛṛuḍ nnem` ("verzamel al je kleren"), `ḍeḥcent maṛṛa` ("zij lachten allemaal").
+- `qaɛ` ("helemaal") staat erachter: `aneggaru qaɛ` ("de allerlaatste").
+- `kuř` ("elke") staat ervoor, met enkelvoud: `kuř aɛecci` ("elke avond").
 
-#### "Iemand", "iets", "niets"
+#### Iemand, iets, niets
 
-- `ca n yijjen` — iemand (letterlijk: "wat van één")
-- `ca n nhajet` — iets
-- `walu` — niets, geen
+- `ca n yijjen` — iemand
+- `ca n nḥajeṯ` — iets
+- `walu` — niets
+
+| Tarifit | Nederlands |
+| --- | --- |
+| aṭṭas n yewḏan | veel mensen |
+| cwayt n waman | een beetje water |
+| ca n waman | wat water |
+| aṭṭaṣ iṯsen | veel van hen |
+| ḏrus iṯsen | weinig van hen |
+| ḏrus n waman | weinig water |
+| řeḇɛaḍ n ṯemɣarin | een paar vrouwen |
+| ca n nḥajeṯ (< řḥajeṯ) | iets |
+| ca n yijjen | iemand |
+| jmeɛ maṛṛa aṛṛuḍ nnem | verzamel al je kleren! |
+| ḍeḥcent maṛṛa | zij lachten allemaal |
+| aneggaru qaɛ | de allerlaatste |
+| kuř aɛecci | elke avond |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| sɣiɣ aṛṛuḍ | ik heb kleren gekocht |
+| xseɣ aḏ cceɣ aysum | ik wil vlees eten |
+
+#### Verdieping: Verdieping
 
 #### universal quantifiers
 
 | Tarifit | Nederlands |
 | --- | --- |
-| jmeɛ maṛṛa aṛṛuḍ nnem | verzamel al je kleren! |
 | yejmeɛ-d aysum-enni maṛṛa | hij verzamelde al dat vlees |
 | maṛṛa iɣezṛan ssneɣ-ṯen | alle rivieren, ik ken ze |
 | maṛṛa a ḏaɣ-ineɣ | hij zal ons allemaal doden |
 | yiwy-iṯen maṛṛa | hij nam hen allemaal mee |
 | maṛṛa a d-ṯasent | jullie moeten allemaal komen |
-| ḍeḥcent maṛṛa | zij lachten allemaal |
 | ṯḥaay maṛṛa min ɣaas ḏi ṯaddaaṯ | zij maalde alles wat zij thuis had |
 | itegg maṛṛa mayen ṯexseḏ | hij doet alles wat jij wilt |
 | mařa ṯugiḏ qaɛ | als je helemaal weigert |
@@ -1449,10 +1521,8 @@ Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen`
 | mi c ɣa yegg qaɛ? | wat kan hij jou eigenlijk aandoen? |
 | qa waa ɣaakent ḇu familya qaɛ | jij hebt helemaal geen familie |
 | waa ssinen qaɛ | zij weten het helemaal niet |
-| aneggaru qaɛ | de allerlaatste |
 | wenni ḏaysen ameqqṛan qaɛ | degene die de allergrootste was |
 | qaɛ waa ḏasen-yenni ca | hij vertelde hun helemaal niets |
-| kuř aɛecci | elke avond |
 | kuř ijjen yiwi ṯamɣaaṯ nnes | ieder nam zijn vrouw daarheen mee |
 
 #### non universal quantifiers and indefinites
@@ -1460,15 +1530,10 @@ Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen`
 | Tarifit | Nederlands |
 | --- | --- |
 | ṯřaṯa n ṯemɣarin | drie vrouwen (lett. drie van vrouwen) |
-| aṭṭas n yewḏan | veel mensen |
-| cwayt n waman | een beetje water |
-| ca n waman | wat water |
 | ṯaḥebbuct n watay | een korreltje thee |
 | ṯxancet n arric | een zak (vol) veren |
 | ṯřaṯa iṯneɣ | wij drieën |
 | maṛṛa iṯsen | allemaal (zij) |
-| aṭṭaṣ iṯsen | veel van hen |
-| ḏrus iṯsen | weinig van hen |
 
 #### other non universal quantifiers and indefinites
 
@@ -1476,15 +1541,11 @@ Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen`
 | --- | --- |
 | aṭṭas n waman | veel water |
 | aṭṭas n ṯemɣarin | veel vrouwen |
-| ḏrus n waman | weinig water |
 | ḏrus n ṯemɣarin | weinig vrouwen |
 | cwayt n waman | een klein beetje water |
 | cwayt iḇawen | wat bonen |
-| řeḇɛaḍ n ṯemɣarin | een paar vrouwen |
 | řeḇɛaḍ n nekrasa (< řekrasa) | een paar stoelen |
 | ca n waman | wat water |
-| ca n nḥajeṯ (< řḥajeṯ) | iets |
-| ca n yijjen | iemand |
 | ca n ṯḥenjirin | wat meisjes |
 
 #### 'whoever', 'wherever', etc.
@@ -1497,46 +1558,17 @@ Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen`
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `ameqqṛan` · groot · vr: `ṯameqqṛant` · A1 · eigenschappen & kleuren
-- `aneggaa` · laatste · ook: `aneggaru` · A1 · tijd
-- `aɛecci` · namiddag · A1 · tijd
-- `aṛṛuḍ` · kleren · A1 · kleding & sieraad
 - `aṭṭaṣ` · veel · A1 · tijd
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `cway` · een beetje · ook: `cwayt` · A1 · getallen & hoeveelheid
-- `familya` · familie · A1 · familie & mensen
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `kuř` · elke · ook: `mkuř` · A1 · functiewoorden
-- `mamec` · hoe · ook: `mammec` · A1 · functiewoorden
-- `mani` · waar · A1 · functiewoorden
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-- `maǧa` · als · ook: `mařa` · A1 · functiewoorden
-
-- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
-- `n` · van · A1 · functiewoorden
-- `nnec` · jouw · ook: `nnem` · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `waha` · alleen maar, gewoon · ook: `waḥḏi` · A1 · functiewoorden
-- `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
-- `řexxu` · nu · A1 · tijd
-- `řeḇɛaḍ` · een paar · A1 · getallen & hoeveelheid
-- `řḥajeṯ` · ding · mv: `řeḥwayej` · A1 · overig
-- `ḇḏa` · beginnen · A1 · handelingen
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
 - `ḏrus` · weinig · A1 · getallen & hoeveelheid
-- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
-- `ṯamɣaaṯ` · vrouw · mv: `ṯimɣaṛin` · A1 · familie & mensen
-- `ṯřaṯa` · drie · ook: `ṯeřṯ` · A1 · getallen & hoeveelheid
-- `jmeɛ` · verzamelen · A2 · huis & huishouden
-- `arric` · vacht, veren · B1 · dieren
-- `mi` · toen, wanneer · ook: `umi / řami` · B1 · functiewoorden
+- `cway` · een beetje · ook: `cwayt` · A1 · getallen & hoeveelheid
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `řeḇɛaḍ` · een paar · A1 · getallen & hoeveelheid
+- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
 - `qaɛ` · helemaal · B1 · functiewoorden
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ṯaḥebbuct` · korrel, puistje · mv: `ṯiḥebba` · B1 · landbouw & veeteelt & visserij
-- `ṯxancet` · zak · mv: `ṯixuncay` · B1 · huis & huishouden
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
-- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
+- `kuř` · elke · ook: `mkuř` · A1 · functiewoorden
+- `walu` · niets · A1 · functiewoorden
+- `aṛṛuḍ` · kleren · A1 · kleding & sieraad
+- `aysum` · vlees · ook: `aḵsum` · A1 · eten & drinken
 
 ## Les 19 — Volgorde: het werkwoord voorop
 

@@ -2,44 +2,42 @@
 id: 17
 slug: telwoorden
 blok: 3
-titel: "Telwoorden 1–10 en ijjen"
-doel: "Tellen tot tien en 'één' correct gebruiken."
-grammatica: [s10-1]
+titel: "Tellen 1–10, één en rangtelwoorden"
+titel_en: "Counting 1–10, one, and ordinals"
+doel: "Tellen tot tien, ijjen en ict goed gebruiken en zeggen de hoeveelste iets is."
+doel_en: "Count to ten, use ijjen and ict properly, and form ordinals like 'fourth'."
+grammatica: [h15]
 zinnen:
   - context: "numerals"
+  - ids: [p31-04, p31-14]
+  - gemaakt: [w1705+w1462, w1714+w0115, w0008+w0128, w1872+w1488, w1323+w0073, w1703+w0115]
+verdieping_zinnen:
   - context: "irregular-variations-of-n-'of'-and-ijjen-'one'"
-kernwoorden: auto
+kernwoorden: [ijjen, ict, ṯnayen, ṯřaṯa, aaḇɛa, xemsa, setta, seḇɛa, ṯmenya, tesɛa, ɛecṛa, wiss]
 status: af
 ---
-Op één na zijn alle telwoorden geleend uit het Arabisch — ken je Arabisch, dan is dit een cadeautje.
+De getallen 1–10 lijken op het Arabisch, behalve `ijjen` / `ict` ("één"), dat een echt Berbers woord is.
 
-### De cijfers 1–10
+### De getallen 1–10
 
-| Cijfer | Tarifit |
-| --- | --- |
-| 1 | `ijjen` (M) / `ist` (V) |
-| 2 | `ṯnayen` |
-| 3 | `ṯřaṯa` |
-| 4 | `aaḇɛa` |
-| 5 | `xemsa` |
-| 6 | `setta` |
-| 7 | `seḇɛa` |
-| 8 | `ṯmenya` |
-| 9 | `tsɛa` |
-| 10 | `ɛecra` |
+| Getal | Tarifit | Getal | Tarifit |
+| --- | --- | --- | --- |
+| 1 | `ijjen` (m) / `ict` (v) | 6 | `setta` |
+| 2 | `ṯnayen` | 7 | `seḇɛa` |
+| 3 | `ṯřaṯa` | 8 | `ṯmenya` |
+| 4 | `aaḇɛa` | 9 | `tesɛa` |
+| 5 | `xemsa` | 10 | `ɛecṛa` |
 
-### Tellen met *n*
+### Eén (geen `n`) en vanaf twee (met `n`)
 
-Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoord in de verbonden staat — letterlijk zeg je dus "drie *van* vrouwen". In les 18 (hoeveelheden) zie je ditzelfde patroon volop in actie.
-
-### Maar "één" werkt anders
-
-`ijjen` is het enige Berberse telwoord én het enige met geslacht — en het gebruikt géén `n`: `ijjen waayaz` — "één man / een man"; `ist temɣaat` — "één vrouw". Het betekent zowel "één" als "een" (onbepaald lidwoord), zoals het Engelse *one*. Vóór een klinker-beginnende verbonden staat kort het in tot `ijj`: `ijj ujeǧid` — "een koning".
+- **Eén / een:** `ijjen` (kort: `ijj`) + verbonden vorm, zonder `n`: `ijjen waayaz` ("een man"), `ijj ujeǧiḏ` ("een koning"). Vrouwelijk mag `ijjen ṯemɣaaṯ` of `ict temɣaaṯ` ("een vrouw").
+- **Twee en meer:** zet `n` ertussen en gebruik het meervoud in de verbonden vorm: `ṯřaṯa n yeɣyař` ("drie ezels"), `ṯnayen n ṯuḏrin` ("twee huizen").
 
 ### Rangtelwoorden
 
-"De zoveelste" maak je met `wiss`: `tamɣaat nnes wiss aaḇɛa` — "zijn vierde vrouw". De getallen boven de tien staan op de kaart Getallen.
+Voor "vierde" zet je `wiss` vóór het getal: `ṯamɣaaṯ nnes wiss aaḇɛa` ("zijn vierde vrouw"). Grotere getallen staan op de kaart Getallen en in hoofdstuk 15 van de uitleg.
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

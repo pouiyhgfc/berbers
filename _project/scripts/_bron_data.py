@@ -112,6 +112,8 @@ def laad_gemaakte_zinnen() -> dict[str, list[dict]]:
             ]
             if len(woord_tags) == 1 and woord_tags[0]:
                 index.setdefault(woord_tags[0], []).append({**row, "id": None, "context": None})
+            elif len(woord_tags) == 2 and all(woord_tags):
+                index.setdefault(f"{woord_tags[0]}+{woord_tags[1]}", []).append({**row, "id": None, "context": None})
     return index
 
 

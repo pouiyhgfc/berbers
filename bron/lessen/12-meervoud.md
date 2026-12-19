@@ -3,31 +3,34 @@ id: 12
 slug: meervoud
 blok: 3
 titel: "Meervoud"
-doel: "Meervouden herkennen en vormen."
-grammatica: [s3-3]
+titel_en: "Plural"
+doel: "De belangrijkste meervoudspatronen herkennen en weten waarom je het meervoud er meteen bij leert."
+doel_en: "Recognise the main plural patterns and see why it helps to learn each plural with its singular."
+grammatica: [h4]
 zinnen:
+  - ids: [p95-02, p95-03, p95-04, p96-03, p96-04, p96-06, p96-07]
+  - gemaakt: [w1714+w0031, w1705+w1525, w1714+w0115, w1705+w1462, w1872+w1488, w1323+w0073]
+verdieping_zinnen:
   - context: "the-structure-of-the-noun-phrase"
-kernwoorden: auto
+kernwoorden: [afeǧaḥ, asřem, fus, ṯiṭṭ, anewji, aɣyuř, aẓṛu, aḏraa, ṯammuaṯ, aman, imendi]
 status: af
 ---
-Tarifit heeft niet één manier om meervoud te maken — er zijn meerdere patronen. Deze les leert je ze herkennen.
+In het meervoud wordt een mannelijk begin (*a-*) meestal *i-*, en een vrouwelijk begin (`ṯa-`) meestal `ṯi-`.
 
-### De hoofdpatronen
+### Twee hoofdmanieren
 
-- **Mannelijk:** het voorvoegsel *a-* wordt *i-*, vaak met *-en* of *-an* erachter.
-- **Vrouwelijk:** `ṯa-` wordt `ṯi-`, met *-in* erachter.
-- Daarnaast bestaan meervouden met klinkerwissel in de stam en volledig eigen vormen — het volledige overzicht staat in de uitleg (§3.3).
+1. **Er komt iets achter (`-en` of *-in*):** `afunas` → `ifunasen`, `ṯafunast` → `ṯifunasin`, `fus` → `ifassen`.
+2. **De klinkers binnenin veranderen:** `aɣyuř` → `iɣyař`, `aẓṛu` → `iẓṛa`.
 
-Een herkenbaar voorbeeld uit de woordenlijst: `ifassen` — "handen" (het *i-* … *-en*-patroon).
+### Uitzonderingen en woorden zonder enkelvoud
 
-### Altijd meervoud
+Sommige woorden zijn altijd meervoud, zoals `aman` ("water") en `imendi` ("gerst"). Een paar woorden krijgen een heel ander meervoud, zoals `uma` → `ayeṯma` uit les 5.
 
-Sommige woorden bestaan alléén als meervoud, ook al is het één massa: `aman` "water" is grammaticaal altijd meervoud. Ook `imendi` "gerst, graan" hoort bij zo'n massacategorie.
+> **Tip** — Je kunt niet altijd voorspellen welk meervoud een woord krijgt. Leer het meervoud dus meteen mee uit de woordenlijst.
 
-> **Praktisch advies** — leer het meervoud altijd samen met het enkelvoud, zoals je in het Duits *der Mann / die Männer* als paar leert. Er is geen regel die altijd werkt.
-
-In de zinnen hieronder zie je meervouden in hun natuurlijke omgeving — binnen de woordgroep, met aanwijzers en bezit eromheen: `yessi-s-enni n temza` — "deze dochters van de menseneetster".
+In de zinnen zie je meervouden binnen een hele woordgroep, zoals `yessi-s-enni n ṯemẓa` ("deze dochters van de menseneetster").
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

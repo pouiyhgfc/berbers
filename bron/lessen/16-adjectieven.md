@@ -2,42 +2,36 @@
 id: 16
 slug: adjectieven
 blok: 3
-titel: "Bijvoeglijke naamwoorden"
-doel: "Eigenschappen geven aan mensen en dingen."
-grammatica: [s11-2]
+titel: "Bijvoeglijke naamwoorden: groot, klein, nieuw"
+titel_en: "Adjectives: big, small, new"
+doel: "Eigenschappen achter een naamwoord zetten en weten wanneer er ḏ of n tussen komt."
+doel_en: "Put adjectives after a noun and know when to add ḏ or n in between."
+grammatica: [h7]
 zinnen:
+  - ids: [p96-08, p96-10, p97-01, p97-02, p97-03, p97-04, p97-05, p97-06, p97-07, p97-08, p97-12]
+  - gemaakt: [w0166:1, w0166:2, w0178:2, w0796:1]
+verdieping_zinnen:
   - context: "adjectives"
-kernwoorden: auto
+kernwoorden: [ameqqṛan, ameẓẓyan, acemřař, asemmam, amezwaru, aneggaa, jjḏiḏ, nneḍni, qama, quči]
 status: af
 ---
-"De grote man", "een nieuw huis" — in Tarifit zijn bijvoeglijke naamwoorden eigenlijk een soort naamwoord: ze verbuigen mee in geslacht en getal.
+Het bijvoeglijk naamwoord staat **achter** het naamwoord en past zich aan in mannelijk/vrouwelijk en meervoud, net als een gewoon naamwoord.
 
-### Bepaald: gewoon ernaast
+### "De grote…" of "een grote…"
 
-Voor "het grote X" zet je het bijvoeglijk naamwoord er direct achter, verbogen naar het naamwoord: `ṯammuaṯ tameqqrant` — "het grote land"; `tammuqt-a tameqqrant` — "dit grote land".
+- **De grote…:** zet het er direct achter: `ṯammuaṯ ṯameqqṛant` ("het grote land"), `ṯammuaṯ-a ṯameqqṛant` ("dit grote land").
+- **Een grote…:** zet er `ḏ` tussen: `aɣyuř ḏ ameqqṛan`, `ijjen weɣyuř ḏ ameqqṛan` ("een grote ezel").
 
-### Onbepaald: met *d* ertussen
+### Twee woorden die nooit veranderen
 
-Voor "een groot X" komt het partikel `d` (dat je kent uit les 03) ertussen: `aɣyuř d ameqqṛan` — "een grote ezel"; `ijjen weɣyur d ameqqṛan` — idem, met "één" ervoor.
+- `jjḏiḏ` ("nieuw"): `qama n jjḏiḏ` ("het nieuwe bed", met `n`) en `ijjen qama ḏ jjḏiḏ` ("een nieuw bed").
+- `nneɣni` (ook `nneḍni`, "ander"): `aayaz-a nneɣni` ("deze andere man"). Los gebruikt: `w-enneɣni` (m), `ṯ-enneɣni` (v).
 
-### Twee onveranderlijke uitzonderingen
+### Soms een werkwoord
 
-`jjdiḏ` "nieuw" en `nneɣni` "ander" verbuigen niet: `qama n jjdiḏ` — "het nieuwe bed" (let op de `n` ervoor!), `ijjen qama d jjdiḏ` — "een nieuw bed", `aayaz-a nneɣni` — "deze andere man". Zelfstandig krijgt `nneɣni` wél kleine voorzetstukjes: `w-enneyni` "de andere (M)", `t-enneyni` "de andere (V)".
-
-### Eigenschap als werkwoord
-
-Veel eigenschappen drukt Tarifit uit als werkwoord + betrekkelijke bijzin: `quci-nni yeɣran` — "de dure auto" (letterlijk: "de auto die duur is"). Meer daarover in les 30.
-
-### Nuttige bijvoeglijke naamwoorden
-
-- `ameqqṛan` — groot
-- `acemřař` — wit
-- `asemmam` — zuur
-- `amezwaru` — eerste
-- `aneggaru` — laatste
-- `jjdiḏ` — nieuw (onveranderlijk)
-- `nneɣni` — ander (onveranderlijk)
+Sommige eigenschappen zijn in het Tarifit een werkwoord, zoals "duur zijn": `quči-nni yeɣřan` ("de dure auto", letterlijk: de auto die duur is).
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

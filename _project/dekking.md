@@ -14,14 +14,14 @@
 | 08 | ad-toekomst | 15 | 10 | 0 | af | — |
 | 09 | qa-tugha | 14 | 10 | 0 | af | — |
 | 10 | aqqa-tyir | 15 | 10 | 0 | af | — |
-| 11 | mannelijk-vrouwelijk | 15 | 10 | 0 | af | 12 |
-| 12 | meervoud | 15 | 10 | 0 | af | 11 |
-| 13 | staat | 14 | 11 | 0 | af | — |
-| 14 | bezit-n | 17 | 17 | 0 | af | 17 |
-| 15 | aanwijzen | 3 | 7 | 0 | dun | — |
+| 11 | mannelijk-vrouwelijk | 14 | 12 | 0 | af | — |
+| 12 | meervoud | 13 | 11 | 0 | af | — |
+| 13 | staat | 14 | 12 | 0 | af | — |
+| 14 | bezit-n | 15 | 10 | 0 | af | — |
+| 15 | aanwijzen | 13 | 10 | 0 | af | — |
 | 16 | adjectieven | 15 | 10 | 0 | af | — |
-| 17 | telwoorden | 21 | 23 | 0 | af | 14 |
-| 18 | hoeveelheden | 44 | 39 | 0 | af | — |
+| 17 | telwoorden | 15 | 12 | 0 | af | — |
+| 18 | hoeveelheden | 15 | 11 | 0 | af | — |
 | 19 | vso | 15 | 20 | 0 | af | — |
 | 20 | topicalisatie | 23 | 26 | 0 | af | — |
 | 21 | vragen | 30 | 31 | 0 | af | — |
@@ -47,8 +47,6 @@
 
 | contextstring | geclaimd door |
 |---|---|
-| 'whoever',-'wherever',-etc. | 18 |
-| adjectives | 16 |
 | adu-~-sadu-'under' | 24 |
 | aked-~-ak-'with-(comitative)' | 24 |
 | am-'like'-and-amecnaw-'like' | 24 |
@@ -79,25 +77,20 @@
 | indirect-object-pronouns | 25 |
 | indirect-object-relatives | 30 |
 | interrogation-on-nouns | 21 |
-| irregular-variations-of-n-'of'-and-ijjen-'one' | 14, 17 |
 | jaa-'between' | 24 |
 | l-and-r | 04 |
 | labialized-consonants | 34 |
 | lack-of-spirantization-after-alveolar-nasals | 34 |
 | lack-of-spirantization-in-word-final-consonant-clusters | 34 |
 | moveable-clitics | 26 |
-| n-'of' | 14 |
 | negative-constructions-with-ma | 22 |
-| non-universal-quantifiers-and-indefinites | 18 |
 | numerals | 17 |
 | operator-verbs-and-complementizers | 29 |
 | other-consonant-assimilations | 35 |
-| other-non-universal-quantifiers-and-indefinites | 18 |
 | other-postverbal-negative-elements | 22 |
 | other-subordinations-and-coordinations | 28 |
 | pharyngealization | 34 |
 | post-topic | 20 |
-| pre-nominal-elements | 13 |
 | prepositional-relatives | 30 |
 | prepositions | 23 |
 | question-word-questions | 21 |
@@ -116,10 +109,8 @@
 | the-passive-prefix-twa- | 33 |
 | the-postverbal-negative-element-bu | 22 |
 | the-preverbal-negative-particles | 22 |
-| the-structure-of-the-noun-phrase | 11, 12 |
 | topicalization | 20 |
 | transitivity-and-valency | 32 |
-| universal-quantifiers | 18 |
 | vowels | 02 |
 | x-'on' | 23 |
 | yes-no-questions | 21 |
@@ -127,12 +118,10 @@
 
 ## Gedeelde claims
 
-- `irregular-variations-of-n-'of'-and-ijjen-'one'` — lessen 14, 17
-- `the-structure-of-the-noun-phrase` — lessen 11, 12
+(geen)
 
 ## Dunne / concept-lessen
 
-- les 15 (aanwijzen): status dun
 - les 37 (sprookje): status concept
 
 ## Buiten-cursus (3 zin(nen))

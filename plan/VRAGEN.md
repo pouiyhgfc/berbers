@@ -28,3 +28,14 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
 
 3. **Engels foutje in gemaakte zinnen bij `su` (`w1434`, `assets/zinnen/zinnen.csv`):**
    De Engelse vertalingen bevatten `"I drinks"` en `"why did you drinks?"`. In les 06 zijn ze bewust overgeslagen. Meenemen als we `maak_zinnen.py` bijwerken?
+
+## Fase 5, blok 3 (lessen 11–18)
+
+1. **Spellingverschillen tussen boekzinnen en `woorden.csv`:**
+   - `aṭṭas` (`p89-02`, `p92-02`) tegenover `aṭṭaṣ` (`p89-09` en `w0292`).
+   - `ṯasṗanyut` (`p35-02`) tegenover `ṯaṣṗanyut` (`w1564`).
+   - In de uitleg en kernwoorden volgen we `woorden.csv`; in de boekzinnen blijft de boekvorm staan.
+
+2. **Patroonfoutjes uit fase 3 in `assets/zinnen/zinnen.csv` (bewust overgeslagen in blok 3):**
+   - `w1064`: `ẓṛiɣ nnec` ("ik zag een jouw") en `ɣari nnec` ("ik heb een jouw").
+   - `w0796:2`: `ṯaddaaṯ-a t jjḏiḏ` gebruikt `t` in plaats van `ḏ` vóór `jjḏiḏ` (de regel `ḏ` + `ṯ` → `t t` geldt alleen als het volgende woord met `ṯ` begint).

@@ -2,37 +2,41 @@
 id: 11
 slug: mannelijk-vrouwelijk
 blok: 3
-titel: "Mannelijk & vrouwelijk"
-doel: "Het geslacht van naamwoorden herkennen."
-grammatica: [s3-2]
+titel: "Mannelijk en vrouwelijk"
+titel_en: "Masculine and feminine"
+doel: "Het geslacht van een naamwoord herkennen en van een mannelijk woord een vrouwelijk woord maken."
+doel_en: "Recognise noun gender and turn a masculine noun into a feminine one."
+grammatica: [h4]
 zinnen:
+  - ids: [p95-05, p95-06, p95-07, p95-08, p96-01, p96-02, p96-03, p96-05]
+  - gemaakt: [w0094:1, w1476:1, w0329:1, w1589:1, w0120:1, w1525:1]
+verdieping_zinnen:
   - context: "the-structure-of-the-noun-phrase"
-kernwoorden: auto
+kernwoorden: [afunas, ṯafunast, ayyaw, ṯayyawt, aqḇuc, ṯaqḇuct, akeccuḍ, ṯakeccuṭṭ, tteffaḥ, ṯateffaḥt, ṯmazixt, ṯaṣṗanyut]
 status: af
 ---
-Net als Frans of Duits heeft Tarifit twee geslachten. Fijn nieuws: je kunt het bijna altijd aan de vorm zien.
+Tarifit heeft twee geslachten: mannelijk en vrouwelijk. Meestal zie je meteen aan het woord zelf welk geslacht het is.
 
-### De gouden regel
-
-**Vrouwelijk = mannelijk + `ṯ-` aan het begin én `-ṯ` aan het einde.**
+### Mannelijk *a-* → vrouwelijk `ṯa-` … *-t* / `ṯ`
 
 | Mannelijk | Vrouwelijk | Betekenis |
 | --- | --- | --- |
-| `afunas` "stier" | `ṯafunasṯ` | koe |
-| `ayyaw` "kleinzoon" | `ṯayyawṯ` | kleindochter |
-| `aqbuc` "waterkruik" | `ṯaqbucṯ` | kleine waterkruik |
+| `afunas` | `ṯafunast` | stier / koe |
+| `ayyaw` | `ṯayyawt` | kleinzoon / kleindochter |
+| `aqḇuc` | `ṯaqḇuct` | waterkruik / kleine waterkruik |
 
-### Soms zijn het andere woorden
+### Waar staat het geslacht voor?
 
-Net als Nederlands "stier" en "koe" hebben sommige paren een eigen stam: `aayaz` "man" naast `ṯamɣārṯ` "vrouw", `icarri` "ram" naast `ṯixsi` "ooi".
+- **Mensen en grote dieren:** man of vrouw (`aḥenjia` jongen, `ṯaḥenjiaṯ` meisje).
+- **Dingen:** groot of klein (`akeccuḍ` stok, `ṯakeccuṭṭ` stokje).
+- **Fruit en planten:** de soort of één stuk (`tteffaḥ` appels, `ṯateffaḥt` één appel).
+- **Talen:** altijd vrouwelijk (`ṯmazixt` Berbers, `ṯaṣṗanyut` Spaans, `ṯaɛraft` Arabisch).
 
-### Twee weetjes
+### Soms twee andere woorden, en geen "de"
 
-- **Talen zijn altijd vrouwelijk:** `ṯaɛrabṯ` is zowel "Arabische vrouw" als "het Arabisch", `ṯaspanyuṯ` zowel "Spaanse" als "het Spaans".
-- **M = groot, V = klein.** Bij voorwerpen gebruikt Tarifit het geslacht vaak voor formaat: `attaw` is een gróót oog, `ṯaqbucṯ` een kléíne kruik.
-
-De zinnen hieronder tonen het naamwoord in actie binnen de woordgroep — met bezit, aanwijzers en bijvoeglijke naamwoorden eromheen; de losse onderdelen leer je in les 14–16.
+Sommige paren zijn twee heel andere woorden: `aayaz` ("man") naast `ṯamɣaaṯ` ("vrouw"), en `icarri` ("ram") naast `ṯixsi` ("ooi"). Een apart woord voor "de" bestaat niet: `aayaz` betekent zowel "man" als "de man".
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}
