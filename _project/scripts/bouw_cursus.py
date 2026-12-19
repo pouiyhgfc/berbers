@@ -424,7 +424,7 @@ def render_les_sectie(
     placeholders = {
         "{{zinnen}}": zinnen_html,
         "{{kernwoorden}}": render_kernwoordenblok(kernwoorden, taal, labels),
-        "{{oefeningen}}": f'<div class="oefeningen" data-les="les-{m.id}"></div>',
+        "{{oefeningen}}": "",
     }
     body_html = render_body(les_body_voor_taal(m, taal, labels), placeholders)
 

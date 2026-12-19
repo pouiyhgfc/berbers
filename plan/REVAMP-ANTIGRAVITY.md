@@ -7,7 +7,7 @@ Doel: de cursus gebruikt overal de nieuwe, gecontroleerde woorden, vormen, zinne
 | Fase | Wat | Sessies | Status |
 |---|---|---|---|
 | 0 | Veilig beginnen, regels bijwerken | 1 | klaar |
-| 1 | Oefenopdrachten eruit | 1 | open |
+| 1 | Oefenopdrachten eruit | 1 | klaar |
 | 2 | Nieuwe woordenlijst op de site | 1 | open |
 | 3 | Nieuwe zinnen erin + zinnenmaker | 2 | open |
 | 4 | Nieuwe grammatica-pagina | 1–2 | open |

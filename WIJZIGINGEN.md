@@ -64,4 +64,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `_project/scripts/check_links.py` herschreven met BeautifulSoup voor de huidige 8-blokkenstructuur en alle gepubliceerde HTML-pagina's.
 - Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt: fase 0 staat op `klaar`.
 
+## Revamp fase 1 (2026-12-19)
+- `{{oefeningen}}` leeggemaakt in `_project/scripts/bouw_cursus.py`, zodat geen enkele lespagina nog oefenblokken krijgt.
+- Scripttag voor `assets/cursus/cursus.js` verwijderd uit `bron/sjablonen/pagina-nl.html` en `pagina-en.html`.
+- Menulink naar `oefeningen.html` / `exercises.html` verwijderd uit alle 14 handmatige NL- en EN-pagina's.
+- `nl/oefeningen.html`, `en/exercises.html` en `assets/oefeningen/*.json` verplaatst naar `_project/archief/oefeningen/` (niets gewist).
+- Cursuspagina's opnieuw gebouwd, gecontroleerd (0 dode links) en tabel `Stand` bijgewerkt: fase 1 staat op `klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.
