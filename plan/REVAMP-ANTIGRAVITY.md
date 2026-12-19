@@ -11,7 +11,7 @@ Doel: de cursus gebruikt overal de nieuwe, gecontroleerde woorden, vormen, zinne
 | 2 | Nieuwe woordenlijst op de site | 1 | klaar |
 | 3 | Nieuwe zinnen erin + zinnenmaker | 2 | klaar |
 | 4 | Nieuwe grammatica-pagina | 1–2 | klaar |
-| 5 | Lessen herschrijven, per blok | 8 | blok 5/8 klaar |
+| 5 | Lessen herschrijven, per blok | 8 | blok 6/8 klaar |
 | 6 | Code opruimen | 2 | open |
 | 7 | Eindcontrole | 1 | open |
 

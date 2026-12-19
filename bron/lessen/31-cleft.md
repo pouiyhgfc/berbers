@@ -2,43 +2,39 @@
 id: 31
 slug: cleft
 blok: 6
-titel: "Het is X die…"
-doel: "Nadruk leggen met cleft-zinnen."
-grammatica: [s15-3, s15-4]
+titel: "Nadruk: jij bent het die…"
+titel_en: "Emphasis: it is you who…"
+doel: "Sterke nadruk leggen op een persoon, ding of manier met (ḏ) X i …"
+doel_en: "Put strong emphasis on a person, thing, or manner using (ḏ) X i …"
+grammatica: [h17]
 zinnen:
   - context: "focalization:-cleft-sentences"
   - context: "cleft-constructions"
-kernwoorden: auto
+  - gemaakt: [w1257:1, w0905:1, w0804:1]
+kernwoorden: [řqaḍi, lmalik, jmeɛ, ɛḏeř, ammu, imendi, neɣ, ẓaa, aṛṛuḍ, waaǧi]
 status: af
 ---
-"Hij kwam" is neutraal. "Het is **hij** die kwam" legt de nadruk ergens op. Die tweede constructie heet een cleft-zin, en in het Tarifit hoor je hem voortdurend.
+Wil je één stuk van de zin extra sterk benadrukken ("het is **hij** die…"), zet dat stuk dan vooraan (vaak met `ḏ` ervoor), gevolgd door `i` en de rest van de zin.
 
-### De bouw
+### Voorbeelden met `ḏ` en `i`
 
-Twee delen: eerst het benadrukte deel (vaak met `d` ervoor), dan een betrekkelijke bijzin met `i` — de constructie uit les 30.
+- `(ḏ) netta i d-yusin nhaṛ-a` ("hij is degene die vandaag gekomen is")
+- `(ḏ) Mimun i ẓṛiɣ` ("het is Mimoun die ik zag")
+- `(ḏ) cemm i t-yenɣin` ("jij bent het die haar gedood heeft")
 
-- `(d) netta i d-yusin nhar-a` — "hij is degene die vandaag gekomen is"
-- `(d) Mimun i zriɣ` — "het is Mimoun die ik zag"
-- `(d) cemm i t-yenɣin` — "jij bent degene die haar gedood heeft"
+Ook een middel of manier kun je zo naar voren halen: `zzayes i tettaaɣ` ("hiermee bedel ik"), `ammu i ḏayi-yegga yinsi` ("zó heeft Egel het mij aangedaan").
 
-### Niet alleen personen
+### Combineren met `qa`, `tuɣa` en `waaǧi`
 
-Ook een voorzetselgroep of een bijwoord kan de nadruk krijgen: `zzayes i tettaaɣ` — "het is hiermee dat ik bedel"; `ammu i dayi-yegga yinsi` — "zó heeft Egel het mij aangedaan".
-
-### Combineren met wat je al kent
-
-De cleft laat zich prima combineren met de partikels uit les 09 en de ontkenning uit les 22:
-
-- `qa d necc i yeǧan d lmalik` — "ik ben degene die de koning is"
-- `tuɣa d cekk i t-iɛedren?` — "was jij degene die het gerepareerd heeft?"
-- `waaǧi bu d necc i ten-d-ijemɛen` — "ik ben niet degene die ze bij elkaar heeft gezet"
+- `qa ḏ necc i yeǧan ḏ lmalik` ("ik ben het die koning is")
+- `tuɣa ḏ cekk i ṯ-iɛeḏřen?` ("was jij degene die het gerepareerd heeft?")
+- `waaǧi ḇu ḏ necc i ṯen-d-ijemɛen` ("ik ben niet degene die ze bij elkaar zette")
 
 ### Verschil met een vraagwoordvraag
 
-De twee lijken op elkaar, maar in een vraag vervalt zowel de `d` als de `i`. Vergelijk `(d) netta i d-yusin` — "hij is het die kwam" met `wi d-yusin?` — "wie is gekomen?" (les 21).
-
-> **Wanneer gebruik je dit?** — voor nadruk of contrast. Als antwoord op "wie kwam er nou?" zeg je niet gewoon "hij kwam", maar "het is hij die kwam" — juist hij, en niemand anders.
+In een vraag met een vraagwoord laat je `ḏ` en `i` weg: `(ḏ) netta i d-yusin` ("hij is het die kwam") tegenover `wi d-yusin?` ("wie is er gekomen?").
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

@@ -127,4 +127,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `plan/VRAGEN.md` aangevuld met punten uit blok 5 (`p65-03`, `p66-06`/`p66-07` en `p73-05`).
 - Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 5/8 klaar`.
 
+## Revamp fase 5, blok 6 (2026-12-19)
+- Lessen 27–31 (`bron/lessen/27-en-of-maar.md` t/m `31-cleft.md`) herschreven in gewone taal (hoofdstuk 17 van `bron/nieuw/grammatica.md`), zonder onverklaarde vaktermen en met spelling uit `bron/nieuw/`.
+- Per les 14–15 hoofdzinnen (boekzinnen eerst, daarna `gemaakt`), 10–13 kernwoorden (inclusief `w0162` `amen` en `w1119` `qḇeř`) en overige boekzinnen ontdubbeld in **Verdieping**.
+- Engelse versies aangemaakt in `bron/lessen/en/27.md` t/m `31.md` met Engelse titels/doelen en identieke Tarifit-tokens voor strikte pariteit.
+- `plan/VRAGEN.md` aangevuld met punten uit blok 6 (`tajaa`/`ttajaa`, `aɣrum`/`aɣṛum`, `ṯewwaaṯ`/`ṯawwuaṯ`).
+- Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 6/8 klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

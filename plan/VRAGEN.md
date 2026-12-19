@@ -58,3 +58,11 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
 
 2. **Plaatsing van `p73-05`:**
    `waa gguan ca` ("zij zullen niet lopen") staat onder context `combination-of-preverbal-clitics` in de verdieping van les 25, maar gaat inhoudelijk vooral over ontkenning (les 22). Laten staan in de verdieping van les 25?
+
+## Fase 5, blok 6 (lessen 27–31)
+
+1. **Spellingverschillen tussen boekzinnen en `woorden.csv`:**
+   - `tajaa` (`p124-03`, `p124-05`) tegenover `ttajaa` (`w1739`).
+   - `aɣrum` (`p128-04`) tegenover `aɣṛum` (`w0111`).
+   - `ṯewwaaṯ` (`p128-05`) tegenover `ṯawwuaṯ` (`w1574`).
+   - In de uitleg en kernwoorden volgen we `woorden.csv`; in de boekzinnen blijft de boekvorm staan.

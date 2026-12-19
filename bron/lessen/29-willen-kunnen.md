@@ -2,43 +2,38 @@
 id: 29
 slug: willen-kunnen
 blok: 6
-titel: "Willen, kunnen, beginnen"
-doel: "Werkwoorden combineren met een tweede werkwoord."
-grammatica: [s16-1]
+titel: "Willen, kunnen, beginnen en 'dat'"
+titel_en: "Want, can, begin, and 'that'"
+doel: "Twee werkwoorden combineren (zoals 'ik wil trouwen') en bijzinnen maken met illa ('dat') en ma ('of')."
+doel_en: "Combine two verbs (like 'I want to marry') and form clauses with illa ('that') and ma ('whether')."
+grammatica: [h17]
 zinnen:
+  - ids: [p126-01, p126-02, p126-03, p126-04, p126-05, p126-06, p126-07, p127-01, p127-04, p127-05, p127-06, p127-07]
+  - gemaakt: [w0111:1, w1868:3, w0554:3]
+verdieping_zinnen:
   - context: "operator-verbs-and-complementizers"
-kernwoorden: auto
+kernwoorden: [xs, zemmaa, ḇḏa, qqim, af, ḏweř, illa, belli, ma, mřec, xemmem, aḍḇiḇ]
 status: af
 ---
-"Ik wil gaan", "hij begon na te denken" — twee werkwoorden in één zin. Tarifit doet dat anders dan het Nederlands: er komt geen infinitief, maar een tweede vervoegd werkwoord.
+Tarifit heeft geen los heel werkwoord zoals "trouwen"; beide werkwoorden krijgen dus gewoon een persoon.
 
-### Twee vervoegde werkwoorden achter elkaar
+### Twee werkwoorden achter elkaar
 
-`xseɣ ad merseɣ` — "ik wil trouwen". Letterlijk staat er "ik wil ik-zal-trouwen": beide werkwoorden zijn vervoegd voor "ik". Zo ook `yebda yetxemmem` — "hij begon na te denken" (letterlijk "hij begon hij-denkt-na").
+- **Wat je wilt** is nog niet gebeurd, dus krijg je `aḏ` + basisstam: `xseɣ aḏ meřceɣ` ("ik wil trouwen", letterlijk: ik wil ik zal trouwen).
+- **Wat je begint** is al bezig, dus krijg je de nu-stam: `yeḇḏa yetxemmem` ("hij begon na te denken").
 
-Bij `xseɣ` "willen" komt `ad` ertussen, omdat het gewenste nog niet gebeurd is (les 08). Bij `yebda` "beginnen" niet — dat is al aan de gang.
+Let op het verschil in het tweede werkwoord: `yuf-iṯ yetxemmem` ("hij vond hem nadenkend" — bezig) tegenover `yuf-iṯ yeffeɣ` ("hij ontdekte dat hij naar buiten gegaan was" — gebeurd).
 
-### Het aspect van het tweede werkwoord telt
+### "Worden" met `ḏweř`
 
-Vergelijk deze twee, die alleen in de vorm van het tweede werkwoord verschillen:
+Hetzelfde woord als "terugkeren" betekent ook "worden": `qa yeḏweř ḏ aḍḇiḇ` ("hij is dokter geworden"), `yeḏweř qaɛ yeggenfa` ("hij werd helemaal beter").
 
-- `yuf-it yetxemmem` — "hij vond hem nadenkend" (imperfectief: bezig)
-- `yuf-it yeffeɣ` — "hij ontdekte dat hij naar buiten gegaan was" (perfectief: afgerond)
+### "Dat" (`illa`) en "of" (`ma`)
 
-Eén letterverschil, een heel ander moment. Dit is les 07 in de praktijk.
-
-### "Worden" — `yedwer`
-
-Hetzelfde werkwoord dat "teruggaan" betekent, doet dienst als "worden": `qa yedwer d aḏḇiḇ` — "hij is dokter geworden"; `yedwer qaɛ yeggenfa` — "hij werd volledig genezen".
-
-### "Dat…" — `illa`
-
-Voor een bijzin na weten, zien of herkennen gebruik je `illa`: `yessen illa ad ariɣ` — "hij weet dat ik zal schrijven"; `qa tessned illa d mmi-m` — "jij weet dat het jouw zoon is"; `tufa illa walu` — "zij ontdekte dat er niets was".
-
-### "Of…" — `ma`
-
-Bij twijfel neemt `ma` het over (zie ook les 21): `waa ssineɣ ma yus-d` — "ik weet niet of hij gekomen is"; `waa-ssi a d-yas niɣ lla` — "ik weet niet of hij zal komen of niet".
+- **`illa` ("dat"):** `yessen illa aḏ ariɣ` ("hij weet dat ik ga schrijven"), `qa ṯessneḏ illa ḏ mmi-m`, `ṯufa illa walu`.
+- **`ma` ("of"):** bij twijfel: `waa ssineɣ ma yus-d` ("ik weet niet of hij gekomen is"), `waa-ssi a d-yas niɣ lla` ("ik weet niet of hij komt of niet").
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

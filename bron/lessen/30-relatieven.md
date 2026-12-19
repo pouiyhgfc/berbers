@@ -2,50 +2,42 @@
 id: 30
 slug: relatieven
 blok: 6
-titel: "Betrekkelijke bijzinnen"
-doel: "'De man die…'-zinnen bouwen."
-grammatica: [s15-1, s15-2]
+titel: "De man die…: betrekkelijke bijzinnen"
+titel_en: "The man who…: relative clauses"
+doel: "Zinnen bouwen als 'de man die komt', 'het geld dat ik kreeg' en 'de tafel waarop het staat'."
+doel_en: "Build clauses like 'the man who comes', 'the money I got', and 'the table on which it sits'."
+grammatica: [h17]
 zinnen:
   - context: "indefinite-relatives"
   - context: "subject-relatives"
   - context: "direct-object-relatives"
   - context: "indirect-object-relatives"
   - context: "prepositional-relatives"
-kernwoorden: auto
+  - gemaakt: [w0985:1, w1231:1]
+kernwoorden: [wenni, ttajaa, řmeskin, xeǧeṣ, missa, řkas, řeḇḏa, ttmenyaṯ, aysum, ṯaddaaṯ]
 status: af
 ---
-"De man die kwam", "het geld dat mijn vader me gaf" — betrekkelijke bijzinnen. Tarifit kiest een andere constructie naargelang het hoofdwoord bepaald of onbepaald is.
+Bij zinnen als "de man die…" hangt de vorm af van twee vragen: weet je al over wie het gaat, en is die persoon het onderwerp?
 
-### Onbepaald: gewoon erachteraan
+### "Een huis dat…" (onbepaald)
 
-Is het hoofdwoord onbepaald ("een…"), dan plak je de bijzin er direct achter, zonder verbindingswoord. Binnen die bijzin blijft een voornaamwoord staan dat terugverwijst:
+Weet je nog niet welk ding of wie het is, dan plak je de zin er gewoon achteraan, zonder verbindingswoord: `ḏin ijjen ṯqedduḥṯ ḏayes řeḥṛua` ("er was daar een blikken doos waar kruiden in zaten"), `iwḍen ɣaa ijjen ṯaddaaṯ ṯexřa` ("zij kwamen bij een huis dat leeg stond").
 
-- `ḏin ijjen tqedduḥt dayes řeḥrua` — "er was daar een blikken doos waar kruiden in zaten" (`dayes` = "erin")
-- `iwden ɣaa ijjen ṯaddaaṯ texra` — "zij kwamen aan bij een huis dat verlaten was"
+### "De man die iets doet" (onderwerp)
 
-### Bepaald: de deelwoordvorm
+Het werkwoord krijgt een vaste vorm met *y-* (of *i-*) vooraan en `-en` erachter:
 
-Is het hoofdwoord bepaald, en is het tevens het **onderwerp** van de bijzin, dan krijgt het werkwoord een speciale vorm met `-en` erachter en géén persoonsvervoeging:
+- `aayaz-enni d ɣa yasen ḏ Mimun` ("de man die gaat komen is Mimoun")
+- `wenni ixeddmen řeḇḏa aḏ yeḏweř ḏ tajaa` ("wie altijd werkt zal rijk worden")
+- `wenni waa ixeddmen ca aḏ yeqqim ḏ řmeskin` ("wie niet werkt blijft arm")
 
-- `aayaz-enni d ɣa yasen d Mimun` — "de man die gaat komen is Mimoun"
-- `Wenni ixeddmen řeḇḏa ad yedwer d tajaa` — "wie de hele tijd werkt, zal rijk worden"
-- `Wenni waa ixeddmen ca ad yeqqim d rmeskin` — "wie niet werkt, zal arm blijven"
+### "Die/dat je ziet, geeft" of "waarop"
 
-Die laatste twee vormen samen een spreekwoordelijk paar — let op hoe de ontkenning uit les 22 er gewoon omheen past.
+Zet `i` ertussen: `xeǧṣeɣ s ttmenyaṯ i ḏayi-yewca ḇaḇa` ("ik betaalde met het geld dat mijn vader mij gaf"), `missa i x ssaaseɣ řkas-nni t tameqqṛant` ("de tafel waarop ik dit glas zette is groot"). Voor "aan wie" gebruik je `umi`: `aayaz umi t-wciɣ ḏ ameddukeř inu`.
 
-### Is het géén onderwerp? Dan `i`
-
-Verwijst het hoofdwoord naar het lijdend voorwerp of naar een voorzetselgroep, dan komt `i` ertussen:
-
-- `zeǧseɣ s ttmenyaṯ i dayi-yewca baba` — "ik betaalde met het geld dat mijn vader mij gegeven had"
-- `missa i x ssaaseɣ řkas-nni t tameqqrant` — "de tafel waarop ik dit glas zette, is groot"
-
-Voor "aan wie" gebruik je `umi`: `aayaz umi t-wsiɣ d ameddukeř inu` — "de man aan wie ik het gaf, is mijn vriend".
-
-> **Soms mag `i` weg** — `aayaz i das-yewsin ttmenyaṯ` en `aayaz das-yewsin ttmenyaṯ` betekenen allebei "de man die hem het geld gaf".
-
-Zie ook hoe de voornaamwoorden in `dayi-yewca` en `das-yewsin` vóór het werkwoord staan: een betrekkelijke bijzin is precies zo'n omgeving die de cliticasprong uit les 26 uitlokt.
+> **Tip** — Soms mag `i` weg: `aayaz i ḏas-yewcin ttmenyaṯ` = `aayaz ḏas-yewcin ttmenyaṯ`. Korte woordjes zoals `ḏayi-yewca` en `ḏas-yewcin` springen hier altijd naar voren (les 26).
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

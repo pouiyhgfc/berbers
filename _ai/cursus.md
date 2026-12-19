@@ -2430,11 +2430,11 @@ De onderlinge volgorde blijft precies hetzelfde; alleen de plek verhuist.
 - `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
 - `senni` · daarvandaan · ook: `ssenni` · B1 · functiewoorden
 
-## Les 27 — En, of, maar
+## Les 27 — En, of en maar
 
 *Blok 6 · Les 27 · af*
 
-Zinnen en woorden verbinden.
+Woorden en zinnen verbinden met ḏ, niɣ, maca, seɛɛa en řa … řa.
 
 ---
 
@@ -2442,33 +2442,30 @@ boek p.87–129
 
 Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
-De kleinste bouwstenen van een verhaal: woorden en zinnen aan elkaar knopen.
+Zo knoop je woorden en zinnen aan elkaar met "en", "of" en "maar".
 
-#### "En" — alleen tussen naamwoorden
+#### "En": `ḏ`
 
-Voor "en" tussen twee naamwoorden gebruik je `d`: `necc d netta` — "hij en ik"; `netta d umedduker nnes` — "hij en zijn vriend". Bij een opsomming herhaal je het: `imendi d farina d yaaden` — "gerst, zachte tarwe en tarwe".
+Gebruik `ḏ` alleen tussen naamwoorden of namen: `necc ḏ netta` ("hij en ik"), `netta ḏ umeddukeř nnes` ("hij en zijn vriend"), `imendi ḏ farina ḏ yaaḍen` ("gerst, zachte tarwe en tarwe"). Tussen twee zinnen zet je ze vaak gewoon naast elkaar; in verhalen begint een nieuwe zin vaak met `uca` ("en toen").
 
-Tussen twee zinnen gebruikt Tarifit meestal helemaal geen woord — je zet ze gewoon achter elkaar. Waar het Nederlands "en" nodig heeft, volstaat hier de opeenvolging.
+#### "Of": `niɣ`
 
-#### "Of" — `niɣ`
+Met `niɣ` geef je een keuze: `ma ḏ azeggʷaɣ niɣ ḏ acemřař?` ("is het rood of wit?"), `manis ɣa ṯaḏfeḏ, ma zi řmejṛa niɣ zi ṯewwaaṯ?` ("door de greppel of door de deur?").
 
-`niɣ` verbindt keuzes: `ma d azeggwaɣ niɣ d acemřař?` — "is het rood of is het wit?"; `manis ɣa tadfed, ma zi rmejra niɣ zi tewwaat?` — "waarlangs ga je naar buiten, door de greppel of door de deur?".
+Het werkt ook als waarschuwing ( `ḍebbaa xasent niɣ aḏ uyuaɣ necc`, "ruim ze op of ik ga zelf!") of achteraan als controlevraag ( `ḇaḇa-ṯwem ma ɣaas accawen, niɣ?` ).
 
-Het werkt ook als dreigement of aansporing: `ḏebbaa xasent niɣ ad uyuaɣ necc` — "ruim ze op of ik ga zelf!". En aan het eind van een zin wordt het een korte controlevraag: `baba-twem ma ɣaas accawen, niɣ?` — "jouw vader, heeft hij horens, of niet?".
+#### "Maar" en "noch … noch"
 
-#### "Maar" — twee smaken
-
-`maca` is de gewone tegenstelling: `qa ɣari mmi d waabib inu maca waa ssineɣ mmi zeggw aaḇiḇ inu` — "ik heb een zoon en een stiefzoon, maar ik zie het verschil niet".
-
-`seɛɛa` is sterker: het corrigeert een verwachting — "maar in werkelijkheid". `neccin netɣir a t-id-yawi yemmut, seɛɛa yiwi-t-id yeddaa` — "wij dachten dat hij hem dood zou brengen, maar hij bracht hem lévend!".
-
-#### coordination
+- `maca` (ook `walakin` ) — gewoon "maar": `qa ɣari mmi ḏ waaḇiḇ inu maca waa ssineɣ mmi zeggʷ aaḇiḇ inu`.
+- `seɛɛa` — "maar in werkelijkheid": `neccin netɣiř a ṯ-id-yawi yemmuṯ, seɛɛa yiwi-t-id yeddaa` ("wij dachten dat hij dood zou zijn, maar hij bracht hem levend!").
+- `řa` … `řa` — "noch … noch": `waa ɣaawem řa yemma-ṯwem řa ɛenti-ṯwem`.
 
 | Tarifit | Nederlands |
 | --- | --- |
+| necc ḏ yayeṯma | ik en mijn broers |
+| necc ḏ netta | hij en ik |
 | netta ḏ umeddukeř nnes | hij en zijn vriend |
 | imendi ḏ farina ḏ yaaḍen | gerst, zachte tarwe en tarwe |
-| yewṯa ggʷ keccuḍ-enni ammu, ak umi ɣa yewweṯ ggʷ keccuḍ-enni... | hij sloeg zo op het stuk hout, en toen hij op het stuk hout geslagen had... |
 | min ɣa ṯecceḏ, ma aɣrum imendi niɣ wenni n farina? | wat ga je eten, brood gemaakt van gerst, of dat gemaakt van zachte tarwe? |
 | manis ɣa ṯaḏfeḏ, ma zi řmejṛa niɣ zi ṯewwaaṯ? | waarlangs zal je naar buiten gaan, door de greppel of door de deur? |
 | ma ḏ azeggʷaɣ niɣ ḏ acemřař? | is het rood of is het wit? |
@@ -2479,56 +2476,40 @@ Het werkt ook als dreigement of aansporing: `ḏebbaa xasent niɣ ad uyuaɣ necc
 | neccin netɣiř a ṯ-id-yawi yemmuṯ, seɛɛa yiwi-t-id yeddaa | wij dachten dat hij hem dood zou brengen, maar hij bracht hem levend! |
 | waa ɣaawem řa yemma-ṯwem řa ɛenti-ṯwem | jij hebt noch een moeder noch een tante (vaderskant) |
 
-#### d 'and'
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
 
 | Tarifit | Nederlands |
 | --- | --- |
-| necc ḏ yayeṯma | ik en mijn broers |
-| necc ḏ netta | hij en ik |
+| aḇriḏ-a ḏ azeggʷaɣ | deze weg is rood |
+| aɣṛum-a ḏ acemřař | dit brood is wit |
+
+#### Verdieping: Verdieping
+
+#### coordination
+
+| Tarifit | Nederlands |
+| --- | --- |
+| yewṯa ggʷ keccuḍ-enni ammu, ak umi ɣa yewweṯ ggʷ keccuḍ-enni... | hij sloeg zo op het stuk hout, en toen hij op het stuk hout geslagen had... |
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `acemřař` · wit · vr: `ṯacemřač` · A1 · eigenschappen & kleuren
-- `ak` · met (samen) · ook: `akeḏ / keḏ` · A1 · functiewoorden
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `lla` · nee · A1 · functiewoorden
-- `maca` · maar · ook: `walakin` · A1 · functiewoorden
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-- `mliḥ` · goed · ook: `aṣebḥan / cen` · A1 · eigenschappen & kleuren
-- `mmi` · zoon (mijn) · mv: `ṯaawa` · A1 · familie & mensen
-- `n` · van · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `neccin` · wij · A1 · functiewoorden
-- `netta` · hij · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
-- `umi` · aan wie · A1 · functiewoorden
-
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
-- `zi` · van, uit, vanaf · ook: `zzi / zeg / zegg / zeggʷ / zzay-` · A1 · functiewoorden
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ammu` · zo, op deze manier · A2 · functiewoorden
-- `azeggʷaɣ` · rood · vr: `ṯazeggʷaxt` · A2 · eigenschappen & kleuren
-- `inu` · mijn · A2 · functiewoorden
-- `manis` · waarvandaan · A2 · functiewoorden
-- `řa` · ook · A2 · functiewoorden
-- `ḍebbaa` · regelen, heersen · ook: `ḥkem` · A2 · handelingen
-- `aaḇiḇ` · stiefzoon · mv: `iaḇiḇen` · B1 · familie & mensen
-- `ggʷ` · kneden (brood) · B1 · eten & drinken
-- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `maca` · maar · ook: `walakin` · A1 · functiewoorden
+- `walakin` · maar · A2 · functiewoorden
 - `seɛɛa` · echter · B1 · functiewoorden
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `farina` · zachte tarwe · B2 · landbouw & veeteelt & visserij
-- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
-- `řmejṛa` · afvoer, riool · mv: `řemjaṛi` · B2 · landbouw & veeteelt & visserij
+- `řa` · ook · A2 · functiewoorden
+- `uca` · toen, dan · A2 · functiewoorden
+- `azeggʷaɣ` · rood · vr: `ṯazeggʷaxt` · A2 · eigenschappen & kleuren
+- `acemřař` · wit · vr: `ṯacemřač` · A1 · eigenschappen & kleuren
+- `aɣṛum` · brood · A1 · eten & drinken
+- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `ṯawwuaṯ` · deur · mv: `ṯiwwuṛa` · A1 · huis & huishouden
 
-## Les 28 — Als, wanneer, omdat
+## Les 28 — Als, toen, wanneer en omdat
 
 *Blok 6 · Les 28 · af*
 
-Tijd- en voorwaardelijke bijzinnen maken.
+Zinnen koppelen voor tijd, voorwaarde, reden en doel (mařa, umi, xemmi, ař, puřki, ḥuma).
 
 ---
 
@@ -2536,60 +2517,63 @@ boek p.130–133
 
 Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
-Met bijzinnen wordt je Tarifit pas echt verhalend: als…, toen…, totdat…, omdat….
+Met deze korte woorden koppel je tijd, voorwaarde, reden en doel aan elkaar.
 
-#### "Als" — het kan nog gebeuren
+#### "Als" en "ook al"
 
-`mařa` gebruik je voor een voorwaarde die best waar kan worden: `mařa texsed a dam-t-newc` — "als je wilt, zullen we hem aan je geven"; `mařa t taḥenjiat, jj-it` — "als het een meisje is, laat haar met rust".
+- `mařa` (kan gebeuren): krijgt altijd de verledenstam, ook als het over straks gaat: `mařa ṯexseḏ a ḏam-ṯ-newc` ("als je wilt, geven we hem aan je"), `mařa t taḥenjiaṯ, jj-it` ("als het een meisje is, laat haar met rust").
+- `mři` / `meɛlik` (niet zo gegaan): gevolgd door `iři` ("dan zou"): `mři d-usiɣ iři cciɣ` ("als ik gekomen was, had ik gegeten"), `meɛlik c-tuɣa ḏ uma iři aqq-ec akiḏi`.
+- `waxxa` (ook al / zelfs als): `waxxa ṯemmuṯ waa nzemmaa a t-necc`, `waxxa ḏ Nunja nneɣ a t-awyeɣ`.
 
-#### "Als" — het is níét zo gegaan
+#### "Toen", "wanneer" en "terwijl"
 
-Voor een voorwaarde die niet vervuld is, gebruik je `mri` of `meɛlik`. Let op het woordje `iri` dat de gevolgzin inleidt — dat is het Tarifit-equivalent van ons "dan zou":
-
-- `mri d-usiɣ iri ssiɣ` — "als ik gekomen was, zou ik gegeten hebben"
-- `meɛlik c-tuɣa d uma iri aqq-es akidi` — "als jij mijn broer geweest was, zou je bij mij geweest zijn"
-
-#### "Zelfs als" — `waxxa`
-
-`waxxa temmut waa nzemmaa a t-necc` — "zelfs als zij dood was, konden we haar niet opeten"; `waxxa d Nunja nneɣ a t-awyeɣ` — "zelfs als het onze Nunja is, zal ik met haar trouwen".
-
-#### "Toen" en "wanneer"
-
-Het verschil zit in de tijd. `umi` kijkt terug: `umi I t-yenɣa, tbedd` — "toen hij hem gedood had, stond zij op". `xemmi` (ook `xmi` ) kijkt vooruit of beschrijft het heden: `xemmi traggwahen ɣaa ṯaddaaṯ teqqar-asen attas` — "wanneer zij naar huis gaan, vertelt zij hun altijd veel".
-
-Voor "terwijl", twee dingen tegelijk, bestaat `amen`: `ɛefseɣ x uma amen yettes` — "ik stapte op mijn broer terwijl hij sliep". Vaak volstaan twee werkwoorden achter elkaar: `yeggua itett` — "hij liep en at tegelijkertijd".
+- `umi` — toen: `umi i ṯ-yenɣa, ṯḇedd` ("toen hij hem gedood had, stond zij op").
+- `xemmi` (ook `xmi` ) — wanneer: `xemmi tṛaggʷaḥen ɣaa ṯaddaaṯ ṯeqqaṛ-asen aṭṭas`.
+- `amen` — terwijl: `ɛefseɣ x uma amen yeṭṭeṣ`, of gewoon twee werkwoorden achter elkaar: `yeggua itett`.
 
 #### De rest op een rij
 
 | Tarifit | Betekenis | Voorbeeld |
 | --- | --- | --- |
-| `ar` ~ `arami` | totdat | `jj ar ɣa kkseɣ recjur-a` "laat het totdat ik deze bomen neem" |
-| `qbeř` | voordat | `qbeř ma a d-asen tuɣa ixeǧes` "voordat zij kwamen, had hij al betaald" |
-| `zegga` | sinds | `zegga d-yusa, ihrec` "sinds hij gekomen is, is hij ziek" |
-| `puřki` | omdat | `uma ifaaḥ puřki yezr-it` "mijn broer is blij, omdat hij haar gezien heeft" |
-| `huma` | zodat, om te | `teggen řfaxaa huma ad ssengwen lmakla` "zij legden houtskool neer om het eten te koken" |
+| `ař` / `ařami` | totdat | `jj ař ɣa kkseɣ řecjuṛ-a` ("laat het totdat ik deze bomen neem") |
+| `qḇeř` | voordat | `qḇeř ma a d-asen tuɣa ixeǧeṣ` ("voordat zij kwamen, had hij al betaald") |
+| `zegga` | sinds | `zegga d-yusa, ihřec` ("sinds hij gekomen is, is hij ziek") |
+| `puřki` | omdat | `uma ifaaḥ puřki yeẓṛ-it` ("mijn broer is blij omdat hij haar zag") |
+| `ḥuma` | zodat / om te | `teggen řfaxaa ḥuma aḏ sseŋwen lmakla` ("om het eten te koken") |
 
-Merk op hoe vaak `ɣa` en `ad` opduiken in die bijzinnen — na een voegwoord verandert `ad` in `ɣa`, precies zoals bij de vraagwoorden in les 21.
+Let op: na veel van deze woorden verandert `aḏ` in `ɣa`.
+
+| Tarifit | Nederlands |
+| --- | --- |
+| mařa ṯexseḏ a ḏam-ṯ-newc | als je wilt, zullen we hem aan je geven |
+| mařa t taḥenjiaṯ, jj-it | als het een meisje is, laat haar met rust |
+| mři d-usiɣ iři cciɣ | als ik gekomen was, zou ik gegeten hebben |
+| meɛlik c-tuɣa ḏ uma iři aqq-ec akiḏi | als jij mijn broer geweest was, zou je bij mij geweest zijn |
+| waxxa ḏ Nunja nneɣ a t-awyeɣ | zelfs als het onze Nunja is, zal ik met haar trouwen |
+| waxxa ṯemmuṯ waa nzemmaa a t-necc | zelfs als zij dood was, konden we haar niet opeten |
+| umi i ṯ-yenɣa, ṯḇedd | toen hij hem gedood had, stond zij op |
+| xemmi tṛaggʷaḥen ɣaa ṯaddaaṯ ṯeqqaṛ-asen aṭṭas | wanneer (of: terwijl) zij naar huis gaan, vertelt zij hun altijd veel |
+| ɛefseɣ x uma amen yeṭṭeṣ | ik stapte op mijn broer terwijl hij sliep |
+| yeggua itett | hij liep en at (tegelijkertijd) |
+| jj ař ɣa kkseɣ řecjuṛ-a | laat (het) totdat ik deze bomen zal nemen |
+| yeqqim ifetteḥ ařami yeẓṛa ijjen wesřem | hij bleef zwemmen, totdat hij een vis zag |
+| qḇeř ma a d-asen tuɣa ixeǧeṣ | voordat zij kwamen, had hij al betaald |
+| zegga d-yusa, ihřec | sinds hij gekomen is, is hij ziek |
+| uma ifaaḥ puřki yeẓṛ-it | mijn broer is blij, omdat hij haar gezien heeft |
+
+#### Verdieping: Verdieping
 
 #### temporal subordination
 
 | Tarifit | Nederlands |
 | --- | --- |
 | niṯni umi ɣa awyen iḇawen-ni waa ṯen-arrin ca | zij, toen zij deze bonen met zich meegenomen hadden, plantten ze niet |
-| umi i ṯ-yenɣa, ṯḇedd | toen hij hem gedood had, stond zij op |
-| xemmi tṛaggʷaḥen ɣaa ṯaddaaṯ ṯeqqaṛ-asen aṭṭas | wanneer (of: terwijl) zij naar huis gaan, vertelt zij hun altijd veel |
 | xmi d ɣa ṯřeḥḥgent ɣaa ṯaddaaṯ, ḍeḥcent maṛṛa | wanneer (of: terwijl) jullie bij het huis aankomen, moeten jullie allemaal lachen! |
-| ɛefseɣ x uma amen yeṭṭeṣ | ik stapte op mijn broer terwijl hij sliep |
 | yeggua amen itett | hij liep en at tegelijkertijd |
 | neḍweɣ x yijjen weɣyuř amen xafes iqubac ḏegg ɣaaynen | ik sprong op een ezel terwijl er waterkruiken op hem zaten in zijn zadeltassen |
-| yeggua itett | hij liep en at (tegelijkertijd) |
 | uca ṛuḥeɣ aḏ ṭṭṣeɣ jar yayeṯma, amen teggeɣ řeḇḏa | toen ging ik slapen tussen mijn broers zoals ik altijd deed |
-| jj ař ɣa kkseɣ řecjuṛ-a | laat (het) totdat ik deze bomen zal nemen |
-| yeqqim ifetteḥ ařami yeẓṛa ijjen wesřem | hij bleef zwemmen, totdat hij een vis zag |
 | necc waa teṭṭseɣ ḥama yaasa weẓṛu-yin | ik zal niet slapen totdat die steen daarginds neergezet is |
 | qḇeř ɣa xeřqeɣ usin-d lwalidin inu ɣaa Hulanḍa | voordat ik geboren was, kwamen mijn ouders naar Nederland |
-| qḇeř ma a d-asen tuɣa ixeǧeṣ | voordat zij kwamen, had hij al betaald |
-| zegga d-yusa, ihřec | sinds hij gekomen is, is hij ziek |
 | zeggʷami swiɣ ṗaṣṭiyya-nni ggenfiɣ | sinds ik deze pil genomen heb, ben ik hersteld |
 | awaani umi ixřeq aaḥřen ɣaa Nnaḍua | nadat hij geboren was, verhuisden zij naar Nador |
 
@@ -2597,75 +2581,37 @@ Merk op hoe vaak `ɣa` en `ad` opduiken in die bijzinnen — na een voegwoord ve
 
 | Tarifit | Nederlands |
 | --- | --- |
-| mařa ṯexseḏ a ḏam-ṯ-newc | als je wilt, zullen we hem aan je geven |
 | mařa waa ffiɣent aḏ ffɣeɣ necc | als zij niet naar buiten gaan, zal ik zelf naar buiten gaan |
-| mařa t taḥenjiaṯ, jj-it | als het een meisje is, laat haar met rust |
-| mři d-usiɣ iři cciɣ | als ik gekomen was, zou ik gegeten hebben |
-| meɛlik c-tuɣa ḏ uma iři aqq-ec akiḏi | als jij mijn broer geweest was, zou je bij mij geweest zijn |
 | waxxa ḏayi-t ɣa ṯewceḏ t tameǧač, a t-qeḇřeɣ | zelfs als je haar in de vorm van een ei geeft, zal ik haar accepteren |
-| waxxa ḏ Nunja nneɣ a t-awyeɣ | zelfs als het onze Nunja is, zal ik met haar trouwen |
-| waxxa ṯemmuṯ waa nzemmaa a t-necc | zelfs als zij dood was, konden we haar niet opeten |
 
 #### other subordinations and coordinations
 
 | Tarifit | Nederlands |
 | --- | --- |
-| uma ifaaḥ puřki yeẓṛ-it | mijn broer is blij, omdat hij haar gezien heeft |
 | teggen řfaxaa ḥuma aḏ sseŋwen lmakla | zij legden houtskool neer om het eten te koken |
 | ṯennuffaa ḥuma waa t-id-yetwiři | zij verstopte zich zodat hij haar niet zou zien |
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `Hulanḍa` · Nederland · A1 · plaats & richting & geografie
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `lwalidin` · ouders · A1 · familie & mensen
 - `maǧa` · als · ook: `mařa` · A1 · functiewoorden
-- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `niṯni` · zij (mv, m) · ook: `nihni` · A1 · functiewoorden
-- `puřki` · omdat · ook: `minzi / laxataa` · A1 · functiewoorden
-- `umi` · aan wie · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `x` · op · ook: `xef / xaf-` · A1 · functiewoorden
-- `řeḇḏa` · altijd · A1 · tijd
-
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
-- `amen` · geloven · A2 · gevoel & denken
-- `ař` · tot · A2 · functiewoorden
-- `d` · hierheen · ook: `dd / id` · A2 · functiewoorden
-- `i` · aan, voor · A2 · functiewoorden
-- `inu` · mijn · A2 · functiewoorden
-- `iři` · zijn · A2 · overig
-- `jj` · laten, achterlaten · A2 · handelingen
-- `lmakla` · eten · A2 · eten & drinken
-- `qḇeř` · accepteren · A2 · gevoel & denken
-- `uca` · toen, dan · A2 · functiewoorden
-- `uma` · broer · mv: `ayeṯma ~ awmaṯen` · A2 · familie & mensen
-- `waxxa` · ook al; oké · A2 · functiewoorden
-- `xemmi` · wanneer, als · ook: `xemminni / xmi / xminni` · A2 · functiewoorden
-- `ḥama` · zodat, om te · ook: `ḥuma / ḥima` · A2 · functiewoorden
-- `ařami` · totdat · B1 · functiewoorden
-- `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
 - `mři` · als (onwerkelijk) · B1 · functiewoorden
-- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
-- `řfaxaa` · houtskool · B1 · natuur & weer
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
-- `Nunja` · Nunja (naam) · B2 · overig
-- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
+- `waxxa` · ook al; oké · A2 · functiewoorden
+- `mi` · toen, wanneer · ook: `umi / řami` · B1 · functiewoorden
+- `xemmi` · wanneer, als · ook: `xemminni / xmi / xminni` · A2 · functiewoorden
+- `amen` · terwijl · B1 · functiewoorden
+- `ař` · tot · A2 · functiewoorden
+- `ařami` · totdat · B1 · functiewoorden
+- `qḇeř` · voor (tijd) · ook: `qiḇař` · A1 · functiewoorden
 - `zeggʷami` · sinds, vanaf dat · ook: `zegga` · B2 · tijd
+- `puřki` · omdat · ook: `minzi / laxataa` · A1 · functiewoorden
+- `ḥama` · zodat, om te · ook: `ḥuma / ḥima` · A2 · functiewoorden
 
-## Les 29 — Willen, kunnen, beginnen
+## Les 29 — Willen, kunnen, beginnen en 'dat'
 
 *Blok 6 · Les 29 · af*
 
-Werkwoorden combineren met een tweede werkwoord.
+Twee werkwoorden combineren (zoals 'ik wil trouwen') en bijzinnen maken met illa ('dat') en ma ('of').
 
 ---
 
@@ -2673,36 +2619,23 @@ boek p.126–127
 
 Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
-"Ik wil gaan", "hij begon na te denken" — twee werkwoorden in één zin. Tarifit doet dat anders dan het Nederlands: er komt geen infinitief, maar een tweede vervoegd werkwoord.
+Tarifit heeft geen los heel werkwoord zoals "trouwen"; beide werkwoorden krijgen dus gewoon een persoon.
 
-#### Twee vervoegde werkwoorden achter elkaar
+#### Twee werkwoorden achter elkaar
 
-`xseɣ ad merseɣ` — "ik wil trouwen". Letterlijk staat er "ik wil ik-zal-trouwen": beide werkwoorden zijn vervoegd voor "ik". Zo ook `yebda yetxemmem` — "hij begon na te denken" (letterlijk "hij begon hij-denkt-na").
+- Wat je wilt is nog niet gebeurd, dus krijg je `aḏ` + basisstam: `xseɣ aḏ meřceɣ` ("ik wil trouwen", letterlijk: ik wil ik zal trouwen).
+- Wat je begint is al bezig, dus krijg je de nu-stam: `yeḇḏa yetxemmem` ("hij begon na te denken").
 
-Bij `xseɣ` "willen" komt `ad` ertussen, omdat het gewenste nog niet gebeurd is (les 08). Bij `yebda` "beginnen" niet — dat is al aan de gang.
+Let op het verschil in het tweede werkwoord: `yuf-iṯ yetxemmem` ("hij vond hem nadenkend" — bezig) tegenover `yuf-iṯ yeffeɣ` ("hij ontdekte dat hij naar buiten gegaan was" — gebeurd).
 
-#### Het aspect van het tweede werkwoord telt
+#### "Worden" met `ḏweř`
 
-Vergelijk deze twee, die alleen in de vorm van het tweede werkwoord verschillen:
+Hetzelfde woord als "terugkeren" betekent ook "worden": `qa yeḏweř ḏ aḍḇiḇ` ("hij is dokter geworden"), `yeḏweř qaɛ yeggenfa` ("hij werd helemaal beter").
 
-- `yuf-it yetxemmem` — "hij vond hem nadenkend" (imperfectief: bezig)
-- `yuf-it yeffeɣ` — "hij ontdekte dat hij naar buiten gegaan was" (perfectief: afgerond)
+#### "Dat" ( `illa` ) en "of" ( `ma` )
 
-Eén letterverschil, een heel ander moment. Dit is les 07 in de praktijk.
-
-#### "Worden" — `yedwer`
-
-Hetzelfde werkwoord dat "teruggaan" betekent, doet dienst als "worden": `qa yedwer d aḏḇiḇ` — "hij is dokter geworden"; `yedwer qaɛ yeggenfa` — "hij werd volledig genezen".
-
-#### "Dat…" — `illa`
-
-Voor een bijzin na weten, zien of herkennen gebruik je `illa`: `yessen illa ad ariɣ` — "hij weet dat ik zal schrijven"; `qa tessned illa d mmi-m` — "jij weet dat het jouw zoon is"; `tufa illa walu` — "zij ontdekte dat er niets was".
-
-#### "Of…" — `ma`
-
-Bij twijfel neemt `ma` het over (zie ook les 21): `waa ssineɣ ma yus-d` — "ik weet niet of hij gekomen is"; `waa-ssi a d-yas niɣ lla` — "ik weet niet of hij zal komen of niet".
-
-#### operator verbs and complementizers
+- `illa` ("dat"): `yessen illa aḏ ariɣ` ("hij weet dat ik ga schrijven"), `qa ṯessneḏ illa ḏ mmi-m`, `ṯufa illa walu`.
+- `ma` ("of"): bij twijfel: `waa ssineɣ ma yus-d` ("ik weet niet of hij gekomen is"), `waa-ssi a d-yas niɣ lla` ("ik weet niet of hij komt of niet").
 
 | Tarifit | Nederlands |
 | --- | --- |
@@ -2714,35 +2647,48 @@ Bij twijfel neemt `ma` het over (zie ook les 21): `waa ssineɣ ma yus-d` — "ik
 | yeḏweř qaɛ yeggenfa | hij werd volledig genezen |
 | yessen illa aḏ ariɣ | hij weet dat ik zal schrijven |
 | qa ṯessneḏ illa ḏ mmi-m | jij weet dat het jouw zoon is |
-| qa ṯessneḏ illa uma-c yeddaa | jij weet dat jouw broer leeft (lett. leeft) |
-| lmuhimm ṯɛeqř-iṯ illa ḏ mmi-s | welnu, zij herkende (hem) dat hij haar zoon was |
 | ṯufa illa walu | zij ontdekte dat er niets was |
 | yessen aḏ yessiweř | hij weet (hoe) te spreken |
 | waa ssineɣ ma yus-d | ik weet niet of hij gekomen is |
 | waa-ssi a d-yas niɣ lla | ik weet niet of hij zal komen of niet |
 
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| xseɣ aḏ cceɣ aɣṛum | ik wil brood eten |
+| xseɣ aḏ xemmmeɣ | ik wil denken |
+| xseɣ aḏ ḏewřeɣ | ik wil terugkeren |
+
+#### Verdieping: Verdieping
+
+#### operator verbs and complementizers
+
+| Tarifit | Nederlands |
+| --- | --- |
+| qa ṯessneḏ illa uma-c yeddaa | jij weet dat jouw broer leeft (lett. leeft) |
+| lmuhimm ṯɛeqř-iṯ illa ḏ mmi-s | welnu, zij herkende (hem) dat hij haar zoon was |
+
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `aḍḇiḇ` · dokter · mv: `iḍḇiḇen` · A1 · gezondheid
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `lla` · nee · A1 · functiewoorden
-- `niɣ` · of · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `walu` · niets · A1 · functiewoorden
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `waa-ssi` · ik weet het niet · A2 · taal & school & communicatie
-- `lmuhimm` · hoe dan ook · B1 · functiewoorden
-- `qaɛ` · helemaal · B1 · functiewoorden
+- `xs` · willen, houden van · A1 · gevoel & denken
+- `zemmaa` · kunnen (alleen verleden/toestand) · A1 · functiewoorden
+- `ḇḏa` · beginnen · A1 · handelingen
+- `qqim` · zitten, blijven · A1 · handelingen
+- `af` · vinden · A1 · handelingen
+- `ḏweř` · terugkeren, worden · ook: `ɛqeḇ` · A1 · functiewoorden
 - `illa` · dat (voegwoord) · B2 · functiewoorden
+- `belli` · dat (voegwoord) · A2 · functiewoorden
 - `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `mřec` · trouwen · A1 · familie & mensen
+- `xemmem` · denken · ook: `fekkar` · A1 · gevoel & denken
+- `aḍḇiḇ` · dokter · mv: `iḍḇiḇen` · A1 · gezondheid
 
-## Les 30 — Betrekkelijke bijzinnen
+## Les 30 — De man die…: betrekkelijke bijzinnen
 
 *Blok 6 · Les 30 · af*
 
-'De man die…'-zinnen bouwen.
+Zinnen bouwen als 'de man die komt', 'het geld dat ik kreeg' en 'de tafel waarop het staat'.
 
 ---
 
@@ -2750,37 +2696,25 @@ boek p.123–125
 
 Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
-"De man die kwam", "het geld dat mijn vader me gaf" — betrekkelijke bijzinnen. Tarifit kiest een andere constructie naargelang het hoofdwoord bepaald of onbepaald is.
+Bij zinnen als "de man die…" hangt de vorm af van twee vragen: weet je al over wie het gaat, en is die persoon het onderwerp?
 
-#### Onbepaald: gewoon erachteraan
+#### "Een huis dat…" (onbepaald)
 
-Is het hoofdwoord onbepaald ("een…"), dan plak je de bijzin er direct achter, zonder verbindingswoord. Binnen die bijzin blijft een voornaamwoord staan dat terugverwijst:
+Weet je nog niet welk ding of wie het is, dan plak je de zin er gewoon achteraan, zonder verbindingswoord: `ḏin ijjen ṯqedduḥṯ ḏayes řeḥṛua` ("er was daar een blikken doos waar kruiden in zaten"), `iwḍen ɣaa ijjen ṯaddaaṯ ṯexřa` ("zij kwamen bij een huis dat leeg stond").
 
-- `ḏin ijjen tqedduḥt dayes řeḥrua` — "er was daar een blikken doos waar kruiden in zaten" ( `dayes` = "erin")
-- `iwden ɣaa ijjen ṯaddaaṯ texra` — "zij kwamen aan bij een huis dat verlaten was"
+#### "De man die iets doet" (onderwerp)
 
-#### Bepaald: de deelwoordvorm
+Het werkwoord krijgt een vaste vorm met y- (of i- ) vooraan en `-en` erachter:
 
-Is het hoofdwoord bepaald, en is het tevens het onderwerp van de bijzin, dan krijgt het werkwoord een speciale vorm met `-en` erachter en géén persoonsvervoeging:
+- `aayaz-enni d ɣa yasen ḏ Mimun` ("de man die gaat komen is Mimoun")
+- `wenni ixeddmen řeḇḏa aḏ yeḏweř ḏ tajaa` ("wie altijd werkt zal rijk worden")
+- `wenni waa ixeddmen ca aḏ yeqqim ḏ řmeskin` ("wie niet werkt blijft arm")
 
-- `aayaz-enni d ɣa yasen d Mimun` — "de man die gaat komen is Mimoun"
-- `Wenni ixeddmen řeḇḏa ad yedwer d tajaa` — "wie de hele tijd werkt, zal rijk worden"
-- `Wenni waa ixeddmen ca ad yeqqim d rmeskin` — "wie niet werkt, zal arm blijven"
+#### "Die/dat je ziet, geeft" of "waarop"
 
-Die laatste twee vormen samen een spreekwoordelijk paar — let op hoe de ontkenning uit les 22 er gewoon omheen past.
+Zet `i` ertussen: `xeǧṣeɣ s ttmenyaṯ i ḏayi-yewca ḇaḇa` ("ik betaalde met het geld dat mijn vader mij gaf"), `missa i x ssaaseɣ řkas-nni t tameqqṛant` ("de tafel waarop ik dit glas zette is groot"). Voor "aan wie" gebruik je `umi`: `aayaz umi t-wciɣ ḏ ameddukeř inu`.
 
-#### Is het géén onderwerp? Dan `i`
-
-Verwijst het hoofdwoord naar het lijdend voorwerp of naar een voorzetselgroep, dan komt `i` ertussen:
-
-- `zeǧseɣ s ttmenyaṯ i dayi-yewca baba` — "ik betaalde met het geld dat mijn vader mij gegeven had"
-- `missa i x ssaaseɣ řkas-nni t tameqqrant` — "de tafel waarop ik dit glas zette, is groot"
-
-Voor "aan wie" gebruik je `umi`: `aayaz umi t-wsiɣ d ameddukeř inu` — "de man aan wie ik het gaf, is mijn vriend".
-
-> **Soms mag `i` weg** — `aayaz i das-yewsin ttmenyaṯ` en `aayaz das-yewsin ttmenyaṯ` betekenen allebei "de man die hem het geld gaf".
-
-Zie ook hoe de voornaamwoorden in `dayi-yewca` en `das-yewsin` vóór het werkwoord staan: een betrekkelijke bijzin is precies zo'n omgeving die de cliticasprong uit les 26 uitlokt.
+> **Tip** — Soms mag `i` weg: `aayaz i ḏas-yewcin ttmenyaṯ` = `aayaz ḏas-yewcin ttmenyaṯ`. Korte woordjes zoals `ḏayi-yewca` en `ḏas-yewcin` springen hier altijd naar voren (les 26).
 
 #### indefinite relatives
 
@@ -2820,81 +2754,57 @@ Zie ook hoe de voornaamwoorden in `dayi-yewca` en `das-yewsin` vóór het werkwo
 | missa [i x ssaaseɣ řkas-nni] t tameqqṛant | de tafel waarop ik dit glas zette is groot |
 | ṯaḥenjiaṯ [i ɣaa ǧa umeddukeř] | een meisje dat een vriend heeft |
 
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| awi-d missa! | breng me een tafel! |
+| ẓṛiɣ řkas | ik zag een glas |
+
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `aayaz` · man, echtgenoot · mv: `iayazen` · A1 · familie & mensen
-- `ameddukeř` · vriend · mv: `imeddukař` · A1 · familie & mensen
-- `aysum` · vlees · ook: `aḵsum` · A1 · eten & drinken
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
-- `missa` · tafel · ook: `ṭabṛa` · mv: `missaṯ` · A1 · huis & huishouden
-- `ttmenyaṯ` · geld · A1 · handel & geld
-- `umi` · aan wie · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
 - `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
-- `x` · op · ook: `xef / xaf-` · A1 · functiewoorden
-- `řeḇḏa` · altijd · A1 · tijd
-
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
-- `ḇaḇa` · vader · mv: `iḇaḇaṯen` · A1 · familie & mensen
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏa` · hier · ook: `ḏanita / ḏaniti` · A1 · plaats & richting & geografie
-- `ḏin` · daar · ook: `ḏinni` · A1 · plaats & richting & geografie
-- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
-- `d` · hierheen · ook: `dd / id` · A2 · functiewoorden
-- `i` · aan, voor · A2 · functiewoorden
-- `inu` · mijn · A2 · functiewoorden
-- `sseyyed` · meneer, heilige · mv: `ssyaḏ` · A2 · samenleving & volken
-- `řeḥṛua` · kruiden, specerijen · ook: `ṛečub` · A2 · eten & drinken
-- `ɛaweḏ` · vertellen · A2 · taal & school & communicatie
+- `ttajaa` · rijke, koopman · mv: `ttwajaa` · B1 · samenleving & volken
 - `řmeskin` · stakker · mv: `řemsakin` · B1 · samenleving & volken
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ṯaḥenjiaṯ` · meisje · mv: `ṯiḥenjirin` · B1 · familie & mensen
-- `ṯiggest` · tatoeage · mv: `ṯiggaz` · B1 · lichaam
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `xeǧeṣ` · betalen · A1 · handel & geld
+- `missa` · tafel · ook: `ṭabṛa` · mv: `missaṯ` · A1 · huis & huishouden
+- `řkas` · glas (drinken) · ook: `zzaj` · mv: `řkisan` · A1 · eten & drinken
+- `řeḇḏa` · altijd · A1 · tijd
+- `ttmenyaṯ` · geld · A1 · handel & geld
+- `aysum` · vlees · ook: `aḵsum` · A1 · eten & drinken
+- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
 
-## Les 31 — Het is X die…
+## Les 31 — Nadruk: jij bent het die…
 
 *Blok 6 · Les 31 · af*
 
-Nadruk leggen met cleft-zinnen.
+Sterke nadruk leggen op een persoon, ding of manier met (ḏ) X i …
 
 ---
 
 boek p.122–125
 
-Uitleg: Hoofdstuk 17 (uitleg.html#h17) · Hoofdstuk 16 (uitleg.html#h16)
+Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
-"Hij kwam" is neutraal. "Het is hij die kwam" legt de nadruk ergens op. Die tweede constructie heet een cleft-zin, en in het Tarifit hoor je hem voortdurend.
+Wil je één stuk van de zin extra sterk benadrukken ("het is hij die…"), zet dat stuk dan vooraan (vaak met `ḏ` ervoor), gevolgd door `i` en de rest van de zin.
 
-#### De bouw
+#### Voorbeelden met `ḏ` en `i`
 
-Twee delen: eerst het benadrukte deel (vaak met `d` ervoor), dan een betrekkelijke bijzin met `i` — de constructie uit les 30.
+- `(ḏ) netta i d-yusin nhaṛ-a` ("hij is degene die vandaag gekomen is")
+- `(ḏ) Mimun i ẓṛiɣ` ("het is Mimoun die ik zag")
+- `(ḏ) cemm i t-yenɣin` ("jij bent het die haar gedood heeft")
 
-- `(d) netta i d-yusin nhar-a` — "hij is degene die vandaag gekomen is"
-- `(d) Mimun i zriɣ` — "het is Mimoun die ik zag"
-- `(d) cemm i t-yenɣin` — "jij bent degene die haar gedood heeft"
+Ook een middel of manier kun je zo naar voren halen: `zzayes i tettaaɣ` ("hiermee bedel ik"), `ammu i ḏayi-yegga yinsi` ("zó heeft Egel het mij aangedaan").
 
-#### Niet alleen personen
+#### Combineren met `qa`, `tuɣa` en `waaǧi`
 
-Ook een voorzetselgroep of een bijwoord kan de nadruk krijgen: `zzayes i tettaaɣ` — "het is hiermee dat ik bedel"; `ammu i dayi-yegga yinsi` — "zó heeft Egel het mij aangedaan".
-
-#### Combineren met wat je al kent
-
-De cleft laat zich prima combineren met de partikels uit les 09 en de ontkenning uit les 22:
-
-- `qa d necc i yeǧan d lmalik` — "ik ben degene die de koning is"
-- `tuɣa d cekk i t-iɛedren?` — "was jij degene die het gerepareerd heeft?"
-- `waaǧi bu d necc i ten-d-ijemɛen` — "ik ben niet degene die ze bij elkaar heeft gezet"
+- `qa ḏ necc i yeǧan ḏ lmalik` ("ik ben het die koning is")
+- `tuɣa ḏ cekk i ṯ-iɛeḏřen?` ("was jij degene die het gerepareerd heeft?")
+- `waaǧi ḇu ḏ necc i ṯen-d-ijemɛen` ("ik ben niet degene die ze bij elkaar zette")
 
 #### Verschil met een vraagwoordvraag
 
-De twee lijken op elkaar, maar in een vraag vervalt zowel de `d` als de `i`. Vergelijk `(d) netta i d-yusin` — "hij is het die kwam" met `wi d-yusin?` — "wie is gekomen?" (les 21).
-
-> **Wanneer gebruik je dit?** — voor nadruk of contrast. Als antwoord op "wie kwam er nou?" zeg je niet gewoon "hij kwam", maar "het is hij die kwam" — juist hij, en niemand anders.
+In een vraag met een vraagwoord laat je `ḏ` en `i` weg: `(ḏ) netta i d-yusin` ("hij is het die kwam") tegenover `wi d-yusin?` ("wie is er gekomen?").
 
 #### focalization: cleft sentences
 
@@ -2917,25 +2827,26 @@ De twee lijken op elkaar, maar in een vraag vervalt zowel de `d` als de `i`. Ver
 | (ḏ) netta i d-yusin nhaṛ-a | hij is degene die vandaag gekomen is |
 | (ḏ) Mimun i ẓṛiɣ | het is Mimoun die ik zag |
 
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| ẓṛiɣ řqaḍi | ik zag een rechter |
+| ẓṛiɣ lmalik | ik zag koning |
+| mayemmi ṯjemɛeḏ? | waarom heb je verzameld? |
+
 #### Kernwoorden
 
-- `amenni` · zo, op die manier · A1 · functiewoorden
-- `cek` · jij (m) · ook: `cekk` · A1 · functiewoorden
-- `lmalik` · koning · mv: `lmuluk` · A1 · samenleving & volken
-- `necc` · ik · A1 · functiewoorden
-- `netta` · hij · A1 · functiewoorden
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ammu` · zo, op deze manier · A2 · functiewoorden
-- `cemm` · ruiken · A2 · lichaam
-- `i` · aan, voor · A2 · functiewoorden
 - `řqaḍi` · rechter · mv: `řquḍat` · A2 · samenleving & volken
+- `lmalik` · koning · mv: `lmuluk` · A1 · samenleving & volken
+- `jmeɛ` · verzamelen · A2 · huis & huishouden
+- `ɛḏeř` · maken, repareren · A1 · handelingen
+- `ammu` · zo, op deze manier · A2 · functiewoorden
 - `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `neɣ` · doden · A2 · samenleving & volken
+- `ẓaa` · zien, bekijken · ook: `wařa` · A1 · lichaam
+- `aṛṛuḍ` · kleren · A1 · kleding & sieraad
 - `waaǧi` · is niet (geen ww.) · B1 · functiewoorden
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
-- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
-
-- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
 
 ## Les 32 — Causatief ss-
 

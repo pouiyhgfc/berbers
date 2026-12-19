@@ -2,35 +2,39 @@
 id: 27
 slug: en-of-maar
 blok: 6
-titel: "En, of, maar"
-doel: "Zinnen en woorden verbinden."
-grammatica: [s17-1]
+titel: "En, of en maar"
+titel_en: "And, or, and but"
+doel: "Woorden en zinnen verbinden met ḏ, niɣ, maca, seɛɛa en řa … řa."
+doel_en: "Connect words and sentences with ḏ, niɣ, maca, seɛɛa, and řa … řa."
+grammatica: [h17]
 zinnen:
+  - ids: [p87-03, p87-04, p128-01, p128-02, p128-04, p128-05, p128-06, p129-01, p129-02, p129-03, p129-04, p129-05, p129-06]
+  - gemaakt: [w0333:1, w0059:1]
+verdieping_zinnen:
   - context: "coordination"
   - context: "d-'and'"
-kernwoorden: auto
+kernwoorden: [niɣ, maca, walakin, seɛɛa, řa, uca, azeggʷaɣ, acemřař, aɣṛum, imendi, ṯawwuaṯ]
 status: af
 ---
-De kleinste bouwstenen van een verhaal: woorden en zinnen aan elkaar knopen.
+Zo knoop je woorden en zinnen aan elkaar met "en", "of" en "maar".
 
-### "En" — alleen tussen naamwoorden
+### "En": `ḏ`
 
-Voor "en" tussen twee naamwoorden gebruik je `d`: `necc d netta` — "hij en ik"; `netta d umedduker nnes` — "hij en zijn vriend". Bij een opsomming herhaal je het: `imendi d farina d yaaden` — "gerst, zachte tarwe en tarwe".
+Gebruik `ḏ` alleen tussen naamwoorden of namen: `necc ḏ netta` ("hij en ik"), `netta ḏ umeddukeř nnes` ("hij en zijn vriend"), `imendi ḏ farina ḏ yaaḍen` ("gerst, zachte tarwe en tarwe"). Tussen twee zinnen zet je ze vaak gewoon naast elkaar; in verhalen begint een nieuwe zin vaak met `uca` ("en toen").
 
-Tussen twee **zinnen** gebruikt Tarifit meestal helemaal geen woord — je zet ze gewoon achter elkaar. Waar het Nederlands "en" nodig heeft, volstaat hier de opeenvolging.
+### "Of": `niɣ`
 
-### "Of" — `niɣ`
+Met `niɣ` geef je een keuze: `ma ḏ azeggʷaɣ niɣ ḏ acemřař?` ("is het rood of wit?"), `manis ɣa ṯaḏfeḏ, ma zi řmejṛa niɣ zi ṯewwaaṯ?` ("door de greppel of door de deur?").
 
-`niɣ` verbindt keuzes: `ma d azeggwaɣ niɣ d acemřař?` — "is het rood of is het wit?"; `manis ɣa tadfed, ma zi rmejra niɣ zi tewwaat?` — "waarlangs ga je naar buiten, door de greppel of door de deur?".
+Het werkt ook als waarschuwing (`ḍebbaa xasent niɣ aḏ uyuaɣ necc`, "ruim ze op of ik ga zelf!") of achteraan als controlevraag (`ḇaḇa-ṯwem ma ɣaas accawen, niɣ?`).
 
-Het werkt ook als dreigement of aansporing: `ḏebbaa xasent niɣ ad uyuaɣ necc` — "ruim ze op of ik ga zelf!". En aan het eind van een zin wordt het een korte controlevraag: `baba-twem ma ɣaas accawen, niɣ?` — "jouw vader, heeft hij horens, of niet?".
+### "Maar" en "noch … noch"
 
-### "Maar" — twee smaken
-
-`maca` is de gewone tegenstelling: `qa ɣari mmi d waabib inu maca waa ssineɣ mmi zeggw aaḇiḇ inu` — "ik heb een zoon en een stiefzoon, maar ik zie het verschil niet".
-
-`seɛɛa` is sterker: het corrigeert een verwachting — "maar in werkelijkheid". `neccin netɣir a t-id-yawi yemmut, seɛɛa yiwi-t-id yeddaa` — "wij dachten dat hij hem dood zou brengen, maar hij bracht hem lévend!".
+- `maca` (ook `walakin`) — gewoon "maar": `qa ɣari mmi ḏ waaḇiḇ inu maca waa ssineɣ mmi zeggʷ aaḇiḇ inu`.
+- `seɛɛa` — "maar in werkelijkheid": `neccin netɣiř a ṯ-id-yawi yemmuṯ, seɛɛa yiwi-t-id yeddaa` ("wij dachten dat hij dood zou zijn, maar hij bracht hem levend!").
+- `řa` … `řa` — "noch … noch": `waa ɣaawem řa yemma-ṯwem řa ɛenti-ṯwem`.
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}
