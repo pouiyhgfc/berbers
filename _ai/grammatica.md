@@ -1,2509 +1,1033 @@
 <!-- AUTO-GEGENEREERD uit nl/uitleg.html door _project/scripts/gen_grammatica_md.py
      NIET met de hand bewerken. Bewerk de bron en draai `make build`. Zie WIJZIGINGEN.md. -->
 
-## Cursus-aantekeningen
+## Hoofdstuk 1 — Woorden die je nodig hebt
 
 ---
 
-### Cursus-aantekeningen
+### Hoofdstuk 1 — Woorden die je nodig hebt
 
-Bron: Mourigh & Kossmann (2019), An Introduction to Tarifiyt Berber (Nador, Morocco).
+In deze grammatica gebruik ik maar een paar vaktermen:
 
-Schrijfwijze: het Latijns-Berber alfabet zoals gebruikt op learntarifit. Waar het boek š, č, ǧ, ž schrijft, schrijven wij c, tc, ǧ, j. Voorbeelden zijn waar nodig naar deze conventie omgezet.
+| Term | Wat is het? | Nederlands voorbeeld |
+| --- | --- | --- |
+| naamwoord | een mens, dier of ding | man, ezel, huis |
+| werkwoord | wat iemand doet of wat er gebeurt | lopen, eten, slapen |
+| onderwerp | wie of wat het doet | De man eet brood. |
+| lijdend voorwerp | wie of wat het ondergaat | De man eet brood. |
+| voorzetsel | zegt waar, waarmee, van wie | in, op, met, van |
+| stam | het vaste deel van een werkwoord | werk in werkt, werkte |
+| voorvoegsel | een stukje vóór de stam | ge in gewerkt |
+| achtervoegsel | een stukje achter de stam | te in werkte |
 
-Pagina-referenties: aan het begin van elk hoofdstuk en bij belangrijke subhoofdstukken staat de bron-pagina vermeld als 📖 Boek p. X. Open de PDF op de boek-pagina (boek.html) om mee te lezen.
-
-## Hoofdstuk 1 — Wat is Tarifit?
-
-📖 Boek p. 9–19
-
-*Korte introductie tot de taal die deze cursus behandelt: waar hij wordt gesproken, hoe hij zich verhoudt tot andere talen, en welk dialect we hier leren.*
-
----
-
-### Hoofdstuk 1 — Wat is Tarifit?
-
-*Korte introductie tot de taal die deze cursus behandelt: waar hij wordt gesproken, hoe hij zich verhoudt tot andere talen, en welk dialect we hier leren.*
-
-### De taal in het kort
-
-De zelfreferentie is `ṯmazixt` (algemeen, voor elke Berbertaal) of `ṯarifecṯ` (specifiek "Riffijns"). De Latijnse naam Tarifiyt die in het boek wordt gebruikt — en op deze site — is een omzetting van `ṯarifecṯ`. Letterlijk betekent dat "het Riffijnse"; in Berbertalen worden taalnamen altijd in de vrouwelijke vorm uitgedrukt, vandaar de typische omhulling met `ṯ` aan begin en eind.
-
-De taal wordt gesproken in noordoost-Marokko, in en rond het Rifgebergte: Nador, Al Hoceima, Driouch en omliggende dorpen. Ongeveer 1,35 miljoen sprekers in Marokko (4 % van de bevolking), met grote gemeenschappen in Nederland, België, Duitsland en Spanje. Sinds 2003 heeft Berber officiële status in Marokko, met onderwijsprogramma's. Die gebruiken een gestandaardiseerde versie die voor een Nador-spreker nauwelijks herkenbaar is — andere takken van Berber komen erin terug, en veel Arabische leenwoorden zijn vervangen door nieuw bedachte Berberse equivalenten.
-
-### Verwantschap met Arabisch
-
-Tarifit hoort tot de Berberse tak van de Afro-Aziatische talenfamilie. Arabisch zit in dezelfde familie maar in een andere tak (Semitisch). De verwantschap is reëel maar afstandelijk — vergelijkbaar met die tussen Engels en Russisch: beide Indo-Europees, verschillende takken. Dat verklaart waarom Tarifit vol Arabische leenwoorden staat zonder dat de talen zustertalen zijn.
-
-### Welk dialect?
-
-Het boek behandelt het dialect van Nador, specifiek dat van de stam Iqeṛɛiyen in Azghenghan (Zeghanghane). Andere Tarifit-varianten — bijvoorbeeld die van de Ayt Weryaghel rond Al Hoceima — wijken af in uitspraak en woordenschat. Niets is fout, maar wat in deze cursus staat klinkt het meest natuurlijk in monden uit Nador en de omliggende dorpen.
-
-Spanje heeft het Rifgebied tussen 1912 en 1956 gekoloniseerd, en de stadsstaat Melilla — op 14 km van Nador — is nog Spaans. Die geschiedenis zit verankerd in de woordenschat. Voorbeelden van Spaanse leenwoorden: `aspanyu` (Spanjaard), `řbanku` (bank, uit banco ), `řkasi` (stoel), `kisu` (kaas, uit queso ).
-
-### Schrift
-
-Op deze site gebruiken we het Latijns-Berber alfabet zoals op learntarifit (https://learntarifit.notion.site/Writing-in-Tarifit-164c13db52da80259699daa2e6c0c32e). Dat sluit aan bij wat de meeste Riffijnen in praktijk zelf schrijven. Daarnaast bestaan:
-
-- Tifinagh (ⵜⵎⴰⵣⵉⵖⵜ) — sinds 2003 de officiële standaard in Marokko, gebruikt in onderwijs en op straatbordjes.
-- Arabisch schrift — vooral in religieuze contexten.
-- Internet-spelling — informeel, met cijfer-substituties: 9 voor q, 3 voor ɛ, 7 voor ḥ, gh voor ɣ, kh of ch voor x. We gebruiken dit hier niet — één teken per klank houdt de zaak helder.
-
-### Glossen — afkortingen die je in het boek tegenkomt
-
-Het boek annoteert voorbeeldzinnen met korte codes. De meest voorkomende:
-
-| Code | Betekenis |
-| --- | --- |
-| P | Perfectief (afgeronde actie of toestand) |
-| I | Imperfectief (lopende actie of gewoonte) |
-| NP | Negatief Perfectief |
-| NI | Negatief Imperfectief |
-| FS | Free State (vrije staat van een naamwoord) |
-| AS | Annexed State (verbonden staat) |
-| IO | Indirect Object (meewerkend voorwerp) |
-| DO | Direct Object (lijdend voorwerp) |
-| M / F | Mannelijk / Vrouwelijk |
-| SG / PL | Enkelvoud / Meervoud |
-| QA | het partikel `qa` ("nu relevant") |
-| PAST | het partikel `ṯuɣa` ("verleden") |
-| Q | het vraagpartikel `ma` |
-| XAD | het modale partikel `xa(d)` |
-| PRED | predicatieve `ḏ` (vóór predicaat) |
-
-De volledige lijst staat op p. 18–19 van het boek.
-
-## Hoofdstuk 2 — Klanken, schrijfwijze en uitspraak
-
-📖 Boek p. 21–33
-
-*Hoe Tarifit klinkt, hoe het wordt geschreven, en waarom sommige woorden er anders uitzien dan je zou verwachten. Wie de klanken eenmaal te pakken heeft, klinkt meteen veel natuurlijker.*
+## Hoofdstuk 2 — Letters en klanken
 
 ---
 
-### Hoofdstuk 2 — Klanken, schrijfwijze en uitspraak
+### Hoofdstuk 2 — Letters en klanken
 
-*Hoe Tarifit klinkt, hoe het wordt geschreven, en waarom sommige woorden er anders uitzien dan je zou verwachten. Wie de klanken eenmaal te pakken heeft, klinkt meteen veel natuurlijker.*
+Het belangrijkste: een streepje of puntje onder een letter verandert de klank, en soms ook de betekenis. `ṯ` en `t` zijn dus twee verschillende letters.
 
-### Uitspraakoverzicht
+### Zachte letters (streepje eronder)
 
-Alle letters van het schrijfsysteem op een rij. De kolom Veelgebruikte variant toont hoe de klank op het internet en in informele teksten vaak verschijnt.
+| Letter | Klinkt als | Voorbeeld |
+| --- | --- | --- |
+| `ṯ` | de th in het Engelse think | `ṯamɣaaṯ` (vrouw) |
+| `ḏ` | de th in het Engelse this | `ḏin` (daar) |
+| `ḇ` | een zachte b, bijna een v of w | `ḇaḇa` (mijn vader) |
+| `ḵ` | een zachte k, bijna een ch | `seḵsu` (couscous) |
 
-| Letter | IPA | Veelgebruikte variant | Arabisch | Klinkt als |
+### Zware letters (puntje eronder)
+
+`ḍ ṭ ṣ ẓ ṛ` spreek je zwaarder en donkerder uit dan d, t, s, z en r. De klinkers ernaast gaan ook donkerder klinken. Voorbeelden: `ṭṭumuḇin` (auto), `aẓṛu` (steen).
+
+### Andere letters
+
+| Letter | Klinkt als | Voorbeeld |
+| --- | --- | --- |
+| `c` | sj | `cekk` (jij, tegen een man) |
+| `j` | zj, als in jus | `ajenna` (hemel) |
+| `č` | tsj | `učma` (mijn zus) |
+| `ǧ` | dj | `yeǧi` (mijn dochter) |
+| `ɣ` | een Franse of brouwende r, achter in de keel | `aɣyuř` (ezel) |
+| `x` | de harde ch van lachen | `axxam` (kamer) |
+| `q` | een k heel achter in de keel | `qqim` (ga zitten) |
+| `ḥ` | een scherpe h, Arabisch ح | `aḥenjia` (jongen) |
+| `ɛ` | Arabisch ع | `ɛam` (jaar) |
+| `ř` | een r die van een oude l komt | `ameddukeř` (vriend) |
+| `ŋ` | ng als in bang | `yeŋʷa` (het is gaar) |
+| `ʷ` | je rondt je lippen bij de letter ervoor | `zeggʷ` (uit) |
+
+### Dubbele letters en lange aa
+
+- Een dubbele letter houd je langer aan. Het verschil is belangrijk.
+- `aa` is vaak een r die niet meer wordt uitgesproken. Komt er een klinker achter, dan hoor je de r weer: `awessaa` (oude man) wordt `awessar-a` (deze oude man).
+
+### De e springt heen en weer
+
+De `e` is maar een hulpklank, om medeklinkers uit te kunnen spreken. Hij staat nooit aan het eind van een lettergreep. Komt er iets achter het woord, dan schuift hij daarom op:
+
+- `cnef` (rooster!) wordt `cenfeɣ` (ik roosterde).
+- `yessefhem` (hij legde uit) wordt `yessfehm-as` (hij legde het hem uit).
+
+Het is dus nog steeds hetzelfde woord.
+
+### Letters die in elkaar schuiven
+
+Als je snel praat, smelten letters samen. Dat wordt ook zo geschreven. De belangrijkste:
+
+| Dit | Wordt dit | Voorbeeld |
+| --- | --- | --- |
+| `ḏ` + `ṯ` | `t t` | `t tamɣaaṯ` (het is een vrouw) |
+| `aḏ` + `ṯ` | `a t` | `a teggenfa` (zij zal genezen) |
+| `aḏ` + `n` | `a n` | `a neffeɣ` (wij zullen naar buiten gaan) |
+| `ɣ` + `ṯ` | `xṯ` of `x-ṯ` | `ssufɣex-ṯ` (ik liet hem eruit) |
+
+## Hoofdstuk 3 — Zo zit een zin in elkaar
+
+---
+
+### Hoofdstuk 3 — Zo zit een zin in elkaar
+
+Het belangrijkste: het werkwoord staat meestal vooraan, en daarna komt pas wie het doet.
+
+> werkwoord + onderwerp + lijdend voorwerp + de rest
+
+`qa yewca ḇaḇa ttmenyaṯ i Mimun` (mijn vader heeft geld aan Mimun gegeven)
+
+| qa | yewca | ḇaḇa | ttmenyaṯ | i Mimun |
 | --- | --- | --- | --- | --- |
-| a | /æ/, /ɛ/, /ɑ/ | a | ا | normaal: a in bad; naast donkere letters: a in vader |
-| i | /ɪ/ | i | ي | i in bit |
-| u | /ʊ/, /ɔ/ | ou, o | و | normaal: oe in boek; naast donkere letters: o |
-| e | /ə/ | e, a | — | schwa, zoals e in de |
-| b | /b/ | b | ب | b in bed |
-| ḇ | /β/ | b, v | — | zachte Spaanse b — lippen sluiten niet helemaal |
-| d | /d/ | d | د | d in dag |
-| ḏ | /ð/ | dh | ذ | th in Engels this |
-| ḍ | /dˤ/ | d | ض | d, dieper uitgesproken vanuit de keel |
-| ǧ | /ʤ/ | dj | ج | j in Engels joke |
-| f | /f/ | f | ف | f in fiets |
-| g | /g/ | g | گ | g in goal |
-| ggʷ | /g:w/ | gw | — | gw in Engels Gwen |
-| ɣ | /ɣ/ | gh | غ | zachte Nederlandse g, of Frans r |
-| h | /h/ | h | هـ | h in huis |
-| ḥ | /ħ/ | 7 | ح | Arabische ح — harder en scherper dan een gewone h |
-| x | /x/ | kh | خ | Nederlands ch in lachen |
-| j | /ʒ/ | j | ج | j in déjà-vu |
-| k | /k/ | k | ك | k in kat |
-| ḵ | /ç/ | — | — | zachte k, zoals ch in Duits ich |
-| kkʷ | /k:w/ | kw | — | qu in Engels quick |
-| l | /l/ | l | ل | l in lamp |
-| m | /m/ | m | م | m in map |
-| n | /n/ | n | ن | n in net |
-| p | /p/ | p | — | p in pan |
-| q | /q/ | 9 | ق | als k, maar dieper achter in de keel |
-| r | /ɾ/ | r | — | zachte r, vergelijkbaar met Spaanse r in pero |
-| ṛ | /rˤ/ | r | ر | donkere r |
-| ř | /r/ | r | ر | rollende r (was historisch een l ) |
-| s | /s/ | s | س | s in zee |
-| ṣ | /sˤ/ | s | ص | donkere s |
-| c | /ʃ/ | ch, sh | ش | sj in sjaal |
-| t | /t/ | t | ت | t in tafel |
-| ṯ | /θ/ | th | ث | th in Engels think |
-| ṭ | /tˤ/ | t | ط | donkere t |
-| tc | /tʃ/ | tch | تش | ch in Engels China |
-| w | /w/ | w | وْ | w in water |
-| y | /j/ | y | يْ | j in ja |
-| z | /z/ | z | ز | z in zee |
-| ẓ | /zˤ/ | z | — | donkere z |
-| ɛ | /ʕ/ | 3 | ع | Arabische ayn — knijpende keelklank |
-| ' | /ʔ/ | 2 | ء | glottisslag — de pauze in uh-oh |
+| (nu van belang) | hij-gaf | mijn vader | geld | aan Mimun |
 
-#### R-vormen
+### Eén woord kan een hele zin zijn
 
-Wanneer een r in Nador-Tarifit niet direct gevolgd wordt door een echte klinker, verandert de uitspraak. In schrijfwijze bewaren we de r maar geven de klankverandering aan met een macron (streepje boven de klinker):
+In het werkwoord zit al wie het doet. Daarom heb je "ik", "jij" of "hij" niet nodig:
 
-| Schrijfwijze (deze cursus) | IPA |
-| --- | --- |
-| -ār | /aː/ |
-| -ar | /æ/ |
-| -uār | /wa/ |
-| -yār | /ja/ |
+- `yus-d` (hij is gekomen)
+- `cciɣ` (ik heb gegeten)
 
-### 2.1 Waarom deze letters?
+### Iets vooraan zetten
 
-Op het internet en in informele teksten schrijven mensen Tarifit op allerlei manieren — afhankelijk van of ze Frans, Nederlands of Arabisch als schrijftaal hebben geleerd. Een paar gewoontes zijn wijdverbreid (zoals 9 voor q en 3 voor ɛ ), maar er is geen vaste standaard.
+Wil je benadrukken over wie of wat het gaat? Zet dat dan vooraan. In het Nederlands zeg je dan: "Wat Fatima betreft,...". In de zin zelf blijft dan een kort woordje staan dat ernaar verwijst:
 
-Deze cursus gebruikt het Latijns-Berber alfabet zoals gehanteerd op learntarifit. De keuzes zijn niet willekeurig:
+- `Faṭima, wciɣ-as landris inu` (Fatima, ik gaf haar mijn adres)
+- `landris inu, wciɣ-as-ṯ i Faṭima` (mijn adres, ik gaf het aan Fatima)
 
-Eén teken per klank. In Tarifit worden veel medeklinkers verdubbeld — ook klanken die gewoonlijk als twee letters geschreven worden, zoals kh of ch. Het woord voor "rook" zou dan dekhkhan worden — lang en onleesbaar. Omdat kh één klank is, schrijven wij één teken: x (ook het IPA-teken hiervoor). Zo ook: ɣ voor gh, c voor ch/sh, ǧ voor dj. Uitzondering: tc wordt zelden verdubbeld — als het al dubbel staat, schrijf je č.
+Is het vooraan gezette woord het onderwerp, dan is dat heel gewoon: `aayaz-enni, yeqqim ḏi ḇaṛṛa` (die man, hij bleef buiten).
 
-Letters, geen cijfers. Op het internet staan 7, 3 en 9 voor de klanken ḥ, ɛ en q. In deze cursus worden alleen letters gebruikt — cijfers zijn voor getallen.
+### Zinnen zonder werkwoord
 
-Spirantisering zichtbaar. De zachte varianten van b, d, t — uitgesproken als zachte Spaanse b, Engels th in this, en Engels th in think — krijgen een streepje onder de letter: ḇ, ḏ, ṯ.
+"Is" heeft in het nu geen werkwoord. Je zet `ḏ` voor het woord: `netta ḏ uma` (hij is mijn broer). Meer daarover in hoofdstuk 12.
 
-> **Arabisch als houvast:** Wie Arabisch kent, herkent vrijwel alle "moeilijke" klanken: ɣ = غ, x = خ, q = ق, ɛ = ع, ḥ = ح. De donkere varianten (puntje onder de letter) komen overeen met de Arabische nadrukletters ض، ط، ص.
-
-### 2.2 De klinkers
-
-📖 Boek p. 24
-
-Tarifit heeft drie echte klinkers — a, i, u — en één neutrale: de schwa e.
-
-#### a, i en u
-
-De a klinkt normaal als de a in bad. Woorden met een a: `wa` "dit", `bna` "bouwen", `lalla` "mevrouw".
-
-De i klinkt als de i in bit. Woorden met een i: `ini` "zeggen", `ifri` "grot", `mani` "waar".
-
-De u klinkt als de oe in boek. Woorden met een u: `ru` "huilen", `ura` "noch", `smun` "verzamelen".
-
-#### De donkere a, i en u
-
-De klinkers a, i, u klinken doffer en dieper wanneer ze naast een donkere medeklinker staan. De donkere medeklinkers zijn de letters met een puntje eronder: ḍ, ḏ̣, ṛ, ṣ, ṭ, ẓ. Staat er zo'n letter in een woord, dan worden álle klinkers in dat woord donker — de donkerte verspreidt zich.
-
-- Donkere a: als de a in vader
-- Donkere u: als de ou in jouw
-- Donkere i: nauwelijks hoorbaar verschil
-
-Voorbeeldwoorden: `iṭan` "honden", `ṭuṛu` "zij baarde", `ssuḍeṣ` "in slaap brengen".
-
-Soms worden klinkers ook donker zonder zichtbare donkere letter — ɣ, q, l of c kunnen dat ook veroorzaken. Dat leer je per woord. Voorbeelden: `mucc` "kat", `ameqqran` "groot".
-
-#### De schwa e
-
-De e is een korte neutrale tussenklinker — vergelijkbaar met de e in de. Hij telt niet mee als echte klinker bij de r-vocalisatie (zie §2.5). Drie regels:
-
-- De schwa staat nooit in een open lettergreep — als hij daar door een grammaticale stap zou belanden, valt hij weg of wordt de omliggende medeklinker langer.
-- Hij verschuift naar de positie vóór de tweede medeklinker in een cluster. Voorbeeld: `xdem` "werken" → `xeḏmeɣ` "ik werk".
-- In snelle spraak wordt hij vaak niet uitgesproken, maar in de transcriptie staat hij altijd.
-
-Werkwoorden die alleen uit een dubbele medeklinker bestaan, krijgen een e vooraan:
-
-- `ekk` "passeren", `egg` "doen", `ecc` "eten", `ejj` "laten"
-
-### 2.3 De medeklinkers
-
-📖 Boek p. 25–28
-
-De meeste medeklinkers schrijf je gewoon zoals je ze hoort. De letters b, d, f, g, h, j, k, l, m, n, p, s, t, w, y, z zijn herkenbaar uit het Nederlands of Engels. Voor de keelklanken x, ḥ, ɣ, ɛ, q zijn Arabische uitspraakvideo's nuttig — het zijn exact dezelfde klanken als خ، ح، غ، ع، ق.
-
-#### Donkere medeklinkers
-
-Een aantal medeklinkers wordt uitgesproken met extra spierspanning achterin de keel — dieper en voller. We noemen ze donkere medeklinkers, aangegeven met een puntje onder de letter:
-
-| Letter | Uitspraak | Arabisch equivalent |
-| --- | --- | --- |
-| ḍ | donkere d | ض / ظ |
-| ṭ | donkere t | ط |
-| ẓ | donkere z | — |
-| ṣ | donkere s | ص |
-| ṛ | donkere r | ر |
-
-Donkerte verspreidt zich. Staat er één donkere medeklinker in een woord, dan kleuren alle andere klanken mee. In `nẓumm` "wij vasten" is alleen de ẓ formeel donker, maar in uitspraak klinkt het als ṇẓụṃṃ.
-
-Vergelijk normaal vs. donker:
-
-- `zu` vs `ẓẓu` "blaffen / planten"
-- `swa` vs `ẓwa` "kosten / oversteken"
-
-#### De gelabializeerde ggʷ en kkʷ
-
-Bij ggʷ en kkʷ rond je je lippen tijdens de uitspraak — vergelijkbaar met qu in Engels quick of gw in Engels Gwen. Ze bestaan alleen als verdubbelde medeklinker.
-
-- `aseggʷas` "jaar"
-- `iggʷeḏ` "vrezen"
-- `hekkʷa` "neerdalen"
-- `sekkʷa` "kosten"
-
-#### Spirantisering — de zachte varianten
-
-📖 Boek p. 26
-
-De stops b, d, t, g, k worden in de meeste omstandigheden zacht uitgesproken. Dit heet spirantisering. De zachte varianten worden aangegeven met een streepje onder de letter:
-
-| Letter | IPA | Vergelijking |
-| --- | --- | --- |
-| ḇ | /β/ | zachte Spaanse b — lippen sluiten niet helemaal |
-| ḏ | /ð/ | th in Engels this |
-| ṯ | /θ/ | th in Engels think |
-| ḵ | /ç/ | ch in Duits ich — in Nador-Tarifit veranderd in š |
-| ǧ | → y | de gespirantiseerde (zachte) variant is in Nador veranderd in y |
-
-Wanneer blijft de klank hard?
-
-1. Als de medeklinker verdubbeld is: `izeddeɣ` "hij woont altijd".
-2. Direct na n: `yenḍu` "hij sprong".
-3. In een medeklinkercluster aan het einde van een woord: `ṯafunasṯ` "koe".
-
-> **Dialect-verschil:** In Iqeṛɛiyen-Tarifit (Nador) is de klank ḵ veranderd in š, en is de gespirantiseerde variant ǧ (uitspraak [j]) veranderd in y. In andere Rif-dialecten (zoals Ayt Weryaghel) bestaan die klanken nog wel.
-
-### 2.4 Historische L — ř, ǧ en tc
-
-📖 Boek p. 28–29
-
-Een van de meest opvallende kenmerken van Tarifit vergeleken met andere Berbertalen: de l is op drie manieren veranderd. Als je een ř, ǧ of tc ziet, weet je dat daar ooit een l of ll stond.
-
-#### Enkelvoudige l → ř
-
-In de meeste Berbertalen staat gewoon een l. In Tarifit is die l veranderd in een r -achtige klank, geschreven als ř (r met haakje). In de oostelijke dialecten (Ikebdanen, Ayt Iznassen) bestaat de oude l nog.
-
-| Andere Berbertalen | Tarifit | Betekenis |
-| --- | --- | --- |
-| ul | `uř` | hart |
-| aɣyul | `aɣyuř` | ezel |
-| tili | `ṯiři` | schaduw |
-| acemlal | `acemřař` | wit |
-
-#### Dubbele ll → ǧ
-
-De dubbele ll is in Tarifit de klank geworden van de j in Engels joke, geschreven als ǧ. In sommige dialecten werd het een dd.
-
-| Andere Berbertalen | Tarifit | Betekenis |
-| --- | --- | --- |
-| yelli | `yeǧi` | dochter |
-| ulli | `uǧi` | vee |
-| allun | `aǧun` | tamboerijn |
-| raz | `ǧaz` | honger hebben |
-
-#### lt-combinatie → tc
-
-De combinatie lt is historisch via de tussenstap řt uiteindelijk getransformeerd tot tc (/tʃ/, zoals ch in Engels China ): eerst werd l regelmatig ř (zie hierboven), en vervolgens werd de combinatie řt klankwettig tc. Zie het woordfamilie-voorbeeld hieronder ( `ameǧař` / `tameǧatc` ) voor hoe deze twee stappen samen tot de moderne vorm leiden.
-
-| Andere Berbertalen | Tarifit | Betekenis |
-| --- | --- | --- |
-| taɣyult | `taɣyutc` | ezelin |
-| tacemlalt | `tacemřatc` | wit (vrouwelijk) |
-| tanwalt | `tanwatc` | hut |
-
-> **Patroon herkennen:** Zie je een ř? Dan was dat een l. Zie je een ǧ? Dan was dat een ll. Zie je een tc? Dan was dat een lt. Eén woordfamilie toont alle drie: `ameǧař` (ei, m) — meervoud `imeǧařen` — vrouwelijk `tameǧatc` — vrouwelijk meervoud `timeǧařin`.
-
-### 2.5 De r in Nador — een klank die klinker wordt
-
-📖 Boek p. 28
-
-In historisch Tarifit en andere Berbertalen werd elke r als r uitgesproken. In Nador-Tarifit is de r langzaam veranderd in een klinkerklank — voornamelijk een /a/-klank — wanneer hij niet direct gevolgd wordt door een echte klinker. De neutrale e telt daarbij niet mee.
-
-In schrijfwijze bewaren we de r, maar we geven de klankverandering aan met een macron:
-
-| Historisch | Moderne uitspraak | Schrijfwijze in deze cursus |
-| --- | --- | --- |
-| -ar | [aː] | -ār |
-| -er of losse r | [æ] | -ar |
-| -ur | [wa] | -uār |
-| -ir | [ja] | -yār |
-
-De r wordt wél als r uitgesproken als hij direct voor een echte klinker staat: `ru` "huilen", `ura` "noch", `ari` "esparto-gras".
-
-Voorbeelden van de verandering:
-
-- `ɣār` "naar" (historisch: ɣar )
-- `ḏ̣ār` "voet" (historisch: ḍar )
-- `kkar` "opstaan" (historisch: kker )
-- `ṯaddarṯ` "huis" (historisch: taddert )
-- `cuarḏu` "vlo" (historisch: curdu )
-- `yārḏen` "tarwe" (historisch: irden )
-
-De reden om de r in schrijfwijze te bewaren: in andere vormen van hetzelfde woord kan de r zichtbaar terugkomen. Als we hem weglaten in één vorm en hij ineens opduikt in een andere, wordt het verwarrend.
-
-### 2.6 Verdubbelde medeklinkers (geminatie)
-
-📖 Boek p. 29
-
-Een dubbele medeklinker hou je langer aan. Geminatie kan de betekenis veranderen — het is geen spelfout. Voorbeeld: `yezdeɣ` "hij woont" tegenover `izeddeɣ` "hij woont altijd".
-
-Lettergrepen helpen: `uccen` "wolf" = uc-cen; `nnem` "jouw (vrouwelijk)" = en-nem.
-
-#### Onregelmatige verdubbeling
-
-Bij een aantal medeklinkers is de verdubbelde vorm niet gewoon twee keer dezelfde klank:
-
-| Enkelvoud | Verdubbeld | Voorbeeld |
-| --- | --- | --- |
-| ḍ | ṭṭ | `yenḍu` "hij sprong" → `inettu` "hij springt altijd" |
-| w | kkʷ | `yedweř` "hij keerde terug" → `yeddakkʷař` "hij keert altijd terug" |
-| ɣ | qq | `yenɣa` "hij doodde" → `ineqq` "hij doodt altijd" |
-| ř | ǧǧ | `yemřes` "hij trouwde" → `imeǧǧes` "hij trouwt altijd" |
-
-### 2.7 Semivowels w en y
-
-📖 Boek p. 30
-
-De w en y zijn als medeklinkers te onderscheiden van de klinkers u en i, maar vallen in twee situaties samen:
-
-1. Als ye- of we- in een open lettergreep komen, worden ze i- of u-. Voorbeeld: `yefhem` "hij begreep" tegenover `ifehm-as` "hij begreep het voor hem".
-2. Aan het einde van een woord veranderen -eɣ en -ew in -i en -u. Maar alleen als ze de allerlaatste positie innemen: `yenḍew` → `yenḍu` "hij sprong"; `ineɣ` → `ini` "zeggen".
-
-### 2.8 Klanken die elkaar beïnvloeden (assimilaties)
-
-📖 Boek p. 30–32
-
-#### Geen spirantisering aan het woordeinde
-
-In Iqeṛɛiyen-Tarifit (Nador) krijgt de laatste medeklinker van een cluster aan het einde van een woord geen zachte uitspraak. `ṯaɛeḏḏisṯ` "buik" eindigt op een harde t. In andere dialecten geldt dit niet.
-
-#### De vrouwelijke -ṯ verandert de letter ervóór
-
-Vrouwelijke woorden eindigen op -ṯ. Die uitgang botst met de laatste medeklinker van de stam, wat tot samensmelting leidt:
-
-| Stam + -ṯ | Resultaat | Betekenis |
-| --- | --- | --- |
-| ṯazeǧab + ṯ | `ṯazeǧafṯ` | kleine ǧellaba |
-| ṯalwiz + ṯ | `ṯalwisṯ` | goudmunt |
-| ṯmaziɣ + ṯ | `ṯmazixṯ` | Berbertaal |
-| ṯabriḏ + ṯ | `ṯabriṭ` | pad |
-| ṯameǧař + ṯ | `ṯameǧatc` | ei (vrouwelijk) |
-
-In het meervoud verdwijnt de uitgang en zie je de oorspronkelijke stam terug: `ṯameǧatc` — meervoud `ṯimeǧařin`.
-
-#### Geen spirantisering na n
-
-Na de n worden zachte medeklinkers hard — ook over woordgrenzen heen.
-
-#### De voorzetsels ḏi en zzi voor klinkers
-
-Het voorzetsel `ḏi` "in" en `zzi` "van/uit" veranderen voor i, y, w of u in ḏegg of zegg.
-
-- `ḏi yifri` → `ḏegg ifri` "in de grot"
-- `zzi iḏuraa` → `zzegg ḏuraa` "van de bergen"
-
-#### Het partikel n "van" gedraagt zich onregelmatig
-
-- Vóór u of i: de n valt weg. Voorbeeld: `ṯaḏḏarṯ ujeǧiḏ` "het huis van de koning".
-- Vóór w: de n wordt een ng-klank.
-- Vóór een lipklank, keelklank of l: de n assimileert volledig.
-
-### Samenvatting
-
-| Concept | Kernpunt |
-| --- | --- |
-| Schrijfsysteem | Eén teken per klank; letters geen cijfers; zachte varianten met streepje onder |
-| Klinkers a, i, u | Drie echte klinkers plus schwa ( e ) die vaak wegvalt in spraak |
-| Donkere klinkers | Klinken doffer naast donkere medeklinkers — verspreidt zich door het hele woord |
-| Donkere medeklinkers | Puntje onder de letter: ḍ, ṭ, ẓ, ṣ, ṛ — identiek aan Arabische nadrukletters |
-| Spirantisering | ḇ, ḏ, ṯ, ḵ — zacht behalve verdubbeld, na n, of in slot-cluster |
-| ggʷ / kkʷ | Lipronden tijdens uitspraak — alleen als geminaat |
-| l → ř / ll → ǧ / lt → tc | Historische verandering — verklaart wisselende medeklinkers in vervoegingen |
-| Gevocaliseerde r | r zonder volgende klinker → -ār, -uār, -yār, -ar |
-| Verdubbeling | Lang aanhouden — soms verandert de klank zelf ( ɣ→qq, ř→ǧǧ ) |
-| Semivowels | w en y kunnen samenvallen met u en i aan het woordeinde |
-| Assimilaties | Vrouwelijke -ṯ, voorzetsels ḏi/zzi en partikel n veranderen klanken op vaste manieren |
-
-## Hoofdstuk 3 — Zelfstandige naamwoorden
-
-📖 Boek p. 35–50
-
-*Hoe de namen van dingen werken in Tarifit: drie woordklassen, twee geslachten, een rijk meervoudssysteem, en het concept dat in het Nederlands niet bestaat — de staat van een woord.*
+## Hoofdstuk 4 — Het naamwoord: mannelijk, vrouwelijk, meervoud
 
 ---
 
-### Hoofdstuk 3 — Zelfstandige naamwoorden
+### Hoofdstuk 4 — Het naamwoord: mannelijk, vrouwelijk, meervoud
 
-*Hoe de namen van dingen werken in Tarifit: drie woordklassen, twee geslachten, een rijk meervoudssysteem, en het concept dat in het Nederlands niet bestaat — de staat van een woord.*
+Het belangrijkste: veel mannelijke woorden beginnen met a-, en vrouwelijke met ṯa-. In het meervoud wordt dat i- en ṯi-.
 
-### 3.1 Drie soorten woorden
-
-📖 Boek p. 35
-
-Tarifit-naamwoorden vallen in drie klassen, te herkennen aan hun begin.
-
-#### Klasse I — Berber-stijl
-
-Verreweg de grootste groep. Woorden beginnen met een klinker ( a, i, u ) of met ṯ, en bestaan uit voorvoegsel + stam (+ soms achtervoegsel).
-
-- `afunas` "rund/stier"
-- `ṯafunasṯ` "koe"
-- `iri` "nek"
-- `uḏem` "gezicht"
-- `anu` "waterput"
-
-#### Klasse II — Arabische stijl
-
-Geleende woorden uit het Arabisch (en sommige uit het Spaans). Beginnen meestal met ř- (uit Arabisch l- ), l- in modernere leenwoorden, of een verdubbelde medeklinker ( dd-, ss-, tt-, zz- ).
-
-- `ddexxan` "rook"
-- `ssaḇun` "zeep"
-- `řxeḏmeṯ` "werk"
-- `ttumubin` "car" (vrouwelijk maar zonder ṯ aan het eind)
-- `Arif` "het Rif (gebied)"
-
-#### Klasse III — Familiewoorden zonder voorvoegsel
-
-Een kleine groep, vooral familietermen. Bijzonder kenmerk: ze bevatten al de betekenis "mijn".
-
-- `baba` "mijn vader"
-- `yemma` "mijn moeder"
-- `uma` "mijn broer"
-- `učma` "mijn zus"
-
-> **Pas op met de Klasse-III-vormen:** `baba` betekent niet zomaar "vader", maar specifiek mijn vader. Voor "zijn vader", "haar vader" of "de vader" is een andere constructie nodig — die komt verderop.
-
-### 3.2 Mannelijk en vrouwelijk
-
-📖 Boek p. 35–37
-
-Tarifit heeft twee geslachten: mannelijk (M) en vrouwelijk (V). Anders dan in het Nederlands ("de" of "het" zonder duidelijk patroon) zie je het geslacht meestal direct aan de vorm van het woord.
-
-#### De gouden regel voor Klasse I
-
-Vrouwelijk = mannelijk + ṯ- aan het begin én -ṯ aan het einde.
-
-| Mannelijk | Vrouwelijk | Betekenis |
+|  | Enkelvoud | Meervoud |
 | --- | --- | --- |
-| `afunas` | `ṯafunasṯ` | rund / koe |
-| `aḥenjia` | `ṯaḥenjiaṯ` | jongen / meisje |
-| `asaaḏun` | `ṯasaaḏunṯ` | mannelijk / vrouwelijk muildier |
-| `ayyaw` | `ṯayyawṯ` | kleinzoon / kleindochter |
-| `aabib` | `ṯaabifṯ` | stiefzoon / stiefdochter |
+| mannelijk | `afunas` (stier) | `ifunasen` |
+| vrouwelijk | `ṯafunast` (koe) | `ṯifunasin` |
 
-> **Patroon herkennen:** Begint een woord met ṯ én eindigt het op -ṯ? Dan is het bijna zeker vrouwelijk Klasse I.
+### Er is geen "de"
 
-#### Soms zijn man en vrouw losse woorden
+`aayaz` betekent "man" én "de man". Uit de zin blijkt wat je bedoelt. Wil je duidelijk "een" zeggen, dan zet je er `ijjen` voor: `ijjen waayaz` (een man).
 
-Net als Nederlands "stier/koe" of "haan/kip" — sommige paren zijn morfologisch ongerelateerd:
+### Wanneer is iets mannelijk of vrouwelijk?
 
-| Mannelijk | Vrouwelijk | Betekenis |
-| --- | --- | --- |
-| `āryaz` | `ṯamɣārṯ` | man / vrouw |
-| `amyan` | `ṯɣattṯ` | bok / geit |
-| `icarri` | `ṯixsi` | ram / ooi |
-| `yis` | `řeɛawḏa` | paard / merrie |
+Bij mensen en grote dieren gaat het om man of vrouw:
 
-#### Mannelijk = groot, vrouwelijk = klein
+- `aḥenjia` (jongen), `ṯaḥenjiaṯ` (meisje)
+- `asaaḏun` (muildier), `ṯasaaḏunt` (vrouwelijk muildier)
 
-📖 Boek p. 36
+Bij dingen en kleine dieren gaat het om groot of klein. Mannelijk is groot, vrouwelijk is klein:
 
-Bij sommige objecten gebruikt Tarifit het geslachtsverschil om groot vs. klein aan te geven:
+- `akeccuḍ` (grote stok), `ṯakeccuṭṭ` (stokje)
+- `aɣenja` (pollepel), `ṯaɣenjact` (lepel)
 
-| Mannelijk (groot) | Vrouwelijk (klein) | Betekenis |
-| --- | --- | --- |
-| `attaw` | `ṯitt` | groot oog / gewoon oog |
-| `fus` | `ṯfusṯ` | hand / klein hanǧe |
-| `akeccuḏ` | `ṯakeccutt` | grote stok / takje |
-| `aqbuc` | `ṯaqbucṯ` | grote kruik / kleine kruik |
-| `aɣenja` | `ṯaɣenjacṯ` | pollepel / lepeltje |
+Bij fruit, groente en planten is mannelijk de soort, en vrouwelijk één stuk:
 
-Bij `ṯaɣenjacṯ` heeft de stam-eind y samen met de vrouwelijke -ṯ tot -cṯ geleid (zie de assimilatie-regel uit §2.12).
+- `tteffaḥ` (appels), `ṯateffaḥt` (één appel)
 
-#### Talen zijn altijd vrouwelijk
+Talen zijn vrouwelijk: `ṯmazixt` (Berbers), `ṯasṗanyut` (Spaans).
 
-De namen van talen krijgen consequent de vrouwelijke vorm. De mannelijke vorm verwijst dan naar de spreker:
+Sommige paren zijn twee heel verschillende woorden. Die moet je gewoon leren:
 
-| Mannelijk (man) | Vrouwelijk (taal / vrouw) |
+| Mannelijk | Vrouwelijk |
 | --- | --- |
-| `maziɣ` "Berberman" | `ṯmazixṯ` "het Berbers, een Berbervrouw" |
-| `aɛrab` "Arabische man" | `ṯaɛrabṯ` "het Arabisch, een Arabische vrouw" |
-| `aspanyu` "Spaanse man" | `ṯaspanyuṯ` "het Spaans, een Spaanse vrouw" |
+| `aayaz` (man) | `ṯamɣaaṯ` (vrouw) |
+| `uma` (mijn broer) | `učma` (mijn zus) |
+| `ḇaḇa` (mijn vader) | `yemma` (mijn moeder) |
+| `jeddi` (mijn opa) | `ḥenna` (mijn oma) |
 
-De stamuitgang verandert door assimilatie: `maziɣ` + ṯ wordt `ṯmazixṯ` — de ɣ wordt x direct vóór de vrouwelijke ṯ. Dezelfde regel verklaart waarom je `ṯamɣārṯ` "vrouw" ziet bij stam maɣaa-.
+### Vrouwelijk maken
 
-### 3.3 Enkelvoud en meervoud
+Zet `ṯ-` ervoor en `-t` of `-ṯ` erachter: `afunas` > `ṯafunast`. Die laatste t past zich soms aan de letter ervoor aan:
 
-📖 Boek p. 37–38
-
-Het Tarifit-meervoud kent veel patronen. Het boek deelt ze in op een hoger niveau in twee hoofdtypes — extern meervoud (alleen affixen veranderen) en intern meervoud (klinkers in de stam veranderen) — plus een gemengde groep die beide combineert. Binnen elk type vallen meerdere subpatronen.
-
-#### Extern meervoud — affixen veranderen
-
-De stam blijft hetzelfde, alleen voorvoegsel en achtervoegsel wisselen.
-
-Patroon — a- wordt i- (en bij vrouwelijk: ṯa- wordt ṯi- + -ṯ wordt -in ):
-
-| Enkelvoud | Meervoud | Betekenis |
+| Laatste letter | Wordt | Voorbeeld |
 | --- | --- | --- |
-| `afunas` | `ifunasen` | rund / runderen |
-| `aḥenjia` | `iḥenjian` | jongen / jongens |
-| `amezzyan` | `imezzyanen` | kleine (M) / kleinen |
-| `ṯafunasṯ` | `ṯifunasin` | koe / koeien |
-| `ṯaḥenjiaṯ` | `ṯiḥenjirin` | meisje / meisjes |
+| ḍ | ṭṭ | `akeccuḍ` > `ṯakeccuṭṭ` |
+| ř | č | `aɣyuř` > `ṯaɣyuč` (ezelin) |
+| ḇ | ft | `aaḇiḇ` (stiefzoon) > `ṯaaḇift` (stiefdochter) |
+| ɣ | xt | `maziɣ` (Berber) > `ṯmazixt` |
 
-#### Intern meervoud — de klinkers in de stam veranderen
+Woorden op `-a` krijgen niets erachter: `amẓiw` (menseneter) > `ṯamẓa` (menseneetster).
 
-| Enkelvoud | Meervoud | Betekenis |
+### Het meervoud
+
+Er zijn twee manieren. Welke manier een woord gebruikt, kun je niet altijd voorspellen. Leer het meervoud dus meteen mee met het woord.
+
+Manier 1: er komt iets achter. Meestal `-en` (mannelijk) of `-in` (vrouwelijk):
+
+| Enkelvoud | Meervoud |  |
 | --- | --- | --- |
-| `ajḏiḏ` | `ijḏaḏ` | vogel / vogels |
-| `azṛu` | `izra` | steen / stenen |
-| `asrem` | `iserman` | vis / vissen |
+| `afeǧaḥ` | `ifeǧaḥen` | boer |
+| `asřem` | `iseřman` | vis |
+| `fus` | `ifassen` | hand |
+| `ṯiṭṭ` | `ṯiṭṭawin` | oog |
+| `anewji` | `inewjiwen` | gast |
 
-#### Gemengd — affix én klinker veranderen, of een suffix wordt ingevoegd
+Manier 2: de klinkers binnenin veranderen. Vaak verschijnt er een a:
 
-Soms wordt -aw- of -iw- ingevoegd vóór het meervoudsachtervoegsel:
-
-| Enkelvoud | Meervoud | Betekenis |
+| Enkelvoud | Meervoud |  |
 | --- | --- | --- |
-| `uř` | `uřawen` | hart / harten |
-| `iri` | `irawen` | nek / nekken |
-| `ṯitt` | `ṯiṭṭawin` | oog / ogen |
-| `aziza` | `izizawen` | blauwe (M) / blauwe (PL) |
+| `aɣyuř` | `iɣyař` | ezel |
+| `aẓṛu` | `iẓṛa` | steen |
+| `aḏraa` | `iḏuraa` | berg |
+| `ameddukeř` | `imeddukař` | vriend |
+| `ṯammuaṯ` | `ṯimura` | land |
 
-#### Suppletief — totaal andere stam
+Een paar meervouden zijn een heel ander woord: `uma` (mijn broer), `ayeṯma` (mijn broers); `učma` (mijn zus), `issma` (mijn zussen).
 
-Een kleine groep gebruikt voor het meervoud een ander woord:
+### Leenwoorden
 
-| Enkelvoud | Meervoud | Betekenis |
-| --- | --- | --- |
-| `uma` | `ayeṯma` | mijn broer / broers |
-| `učma` | `issma` | mijn zus / zussen |
-| `aydi` | `iṯan` | hond / honden |
-| `yis` | `iysan` | paard / paarden |
+Woorden uit het Arabisch, Spaans of Frans beginnen vaak met een dubbele letter of met ř. Dat is het oude Arabische lidwoord, dat nu vastzit aan het woord. Je kunt het niet weghalen. Het betekent hier dus geen "de": `ddexxan` is "rook" of "de rook".
 
-#### Massa-woorden — alleen één getal
+- Vrouwelijke leenwoorden eindigen vaak op `-eṯ` of `-a`: `řxeḏmeṯ` (werk), `ssekwila` (school).
+- Veel leenwoorden krijgen `-aṯ` in het meervoud: `ssekwilaṯ` (scholen).
+- Andere veranderen van binnen: `řḇit` (kamer), `řeḇyut` (kamers).
 
-Sommige woorden bestaan grammaticaal maar in één getal, vergelijkbaar met Nederlands "melk" (geen "melken"):
-
-- `aɣi` "melk" — alleen enkelvoud
-- `řgih` "etter" — alleen enkelvoud
-- `aman` "water" — alleen meervoud (grammaticaal)
-- `iḏammen` "bloed" — alleen meervoud
-
-Dat `aman` en `iḏammen` grammaticaal meervoud zijn, betekent dat het werkwoord erbij ook in meervoud staat — net als Engels "the trousers are …".
-
-#### Drievoudige systeem — collectief, eenheid (V), eenheid (PL)
-
-Voor sommige soorten dingen — vooral fruit, groente, planten — heeft Tarifit drie vormen:
-
-| Collectief (algemeen) | Eén stuk (V) | Meer stuks (PL) | Betekenis |
-| --- | --- | --- | --- |
-| `tteffaḥ` | `ṯatteffaḥṯ` | `ṯitteffaḥin` | appels (algemeen) / één appel / appels |
-| `řbanan` | `ṯbananṯ` | `ṯibananin` | bananen (algemeen) / één / meer |
-| `xizzu` | `ṯxizzuṯ` | `ṯixizzuṯin` | wortels (algemeen) / één / meer |
-| `řfeřfeř` | `ṯifeřfecṯ` | `ṯifeřfřin` | paprika's |
-| `řleccin` | `ṯaleccinṯ` | `ṯileccinin` | sinaasappels |
-
-Praktisch gebruik:
-
-- "Ik hou van appels (in het algemeen)" — collectief: `tteffaḥ`
-- "Geef me een appel" — eenheid: `ṯatteffaḥṯ`
-- "Drie appels" — meervoud: `ṯitteffaḥin`
-
-Het collectief is meestal Klasse II (begint met tt- of ř- ); de eenheid is Klasse I ( ṯa-…-ṯ ).
-
-### 3.4 De staat — Free State en Annexed State
-
-📖 Boek p. 38–39
-
-Dit is het concept dat het meest van Nederlands afwijkt. Een Klasse-I-naamwoord heeft twee vormen, afhankelijk van waar het in de zin staat:
-
-- Free State (FS) — de basisvorm, "vrijstaand"
-- Annexed State (AS) — wordt gebruikt na bepaalde elementen (zoals voorzetsels en werkwoord-onderwerpen)
-
-Het dichtsbijzijnde wat Nederlands hieraan heeft is "ik" tegenover "mij" — twee vormen van hetzelfde woord, afhankelijk van syntactische positie. In Tarifit gebeurt dit bij alle Klasse-I-naamwoorden, niet alleen bij voornaamwoorden.
-
-#### De vormverandering
-
-| Geslacht / getal | Free State | Annexed State |
-| --- | --- | --- |
-| M:SG | `afunas` "rund" | `wafunas` (of `ufunas` ) |
-| V:SG | `ṯafunasṯ` "koe" | `ṯfunasṯ` |
-| M:PL | `ifunasen` | `ifunasen` (geen verschil) of `yifunasen` |
-| V:PL | `ṯifunasin` | `ṯfunasin` |
-
-Algemene regels:
-
-- M:SG a- wordt wa- of u-
-- V:SG ṯa- wordt ṯe- of ṯ- (de a verdwijnt)
-- M:PL meestal hetzelfde, soms een y- ervoor
-- V:PL ṯi- wordt ṯ-
-
-#### Wanneer Free State?
-
-Het boek noemt vijf contexten:
-
-| Context | Voorbeeld |
-| --- | --- |
-| 1. Op zichzelf staand (alleen het woord zelf) | `āryaz` "een man" |
-| 2. Onderwerp of predicaat in een non-verbale zin (en bij subject vóór het werkwoord) | `āryaz-a ḏ ayyaw-nnes` "deze man is zijn kleinzoon" |
-| 3. Direct object | `yessawař ṯaspanyuṯ` "hij spreekt Spaans" |
-| 4. Getopicaliseerd element (vooraan, los van de zin) | `āryaz-enni, yexḏem` "die man, hij werkt" |
-| 5. Na drie specifieke voorzetsels: `aṛ` "tot", `ḇřa` "zonder", `amecnaw` "zoals" | `yuzzeř aṛ aqiḏun-nnes` "hij rende tot zijn tent" `ṯus-eḏ ḇřa āryaz-nnes` "ze kwam zonder haar man" `amecnaw aɣyur` "zoals een ezel" |
-
-#### Wanneer Annexed State?
-
-Vier contexten:
-
-| Context | Voorbeeld |
-| --- | --- |
-| 1. Onderwerp na het werkwoord | `yeqqim wāryaz ḏi barra` "de man bleef buiten" |
-| 2. Na alle voorzetsels behalve `aṛ`, `ḇřa`, `amecnaw` | `baba-s n wāryaz` "de vader van de man" `yeccuř-iṯ s waman` "hij vulde het met water" |
-| 3. Post-topic — element ná de hoofdzin | `ḏ asemmam, uɣi-ɣa` "het is zuur, deze melk" |
-| 4. Na bepaalde pre-nominale elementen ( `u-`, `ayṯ-`, `bu-`, `m(u)-` ) | `bu wexxam` "huiseigenaar" (uit `axxam` "huis", AS-vorm `wexxam` ) |
-
-> **Geheugensteuntje:** "In rust" (alleen, vooraan, als direct object) → Free State. "Na iets anders" (na werkwoord, na voorzetsel) → Annexed State. Uitzondering: na `aṛ`, `ḇřa` en `amecnaw` blijft het woord toch in Free State.
-
-#### Twee zinnen, dezelfde betekenis, andere staat
-
-Dezelfde uitspraak — "de man werkt" — kan in Tarifit op twee manieren:
-
-- `āryaz yexḏem` — onderwerp vóór werkwoord, dus Free State: `āryaz`
-- `yexḏem wāryaz` — onderwerp na werkwoord, dus Annexed State: `wāryaz`
-
-Beide zijn correct. Het verschil zit in nadruk en stijl, niet in betekenis.
-
-#### Belangrijke uitzonderingen
-
-1. Klasse II (Arabische woorden) heeft geen staat-onderscheid: `ssaḇun` blijft `ssaḇun`.
-2. Klasse III (familiewoorden) heeft geen staat-onderscheid: `baba` blijft `baba`.
-3. Bijvoeglijke naamwoorden staan altijd in Free State, ook als het naamwoord ernaast in Annexed State staat: `n wāryaz ameqqran` "van de grote man" — `wāryaz` is AS, `ameqqran` blijft FS.
-
-### 3.5 Klasse II in detail
-
-📖 Boek p. 47
-
-Klasse II (Arabische morfologie) heeft een vast Arabisch lidwoord ingebakken — meestal ř- of l-. Dat lidwoord heeft geen betekenis meer in Tarifit; het is onderdeel van het woord geworden.
-
-#### Vrouwelijk meestal met -eṯ
-
-- `řyabeṯ` "bos"
-- `řgeɛḏeṯ` "helling"
-- `řxeḏmeṯ` "werk"
-- `řemḥyameṯ` "zakdoek"
-
-#### Sommige vrouwelijke Klasse II hebben geen suffix
-
-- `ttumubin` "car"
-- Modernere leenwoorden uit Arabisch of Spaans krijgen vaak een -a: `ttiyara` "vliegtuig", `řḇumba` "bom"
-
-#### Meervoud volgt het Arabische voorbeeld
-
-Soms simpel met -aṯ:
-
-| Enkelvoud | Meervoud | Betekenis |
-| --- | --- | --- |
-| `ttiyara` | `ttiyaraṯ` | vliegtuig(en) |
-| `ssekwila` | `ssekwilaṯ` | school / scholen |
-| `řbanku` | `řbankawaṯ` | bank / banken |
-| `lfilem` | `lfilmawaṯ` | film(s) |
-
-Soms een Arabische klinker-verandering in de stam ("gebroken meervoud"):
-
-| Enkelvoud | Meervoud | Betekenis |
-| --- | --- | --- |
-| `zzenqeṯ` | `zznaqi` | straat / straten |
-| `řyabeṯ` | `řeɣwabi` | bos / bossen |
-| `ǧiřeṯ` | `ǧyaři` | nacht / nachten |
-
-Klasse II heeft geen Free/Annexed State-onderscheid.
-
-### 3.6 Klasse III in detail
-
-📖 Boek p. 48
-
-Een kleine groep, vooral familietermen. Bijzonder kenmerk: ze hebben automatisch "mijn" erin.
-
-| Enkelvoud | Meervoud | Betekenis |
-| --- | --- | --- |
-| `baba` | `ibabaṯen` | mijn vader / vaders |
-| `yemma` | `ṯiyemmaṯin` | mijn moeder / moeders |
-| `uma` | `ayeṯma` | mijn broer / broers |
-| `učma` | `issma` | mijn zus / zussen |
-| `mmi` | (zelden gebruikt) | mijn zoon |
-| `yeǧi` | `issi` | mijn dochter / dochters |
-| `ɛzizi` | `ɛmumi` / `ɛwazizi` | mijn oom (vaderlijk) |
-| `ɛenti` | `ɛwanti` | mijn tante (vaderlijk) |
-| `xari` | `xwari` | mijn oom (moederlijk) |
-| `xači` | `xwači` | mijn tante (moederlijk) |
-| `jeddi` | `řeǧḏuḏ` | mijn opa / voorouders |
-| `ḥenna` | `ṯiḥennaṯin` | mijn oma / oma's |
-| `lalla` | — | mijn schoonmoeder, mevrouw |
-
-#### Niet-familiewoorden in Klasse III
-
-- `řaẓ` "honger"
-- `faḏ` "dorst"
-- `ṯemẓi` "jeugd"
-- `macca/makla` "eten/voedsel"
-
-Deze nemen geen voornaamwoord-suffixen. Klasse III heeft geen Free/Annexed State-onderscheid.
-
-### 3.7 Pre-nominale elementen
-
-📖 Boek p. 49–50
-
-Een paar kleine elementen komen vóór een naamwoord en geven een specifieke betekenis. Het naamwoord erna staat in Annexed State.
-
-#### `u-` (M:SG) en `ayṯ-` / `aṯ-` (M:PL) — "lid van X-stam"
-
-Voor stam-affiliaties of familiebanden:
-
-- `u Aliman` "de Duitser"
-- `u Seid` "iemand uit de Ayt-Seid-stam"
-- `ayṯ Nnaḍuṛ` "Nadorianen"
-- `ayṯ Seid` of `aṯ Seid` "de Ayt-Seid-stam"
-
-Vrouwelijke vormen: `ṯ(u)-…-ṯ` voor één vrouw, `ṯyayṯ-` voor meerdere:
-
-- `ṯuseidṯ` "vrouw van de Ayt-Seid"
-- `ṯyayṯ Seid` "vrouwen van de Ayt-Seid"
-
-#### `bu` (M) en `m(u)` (V) — "iemand met X" / "eigenaar van X"
-
-- `bu lqehwa` "koffie-eigenaar / koffiedrinker"
-- `m lqehwa` "koffievrouw"
-- `bu ṯyarrabuṯ` "eigenaar van een boot"
-- `mu ṯyarrabuṯ` "eigenares van een boot"
-
-Met lichaamsdelen krijgt `bu-/m(u)-` een expressieve waarde:
-
-- `bu yyemzan` (M) / `m iɣemzan` (V) "(wo)man met lelijke grote tanden"
-- `b uzeǧif` / `m uzeǧif` "(wo)man met een groot lelijk hoofd"
-- `bu ṯquqqucin` / `mu ṯquqqucin` "kinǧe met mooie ogen"
-
-### Samenvatting
-
-| Concept | Kern |
-| --- | --- |
-| Drie klassen | Klasse I (Berber, meeste woorden), Klasse II (Arabisch), Klasse III (familietermen) |
-| Geslacht | M en V; vrouwelijk = ṯ- aan begin + -ṯ aan eind (Klasse I) |
-| Suppletief | Sommige M/V-paren zijn aparte woorden ( `āryaz` / `ṯamɣārṯ` ) |
-| Groot/klein | Soms is M=groot, V=klein ( `attaw` / `ṯitt` ) |
-| Talen | Altijd vrouwelijk ( `ṯmazixṯ` ); ɣ + ṯ wordt xṯ |
-| Meervoud | Twee hoofdtypes — extern (alleen affixen) en intern (klinkers in stam) — plus gemengde varianten |
-| Drievoudig systeem | Collectief / eenheid (V) / meervoud — vooral fruit, groente, planten |
-| Staat (FS / AS) | Alleen Klasse I; afhankelijk van plek in zin |
-| FS-contexten | Op zichzelf, vóór werkwoord, als direct object, getopicaliseerd, na `aṛ` / `ḇřa` / `amecnaw` |
-| AS-contexten | Na werkwoord, na alle andere voorzetsels, post-topic, na pre-nominaal element |
-| Pre-nominaal | `u-` / `ayṯ-` (stam-lid), `bu-` / `m(u)-` (eigenaar) — naamwoord erna in AS |
-
-## Hoofdstuk 4 — Werkwoorden
-
-📖 Boek p. 51–64
-
-*Hoe je werkwoorden vervoegt en — het belangrijkste verschil met Nederlands — wat aspect betekent. Tarifit denkt niet in tijd (verleden, heden, toekomst) maar in aspect (afgerond, lopend, niet-gerealiseerd).*
+## Hoofdstuk 5 — De verbonden vorm: waarom een woord soms anders begint
 
 ---
 
-### Hoofdstuk 4 — Werkwoorden
+### Hoofdstuk 5 — De verbonden vorm: waarom een woord soms anders begint
 
-*Hoe je werkwoorden vervoegt en — het belangrijkste verschil met Nederlands — wat aspect betekent. Tarifit denkt niet in tijd (verleden, heden, toekomst) maar in aspect (afgerond, lopend, niet-gerealiseerd).*
+Het belangrijkste: op sommige plekken in de zin verandert het begin van een naamwoord. `aayaz` wordt dan `waayaz`, `ṯamɣaaṯ` wordt `ṯemɣaaṯ`. Het boek noemt dit Annexed State. De betekenis blijft hetzelfde.
 
-### 4.1 De basisvervoeging
+Vergelijk het met "ik" en "mij" in het Nederlands. Dat is dezelfde persoon, maar de vorm hangt af van de plek in de zin.
 
-📖 Boek p. 51–53
+### Wat verandert er?
 
-Een Tarifit-werkwoord bestaat uit een stam + vaste affixen. De stam beschrijft de actie, de affixen zeggen wie de actie doet. Er zijn affixen aan de voorkant én aan de achterkant.
-
-#### De gebiedende wijs (imperatief)
-
-Het simpelst: gewoon de stam zelf.
-
-| Persoon | Vorm | Voorbeeld |
+| Gewone vorm | Verbonden vorm | Wanneer |
 | --- | --- | --- |
-| jij (één persoon) | STAM | `qqim` "zit!" |
-| jullie (M of gemengd) | STAM- eṯ of - em | `qqimeṯ`, `qqimem` |
-| jullie (alleen V) | STAM- ent | `qqiment` |
+| `afunas` (stier) | `ufunas` | a- + medeklinker + klinker: a wordt u |
+| `aɣyuř` (ezel) | `weɣyuř` | a- + twee medeklinkers: a wordt we |
+| `aman` (water) | `waman` | de a hoort bij het woord: er komt w voor |
+| `aayaz` (man) | `waayaz` | idem |
+| `fus` (hand) | `ufus` | woord zonder a- ervoor: er komt u voor |
+| `iḇriḏen` (wegen) | `yeḇriḏen` | i- + twee medeklinkers: i wordt ye |
+| `ṯafunast` (koe) | `ṯfunast` | ṯa- + medeklinker + klinker: a valt weg |
+| `ṯamɣaaṯ` (vrouw) | `ṯemɣaaṯ` | ṯa- + twee medeklinkers: a wordt e |
 
-#### De gewone vervoeging
+Dit geldt alleen voor woorden met een Berbers begin (a-, i-, u-, ṯ-). Leenwoorden zoals `ṭṭumuḇin` en familiewoorden zoals `ḇaḇa` veranderen nooit. Twijfel je? Kijk in de woordenlijst bij "na voorzetsel".
 
-Volledige tabel met voorbeeldwerkwoord `qqim` "zitten":
+### Wanneer gebruik je de verbonden vorm?
 
-| Persoon | Vorm | Voorbeeld |
-| --- | --- | --- |
-| ik (1SG) | STAM- eɣ | `qqimeɣ` |
-| jij (2SG, M of V) | t -STAM- eḏ | `ṯeqqimeḏ` |
-| hij (3SG:M) | y -STAM | `yeqqim` |
-| zij (3SG:V) | t -STAM | `teqqim` |
-| wij (1PL) | n -STAM | `neqqim` |
-| jullie (2PL:M / gemengd) | t -STAM- em | `ṯeqqimem` |
-| jullie (2PL:V) | t -STAM- ent | `teqqiment` |
-| zij (3PL:M / gemengd) | STAM- en | `qqimen` |
-| zij (3PL:V) | STAM- ent | `qqiment` |
+1. Als het onderwerp achter het werkwoord staat.
 
-Mannelijk meervoud wordt ook gebruikt voor gemengde groepen. Vrouwelijk meervoud alleen voor groepen die volledig uit vrouwen bestaan.
+- `yeqqim waayaz ḏi ḇaṛṛa` (de man bleef buiten)
 
-> **Klinker-eindigende werkwoorden gedragen zich anders:** De tabel hierboven gebruikt `qqim` als referentie. Werkwoorden die op een klinker eindigen (zoals `cfa` "zich herinneren", `wḏa` "vallen") krijgen subtiel andere uitgangen — bijvoorbeeld 2SG met -iḏ in plaats van -eḏ. Voor de volledige variantentabel zie boek p. 51.
+Staat de man vooraan, dan blijft het de gewone vorm: `aayaz-enni, yeqqim ḏi ḇaṛṛa`.
 
-### 4.2 Afgeleide werkwoorden — drie productieve voorvoegsels
+2. Na een voorzetsel, en na `n` (van).
 
-📖 Boek p. 54–58
+- `s waman` (met water)
+- `ṯaddaaṯ n ṯemɣaaṯ-enni` (het huis van die vrouw)
 
-Tarifit heeft drie regelmatige voorvoegsels die de betekenis van een werkwoord aanpassen. Ze zijn enorm productief.
+3. Na `ijjen` / `ict` (een).
 
-#### 4.2.1 `ss-` (causatief — "laten / doen")
+- `ijjen weɣyuř ḏ ameqqṛan` (een grote ezel)
 
-Voegt " X laten doen " of " X laten gebeuren " toe.
+4. Na `ḏ` als het "en" betekent.
 
-| Basis | Met ss- | Betekenis |
-| --- | --- | --- |
-| `ggenfa` "genezen" | `sgenfa` | doen genezen, helen |
-| `azzeř` "rennen" | `ssizzeř` | laten rennen |
-| `cc` "eten" | `ssecc` | te eten geven, voeren |
-| `iaḏ` "kleden, dragen" | `ssiaḏ` | aankleden |
-| `aḏef` "binnengaan" | `ssidef` | binnenlaten |
-| `ffeɣ` "uitgaan" | `ssufeɣ` | uit laten gaan |
+- `netta ḏ weḍḇiḇ` (hij en de dokter)
 
-Waar Nederlands twee aparte werkwoorden gebruikt ("eten" / "voeren", "binnenkomen" / "binnenlaten"), doet Tarifit het met één voorvoegsel.
+5. Na `ḇu` in een ontkenning.
 
-#### 4.2.2 `mm-` en allomorfen (wederkerig en middel)
+- `waa ɣaas ḇu ṯemɣaaṯ` (hij heeft geen vrouw)
 
-Het voorvoegsel `mm-` markeert dat de actie tussen partijen wederkerig is, of dat het werkwoord een passieve / middel-betekenis krijgt. Het is niet hetzelfde als reflexief ("zichzelf") — daar gebruikt Tarifit een aparte constructie (zie kader hieronder).
+6. Als je het woord er achteraan nog eens bij zegt.
 
-De vorm varieert per stam. Het boek noemt vijf allomorfen:
+- `ḏ asemmam, uɣi-ya` (hij is zuur, deze melk)
 
-| Allomorf | Wanneer | Voorbeeld |
-| --- | --- | --- |
-| mm- | standaardvorm vóór medeklinker | `nḍaa` "gooien" → `mmenḍaa` "gegooid worden" |
-| m- | verkorte vorm bij sommige stammen | `neɣ` "doden" → `mneɣ` "vechten" (= elkaar doden) |
-| mř- | vóór stammen die met a beginnen | `aḏes` "dichtbij zijn" → `mřaḏas` "dichtbij elkaar zijn" |
-| n- / nn- | vooral bij stammen met labiale medeklinker | `qřeb` "omdraaien" → `nneqřeb` "zich omdraaien" |
-| nnu- | specifieke stamtypes | `qzem` "openen" → `nnuqzem` "geopend worden" |
+### Wanneer gebruik je de gewone vorm?
 
-Een paar duidelijke voorbeelden in zinsverband:
+- Als het woord los staat of vooraan in de zin.
+- Als lijdend voorwerp: `yeswa aman` (hij dronk water).
+- Na `ḏ` als het "is" betekent: `netta ḏ aḍḇiḇ` (hij is dokter).
+- Na `ař` (tot), `ḇřa` of `mbřa` (zonder) en `amecnaw` (zoals): `ṯeqqim ḏin ař ṯameddiṯ` (zij bleef daar tot de avond).
 
-- `řaɣa` "roepen" → `mřaɣa` "elkaar roepen"
-- `neɣ` "doden" → `mneɣ` "vechten" (letterlijk: elkaar doden)
-- `qřeb` "omdraaien" → `nneqřeb` "zich omdraaien"
+### Waarom dit handig is
 
-> **Wederkerig is niet reflexief:** Voor "elkaar slaan", "elkaar zien" gebruik je `mm-` / `m-` / `n-`. Voor " zichzelf slaan", " zichzelf aankleden" gebruik je een ándere constructie: `ixef-nnes` (letterlijk: "zijn hoofd / zelf") + werkwoord. Voorbeeld: `yewṯa ixef-nnes` "hij sloeg zichzelf". Een Nederlandstalige is geneigd `mm-` voor beide te gebruiken — dat is een fout. Onthoud: `mm-` = "elkaar"; `ixef-nnes` = "zichzelf".
+De vorm laat zien wie wat doet. Vergelijk deze twee zinnen. Alleen de eerste letter is anders:
 
-#### 4.2.3 `twa-` (passief)
+- `iɛemmaa aqḇuc nnes` (hij vulde zijn kruik): gewone vorm, dus hij vult en de kruik wordt gevuld.
+- `iɛemmaa weqḇuc nnes` (zijn kruik is vol): verbonden vorm, dus de kruik is het onderwerp.
 
-Maakt van een actief werkwoord een lijdende vorm.
-
-| Basis | Met twa- | Betekenis |
-| --- | --- | --- |
-| `zzu` "planten" | `twazzu` | geplant worden |
-| `cc` "eten" | `twacc` | gegeten worden |
-
-Met `twa-` kun je niet aangeven door wie de actie gebeurt ("door X"). Wil je "X wordt gegeten door Y" zeggen, dan is een andere constructie nodig.
-
-### 4.3 Aspect — het verschil met Nederlands
-
-📖 Boek p. 58–64
-
-Voor Nederlandstaligen is dit het belangrijkste concept van het hele boek.
-
-> **Tijd versus aspect:** Nederlands codeert wanneer (verleden, heden, toekomst). Tarifit codeert hoe de actie ervoor staat — afgerond, lopend, of nog niet gebeurd. Dat zijn twee verschillende manieren om naar gebeurtenissen te kijken. Tijd druk je in Tarifit uit met partikels en context; de werkwoordvorm zelf zegt iets over aspect.
-
-De vijf werkwoordvormen:
-
-- Aorist (A) — neutrale basisvorm, vrijwel altijd met een partikel ervoor
-- Perfectief (P) — afgeronde actie of een toestand
-- Imperfectief (I) — gewoonte, lopende actie, herhaling
-- Negatief Perfectief (NP) — ontkenning van afgeronde actie
-- Negatief Imperfectief (NI) — ontkenning van gewoonte / lopende actie
-
-#### Hoe één Nederlandse zin meerdere Tarifit-vormen kan zijn
-
-"Ik werk" kan in Tarifit op vier manieren, elk met een eigen aspect:
-
-| Nederlands | Aspect | Voorbeeld (werkwoord `xḏem` ) |
-| --- | --- | --- |
-| "Ik werk (gewoonte, mijn beroep)" | Imperfectief | `xeddmeɣ` |
-| "Ik ben aan het werken (nu)" | qa + Imperfectief | `qa xeddmeɣ` |
-| "Ik heb gewerkt / ik werkte (afgerond)" | Perfectief | `xeḏmeɣ` |
-| "Ik zal werken (toekomst)" | ad + Aorist | `ad xeḏmeɣ` |
-
-Engels heeft een soortgelijk onderscheid ( I work vs. I am working ), maar Tarifit drijft het verder door.
-
-#### Hoe maak je de Perfectief?
-
-📖 Boek p. 59
-
-Voor de meeste werkwoorden: Perfectief = Aorist (zelfde vorm). Maar enkele groepen kennen een verandering.
-
-a. Werkwoorden die met a beginnen → a wordt u:
-
-| Aorist | Perfectief | Betekenis |
-| --- | --- | --- |
-| `azzeř` | `uzzeř` | rennen |
-| `aḏes` | `uḏes` | dichtbij zijn |
-| `aḏef` | `uḏef` | binnengaan |
-
-b. Werkwoorden zonder klinker (CC of CCC) → krijgen a of i:
-
-| Aorist | Perfectief (geen suffix) | Perfectief (met suffix) | Betekenis |
-| --- | --- | --- | --- |
-| `ɣez` | `ɣza` | `ɣzi-` | graven |
-| `cc` | `cca` | `cci-` | eten |
-| `ns` | `nsa` | `nsi-` | overnachten |
-
-c. Werkwoorden met dubbele medeklinker + a → a wordt u:
-
-| Aorist | Perfectief | Betekenis |
-| --- | --- | --- |
-| `ffaḏ` | `ffuḏ` | dorstig zijn |
-| `ggua` | `gguř` | (specifieke vorm; volg per werkwoord) |
-
-#### Hoe maak je de Imperfectief?
-
-📖 Boek p. 60–63
-
-De Imperfectief is het meest onregelmatig — meerdere patronen, zonder regels die altijd kloppen. Per werkwoord leren is de praktische aanpak.
-
-Patroon 1 — tweede medeklinker verdubbelen:
-
-| Aorist | Imperfectief | Betekenis |
-| --- | --- | --- |
-| `řmeḏ` | `řemmeḏ` | leren |
-| `qřeb` | `qeǧeḇ` | omdraaien ( ř + b levert ǧǧ ) |
-| `mseḥ` | `messeḥ` | vegen |
-
-Patroon 2 — t- of tt- ervoor:
-
-| Aorist | Imperfectief | Betekenis |
-| --- | --- | --- |
-| `acaa` | `tacaa` | stelen |
-| `azzeř` | `tazzeř` | rennen |
-| `ssen` | `tessen` | weten |
-| `ffeɣ` | `teffeɣ` | uitgaan |
-| `ttu` | `tettu` | vergeten |
-
-Patroon 3 — klinker veranderen of toevoegen:
-
-| Aorist | Imperfectief | Betekenis |
-| --- | --- | --- |
-| `neɣ` | `neqq` | doden |
-| `ɣez` | `ɣzi` | graven |
-| `ḵsi` | `kessi` | nemen, dragen |
-
-Patroon 4 — combinaties van bovenstaande:
-
-| Aorist | Imperfectief | Betekenis |
-| --- | --- | --- |
-| `beḏḏ` | `tbedda` | stoppen, staan |
-| `gg` | `tegg` | doen, maken |
-| `cc` | `tett` | eten |
-| `su` | `sess` | drinken |
-| `iři` | `tiři` | zijn |
-| `ru` | `tru` | huilen |
-
-#### Hoe maak je de Negatieve vormen?
-
-Negatief Perfectief:
-
-- Heeft de Perfectief een a in de stam? → wordt i
-- Heeft de Perfectief een u? → blijft u
-
-| Aorist | Perfectief | Negatief Perfectief | Betekenis |
-| --- | --- | --- | --- |
-| `wḏa` | `wḏa` | `wḏi` | vallen |
-| `sgenfa` | `sgenfa` | `sgenfi` | genezen |
-| `af` | `ufi-a` | `ufi` | vinden |
-| `řmeḏ` | `řmeḏ` | `řmiḏ` | leren |
-| `aḏef` | `uḏef` | `uḏif` | binnengaan |
-
-Negatief Imperfectief:
-
-- Verander elke a in de Imperfectief naar i
-- Geen a? Dan is hij gelijk aan de positieve Imperfectief
-
-| Aorist | Imperfectief | Negatief Imperfectief | Betekenis |
-| --- | --- | --- | --- |
-| `beḏḏ` | `tbedda` | `tbeddi` | opstaan |
-| `aḏef` | `tadef` | `tidef` | binnengaan |
-| `ssidef` | `ssadaf` | `ssidif` | binnenlaten |
-
-Voor ontkenning staat altijd het partikel `waa` ervoor. Zie Hoofdstuk 13 voor de complete behandeling.
-
-#### Wanneer welke vorm?
-
-📖 Boek p. 113–115
-
-Aorist — neutrale basisvorm:
-
-- `ad` + Aorist = toekomst, wens, mogelijkheid: `ad yegg` "hij zal doen / mocht hij doen"
-- `xad` + Aorist = modale variant met sterkere aanname, vaak in een waarschuwing
-- Aorist zonder partikel wordt uitsluitend gebruikt voor de gebiedende wijs (imperatief).
-
-Perfectief — afgeronde actie of toestand:
-
-- Verleden: `yenna-as` "hij zei tegen hem"
-- Toestand zonder tijdsreferentie: `Mřič ṯuḏes` "Melilla is dichtbij"
-- In voorwaardelijke zinnen na `mařa` "als"
-
-Imperfectief — gewoonte, lopende actie, herhaling:
-
-- Gewoonte: `qa yetseddaɛ-aneɣ` "hij stoort ons altijd"
-- Met `qa`: lopend nu: `qa baba iteddez` "mijn vader is aan het stampen"
-- Na hulpwerkwoorden zoals `ḇḏa` "beginnen", `qqim` "doorgaan"
-
-> **Het partikel `qa`:** `qa` is een pseudo-werkwoord, geen echt werkwoord — het heeft geen vervoeging. Samen met `ṯuɣa` (verleden), `aqqa` (presentatief), `tɣiř` ("het lijkt") en `aɣ` ("alsjeblieft") vormt het de groep pseudo-werkwoorden — uitgebreid behandeld in Hoofdstuk 8.
-
-### 4.4 Een speciaal werkwoord: "gaan"
-
-📖 Boek p. 64
-
-Het werkwoord "gaan" heeft een onregelmatige set vormen:
-
-| Aspect | Vorm |
-| --- | --- |
-| Imperatief | `ruḥ` |
-| Aorist | `raḥ ~ aaḥ` |
-| Perfectief | `ruḥ` |
-| Negatief Perfectief | `ruḥ` |
-| Imperfectief | `ṯraḥ ~ ṯaḥ` |
-| Negatief Imperfectief | `ṯriḥ ~ ṯiḥ` |
-
-Verwant: `a d-yạạggweḥ` "naar huis gaan" — een eigen werkwoord dat vaak voorkomt met partikel `qa`: `qa yaggweḥ` "hij is naar huis aan het gaan".
-
-## Hoofdstuk 5 — Persoonlijke voornaamwoorden
-
-📖 Boek p. 65–71
-
-*"Ik, jij, hij, zij, wij, jullie, zij" — als losse woorden én als achtervoegsels op werkwoorden, voorzetsels en familiewoorden. Tarifit heeft daarvoor verschillende sets voor verschillende functies.*
+## Hoofdstuk 6 — Van mij, deze, die
 
 ---
 
-### Hoofdstuk 5 — Persoonlijke voornaamwoorden
+### Hoofdstuk 6 — Van mij, deze, die
 
-*"Ik, jij, hij, zij, wij, jullie, zij" — als losse woorden én als achtervoegsels op werkwoorden, voorzetsels en familiewoorden. Tarifit heeft daarvoor verschillende sets voor verschillende functies.*
+### Van mij, van jou
 
-### 5.1 Vrije voornaamwoorden
+Zet het bezitswoord achter het naamwoord. Dus niet "mijn vriend", maar "vriend van-mij": `ameddukeř inu`.
 
-📖 Boek p. 65
-
-Als zelfstandig woord, meestal in non-verbale zinnen of voor nadruk.
-
-| Persoon | Vorm |
-| --- | --- |
-| ik | `necc` |
-| jij (M) | `cekk` |
-| jij (V) | `cemm` |
-| hij | `netta` |
-| zij | `nettaṯ` |
-| wij | `neccin` |
-| jullie (M / gemengd) | `kenniw` |
-| jullie (V) | `kennint` |
-| zij (M / gemengd) | `niṯni ~ nihni` |
-| zij (V) | `niṯenti ~ nihenti` |
-
-Voorbeelden:
-
-- `necc ḏ Mimun` "ik ben Mimoun"
-- `ḏ necc` "ik ben het"
-- `necc, yesseqsa-ayi Mimun` "wat mij betreft, Mimoun heeft mij gevraagd"
-
-### 5.2 Gebonden voornaamwoorden
-
-Gebonden voornaamwoorden zitten vast aan een werkwoord, voorzetsel of familiewoord. Er zijn verschillende sets afhankelijk van functie.
-
-#### 5.2.1 Direct object — "hem, haar, ons"
-
-📖 Boek p. 66–67
-
-De vorm hangt af van de plek: na het werkwoord (set I), na het werkwoord met een extra i (set II), of vóór het werkwoord (na clitic-fronting).
-
-| Persoon | Na ww (I) | Na ww (II, met i ) | Vóór ww |
+|  |  |  |  |
 | --- | --- | --- | --- |
-| mij | `aɣi` | `ayi` | `ḏayi` |
-| jou (M) | `c ~ cekk` | `ic ~ icekk` | `c` |
-| jou (V) | `cem` | `icem` | `cem` |
-| hem | `t` | `iṯ` | `ṯ(ṯ)` |
-| haar | `ṯ` | `iṯ` | `ṯ(ṯ)` |
-| ons | `aneɣ ~ aɣ` | `aɣ` | `ḏaneɣ ~ ḏaɣ` |
-| jullie (M) | `kenniw` | `ikenniw` | `kenniw` |
-| jullie (V) | `kennint` | `ikennint` | `kennint` |
-| hen (M) | `ṯen` | `iṯen` | `ṯen` |
-| hen (V) | `ṯenṯ` | `iṯenṯ` | `ṯenṯ` |
+| `inu` | van mij | `nneɣ` | van ons |
+| `nnec` | van jou (man) | `nwem` | van jullie (mannen) |
+| `nnem` | van jou (vrouw) | `nkent` of `ncent` | van jullie (vrouwen) |
+| `nnes` | van hem, van haar | `nsen` / `nsent` | van hen (m / v) |
 
-> **Wanneer welke set?:** Set I (zonder i ) komt na een werkwoordstam die op een medeklinker eindigt: `yecc-iṯ` "hij heeft het opgegeten". Set II (met i ) komt na een werkwoordstam die op een klinker eindigt — de i dempt de botsing tussen klinker en clitic. De voor-werkwoord-vorm met ḏ- verschijnt bij clitic-fronting (zie Hoofdstuk 7).
+- `yis nnes` (zijn paard, haar paard)
+- `paṭṛun nsen` (hun baas)
 
-Voorbeelden:
+Met een naam of naamwoord gebruik je `n` (van) + de verbonden vorm: `ṯaddaaṯ ujeǧiḏ` (het huis van de koning). Voor een u- of w- hoor je de n vaak niet meer, zoals hier.
 
-- `yessufɣ-iṯ` "hij heeft hem naar buiten gelaten"
-- `yecc-iṯ` "hij heeft het opgegeten"
-- `wi ḏayi-yessufɣen?` "wie heeft mij naar buiten gelaten?"
+### Familie werkt anders
 
-#### 5.2.2 Indirect object — "aan hem, aan ons"
+Bij naaste familie zit "mijn" al in het woord. `ḇaḇa` betekent dus niet "vader", maar " mijn vader". Voor iemand anders plak je er iets achter:
 
-📖 Boek p. 67–68
+|  | vader | moeder |
+| --- | --- | --- |
+| mijn | `ḇaḇa` | `yemma` |
+| jouw (man) | `ḇaḇa-c` (regel) | `yemma-c` |
+| jouw (vrouw) | `ḇaḇa-m` | `yemma-m` (regel) |
+| zijn, haar | `ḇaḇa-s` | `yemma-s` |
+| ons, onze | `ḇaḇa-ṯneɣ` | `yemma-ṯneɣ` |
+| jullie (m) | `ḇaḇa-ṯwem` | `yemma-ṯwem` |
+| hun (m) | `ḇaḇa-ṯsen` (regel) | `yemma-ṯsen` |
 
-| Persoon | Na ww | Vóór ww |
+"De vader van het meisje" wordt "haar vader van het meisje": `ḇaḇa-s n ṯḥenjiaṯ`.
+
+### Deze en die
+
+Plak het achter het naamwoord:
+
+| Betekenis | Na een medeklinker | Na een klinker |
+| --- | --- | --- |
+| deze, dit (hier) | `-a` | `-ya` |
+| die, dat (daar, je kunt het zien) | `-in` | `-yin` |
+| die, dat (waar we het al over hadden) | `-enni` | `-nni` |
+
+- `aayaz-a` (deze man), `uɣi-ya` (deze melk)
+- `ṯamɣaaṯ-enni` (die vrouw, je weet wel)
+- `ṭṭumuḇin-nni` (die auto)
+
+In verhalen kom je `-enni` het vaakst tegen.
+
+### Los gebruikt: deze, die daar
+
+|  | Mannelijk | Vrouwelijk | Mv. mannelijk | Mv. vrouwelijk |
+| --- | --- | --- | --- | --- |
+| deze | `wa`, `wanita` | `ṯa`, `ṯanita` | `ina` | `ṯina` |
+| die daar | `win` | `ṯin` | `inin` | `ṯinin` |
+| die, degene | `wenni` | `ṯenni` | `inni` | `ṯinni` |
+
+- `ḏ wa?` (is het deze?)
+- `wanita ḏ amesřem am necc` (deze is moslim, net als ik)
+
+## Hoofdstuk 7 — Bijvoeglijke naamwoorden: groot, klein, nieuw
+
+---
+
+### Hoofdstuk 7 — Bijvoeglijke naamwoorden: groot, klein, nieuw
+
+Het belangrijkste: het bijvoeglijk naamwoord staat achter het naamwoord, en past zich aan. Het lijkt in alles op een gewoon naamwoord:
+
+|  | Mannelijk | Vrouwelijk |
+| --- | --- | --- |
+| enkelvoud | `ameqqṛan` (groot) | `ṯameqqṛant` |
+| meervoud | `imeqqṛanen` | `ṯimeqqṛanin` |
+
+### "De grote" of "een grote"
+
+- De grote...: zet het er direct achter: `ṯammuaṯ ṯameqqṛant` (het grote land).
+- Een grote...: zet er `ḏ` tussen: `ijjen weɣyuř ḏ ameqqṛan` (een grote ezel).
+
+### Altijd de gewone vorm
+
+Ook als het naamwoord in de verbonden vorm staat, houdt het bijvoeglijk naamwoord de gewone vorm: `n waayaz ameqqṛan` (van de grote man).
+
+### Nieuw en ander
+
+- `jjḏiḏ` (nieuw) verandert nooit. Bij "het nieuwe" komt er `n` tussen: `qama n jjḏiḏ` (het nieuwe bed). Bij "een nieuw" komt er `ḏ` tussen: `ijjen qama ḏ jjḏiḏ` (een nieuw bed).
+- `nneɣni` (ander) verandert ook nooit: `aayaz-a nneɣni` (deze andere man).
+
+### Soms is het een werkwoord
+
+Voor veel eigenschappen gebruikt het Tarifit een werkwoord: duur zijn, ver zijn, dichtbij zijn, goed zijn.
+
+- `Mřič ṯuḏes` (Melilla is dichtbij, letterlijk: Melilla zij-is-dichtbij)
+- `quči-nni yeɣřan` (de dure auto, letterlijk: de auto die duur is)
+
+Er komt dan dus geen `ḏ` bij.
+
+## Hoofdstuk 8 — Ik, jij, hij: de losse voornaamwoorden
+
+---
+
+### Hoofdstuk 8 — Ik, jij, hij: de losse voornaamwoorden
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| `necc` | ik | `neccin` | wij |
+| `cekk` | jij (man) | `kenniw` | jullie (mannen) |
+| `cemm` | jij (vrouw) | `kennint` | jullie (vrouwen) |
+| `netta` | hij | `niṯni` of `nihni` | zij (mannen of gemengd) |
+| `nettaṯ` | zij | `niṯenti` of `nihenti` | zij (vrouwen) |
+
+Let op: "jij" is anders tegen een man en tegen een vrouw. Dat geldt ook voor "jou", "van jou" en "met jou".
+
+Je gebruikt deze woorden alleen:
+
+1. In een zin met "is": `necc ḏ Mimun` (ik ben Mimun).
+2. Voor nadruk: `mařa waa ffiɣent aḏ ffɣeɣ necc` (als zij niet naar buiten gaan, ga ik ).
+3. Na een paar woorden zoals `am` (zoals) en `ḏ` (en): `am necc` (zoals ik).
+
+In andere zinnen laat je ze weg, want de persoon zit al in het werkwoord.
+
+## Hoofdstuk 9 — Het werkwoord: wie doet het?
+
+---
+
+### Hoofdstuk 9 — Het werkwoord: wie doet het?
+
+Het belangrijkste: een stukje voor of achter de stam zegt wie het doet. Die stukjes zijn bij alle werkwoorden en in alle tijden hetzelfde.
+
+| Wie | Ervoor | Erachter | Verleden van `xḏem` (werken) |
+| --- | --- | --- | --- |
+| ik |  | -eɣ | `xeḏmeɣ` |
+| jij (m en v) | ṯ- | -eḏ | `ṯxeḏmeḏ` |
+| hij | y- |  | `yexḏem` |
+| zij (één vrouw) | ṯ- |  | `ṯexḏem` |
+| wij | n- |  | `nexḏem` |
+| jullie (m) | ṯ- | -em | `ṯxeḏmem` |
+| jullie (v) | ṯ- | -ent | `ṯxeḏment` |
+| zij (mannen) |  | -en | `xeḏmen` |
+| zij (vrouwen) |  | -ent | `xeḏment` |
+
+Ezelsbruggetje: ɣ = ik, y = hij, n vooraan = wij, n achteraan = zij (meer personen).
+
+### Klopt het begin?
+
+Het voorvoegsel krijgt soms een e erbij, zodat je het kunt uitspreken:
+
+| Stam begint met | Hij | Zij | Voorbeeld |
+| --- | --- | --- | --- |
+| twee medeklinkers | ye- | ṯe- | `yexḏem` |
+| een dubbele letter | ye- | ṯe- | `yeqqim` (hij zit) |
+| één medeklinker met klinker of e | i- | ṯ- | `ixeddem` (hij werkt) |
+| een klinker | y- | ṯ- | `yuḏef` (hij kwam binnen) |
+
+### Iemand iets opdragen
+
+- Tegen één persoon gebruik je de kale basis: `qqim` (ga zitten), `aḏef-d` (kom binnen).
+- Tegen meer mannen of een groep: `qqimeṯ`. Tegen vrouwen: `qqiment`.
+- "Laten we": `a` + de wij-vorm: `a naaḥet` (laten we gaan), `a neqqimeṯ` (laten we gaan zitten).
+
+### Korte werkwoorden hebben een wisselende klinker
+
+Heel korte werkwoorden, zoals eten en drinken, krijgen in het verleden een extra klinker. Zonder achtervoegsel is dat -a, met achtervoegsel -i-:
+
+|  | `cc` (eten) | `su` (drinken) | `ini` (zeggen) |
+| --- | --- | --- | --- |
+| ik | `cciɣ` | `swiɣ` | `nniɣ` |
+| jij | `ṯecciḏ` | `ṯeswiḏ` | `ṯenniḏ` |
+| hij | `yecca` | `yeswa` | `yenna` |
+| zij | `ṯecca` | `ṯeswa` | `ṯenna` |
+| wij | `necca` | `neswa` | `nenna` |
+| zij (mv. m) | `ccin` | `swin` | `nnan` |
+
+In de woordenlijst staat dit als "cca / cci-": links voor hij, zij en wij, rechts voor de rest. ( `ini` is een uitzondering: daar is het `nnan`, niet "nnin".)
+
+### Werkwoorden die van andere zijn gemaakt
+
+Met een stukje ervoor krijgt een werkwoord een nieuwe betekenis:
+
+| Ervoor | Betekenis | Voorbeeld |
+| --- | --- | --- |
+| ss- of s- | laten doen | `ffeɣ` (naar buiten gaan) > `ssufeɣ` (naar buiten laten) |
+|  |  | `ggenfa` (genezen, beter worden) > `sgenfa` (iemand genezen) |
+| m- of mm- | elkaar | `řaɣa` (roepen) > `mřaɣa` (elkaar roepen) |
+| twa- | worden | `cc` (eten) > `twacc` (gegeten worden) |
+
+"Zichzelf" zeg je met `ixef` (hoofd): `yewṯa ixef nnes` (hij sloeg zichzelf).
+
+## Hoofdstuk 10 — Het werkwoord: wanneer gebeurt het?
+
+---
+
+### Hoofdstuk 10 — Het werkwoord: wanneer gebeurt het?
+
+Het belangrijkste: elk werkwoord heeft een paar stammen. Met de goede stam laat je zien of iets al gebeurd is, nu gebeurt of nog komt. De stukjes voor de personen blijven gelijk.
+
+Voor `xḏem` (werken) en `cc` (eten):
+
+| Stam | Waarvoor | werken | eten |
+| --- | --- | --- | --- |
+| basis | opdracht, en toekomst met `aḏ` | `xḏem` | `cc` |
+| verleden | het is gebeurd | `xḏem` | `cca` / `cci-` |
+| nu / steeds | bezig, of een gewoonte | `xeddem` | `tett` |
+
+Er zijn nog twee stammen voor ontkenningen. Die komen in hoofdstuk 11.
+
+De nu-stam herken je vaak aan een dubbele letter in het midden ( `xeddem` ) of aan een t- vooraan ( `tett` ). Je kunt hem niet zeker voorspellen, dus zoek hem op in de woordenlijst.
+
+### Verleden: het is gebeurd
+
+Gebruik de verledenstam zonder iets ervoor:
+
+- `uḏfen s seḇɛa` (zij gingen met z'n zevenen naar binnen)
+- `sɣiɣ-am ijjen ṭṭumuḇin` (ik heb een auto voor je gekocht)
+
+### Let op: "ik weet", "ik wil" staan ook in het verleden
+
+Bij weten, willen, kunnen, leven en dichtbij zijn gaat het om een toestand. Daarvoor gebruikt het Tarifit de verledenstam, ook als het over nu gaat:
+
+- `xseɣ aḏ meřceɣ` (ik wil trouwen)
+- `yessen aḏ yessiweř` (hij kan spreken, hij weet hoe het moet)
+- `Mřič ṯuḏes` (Melilla is dichtbij)
+
+Denk: "ik heb het geleerd, dus nu weet ik het."
+
+### Nu bezig: qa + nu-stam
+
+- `ḇaḇa qa yeggua-d` (mijn vader komt eraan)
+- `qa ḇaḇa qa iteddez ari, aqzin qa yetzu` (mijn vader is gras aan het stampen en de hond blaft)
+
+Het woordje `qa` betekent ongeveer: "dit is nu van belang". In een vraag met een vraagwoord laat je `qa` weg: `min ḏa tteggeḏ?` (wat doe je hier?).
+
+### Gewoonte: nu-stam zonder qa
+
+- `meřmi tteṭṭseḏ?` (wanneer slaap je meestal?)
+- `tiřiɣ ḏi ṭanja` (ik woon in Tanger, letterlijk: ik ben er altijd)
+
+### Toekomst: aḏ + basis
+
+- `aḏ yaaggʷeḥ` (hij zal naar huis gaan)
+- `ṯiwecca aḏ yiři ḏ ssefṯ` (morgen is het zaterdag)
+
+Met `aḏ` zeg je ook wat iemand misschien, of hopelijk, gaat doen. Daarom staat het ook na "willen" en "zodat". Ben je heel zeker, dan gebruik je `xaḏ`: `xa d-yas ɛaḏ` (hij komt zeker).
+
+`aḏ` verandert van vorm:
+
+| Vorm | Wanneer | Voorbeeld |
+| --- | --- | --- |
+| `aḏ` | voor ik, hij, zij (mv.) | `aḏ yaaggʷeḥ` (hij zal naar huis gaan) |
+| `a` | voor een t of n (jij, zij, wij, jullie) | `a teggenfa` (zij zal genezen) |
+| `a` | voor korte woordjes zoals "hem" en "jou" | `a ṯ-yesgenfa` (hij zal hem genezen) |
+| `ɣa` | na een vraagwoord, in "die"-zinnen, na "wanneer" | `min ɣa negg` (wat zullen we doen) |
+
+Na `a` wordt de zachte ṯ van jij, zij en jullie een harde t: `a teffeɣ`. Na `ɣa` blijft hij zacht: `min ḏi ɣa ṯaḏfeḏ?`
+
+### Vroeger: tuɣa
+
+`tuɣa` zet de zin terug in de tijd, als "was" of "had":
+
+- `tuɣa-ayi ḏi ṯaddaaṯ` (ik was thuis)
+- `tuɣa-c ḏ ameddukeř inu` (jij was vroeger mijn vriend)
+- `itaaḥ ɣaa ṯuaṯuṯ-enni tuɣa yarra` (hij ging naar de vijgenboom die hij had geplant)
+
+## Hoofdstuk 11 — Niet: ontkennen
+
+---
+
+### Hoofdstuk 11 — Niet: ontkennen
+
+Het belangrijkste: zet `waa` vóór het werkwoord en `ca` erachter. Het werkwoord zelf verandert vaak ook een beetje. Vergelijk het met het Franse ne... pas.
+
+- `ssneɣ` (ik weet) > `waa ssineɣ ca` (ik weet het niet)
+
+### De stam na waa
+
+In het verleden komt er vaak een i in de stam:
+
+| Werkwoord | Gewoon | Na waa |
+| --- | --- | --- |
+| `ssen` (weten) | `yessen` | `waa yessin` |
+| `af` (vinden) | `yufa` | `waa yufi` (regel) |
+| `ffeɣ` (naar buiten gaan) | `yeffeɣ` | `waa yeffiɣ` (regel) |
+| `qqim` (blijven) | `ṯeqqim` | `waa ṯeqqim` |
+
+In de woordenlijst staat deze vorm in de kolom "Verleden na waa".
+
+### Per tijd
+
+| Gewoon | Ontkennen | Voorbeeld |
+| --- | --- | --- |
+| verleden | `waa` + verleden-na-waa | `waa t-yufi ca ḏinni` (hij vond haar daar niet) |
+| nu, gewoonte | `waa` + nu-na-waa | `waa issiwiř ca` (hij praat niet) |
+| toekomst | `waa` + nu-na-waa, zonder aḏ | `waa cem-tiwyeɣ ca` (ik ga niet met je trouwen) |
+| opdracht | `waa` of `wiř` + gewone nu-stam | `wiř ssawař` (praat niet!) |
+
+Bij de toekomst verdwijnt `aḏ` dus helemaal. "Niet nu" en "niet straks" zien er hetzelfde uit.
+
+### Andere woorden dan ca
+
+In plaats van `ca` kan er ook iets anders staan:
+
+| Woord | Betekenis | Voorbeeld |
+| --- | --- | --- |
+| `walu` | niets | `waa ḏas-nnin walu` (zij zeiden hem niets) |
+| `ḥedd` | niemand | `waa ṯ-yeẓṛi ḥedd` (niemand zag hem) |
+| `qaɛ` | helemaal (niet) | `waa ssinen qaɛ` (zij weten het helemaal niet) |
+| `uřa ḏ` | zelfs niet | `waa ɣari uřa ḏ ijjen` (ik heb er niet één) |
+| `řa... řa` | noch... noch | `waa ɣaawem řa yemma-ṯwem řa ɛenti-ṯwem` (jullie hebben geen moeder en ook geen tante) |
+
+Nooit is `ɛemmaas`, vooraan: `ɛemmaas waa d-yusi` (hij is nooit gekomen).
+
+### Geen: ḇu
+
+Wil je "geen" zeggen, dan zet je `ḇu` voor het naamwoord. Het naamwoord krijgt de verbonden vorm. `ca` valt dan weg:
+
+- `waa ɣaas ḇu ṯemɣaaṯ` (hij heeft geen vrouw)
+- `waa ḏas-teggen ḇu wexxam` (zij zullen geen huis voor hem maken)
+
+### Is niet
+
+Voor "is niet" gebruik je `waaǧi`:
+
+- `cem waaǧi ḇu ḏ yemma` (jij bent mijn moeder niet)
+- `waaǧi ḇu amenni` (zo is het niet)
+
+## Hoofdstuk 12 — Zijn en hebben
+
+---
+
+### Hoofdstuk 12 — Zijn en hebben
+
+### Iets of iemand zijn: ḏ
+
+In het nu is er geen werkwoord voor "is". Je zet `ḏ` voor het woord dat zegt wat iemand is, in de gewone vorm:
+
+- `netta ḏ aḍḇiḇ` (hij is dokter)
+- `ḏ necc` (ik ben het)
+- `t tamɣaaṯ` (het is een vrouw): hier is `ḏ` + `ṯ` samen `t t` geworden.
+
+Let op, `ḏ` betekent ook "en". Je hoort het verschil aan het woord erachter:
+
+- `netta ḏ aḍḇiḇ` = hij is dokter (gewone vorm)
+- `netta ḏ weḍḇiḇ` = hij en de dokter (verbonden vorm)
+
+### Ergens zijn: qa
+
+Als je zegt waar iemand is, gebruik je geen `ḏ`. Je gebruikt `qa` met een kort woordje voor de persoon:
+
+- `qa-ṯ ḏi ṯaddaaṯ` (hij is thuis)
+- `uma-s qa-ṯ ḏi ṯaddaaṯ` (zijn broer is thuis)
+- `qa-ṯ ḏiha` (hij is daarginds)
+
+Wil je iets aanwijzen, dan zeg je `aqqa`: `aqqa ṯxaḏent` (hier is de ring).
+
+### Was, zal zijn
+
+| Tijd | Wat | Voorbeeld |
+| --- | --- | --- |
+| vroeger | `tuɣa` | `tuɣa-ayi ḏ ameḥḍaa` (ik was student) |
+| toekomst | `aḏ` + `iři` | `aḏ yiři ḏ aayaz` (hij zal een man zijn) |
+| altijd, wonen | `tiři` | `mani ttiřiḏ?` (waar woon je?) |
+| "die... is" | `yeǧan` | `aayaz-enni yeǧan ḏ uma-s` (de man die zijn broer is) |
+
+### Hebben: "bij mij is"
+
+Er is geen werkwoord "hebben". Je zegt "bij mij is een auto": `ɣari ijjen ṭṭumuḇin`.
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| `ɣari` | ik heb | `ɣaaneɣ` | wij hebben |
+| `ɣaak` | jij hebt (man) | `ɣaawem` | jullie hebben (m) |
+| `ɣaam` | jij hebt (vrouw) | `ɣaakent` of `ɣaacent` | jullie hebben (v) |
+| `ɣaas` | hij of zij heeft | `ɣaasen` / `ɣaasent` | zij hebben (m / v) |
+
+Met een naam of naamwoord zet je die persoon vooraan. Daarna komt alsnog "bij hem" of "bij haar":
+
+- `ḇaḇa, ɣaa-s ttmenyaṯ` (mijn vader heeft geld, letterlijk: mijn vader, bij hem geld)
+- `ṯamɣaaṯ-enni ɣaas ijjen mmi-s` (die vrouw heeft een zoon)
+
+Fout is: ɣaa ḇaḇa ttmenyaṯ.
+
+Had: `tuɣa` ervoor. Heeft geen: `waa ɣaas ḇu`.
+
+## Hoofdstuk 13 — Mij, jou, hem: korte woordjes bij het werkwoord
+
+---
+
+### Hoofdstuk 13 — Mij, jou, hem: korte woordjes bij het werkwoord
+
+Het belangrijkste: "mij", "hem", "aan jou" plak je aan het werkwoord vast, met een streepje. Meestal erachter, soms ervoor.
+
+Dit is het lastigste stuk van de grammatica. Leer eerst de voorbeelden, dan de tabellen.
+
+### Wie of wat: hem, haar, ons
+
+|  | Erachter | Erachter, na een medeklinker | Ervoor |
+| --- | --- | --- | --- |
+| mij | `ayi` | `ayi` | `ḏayi` |
+| jou (man) | `c`, `cekk` | `ic`, `icekk` | `c` |
+| jou (vrouw) | `cem` | `icem` | `cem` |
+| hem | `ṯ` | `iṯ` | `ṯ` |
+| haar | `t`, `teṯ` | `t` | `t` |
+| ons | `aneɣ`, `aɣ` | `aneɣ`, `aɣ` | `ḏaneɣ`, `ḏaɣ` |
+| jullie (m) | `kenniw` | `ikenniw` | `kenniw` |
+| jullie (v) | `kennint` | `ikennint` | `kennint` |
+| hen (m) | `ṯen` | `iṯen` | `ṯen` |
+| hen (v) | `ṯent` | `iṯent` | `ṯent` |
+
+Hem is zacht ( `ṯ` ), haar is hard ( `t` ). Het scheelt maar één streepje.
+
+- `yessufɣ-iṯ` (hij liet hem eruit)
+- `waa t-ẓṛiɣ ca` (ik zag haar niet)
+- `yecc-iṯ` (hij at het op): de wissel-a van `yecca` valt hier weg.
+- `yemjar-iṯ` (hij oogstte het): na `-aa` komt de r terug.
+
+De vorm met i- (tweede kolom) gebruik je alleen als het werkwoord zelf géén achtervoegsel heeft. Daarom is het `ssufɣex-ṯ` (ik liet hem eruit), zonder i.
+
+### Aan wie: aan mij, aan jou
+
+|  | Erachter | Ervoor |
 | --- | --- | --- |
 | aan mij | `ayi` | `ḏayi` |
-| aan jou (M) | `ac` | `ḏac` |
-| aan jou (V) | `am` | `ḏam` |
-| aan hem / haar | `as` | `ḏas` |
-| aan ons | `aneɣ ~ aɣ` | `ḏaneɣ ~ ḏaɣ` |
-| aan jullie (M) | `awem` | `ḏawem` |
-| aan jullie (V) | `akenṯ ~ acenṯ` | `ḏakenṯ ~ ḏacenṯ` |
-| aan hen (M) | `asen` | `ḏasen` |
-| aan hen (V) | `asenṯ` | `ḏasenṯ` |
+| aan jou (man) | `ac` | `ḏac` |
+| aan jou (vrouw) | `am` | `ḏam` |
+| aan hem, aan haar | `as` | `ḏas` |
+| aan ons | `aneɣ`, `aɣ` | `ḏaneɣ`, `ḏaɣ` |
+| aan jullie (m) | `awen`, `awem` | `ḏawen`, `ḏawem` |
+| aan jullie (v) | `akent`, `acent` | `ḏakent`, `ḏacent` |
+| aan hen (m / v) | `asen` / `asent` | `ḏasen` / `ḏasent` |
 
-Voorbeelden:
+Hier is geen verschil tussen "aan hem" en "aan haar".
 
-- `wciɣ-as pabu` "ik gaf hem een kalkoen"
-- `wi ḏas-yewcin pabu?` "wie gaf hem een kalkoen?"
+Vaak zeg je het dubbel: eerst "aan hem", en daarna nog eens wie dat is. Dat klinkt heel gewoon:
 
-#### 5.2.3 De richting-marker ḏ "hierheen"
+- `wciɣ-as ṗaḇu i Mimun` (ik gaf hem een kalkoen, aan Mimun)
 
-📖 Boek p. 68–69
+### Hierheen: d
 
-Een uniek partikel dat aan het werkwoord vastplakt en zegt: "in de richting van waar de spreker is".
+Het woordje `d` betekent "hierheen, naar mij toe":
 
-Vergelijk:
+- `yeḏweř-d ɣaa Nnaḍua` (hij kwam terug naar Nador, de spreker is daar)
+- `yeḏweř ɣaa Nnaḍua` (hij ging terug naar Nador, de spreker is er niet)
 
-- `yedweř ɣaa Naḍuār` "hij keerde terug naar Nador" (spreker is niet in Nador)
-- `yedweř-d ɣaa Naḍuār` "hij keerde terug naar Nador" (spreker is in Nador)
+Bij "komen" ( `as` ) staat het er bijna altijd bij: `yus-d`. Na een ander kort woordje hoor je vaak `id`: `yeṣṣiwḍ-iṯ-id` (hij bracht hem hierheen).
 
-Het werkt vergelijkbaar met Nederlands "hierheen" tegenover "daarheen", maar in Tarifit zit het in het werkwoord ingebouwd met -ḏ.
+### De volgorde
 
-Bijzondere combinaties: na 3SG:M-DO en 2/3PL:F-DO neemt het deictische clitic de vorm id (niet d ):
+> aan wie + wie of wat + hierheen
 
-- `yessiwd-iṯ-id` "hij heeft hem hier gebracht"
-- `yessiwd-isenṯ-id` "hij heeft hen (V) hier gebracht"
+`yiwy-ac-ṯ-id` (hij bracht hem hierheen naar jou)
 
-Een aanvulling die je vaak in teksten ziet: na een Perfectief van een werkwoord dat in de imperatief geen klinker-eindigt maar in de Perfectief wel i of a heeft, valt de eindklinker weg en verschijnt een schwa: `yus-eḏ` "hij is gekomen" (niet yusa-ḏ ).
-
-#### 5.2.4 Combinaties — vaste volgorde
-
-Bij meerdere clitica is de volgorde altijd hetzelfde:
-
-Indirect Object — Direct Object — ḏ (hierheen)
-
-Voorbeeld:
-
-- `yiwy-ac-ṯ-id` "hij heeft het hierheen gebracht voor jou" ac = aan jou (IO) ṯ = het (DO) iḏ = hierheen
-
-#### 5.2.5 Voornaamwoorden na voorzetsels
-
-📖 Boek p. 69–70
-
-Achter elk voorzetsel komt een vaste set suffixen.
-
-| Persoon | Suffix |
-| --- | --- |
-| mij | -i |
-| jou (M) | -ec ~ -k |
-| jou (V) | -em |
-| hem / haar | -es |
-| ons | -neɣ |
-| jullie (M) | -wem |
-| jullie (V) | -kenṯ ~ -cenṯ |
-| hen (M) | -sen |
-| hen (V) | -senṯ |
-
-Voorbeelden met `akeḏ` "met":
-
-- `kiḏi` "met mij"
-- `kiḏes ~ kis` "met hem / haar"
-- `kiḏem ~ kim` "met jou (V)"
-
-Voorbeelden met `ɣaa` "bij / naar":
-
-- `ɣari` "bij mij" / "ik heb"
-- `ɣaas` "bij hem / haar"
-- `ɣaaneɣ` "bij ons"
-
-Voorbeelden met `n` "van":
-
-- `inu` "van mij"
-- `nnec` "van jou (M)"
-- `nnes` "van hem / haar"
-
-> **De onregelmatige `inu`:** De 1SG-vorm bij `n` is altijd `inu`, niet ni zoals je regelmatig zou verwachten. Dat geldt alleen voor `n`. Bij andere voorzetsels is 1SG gewoon -i: `kiḏi` "met mij", `ɣari` "bij mij".
-
-#### 5.2.6 Bij familiewoorden
-
-📖 Boek p. 70
-
-Familiewoorden (Klasse III) gebruiken dezelfde suffixen, maar zonder spirantisering bij de meervoudsvormen — een gewone harde t, niet een zachte ṯ.
-
-Voorbeelden met `mmi` "mijn zoon":
-
-- `mmi` "mijn zoon" (al ingebouwd)
-- `mmi-c` "jouw zoon"
-- `mmi-s` "zijn / haar zoon"
-- `mmi-tneɣ` "onze zoon"
-- `mmi-tsen` "hun zoon"
-
-### 5.3 Emphasizers — "zelf"
-
-📖 Boek p. 68 / 71
-
-Tarifit heeft twee aparte elementen om "zelf" of "op eigen kracht" uit te drukken.
-
-#### `nniṯ` — nadruk op de actor
-
-Komt na een werkwoord en benadrukt dat het onderwerp het zelf doet:
-
-- `a ṯ-awyeɣ nniṯ` "ik zal haar zélf trouwen"
-
-#### `simanṯ n-` — "zelf" + persoonlijk voornaamwoord
-
-Krijgt een voornaamwoord-suffix:
-
-- `usiɣ-d necc simanṯ-inu` "ik kwam zelf"
-- `yegga-ṯ simanṯ-nnes` "hij deed het zelf"
-
-Verwar dit niet met de reflexief-constructie `ixef-nnes` "zichzelf" uit Hoofdstuk 4.2.2: `simanṯ` betekent "zelf, op eigen kracht", terwijl `ixef-nnes` betekent "het hoofd / zelf van X" en als lijdend voorwerp staat.
-
-## Hoofdstuk 6 — Aanwijzende voornaamwoorden
-
-📖 Boek p. 73–75
-
-*"Deze, die, dat-waar-we-het-over-hadden" — Tarifit onderscheidt drie afstanden, met een aparte vorm voor "het eerder genoemde". Plus aparte sets voor zelfstandig gebruik en voor plaats- en tijdsbijwoorden.*
-
----
-
-### Hoofdstuk 6 — Aanwijzende voornaamwoorden
-
-*"Deze, die, dat-waar-we-het-over-hadden" — Tarifit onderscheidt drie afstanden, met een aparte vorm voor "het eerder genoemde". Plus aparte sets voor zelfstandig gebruik en voor plaats- en tijdsbijwoorden.*
-
-### 6.1 Drie soorten afstand
-
-Drie aanwijzende elementen die als achtervoegsel aan een naamwoord komen:
-
-| Element | Betekenis |
-| --- | --- |
-| -a | "deze" (dichtbij de spreker) |
-| -in | "die" (verder weg, of bij de luisteraar) |
-| -enni | "die we eerder noemden" (al genoemd in het gesprek) |
-
-Het Nederlands heeft "deze" en "die", maar mist de derde categorie. -enni is vergelijkbaar met Engels "the aforementioned X" of Nederlands "die X waar we het over hadden".
-
-| Basis | + "deze" | + "die" | + "eerder genoemd" |
+| yiwy | ac | ṯ | id |
 | --- | --- | --- | --- |
-| `āryaz` "man" | `āryaz-a` | `āryaz-in` | `āryaz-enni` |
-| `stilu` "pen" | `stilu-ɣa` | `stilu-yin` | `stilu-nni` |
-| `ifassen` "handen" | `ifassenn-a` | `ifassenn-in` | `ifassen-ni` |
+| hij bracht | aan jou | hem | hierheen |
 
-#### Vier assimilatieregels
+### Wanneer springen ze naar voren?
 
-Hoe het achtervoegsel zich voegt naar het woord ervoor:
+De woordjes staan voor het werkwoord na:
 
-1. Na een klinker: vóór -a en -in wordt een y ingevoegd: `stilu-ɣa`, `stilu-yin`.
-2. Na een klinker wordt -enni verkort tot -nni: `stilu-nni`.
-3. Na schwa + enkele medeklinker wordt die medeklinker verdubbeld: `ifassenn-a` uit `ifassen + a`.
-4. Bij woorden met gevocaliseerde r (eindigend op -aa ) verschijnt de r weer in de afgeleide vorm: `awessaa` "oude man" wordt `awessar-a` "deze oude man" — bij -enni blijft het echter zonder r: `awessaa-nni`.
+1. `aḏ` en `xaḏ` (toekomst): `a c-yesgenfa` (hij zal jou genezen)
+2. `waa` (niet): `waa ḏas-nnin walu` (zij zeiden hem niets)
+3. een vraagwoord: `wi ḏayi-yessufɣen?` (wie heeft mij eruit gelaten?)
+4. "die" en "dat": `aayaz i d-iwyeɣ` (de man die ik meebracht)
+5. woorden als toen, wanneer, voordat: `umi d-yusa` (toen hij kwam)
 
-### 6.2 Demonstratieve voornaamwoorden (zelfstandig)
+Ze blijven achter het werkwoord na `ma` (vraag) en `mařa` (als).
 
-📖 Boek p. 73–74
+Vergelijk: `yessufɣ-iṯ` (hij liet hem eruit), maar `wi ḏayi-yessufɣen?` (wie liet mij eruit?).
 
-Naast achtervoegsels heeft Tarifit aparte zelfstandige aanwijzende voornaamwoorden — "deze", "die", "deze (V)", "deze (M:PL)" enz. Deze gebruik je op zichzelf, niet in apposities.
+## Hoofdstuk 14 — In, op, met: voorzetsels
 
-|  | "deze hier" | "die daar" | "eerder genoemde" |
+---
+
+### Hoofdstuk 14 — In, op, met: voorzetsels
+
+Het belangrijkste: na een voorzetsel komt de verbonden vorm. Met "mij, jou, hem" heeft een voorzetsel vaak een iets andere vorm.
+
+| Betekenis | Voor een woord | Met hem / haar | Voorbeeld |
 | --- | --- | --- | --- |
-| M:SG | `wa` | `win` | `wenni` |
-| V:SG | `ṯa` | `ṯin` | `ṯenni` |
-| M:PL | `ina` | `inin` | `inni` |
-| V:PL | `ṯina` | `ṯinin` | `ṯinni` |
-| abstract ("dit ding") | `aya` | — | `ayenni` |
-
-> **Wel of niet in apposities?:** Deze losse voornaamwoorden gebruik je alleen op zichzelf — als zelfstandige aanduiding ("deze is blauw", "wie is dat?"). Voor "deze man" gebruik je géén losse `wa` + `āryaz`, maar de suffix-vorm: `āryaz-a`. Het zelfstandige `wa` komt vooral voor met `ḏ`: `wa ḏ āryaz` "dit is een man".
-
-#### Emphatische varianten — "deze hier, met nadruk"
-
-Voor extra-nabije aanwijzing kent Tarifit emphatische sets:
-
-- M:SG `wa-niṯa`, `wa-niṯaṯ`, `wa-niṯati`
-- V:SG `ṯa-niṯa`, `ṯa-niṯaṯ` enz.
-
-Deze gebruik je als je écht wilt benadrukken dat iemand "déze hier" is, dichter dan gewoon `wa`.
-
-#### Met `man` "welke"
-
-Voor vragen over een keuze ("welke van die"):
-
-- `man wen` "welke (man)"
-- `man ṯen` "welke (vrouw)"
-- `man yin` "welke (mannen)"
-- `man ṯin` "welke (vrouwen)"
-
-Zie ook Hoofdstuk 12 over vragen.
-
-Voorbeelden met de gewone vormen:
-
-- `manaya` "wat is dit?" (uit `man + aya` )
-- `manayin` "wat is dat?"
-
-### 6.3 Bijwoordelijke aanwijzers — "hier, daar, zo, nu"
-
-📖 Boek p. 75
-
-| Categorie | "dichtbij" | "daar" | "ver weg" | "eerder genoemd" |
-| --- | --- | --- | --- | --- |
-| Plaats | `ḏa` "hier" | `ḏin` "daar" | `ḏiha` "daarginds" | `ḏinni` "daar (eerder)" |
-| Plaats (emphatisch) | `ḏaniṯa` | `ḏaniṯaṯ` | `ḏaniṯati` | — |
-| Pad | `ssa` "deze kant op" | `ssin` | `ssiha` | `ssenni` |
-| Manier | `ammu` "zo, zoals dit" | — | — | `amenni` "zo (eerder)" |
-| Tijd | `řexxu / řexṯu` "nu" | — | — | `řexḏenni` "toen" |
-
-De suffix-vorm op een naamwoord ( `āryaz-a` "deze man") is alleen mogelijk omdat het naamwoord in Free State staat — zie Hoofdstuk 3.4.
-
-## Hoofdstuk 7 — Het verbale complex (clitica)
-
-📖 Boek p. 77–82
-
-*Hoe alle kleine elementen — preverbale partikels, voornaamwoorden, het richtings-element ḏ, voorzetsels — zich rond het werkwoord groeperen. Drie subgroepen, elk met eigen plek en regels.*
-
----
-
-### Hoofdstuk 7 — Het verbale complex (clitica)
-
-*Hoe alle kleine elementen — preverbale partikels, voornaamwoorden, het richtings-element ḏ, voorzetsels — zich rond het werkwoord groeperen. Drie subgroepen, elk met eigen plek en regels.*
-
-### 7.1 Preverbale partikels
-
-📖 Boek p. 77–78
-
-#### `ad` — niet-gerealiseerd / toekomst
-
-Markeert dat de actie nog niet gebeurd is.
-
-- `ad yaggweḥ` "hij zal naar huis gaan / hij gaat misschien naar huis / hij zou naar huis moeten gaan"
-- `a ṯeggenfa` (uit `ad ṯeggenfa` ) "ze zal genezen"
-
-Vóór een ṯ- of n- assimileert `ad` en wordt `a`:
-
-- `a ṯeffeɣ` "ze zal naar buiten gaan"
-- `a neffeɣ` "wij zullen naar buiten gaan"
-
-#### `xad` — modale variant van `ad`
-
-Drukt een sterkere aanname of verwachting uit dat de actie zal plaatsvinden, vaak met de bijklank van een waarschuwing of dreiging. Niet "verder in de toekomst" — het verschil zit in de modaliteit, niet in de tijd.
-
-Voorbeeld:
-
-- `xa yeyya` "hij gaat zeker komen" (de spreker is daar zeker van, of waarschuwt iemand)
-
-`xad` kan niet gebruikt worden in bijzinnen of na vraagwoorden.
-
-#### `ɣa` — variant van `ad` in bijzinnen
-
-In bijzinnen, vraagwoord-vragen en cleft-zinnen wordt `ad` automatisch `ɣa`:
-
-- `min ɣa negg?` "wat zullen we doen?"
-- `umi ɣa yemmeṯ` "toen hij stierf…"
-
-#### `waa` — niet
-
-De universele ontkenningsmarker; staat vóór het werkwoord.
-
-- `waa ṯeqqim ca` "ze is niet gebleven"
-- `waa ṯ-ẓṛiɣ ca` "ik heb haar niet gezien"
-
-Bij ontkenning van `ad` + Aorist gebruik je `waa` + Negatief Imperfectief, zonder `ad`:
-
-- `waa gguan ca` "ze zullen niet lopen" (niet waa ad uyuan ca )
-
-#### Het partikel `qa`
-
-Ook `qa` staat preverbal, maar gedraagt zich anders dan `ad` / `xad` / `waa`: het kan ook met een non-verbaal predicaat ("hij is daar"). `qa` is een pseudo-werkwoord — uitgebreid behandeld in Hoofdstuk 8 en Hoofdstuk 13.
-
-### 7.2 Verplaatsbare clitica
-
-📖 Boek p. 78–79
-
-De volgende elementen staan standaard achter het werkwoord, maar springen naar voren in bepaalde contexten:
-
-- Indirect-object-voornaamwoorden
-- Direct-object-voornaamwoorden
-- Het richtings-element `ḏ` "hierheen"
-- Voorzetsels met voornaamwoord-suffix
-- Aanwijzende bijwoorden ( `ḏa`, `ḏin`, enz.)
-
-De volgorde is overal hetzelfde — voor of achter het werkwoord:
-
-IO — DO — `ḏ` — voorzetsel
-
-Voorbeeld:
-
-- `yiwy-am-ṯ-iḏ zzayes` "hij heeft het je hier mee gebracht" am = aan jou (IO) ṯ = het (DO) iḏ = hierheen zzayes = ermee (voorzetsel met suffix)
-
-### 7.3 Wanneer springen clitica naar voren?
-
-📖 Boek p. 79–81
-
-Clitic-fronting gebeurt in vijf duidelijk afgebakende situaties.
-
-#### a. Na `ad`, `xad`, `waa`
-
-- `a cem-awyeɣ` "ik zal je trouwen" ( cem = jou, vóór het werkwoord)
-- `waa cem-ṯiwyeɣ ca` "ik zal je niet trouwen"
-
-#### b. In betrekkelijke bijzinnen
-
-- `āryaz ḏ-yusin` "de man die hier kwam"
-- `āryaz i ḏ-iwyeɣ` "de man die ik hierheen bracht"
-
-#### c. In cleft-zinnen ("het is X die…")
-
-- `ḏ baba i ḏ-yiwden` "het is mijn vader die is aangekomen"
-
-#### d. Bij vraagwoord-vragen
-
-- `wi ḏ-yusin?` "wie is hier gekomen?"
-
-#### e. Na bepaalde voegwoorden
-
-Niet alle voegwoorden triggeren fronting — alleen een specifieke groep:
-
-- `xemmi` "wanneer", `umi` "toen", `qbeř` "voordat", `aṛ` "tot" (temporeel), `meɛlik` "als (counterfactueel)", `mři` "indien"
-
-Voorbeelden:
-
-- `umi ḏ-yusa` "toen hij hier kwam"
-- `aṛ ḏ-ṯaseḏ` "tot je hier komt"
-
-Voegwoorden zoals `ḥuma`, `puřki`, `baš` daarentegen veroorzaken geen fronting — daar blijft `ad` gewoon `ad`. Zie Hoofdstuk 17 voor de complete indeling per voegwoord.
-
-## Hoofdstuk 8 — Pseudo-werkwoorden
-
-📖 Boek p. 83–86
-
-*Vijf elementen die zich gedragen als werkwoorden — ze nemen voornaamwoord-clitica — maar geen eigen aspectvervoeging hebben. Ze zijn praktisch onmisbaar voor alledaagse uitdrukkingen: `qa`, `ṯuɣa`, `aqqa`, `tɣiř` en `aɣ`.*
-
----
-
-### Hoofdstuk 8 — Pseudo-werkwoorden
-
-*Vijf elementen die zich gedragen als werkwoorden — ze nemen voornaamwoord-clitica — maar geen eigen aspectvervoeging hebben. Ze zijn praktisch onmisbaar voor alledaagse uitdrukkingen: `qa`, `ṯuɣa`, `aqqa`, `tɣiř` en `aɣ`.*
-
-### 8.1 `qa` — "huidige relevantie"
-
-📖 Boek p. 83
-
-Het partikel `qa` markeert dat een actie of toestand relevant is voor het huidige moment. Combineert met andere aspecten en draagt geen eigen tijdsbetekenis.
-
-Voorbeelden:
-
-- `qa-ṯ ḏiha` "hij is daar" (op dit moment, voor ons gesprek relevant)
-- `baba qa yaggweḥ` "mijn vader is naar huis aan het gaan"
-- `Mřič qa ṯuḏes` "Melilla is dichtbij" (typische taxichauffeur: "we zijn er bijna")
-
-`qa` kan niet in bijzinnen of in vraagwoord-vragen voorkomen. Bij locatieve uitdrukkingen ("ergens zijn") is `qa` meestal de standaardkeuze; weglaten geeft een afstandelijke toon.
-
-### 8.2 `ṯuɣa` — "verleden"
-
-📖 Boek p. 84
-
-Plaatst de actie of toestand in het verleden. Net als `qa` heeft het zelf geen vervoeging — clitica hangen er direct aan.
-
-Voorbeelden:
-
-- `ṯuɣa-c ḏ ameddukeř inu` "jij was mijn vriend"
-- `ṯuɣa-ayi ḏi ṯaḏḏarṯ` "ik was thuis"
-- `zzman ṯuɣa ṯnayen n duru tsekkwa` "vroeger was twee duro veel waard"
-- `mani c-ṯuɣa?` "waar ben je geweest?"
-
-Negatieve vorm: `ṯuyi`.
-
-### 8.3 `aqqa` — "kijk hier!"
-
-📖 Boek p. 84
-
-Een presentatief partikel: wijst iets aan en biedt het de luisteraar aan.
-
-Voorbeelden:
-
-- `aqqa ṯxaḏenṯ` "hier is de ring"
-- `aqq-eṯ` "hier is hij / het"
-- `aqq-awem ṯxaḏenṯ` "hier is een ring voor jullie"
-- `aqq-awem-ṯ` "hier hebben jullie het"
-
-Vaak voorafgegaan door `ha` voor extra aandacht: `necc, ha aqq-ayi` "wat mij betreft, kijk hier ben ik!"
-
-In de standaardgroet: `aqq-ec mliḥ?` "ben je goed?" — letterlijk "kijk-jij goed?"
-
-### 8.4 `tɣiř` — "het lijkt"
-
-📖 Boek p. 84–85
-
-Drukt een (vermoedelijk onjuiste) gedachte of perceptie uit. Komt in twee constructies voor.
-
-#### Als pseudo-werkwoord — altijd met indirect object
-
-- `tɣiř-asen ṯemmuṯ` "ze dachten dat ze gestorven was"
-- `tɣiř-ayi ḏ ssehh` "ik dacht dat het waar was"
-- `waa ḏayi-tɣiř bu ḏ ssehh` "ik dacht niet dat het waar was"
-
-#### Als regulier vervoegd werkwoord
-
-Naast de pseudo-vorm bestaat een vervoegde variant met een aspectstam:
-
-- `tɣirey ḏ ssehh` "ik dacht dat het waar was" (1SG)
-- `tɣiren azenna yewda-d` "zij dachten dat de hemel was gevallen" (3PL:M)
-
-De vervoegde vorm komt in spreektaal regelmatig voor — afhankelijk van wie er het object van het denken is.
-
-### 8.5 `aɣ` — "alsjeblieft, hier"
-
-📖 Boek p. 85
-
-Gebruikt als je iemand iets aanbiedt of overhandigt. De structuur is altijd: `aɣ` + indirect-object-clitic (de ontvanger), eventueel gevolgd door direct-object-clitic (wat je aanbiedt).
-
-| Vorm | Structuur | Betekenis |
-| --- | --- | --- |
-| `aɣ-am` | aɣ + IO 2SG:V | "alsjeblieft, hier (voor jou V)!" |
-| `aɣ-am-ṯ` | aɣ + IO 2SG:V + DO 3SG:M | "hier heb je het (V), voor jou" |
-| `aɣ-awem-ṯ` | aɣ + IO 2PL:M + DO 3SG:M | "hier hebben jullie het" |
-
-Het indirect-object is altijd verplicht — het direct-object is optioneel als de context al duidelijk maakt wat er aangereikt wordt.
-
-## Hoofdstuk 9 — Voorzetsels
-
-📖 Boek p. 87–96
-
-*De kleine woordjes die relaties uitdrukken: in, op, naar, met, van, tot, zonder, zoals. Bijna allemaal eisen ze Annexed State na zich — drie uitzonderingen vormen de hoofdregel.*
-
----
-
-### Hoofdstuk 9 — Voorzetsels
-
-*De kleine woordjes die relaties uitdrukken: in, op, naar, met, van, tot, zonder, zoals. Bijna allemaal eisen ze Annexed State na zich — drie uitzonderingen vormen de hoofdregel.*
-
-### 9.1 De basis-voorzetsels
-
-📖 Boek p. 87–88
-
-> **De staat-regel — drie uitzonderingen:** Bijna alle voorzetsels worden gevolgd door een naamwoord in Annexed State. Drie voorzetsels nemen Free State in plaats daarvan: `aṛ` "tot", `ḇřa` "zonder" en `amecnaw` "zoals".
-
-| Tarifit | Betekenis | Vorm voor naamwoord | Vorm met voornaamwoord-suffix |
+| in | `ḏi` | `ḏayes` | `ḏi ssuq` (op de markt) |
+| op, over | `x` | `xafes`, `xas` | `yewḍa x weɣyuř` (hij viel van de ezel) |
+| naar, bij | `ɣaa` | `ɣaas` | `iṛuḥ ɣaa ḇaḇa` (hij ging naar mijn vader) |
+| uit, van | `zi` | `zzayes` | `yessijj-ed zi ṯbuajet` (hij keek uit het raam) |
+| met (iets) | `s` | `zzayes` | `s ṯxeḏmecṯ` (met een mes) |
+| met (iemand) | `akeḏ`, `ak` | `kiḏes`, `kis` | `yetmenɣa akeḏ uma-s` (hij vecht met zijn broer) |
+| tussen | `jar`, `jaa` | `jarasent` (hen, v) | `jar iḏuraa` (tussen de bergen) |
+| onder | `adu`, `sadu` | `sadu nn-es` | `sadu ṯefrewt` (onder het hout) |
+| aan, voor | `i` | `as` (hoofdstuk 13) | `yewc-iṯ i weɣyuř nnes` (hij gaf het aan zijn ezel) |
+| van (bezit) | `n` | `nnes` | `cwayt n waman` (een beetje water) |
+| tot | `ař` | kan niet | `ař ṯameddiṯ` (tot de avond) |
+| zonder | `ḇřa`, `mbřa` | `mbřa nihni` (zonder hen) | `mbřa ṯamɣaaṯ nnes` (zonder zijn vrouw) |
+| zoals | `am` | `am necc` (zoals ik) | `am weɣyuř` (als een ezel) |
+
+`ař`, `ḇřa` en `amecnaw` krijgen de gewone vorm. De rest krijgt de verbonden vorm.
+
+### Met personen
+
+De uitgangen lijken op die van "hebben" in hoofdstuk 12:
+
+|  | in | op, over | met |
 | --- | --- | --- | --- |
-| `ḏi` | in | `ḏi` | `ḏay-` |
-| `x` | op | `x` | `xaf- ~ xa-` |
-| `ɣaa` | naar / bij | `ɣaa` | `ɣaa` |
-| `zi` | van / uit | `zi` | `zzay-` |
-| `s` | met (instrument) | `s` | `zzay-` |
-| `akeḏ` | met (samen) | `akeḏ / ak` | `kid- ~ akid-` |
-| `jar` | tussen | `jaa` | `jara-` |
-| `aḏu / saḏu` | onder | `aḏu / saḏu` | `aḏu nn- / saḏu nn-` |
-| `i` | aan / voor (datief) | `i` | (via Indirect Object) |
-| `n` | van (bezit) | `n` | `nn- / inu` |
-| `aṛ` (+ FS) | tot | `aṛ` | — |
-| `ḇřa` (+ FS) | zonder | `ḇřa` | `ḇřa` + vrij vnw |
-| `am` | zoals (+ AS) | `am` | `am` + vrij vnw |
-| `amecnaw` (+ FS) | zoals | `amecnaw` | `amecnaw` + vrij vnw |
-| `ḏ` | en (alleen tussen NPs) | `ḏ` | `ḏ` + vrij vnw |
+| mij | `ḏayi` | `xafi` | `kiḏi` |
+| jou (man) | `ḏayec` | `xac`, `xak` | `kiḏec`, `kic` |
+| jou (vrouw) | `ḏayem` | `xam` | `kiḏem`, `kim` |
+| hem, haar | `ḏayes` | `xafes`, `xas` | `kiḏes`, `kis` |
+| ons | `ḏayneɣ` | `xaneɣ` | `kiḏneɣ` |
+| hen (m) | `ḏaysen` | `xasen` | `kiḏsen`, `kisen` |
 
-#### 9.1.1 `ḏi` "in"
+Voor "met" staat er vaak nog een a- voor: `yeggua akiḏes` (hij loopt met hem mee).
 
-- `qa-ṯ ḏi ṯaḏḏarṯ` "hij is in het huis"
-- `ḏi nnhar-nni` "op die dag"
-- `ḏayes ṯɣiyiṯ` "hij is slim" (letterlijk: er zit slimheid in hem)
+### ḏi en zi smelten samen
 
-Voor klinkers versmelt `ḏi`: `ḏi + w/u → ḏeggw`, `ḏi + y/i → ḏegg`.
+Begint het volgende woord met we-, u-, ye- of i-, dan worden `ḏi` en `zi` korter:
 
-#### 9.1.2 `x` "op"
+- `ḏi` + `weḏraa` wordt `ḏeggʷ ḏraa` (op de berg)
+- `ḏi` + `yiri` wordt `ḏegg iri` (op de nek)
+- `zi` + `weḏraa` wordt `zeggʷ ḏraa` (van de berg)
 
-- `yedweř x uyis-nnes` "hij keerde terug op zijn paard"
-- `yewḏa x weyyur` "hij viel van de ezel"
-- `yessiweř xafi` "hij praat over mij"
+### Voorzetsels uit twee delen
 
-#### 9.1.3 `zi` "van / uit"
+Achter, voor, naast en boven krijgen er `i` bij:
 
-- `yessizz-eḏ zi ṯbuaẓeṯ` "hij gluurde uit het raam"
-- `yus-eḏ zeggw Zayyu` "hij kwam uit Zaio"
-
-#### 9.1.4 `ɣaa` "naar / bij"
-
-Locatie of richting — én de basis voor de bezit-constructie.
-
-- `xeddmen ɣaa ṯamza` "ze werken bij de boze heks"
-- `ɣaa wezyen n nnhaa` "halverwege de dag"
-- `ɣaa ṯmeddiṯ` "in de namiddag"
-
-Bezit met `ɣaa`:
-
-- `nettaṯ ɣaas ijj uma-s` "ze heeft een broer" (letterlijk: bij haar één broer-haar)
-- `ɣari ijjen ttumubin` "ik heb een auto"
-
-> **Bezit-constructie met naamwoord vereist topicalisatie:** Je kunt niet rechtstreeks zeggen ɣaa baba ttmenyaṯ "vader heeft geld". De juiste constructie loopt via topicalisatie: `baba, ɣaas ttmenyaṯ` "wat mijn vader betreft, bij hem is geld". `ɣaa` + naamwoord betekent letterlijk een richting of locatie ("naar/bij vader") — niet "vader heeft".
-
-#### 9.1.5 `s` "met" (instrument)
-
-- `iqess aysum-enni s ṯxeḏmesṯ` "hij sneed het vlees met een mes"
-- `s ṯmazixṯ` "in het Berbers"
-- `s ǧiřeṯ, s nnhaa` "bij nacht, bij dag"
-
-#### 9.1.6 `akeḏ` "met" (samen)
-
-- `yeggwa akides` "hij loopt samen met hem"
-- `yetmenya akeḏ uma-s` "hij vecht altijd met zijn broer"
-
-#### 9.1.7 `jaa` "tussen"
-
-- `ǧar iduraa` "tussen de bergen"
-- `tmenyanṯ jarasenṯ` "ze (V) vechten onderling"
-
-#### 9.1.8 `i` "aan / voor" (datief)
-
-- `yews-iṯ i weyyur-nnes` "hij gaf het aan zijn ezel"
-- `yews-as-ṯ i Mimun` "hij gaf het hem (aan Mimoun)"
-
-> **Datief wordt vaak dubbel uitgedrukt:** In het laatste voorbeeld zie je dat de ontvanger twee keer uitgedrukt is: één keer als clitic `-as` op het werkwoord, en daarnaast als `i Mimun`. Dit is geen redundantie maar de standaardconstructie — de IO-clitic en de `i` -frase verwijzen samen naar dezelfde persoon. Praktisch betekent het: zodra je een datief-NP hebt, krijg je vrijwel altijd ook de bijpassende clitic op het werkwoord.
-
-#### 9.1.9 `umi` "aan wie" — datief-alternatief
-
-In relatieve bijzinnen en met vraagwoorden gebruikt Tarifit `umi` in plaats van een los voorzetsel: `ḏyenni umi yenɣa ussen` "die mensen voor wie hij de jakhals had gedood". Komt uitgebreid terug in Hoofdstuk 15.
-
-#### 9.1.10 `n` "van" (bezit)
-
-- `ṯaḏḏarṯ n ṯamɣārṯ-enni` "het huis van die vrouw"
-- `yeḏji-s n ṯamɣārṯ-enni` "de dochter van die vrouw"
-- `aaḇɛa n ṯfunasin` "vier koeien" (letterlijk: vier van koeien)
-
-#### 9.1.11 `aṛ` "tot" (+ Free State)
-
-- `teqqim din aṛ ṯameddiṯ` "ze bleef daar tot de avond"
-- `uyuan aṛ amcan-nni` "ze liepen tot die plek"
-
-#### 9.1.12 `ḇřa` "zonder" (+ Free State)
-
-- `yus-d ḇřa ṯamɣārṯ-nnes` "hij kwam zonder zijn vrouw"
-- `yus-d ḇřa nihni` "hij kwam zonder hen"
-
-#### 9.1.13 `am` en `amecnaw` "zoals"
-
-Twee varianten voor "zoals" met verschillend staat-gedrag:
-
-- `am weyyur` "zoals een ezel" — `am` + AS
-- `amecnaw aɣyur` "zoals een ezel" — `amecnaw` + FS
-- `wanita ḏ amesřem am necc` "deze is een moslim zoals ik"
-
-#### 9.1.14 `ḏ` "en"
-
-Alleen om naamwoorden te koppelen, niet zinnen.
-
-- `necc ḏ yayeṯma` "ik en mijn broers"
-- `necc ḏ netta` "ik en hij"
-
-### 9.2 Samengestelde voorzetsels
-
-📖 Boek p. 94–95
-
-Sommige voorzetsels zijn opgebouwd uit een ruimtelijk element + een basisvoorzetsel ( `i` of `n` ):
-
-| Voorzetsel | Betekenis |
+|  |  |
 | --- | --- |
-| `zzaṭ i / zzaṭ n` | vóór, tegenover |
-| `awaṛn i / awaṛn n` | achter |
-| `ttaaf i / ttaaf n` | naast |
-| `qibaṛi n` | tegenover |
-| `ajemmaḏ i / n` | aan de andere kant van |
-| `swaḏday i / n` | onder |
-| `sennez i / n` | boven |
-| `awriḏ i / n` | naar (hierheen) |
-| `aɣirin i / n` | naar (daarheen) |
+| `zzaṯ i ṯaddaaṯ` | vlak voor het huis |
+| `awaan i ṯaddaaṯ` | achter het huis |
+| `ṭṭaaf i ṯaddaaṯ` | naast het huis |
+| `sennej i ṯaddaaṯ` | boven het huis |
+| `swadday i` | onder |
+| `qiḇař i` | voor |
 
-De laatste twee zijn directioneel — ze geven aan in welke richting iets gaat ten opzichte van de spreker. Daarmee zijn ze complementair aan `qibaṛi` "vóór" en `awaṛn` "achter" (die positie aanduiden).
-
-Voorbeelden in zinnen:
-
-- `zzaṭ i ṯaḏḏarṯ` "voor het huis"
-- `zzaṯes` "ervoor"
-- `awaṛn i ṯaḏḏarṯ` "achter het huis"
-- `ttaaf-nnes` "naast hem / haar"
-
-## Hoofdstuk 10 — Telwoorden en hoeveelheden
-
-📖 Boek p. 97–102
-
-*Tellen (één tot duizend), woorden voor "veel, weinig, elk, alle", en bijzondere adverbiale telvormen voor jaren, maanden, dagen en aantallen keren.*
+## Hoofdstuk 15 — Tellen en hoeveelheden
 
 ---
 
-### Hoofdstuk 10 — Telwoorden en hoeveelheden
+### Hoofdstuk 15 — Tellen en hoeveelheden
 
-*Tellen (één tot duizend), woorden voor "veel, weinig, elk, alle", en bijzondere adverbiale telvormen voor jaren, maanden, dagen en aantallen keren.*
-
-### 10.1 Telwoorden
-
-📖 Boek p. 97–99
-
-Behalve "één" zijn alle Tarifit-telwoorden uit het Arabisch geleend. Dat verklaart waarom ze van de tweede tot de tien een eigen patroon volgen dat afwijkt van de Berberse morfologie elders.
-
-#### "Eén" — `ijjen` (M) / `icṯen` (V)
-
-Het enige Berberse telwoord, en het enige met geslachtsverschil:
-
-| Vorm | Gebruik |
-| --- | --- |
-| `ijjen` (M, op zichzelf) | "één man / een" |
-| `icṯen` (V, op zichzelf) | "één vrouw" |
-| `ijj` (vóór M-naamwoord) | `ijj uāryaz` "één man" |
-| `ijj` of `icṯ` (vóór V-naamwoord) | `ijj ṯamɣārṯ` / `icṯ ṯamɣārṯ` "één vrouw" |
-
-"Eén" is ook bijzonder doordat het — anders dan alle hogere telwoorden — geen `n` "van" gebruikt:
-
-- `icṯ ṯamɣārṯ` "één vrouw" (geen n )
-- `ṯřaṯa n ṯemɣarin` "drie vrouwen" (wel n )
-
-#### Telwoorden 2–10
-
-| Cijfer | Tarifit | Met telbaar woord ("jaren") |
-| --- | --- | --- |
-| 2 | `ṯnayen` | `ɛamayen` (Arabische dualis) |
-| 3 | `ṯřaṯa` | `ṯeřṯ snin` |
-| 4 | `aaḇɛa` | `aaḇɛ snin` |
-| 5 | `xemsa` | `xems snin` |
-| 6 | `setta` | `sett snin` |
-| 7 | `seḇɛa` | `sḇeɛ snin` |
-| 8 | `ṯmenya` | `ṯmen snin` |
-| 9 | `tsɛa` | `tseɛ snin` |
-| 10 | `ɛecra` | `ɛecṛ snin` |
-
-#### 11–19
-
-| Cijfer | Tarifit |
-| --- | --- |
-| 11 | `ḥidɛac` |
-| 12 | `ṯenɛac` |
-| 13 | `ṯřettac` |
-| 14 | `aaḇɛtac` |
-| 15 | `xemmeztac` |
-| 16 | `settac` |
-| 17 | `sḇeɛtac` |
-| 18 | `ṯmentac` |
-| 19 | `tseɛtac` |
-
-#### Tientallen en hoger
-
-| Cijfer | Tarifit |
-| --- | --- |
-| 20 | `ɛicrin` |
-| 30 | `ṯřaṯin` |
-| 40 | `aaḇɛin` |
-| 50 | `xemsin` |
-| 60 | `settin` |
-| 70 | `seḇɛin` |
-| 80 | `ṯmanyin` |
-| 90 | `tesɛin` |
-| 100 | `mya` |
-| 200 | `miṯayen` |
-| 1000 | `ařef` |
-| 1.000.000 | `milyun` |
-
-#### Samengestelde getallen
-
-- 21 — `waḥd-u-ɛicrin` ("één-en-twintig")
-- 22 — `ṯnayn-u-ɛicrin`
-- 101 — `mya-u-waḥiṯ`
-- 300 — `ṯeřṯ-mya`
-
-#### Rangtelwoorden — "eerste, tweede…"
-
-Met `wiss` (M) of `tiss` (V) + telwoord:
-
-- `ṯamɣārṯ-nnes wiss aaḇɛa` "zijn vierde vrouw"
-
-### 10.2 Adverbiale telwoorden
-
-📖 Boek p. 91–92
-
-Voor tijdseenheden en aantal keren bestaan aparte adverbiale vormen. Deze zijn praktisch onmisbaar zodra je tijd-uitdrukkingen probeert te bouwen.
-
-| Eenheid | 1 | 2 | 3 |
+|  |  |  |  |
 | --- | --- | --- | --- |
-| jaar | `ɛam` | `ɛamayen` | `ṯeřṯ snin` |
-| maand | `cḥaa` | `cehrayen` | `ṯřata cuhuṛ` |
-| dag | `nnhaa` | `yumayen` | `ṯřata iyyam` |
-| keer | `ṯwaṛa` | `maaṛatayen` | `ṯřata imuṛan` |
+| 1 `ijjen`, `ict` | 6 `setta` | 11 `ḥiḍɛac` | 20 `ɛicrin` |
+| 2 `ṯnayen` | 7 `seḇɛa` | 12 `ṯenɛac` | 30 `ṯřaṯin` |
+| 3 `ṯřaṯa` | 8 `ṯmenya` | 13 `ṯřeṭṭac` | 100 `mya` |
+| 4 `aaḇɛa` | 9 `tesɛa` | 14 `aaḇeɛṭac` | 200 `mitayen` |
+| 5 `xemsa` | 10 `ɛecṛa` | 21 `waḥd-u-ɛicrin` | 1000 `ařef` |
 
-De -ayen -uitgang voor "twee" is de Arabische dualis. Vanaf drie verschijnt weer een gewoon meervoud (al dan niet uit het Arabisch geleend).
+Bij 21 zeg je "één-en-twintig", net als in het Nederlands.
 
-### 10.3 Andere hoeveelheden
+### Een
 
-📖 Boek p. 100–101
+`ijjen` (kort: `ijj` ) + verbonden vorm, zonder `n`: `ijjen waayaz` (een man). Voor een vrouwelijk woord mag `ijjen` of `ict`: `ijjen ṯemɣaaṯ`, `ict temɣaaṯ` (een vrouw).
 
-#### Veel / weinig / iets
+### Twee en meer
 
-| Tarifit | Betekenis | Voorbeeld |
+Zet `n` ertussen en gebruik het meervoud in de verbonden vorm:
+
+- `ṯřaṯa n ṯemɣarin` (drie vrouwen, letterlijk: drie van vrouwen)
+- `aaḇɛa n ṯfunasin` (vier koeien)
+
+### Veel, weinig, wat
+
+Dit werkt net zo, met `n`:
+
+|  |  |
+| --- | --- |
+| `aṭṭas n yewḏan` | veel mensen |
+| `ḏrus n waman` | weinig water |
+| `cwayt n waman` | een beetje water |
+| `ca n ṯḥenjirin` | wat meisjes, een paar meisjes |
+| `řeḇɛaḍ n ṯemɣarin` | een paar vrouwen |
+
+### Alle, heel, elke
+
+- `maṛṛa` (alle, heel) mag ervoor of erachter: `jmeɛ maṛṛa aṛṛuḍ nnem` (verzamel al je kleren).
+- `qaɛ` (helemaal) staat erachter: `aneggaru qaɛ` (de allerlaatste).
+- `kuř` (elke) staat ervoor, met enkelvoud: `kuř aɛecci` (elke avond).
+
+### Dagen, maanden, jaren
+
+Hiervoor gebruik je aparte woorden, zonder `n`:
+
+|  | dag | maand | jaar |
+| --- | --- | --- | --- |
+| één | `nnhaa` | `chaa` | `ɛam` |
+| twee | `yumayen` | `cehṛayen` | `ɛamayen` |
+| drie of meer | `iyyam` | `chua` | `snin` |
+
+Vanaf drie zet je er een kort getal voor: `ṯeřṯ snin` (drie jaar).
+
+### Eerste, vierde
+
+Zet `wiss` voor het getal: `ṯamɣaaṯ nnes wiss aaḇɛa` (zijn vierde vrouw). "Eerste" is een gewoon bijvoeglijk naamwoord: `amezwaru`, vrouwelijk `ṯamezwarut`.
+
+## Hoofdstuk 16 — Vragen stellen
+
+---
+
+### Hoofdstuk 16 — Vragen stellen
+
+### Ja of nee
+
+Zet `ma` vooraan. Verder verandert er niets:
+
+- `ma iwḍen-d` (zijn ze aangekomen?)
+- `ma ḏ cekk?` (ben jij het?)
+
+Je mag `ma` ook weglaten en het met je stem laten horen, net als in het Nederlands.
+
+### Met een vraagwoord
+
+|  |  | Voorbeeld |
 | --- | --- | --- |
-| `attas` (AS: `wattas` ) | veel | `attas n waman` "veel water" |
-| `ḏrus` | weinig | `ḏrus n waman` "weinig water" |
-| `cwayṯ ~ cway` | een beetje | `cwayṯ n waman` "een beetje water" |
-| `řeḇɛaḏ` | een paar | `řeḇɛaḏ n ṯemɣarin` "een paar vrouwen" |
-| `ca` | iets | `ca n waman` "wat water" / `ca n yijjen` "iemand" |
+| `wi` | wie | `wi d-yusin?` (wie is er gekomen?) |
+| `min`, `mayen` | wat | `mayen ṯexseḏ?` (wat wil je?) |
+| `mani` | waar | `mani c-tuɣa?` (waar was je?) |
+| `manis` | waarvandaan | `manis cekk?` (waar kom je vandaan?) |
+| `meřmi` | wanneer | `meřmi tteṭṭseḏ?` (wanneer slaap je meestal?) |
+| `mamec` | hoe | `mamec yegga manay-a?` (hoe heeft hij dit gedaan?) |
+| `mayemmi`, `maɣaa` | waarom | `mayemmi ṯetruḏ?` (waarom huil je?) |
+| `mecḥař` | hoeveel | `mecḥař iwezzen?` (hoeveel weegt het?) |
+| `man` | welke | `man aayaz?` (welke man?) |
+| `mana` | wat voor | `mana waayaz-a?` (wat voor man is dit?) |
 
-> **`ca` heeft twee functies:** Hetzelfde woord komt terug in Hoofdstuk 13 als postverbale ontkennings -partikel: `waa ssineɣ ca` "ik weet het niet". Hier is het een indefinite kwantor: `ca n X` "wat / iets X". Beide gebruiken zijn historisch verwant — qua syntax zijn ze duidelijk gescheiden.
+`man` krijgt de gewone vorm, `mana` de verbonden vorm.
 
-#### Universele kwantoren — "alle, elk"
+### Drie dingen veranderen na een vraagwoord
 
-| Tarifit | Betekenis |
-| --- | --- |
-| `m(m)arra` | alle |
-| `qaɛ` | helemaal, totaal |
-| `mkuř ~ kuř` | elk, iedere |
+1. Korte woordjes springen naar voren: `min ḏas-ṯenniḏ i Mimun?` (wat heb je tegen Mimun gezegd?)
+2. `aḏ` wordt `ɣa`: `mamec ɣa negg?` (hoe gaan we dat doen?)
+3. Vraag je wie iets doet, dan krijgt het werkwoord een vaste vorm: y- (of i-) ervoor en -n erachter. Die is gelijk voor man, vrouw en meervoud: `wi d-yusin?`, `wi ḏawem-t-yennan?` (wie heeft het jullie verteld?)
 
-Voorbeelden:
+### Met wie, waarop
 
-- `jmeɛ marra arrud nnem` "verzamel al je kleren!"
-- `kuř aɛecci` "elke avond"
-- `kuř ijjen yiwi ṯamɣārṯ-nnes` "iedereen nam zijn vrouw mee"
+Het voorzetsel komt achter het vraagwoord: `wi keḏ d-ṯusiḏ?` (met wie ben je gekomen?), `mi xef ɣa ṯeqqimeḏ?` (waarop ga je zitten?).
 
-#### "Wie / waar dan ook" — `mma`
-
-- `mani mma ṯexseḏ` "waar je maar wilt"
-- `mamec mma ṯegga` "hoe ze het ook deed"
-- `kuř mma yus-d` "wanneer hij ook kwam"
-
-## Hoofdstuk 11 — De naamwoordgroep
-
-📖 Boek p. 103–105
-
-*In welke volgorde komen woorden binnen één naamwoordgroep — bijvoorbeeld "die grote man van mij". En hoe gedragen bijvoeglijke naamwoorden zich.*
+## Hoofdstuk 17 — Zinnen aan elkaar maken
 
 ---
 
-### Hoofdstuk 11 — De naamwoordgroep
+### Hoofdstuk 17 — Zinnen aan elkaar maken
 
-*In welke volgorde komen woorden binnen één naamwoordgroep — bijvoorbeeld "die grote man van mij". En hoe gedragen bijvoeglijke naamwoorden zich.*
+### Vaak zet je ze gewoon naast elkaar
 
-### 11.1 Volgorde in een naamwoordgroep
+Een woord voor "en" tussen twee zinnen is meestal niet nodig: `cciɣ waa jjiwneɣ` (ik at, maar ik werd niet vol). `ḏ` (en) gebruik je alleen tussen naamwoorden of namen: `necc ḏ yayeṯma` (ik en mijn broers).
 
-De volledige structuur, van links naar rechts:
+In verhalen begint een nieuwe zin vaak met `uca` (en toen).
 
-[onbepaald] [hoeveelheid] (n) [naamwoord]-[bezit-suffix]-[deze/die] [bijvoeglijk] [n + bezit-NP] [marra]
+### Willen, kunnen, beginnen
 
-Niet elk slot is altijd ingevuld — de meeste zinnen gebruiken er maar twee of drie tegelijk.
+In het Nederlands zeg je "ik wil trouwen ". Het Tarifit heeft zo'n heel werkwoord niet. Je zegt "ik wil ik zal trouwen ". Beide werkwoorden krijgen dus een persoon:
 
-#### Eenvoudige voorbeelden
-
-- `wenni ameqqran` "die grote (man)"
-- `uma-s-enni ameqqran` "die grote broer van hem"
-
-#### Met bezit
-
-- `yis-a n Yusef` "dit paard van Yousef"
-- `tsara ccarie-enni marra` "ze liep door die hele straat"
-
-#### Volledig complex
-
-- `yessi-s-enni n ṯemza` "deze haar dochters van de boze heks" (= de dochters van de boze heks)
-- `aṛṛzeq-nnes marra` "al zijn rijkdom"
-
-### 11.2 Bijvoeglijke naamwoorden
-
-Bijvoeglijke naamwoorden zijn in Tarifit eigenlijk een subgroep van naamwoorden. Ze worden net zo verbogen — voor geslacht, getal en staat.
-
-#### Twee constructies
-
-A. Definitief / bepaald — eenvoudig naast elkaar plaatsen:
-
-- `ṯammuaṯ ṯameqqranṯ` "het grote land"
-- `ṯammuaṯ-a ṯameqqranṯ` "dit grote land"
-
-B. Indefinitief / onbepaald — met predicatieve `ḏ`:
-
-- `ijjen weyyur ḏ ameqqran` "een grote ezel"
-- `aɣyur ḏ ameqqran` "een grote ezel"
-
-Bijvoeglijke naamwoorden staan altijd in Free State, ook als het naamwoord ernaast in Annexed State staat:
-
-- `n wāryaz ameqqran` "van de grote man" `wāryaz` = AS (na `n` "van") `ameqqran` = blijft FS
-
-#### Bijzonder: `jjḏiḏ` "nieuw" en `nneɣni` "ander"
-
-Twee bijvoeglijke naamwoorden veranderen niet met geslacht of getal:
-
-- `qama n jjḏiḏ` "het nieuwe bed" (definitief — let op de `n` )
-- `ijjen qama ḏ jjḏiḏ` "een nieuw bed"
-- `āryaz-a nneɣni` "deze andere man"
-- `w-enneɣni` "de andere (M)" / `ṯ-enneɣni` "de andere (V)"
-
-## Hoofdstuk 12 — Vragen stellen
-
-📖 Boek p. 107–109
-
-*Hoe je ja/nee-vragen stelt, hoe je vraagt naar wie/wat/waar/wanneer, hoe je een keuze tussen alternatieven aangeeft (welke X?), en hoe vraagwoorden ook als voegwoord van indirecte vragen werken.*
-
----
-
-### Hoofdstuk 12 — Vragen stellen
-
-*Hoe je ja/nee-vragen stelt, hoe je vraagt naar wie/wat/waar/wanneer, hoe je een keuze tussen alternatieven aangeeft (welke X?), en hoe vraagwoorden ook als voegwoord van indirecte vragen werken.*
-
-### 12.1 Ja/nee-vragen
-
-Twee mogelijkheden — met het partikel `ma` aan het begin, of gewoon met stijgende intonatie.
-
-Met `ma`:
-
-- `ma ɣac ca n ṯxaḏenṯ am ṯa?` "heb jij een ring zoals deze?"
-- `ma ḏ cekk?` "ben jij het?"
-- `ma iwden-d?` "zijn ze hier aangekomen?"
-
-Zonder partikel, alleen met intonatie:
-
-- `ḏ wa?` "is het deze?"
-- `mliḥ ca?` "ben je oké?"
-
-### 12.2 Vraagwoorden
-
-| Tarifit | Betekenis | Voorbeeld |
+| Eerste werkwoord | Daarna | Voorbeeld |
 | --- | --- | --- |
-| `wi` | wie | `wi yewṯa uḥenjia-nni?` "wie sloeg de jongen?" |
-| `min ~ mayen` | wat | `min ṯaazzud?` "wat zoek je?" |
-| `mani` | waar | `mani ttiřid?` "waar woon je?" |
-| `manis` | waar vandaan / welke kant | `manis ɣa ṯaḏfeḏ?` "welke kant ga je op?" |
-| `meřmi` | wanneer | `meřmi ttettsed?` "wanneer slaap je?" |
-| `mecḥař ~ cḥař` | hoeveel / hoe groot | `mecḥař iwezzen?` "hoeveel weegt het?" |
-| `mayemmi, mayaa, mix` | waarom | `mayemmi ṯetrud?` "waarom huil je?" |
-| `mamec` | hoe | `mamec yegga manay-a?` "hoe heeft hij dat gedaan?" |
+| `xs` (willen) | `aḏ` + basis | `xseɣ aḏ meřceɣ` (ik wil trouwen) |
+| `zemmaa` (kunnen) | `aḏ` + basis | `waa zemmaaɣ a ṯen-d-iniɣ` (ik kan ze niet noemen) |
+| `ḇḏa` (beginnen) | nu-stam | `yeḇḏa yetxemmem` (hij begon na te denken) |
+| `qqim` (blijven doen) | nu-stam | `yeqqim ifetteḥ` (hij bleef zwemmen) |
 
-#### Combinaties met voorzetsels
+De logica: wat je wilt, is nog niet gebeurd, dus `aḏ`. Wat je begint of blijft doen, is bezig, dus de nu-stam.
 
-- `zi meřmi?` "sinds wanneer?"
-- `aṛ mani?` "tot waar?"
-- `min zi ṯuḥřeḏ?` "waarvan ben je moe?"
+### Dat
 
-> **Vraagwoord-vragen zijn cleft-zinnen:** Drie syntactische gevolgen die in de praktijk altijd opspelen: (1) clitic-fronting is verplicht na het vraagwoord, (2) `ad` wordt automatisch `ɣa`, (3) er staat geen relatieve `i` tussen vraagwoord en werkwoord (anders dan bij gewone clefts). Voorbeeld: `min ɣa ṯeggeḏ?` "wat zal je doen?" — niet min ad ṯeggeḏ. Deze regels worden uitgewerkt in Hoofdstuk 15.
+"Dat" is `illa` of `belli`: `yessen illa aḏ ariɣ` (hij weet dat ik ga schrijven). Na "ik weet niet" gebruik je `ma` (of): `waa ssineɣ ma yus-d` (ik weet niet of hij gekomen is).
 
-### 12.3 "Welke X?" — keuzevragen
+### De man die...
 
-📖 Boek p. 109
+Die iets doet. Het werkwoord krijgt weer de vaste vorm met y- en -n:
 
-Voor "welke (van de) X?" combineert Tarifit `man` met een aanwijzend element:
+- `aayaz-enni [d ɣa yasen] ḏ Mimun` (de man die gaat komen is Mimun)
 
-| Vorm | Gebruik |
-| --- | --- |
-| `man wen` | welke (man) |
-| `man ṯen` | welke (vrouw) |
-| `man yin` | welke (mannen) |
-| `man ṯin` | welke (vrouwen) |
-| `mana` / `manawy-` / `manay-` | welk (algemeen, met naamwoord) |
+Die of dat je ziet, geeft, koopt. Zet `i` ertussen, en dan een gewoon werkwoord:
 
-Voorbeelden:
+- `aayaz i d-iwyeɣ` (de man die ik meebracht)
 
-- `mana ttumubin ṯawyeḏ?` "welke auto heb je gepakt?"
-- `man wen i ḏ-yusin?` "welke (man) is hier gekomen?"
+Aan wie. Gebruik `umi`:
 
-### 12.4 Vraagwoorden als voegwoord — indirecte vragen
+- `aayaz [umi t-wciɣ] ḏ ameddukeř inu` (de man aan wie ik het gaf is mijn vriend)
 
-📖 Boek p. 109
+Waarin, waarop. Zet het voorzetsel direct na `i`:
 
-Een vraagwoord kan ook in een bijzin staan: dan werkt het als voegwoord ("waar / wanneer / hoe"). Het gebruik hangt af van het werkwoord in de hoofdzin.
+- `axxam i ḏi yetɣima` (de kamer waarin hij zit)
 
-Bij negatieve hoofdzin (typisch `waa ssineɣ` "ik weet niet"):
+Een man die... (je weet nog niet wie). Dan komt er niets tussen, en het werkwoord blijft gewoon:
 
-- `waa ssineɣ mani ṯeqqim` "ik weet niet waar ze is gebleven"
-- `waa ssineɣ meřmi ṯawḏ` "ik weet niet wanneer ze aankomt"
+- `iwḍen ɣaa ijjen ṯaddaaṯ [ṯexřa]` (zij kwamen bij een huis dat leeg stond)
 
-Bij positieve hoofdzin (zoals `yessen` "hij weet") gebruik je daarentegen `illa` of `belli` "dat" — zie Hoofdstuk 16. Het verschil tussen "weten + indirecte vraag" en "weten + dat-zin" is dus structureel verankerd in Tarifit.
+### Nadruk: "jij bent het die..."
 
-## Hoofdstuk 13 — Aspect, modus en ontkenning
+Zet het belangrijkste vooraan met `i` erachter: `(ḏ) cemm i t-yenɣin` ( jij bent het die haar gedood heeft).
 
-📖 Boek p. 113–127
+### Als, toen, omdat
 
-*De praktijk van werkwoordsvormen: wanneer kies je welk aspect, hoe druk je "zijn" uit, en hoe ontken je. Diept §4.3 uit en behandelt ontkenning systematisch.*
+| Woord | Betekenis | Wat volgt er? | Voorbeeld |
+| --- | --- | --- | --- |
+| `mařa` | als (kan gebeuren) | verleden | `mařa ṯexseḏ a ḏam-ṯ-newc` (als je wilt, geven we het je) |
+| `mři`, `meɛlik` | als (maar het is niet zo) | verleden | `mři d-usiɣ iři cciɣ` (als ik was gekomen, had ik gegeten) |
+| `umi` | toen | verleden, of `ɣa` + basis | `umi i ṯ-yenɣa, ṯḇedd` (toen hij hem gedood had, stond ze op) |
+| `xemmi`, `xmi` | wanneer | nu-stam, of `ɣa` + basis | `xemmi d ɣa ṯas yemma-ṯneɣ` (wanneer onze moeder komt) |
+| `amen` | terwijl | gewone zin | `yeggua amen itett` (hij loopt terwijl hij eet) |
+| `qḇeř` | voordat | `ɣa` + basis | `qḇeř d ɣa yas` (voordat hij komt) |
+| `ař` | totdat (komt nog) | basis | `ař d-ṯaseḏ` (totdat jij komt) |
+| `ařami` | totdat (is gebeurd) | verleden | `yeqqim ifetteḥ ařami yeẓṛa ijjen wesřem` (hij zwom door tot hij een vis zag) |
+| `zegga` | sinds | verleden | `zegga d-yusa, ihřec` (sinds hij er is, is hij ziek) |
+| `puřki`, `li’anna` | omdat | gewone zin | `uma ifaaḥ puřki yeẓṛ-it` (mijn broer is blij omdat hij haar zag) |
+| `ḥima`, `ḥuma`, `ḇac` | zodat, om te | `aḏ` + basis | `teggen řfaxaa ḥuma aḏ sseŋwen lmakla` (zij nemen houtskool om eten te koken) |
+| `waxxa` | ook al | gewone zin | `waxxa ḏ Nunja nneɣ a t-awyeɣ` (ook al is het onze Nunja, ik trouw met haar) |
+| `maca`, `walakin` | maar | gewone zin |  |
+| `niɣ` | of |  | `ma yeṭṭef mliḥ niɣ lla?` (zit het goed vast of niet?) |
+
+Het lastige is `mařa`: "als je wil t " is in het Tarifit "als je wil de ". Er volgt altijd het verleden, ook al gaat het over straks.
+
+## Hoofdstuk 18 — Zelf een zin bouwen
 
 ---
 
-### Hoofdstuk 13 — Aspect, modus en ontkenning
+### Hoofdstuk 18 — Zelf een zin bouwen
 
-*De praktijk van werkwoordsvormen: wanneer kies je welk aspect, hoe druk je "zijn" uit, en hoe ontken je. Diept §4.3 uit en behandelt ontkenning systematisch.*
+We maken stap voor stap: "De vrouw gaf het adres aan Mimun."
 
-### 13.1 Wanneer welk aspect?
+Stap 1. Zoek de woorden op. geven = `wc`, verleden `wca` / `wci-`. vrouw = `ṯamɣaaṯ`. adres = `landris`. aan = `i`.
 
-📖 Boek p. 113–115
+Stap 2. Kies de tijd. Het is gebeurd, dus de verledenstam: `wca`.
 
-Samenvattende tabel:
+Stap 3. Wie doet het? Eén vrouw, dus ṯ- ervoor: `ṯewca` (zij gaf).
 
-| Wat wil je zeggen? | Vorm |
-| --- | --- |
-| Bevel ("Ga!") | Imperatief |
-| Toekomst ("Ik zal gaan") | `ad` + Aorist |
-| Modale aanname / waarschuwing ("Ik ga zeker") | `xad` + Aorist |
-| Verleden ("Ik ging") | Perfectief |
-| Toestand ("Hij is dichtbij") | Perfectief (statief) |
-| Gewoonte ("Ik ga altijd") | Imperfectief |
-| Lopend nu ("Ik ben aan het gaan") | `qa` + Imperfectief |
-| Heden algemeen ("Ik woon in…") | Imperfectief (eventueel met `tiři` ) |
-| Niet doen ("Ga niet!") | `waa` + Imperfectief |
-| Niet gedaan ("Ik ben niet gegaan") | `waa` + Negatief Perfectief |
-| Niet doen (gewoonte) ("Ik ga nooit") | `waa` + Negatief Imperfectief |
+Stap 4. Zet het onderwerp achter het werkwoord, in de verbonden vorm. `ṯamɣaaṯ` wordt `ṯemɣaaṯ`.
 
-### 13.2 `qa` + verschillende aspecten
+Stap 5. Zet de rest erachter.
 
-📖 Boek p. 115–117
+> `ṯewca ṯemɣaaṯ landris i Mimun` (regel)
 
-| Combinatie | Betekenis |
-| --- | --- |
-| `qa` + `ad` + Aorist | Sterke waarschuwing of aandrang |
-| `qa` + Imperfectief | Lopende actie ("aan het … zijn") |
-| `qa` + Perfectief | Voltooid met huidige relevantie |
+### Nu veranderen we de zin
 
-Voorbeelden:
-
-- `baba qa yeggwa-ḏ` "mijn vader is aan het komen"
-- `qa ɛemmaa ayaṛṛaf s waman` "hij heeft de waterkruik (net) met water gevuld"
-- `qa yenna-ac ajeǧiḏ` "de koning heeft tegen jou gezegd…"
-- `qa ṯaaḥeḏ ɣaa barra` "pas op dat je niet naar buiten gaat!"
-
-> **Wanneer laat je `qa` weg?:** Bij locatieve uitdrukkingen ("hij is thuis", "hij is daar") is `qa` meestal de standaardkeuze. Het weglaten van `qa` drukt afstandelijkheid of distantie uit. Vergelijk: `uma-s qa-ṯ ḏi ṯaḏḏarṯ` "zijn broer is thuis" (gewoon, neutraal) tegenover `Mřič ḏayes ispunya` "in Melilla zijn de Spanjaarden" (zonder `qa` — geen huidig-relevante locatie, eerder afstandelijk geconstateerd).
-
-### 13.3 `ṯuɣa` — verleden
-
-📖 Boek p. 117–118
-
-Voorbeelden:
-
-- `ṯuɣa-ṯ ḏ ameddukeř inu` "hij was mijn vriend (maar nu niet meer)" (de -ṯ is hier 3SG:M-DO)
-- `mani c-ṯuɣa?` "waar ben je geweest?"
-- `meɛlik c-ṯuɣa ḏ uma…` "als je mijn broer was geweest…"
-
-Voor de uitgebreide behandeling — inclusief de vervoegingsregels en negatieve vorm — zie Hoofdstuk 8.
-
-### 13.4 "Zijn"-constructies
-
-📖 Boek p. 119–122
-
-Tarifit drukt "zijn" op verschillende manieren uit, afhankelijk van de soort uitspraak.
-
-#### A. Non-verbale zin (zonder werkwoord)
-
-Voor algemene toestanden in het heden, met predicatieve `ḏ`:
-
-- `netta ḏ amezzyan-nsen` "hij is de jongste van hen"
-- `āryaz-nnes ḏ lmalik` "haar man is de koning"
-- `necc ammu` "ik ben zo (zoals dit)"
-
-De predicatieve `ḏ` staat vóór een naamwoord of voornaamwoord, niet vóór een voorzetsel of bijwoord.
-
-#### B. Met werkwoord `iři` (P: `ǧa`, I: `tiři` )
-
-Wanneer Aorist of Imperfectief nodig is — toekomst, gewoonte, in een bijzin:
-
-- `ad yiři ḏ āryaz` "hij zal een man zijn"
-- `tiřiy ḏi Tanja` "ik woon altijd in Tanger"
-- `āryaz-enni yeǧan ḏ uma-s` "de man die zijn broer is"
-- `Ḷḷah yeǧa` "God bestaat"
-
-#### C. Bezit ("hebben") met `ɣaa`
-
-- `ɣari ijjen ttumubin` "ik heb een auto"
-- `ɣaas ijj uma-s` "hij / zij heeft een broer"
-
-> **Bezit met `ɣaa` + naamwoord werkt niet rechtstreeks:** Je kunt niet zeggen ɣaa baba ttmenyaṯ voor "vader heeft geld". De juiste constructie is via topicalisatie: `baba, ɣaas ttmenyaṯ` letterlijk "wat mijn vader betreft, bij hem is geld". De `ɣaa` -bezit-constructie kan dus alleen met een gepronominaliseerde bezitter werken (clitic -as-, -i, enz.). Onderscheid bovendien `ɣaa` als richting-voorzetsel ("naar/bij") van `ɣaa` in de bezit-constructie — beide vormen gebruiken hetzelfde woord.
-
-#### D. Possessieve vraag met `yifan`
-
-Voor "wiens X is dit?" gebruikt Tarifit een onregelmatige vorm `yifan` (waarschijnlijk een fossiel van een verloren werkwoord "bezitten"):
-
-- `wi yifan ttumubin-a?` "wiens auto is dit?"
-- `wi ṯ-yifan?` "van wie is het?"
-- `wi s-yifan?` "van wie ben je een kind?" (= "wie is je vader?")
-
-#### E. Similatief met `gg` "lijken op"
-
-Het werkwoord `gg` betekent "doen, maken" maar ook "lijken op". Met deze derde betekenis druk je gelijkenis uit:
-
-- `yegga am wayrad` "hij is als een leeuw"
-
-### 13.5 Ontkenning
-
-📖 Boek p. 122–127
-
-#### 13.5.1 Preverbale partikels
-
-- `waa` — universele ontkenning, in alle contexten
-- `wiř / wi` — alleen in verbods-zinnen ("doe niet!")
-
-Voorbeelden:
-
-- `wiř ssiweř` of `waa ssiweř` "spreek niet!" — in de negatieve imperatief gebruik je de Imperfectief-stam `ssiweř`
-- `waa issiwiř ca` "hij spreekt niet"
-
-#### 13.5.2 Negatieve werkwoordvormen
-
-| Positieve vorm | Negatieve vorm |
-| --- | --- |
-| Imperatief | `waa / wiř` + Imperfectief |
-| `ad` + Aorist | `waa` + Negatief Imperfectief |
-| Imperfectief | `waa` + Negatief Imperfectief |
-| Perfectief | `waa` + Negatief Perfectief |
-
-#### 13.5.3 Postverbale partikels
-
-De meest voorkomende: `ca` "iets / niet eens" (in het boek geschreven als š met carón). Naast `ca` kent Tarifit nog een groep postverbale ontkenners:
-
-| Partikel | Betekenis | Voorbeeld |
+| Nederlands | Tarifit (regel) | Wat is er veranderd? |
 | --- | --- | --- |
-| `ca` | algemeen versterkend | `waa ssineɣ ca` "ik weet het niet" |
-| `bu` | vóór predicaat (zie kader) | `waa das-teggen bu wexxam` "ze gaan geen huis voor hem maken" |
-| `ḥedd` | niemand | `waa ṯ-yezri ḥedd` "niemand heeft hem gezien" |
-| `walu` | niets | `waa ḏas-nnin walu` "ze zeiden niets tegen hem" |
-| `ura d` | zelfs niet | `waa ɣari ura ḏ ijjen` "ik heb helemaal niemand" |
-| `qaɛ` | totaal, geheel | `waa dinni bu řfaaq qaɛ` "er is daar helemaal geen verschil" |
-| `ɛemmaas` | nooit | `waa ggeɣ ɛemmaas` "ik doe het nooit" |
-
-#### Drie regels rond `bu`
-
-📖 Boek p. 124
-
-De ontkenner `bu` heeft een paar specifieke syntactische regels:
-
-1. Een naamwoord na `bu` staat in Annexed State. Voorbeeld: `waa das-teggen bu wexxam` — `wexxam` is AS, niet `axxam`.
-2. `bu` kan niet samen met `ca` voorkomen — kies één van beide.
-3. `bu` is verplicht bij eigendoms-ontkenning: `waa ɣaas bu ṯamɣārṯ` "hij heeft geen vrouw" — zonder `bu` klopt deze constructie niet.
-
-#### Ontkenning van "zijn"-zinnen
-
-Met `waaǧi` (samengesteld uit `waa` + `ǧi` "is niet"):
-
-- `cem waaǧi bu ḏ yemma` "jij bent niet mijn moeder"
-- `waaǧi bu amenni` "het is niet zo"
-
-## Hoofdstuk 14 — Zinsbouw
-
-📖 Boek p. 129–134
-
-*Hoe een Tarifit-zin in elkaar zit, en waarom de woordvolgorde structureel anders is dan in het Nederlands. Plus topicalisatie en post-topic — twee manieren om elementen vooraan of achteraan de zin te plaatsen.*
-
----
-
-### Hoofdstuk 14 — Zinsbouw
-
-*Hoe een Tarifit-zin in elkaar zit, en waarom de woordvolgorde structureel anders is dan in het Nederlands. Plus topicalisatie en post-topic — twee manieren om elementen vooraan of achteraan de zin te plaatsen.*
-
-### 14.1 De basisstructuur — VSO
-
-Tarifit is een VSO-taal: werkwoord — onderwerp — lijdend voorwerp — voorzetselgroepen.
-
-Nederlands volgt SVO-volgorde ("De man eet brood"). Tarifit zet het werkwoord eerst ("Eet de man brood"). Dat is een andere informatiestructuur, niet een ander betekenisprincipe.
-
-Voorbeeld:
-
-- `qa yewca baba ttmenyaṯ i Mimun` letterlijk: "( `qa` ) heeft.gegeven mijn.vader geld aan Mimoun" vertaald: "Mijn vader heeft geld aan Mimoun gegeven"
-
-Het onderwerp na het werkwoord staat in Annexed State (zie Hoofdstuk 3.4).
-
-#### Werkwoord zonder lexicaal onderwerp
-
-Het is heel normaal om het onderwerp alleen in de werkwoordsvervoeging uit te drukken — "hij" of "zij" zit al in het voorvoegsel:
-
-- `yus-d` "hij is gekomen"
-- `yexḏem` "hij werkt"
-
-### 14.2 Topicalisatie — element vóór de zin
-
-📖 Boek p. 130–131
-
-Je kunt elementen vooraan zetten om er nadruk op te leggen. Het getopicaliseerde element staat in Free State, en in de hoofdzin verwijst een voornaamwoord ernaar terug.
-
-| Topicalisatie | Vertaling |
-| --- | --- |
-| `necc, wciɣ-as landris-inu i Fatima` | "ik, ik gaf mijn adres aan Fatima" |
-| `landris-inu, wciɣ-as-ṯ i Fatima` | "mijn adres, ik gaf het aan Fatima" |
-| `Fatima, wciɣ-as landris-inu` | "Fatima, ik gaf haar mijn adres" |
-| `nhar-a, wciɣ-as landris-inu i Fatima` | "vandaag, ik gaf mijn adres aan Fatima" |
-
-Bezit met `ɣaa` + naamwoord vereist deze constructie:
-
-- `ṯamɣārṯ-enni ɣaas ijjen mmi-s` "die vrouw heeft een zoon" (letterlijk "die vrouw, bij haar [is] een zoon van haar")
-
-Tarifit kent naast topicalisatie ook focalisatie via cleft-constructies — zie Hoofdstuk 15.3.
-
-### 14.3 Post-topic — element ná de kern
-
-📖 Boek p. 132
-
-Een element kan ook achter de hoofdzin gezet worden, als nabranden of verduidelijking. Een naamwoord in deze positie staat in Annexed State.
-
-- `ḏ asemmam, uɣi-ɣa` "het is zuur, deze melk"
-- `qa ḏ aḥenjia, win` "het is een jongen, die daar"
-
-> **Waarom `uɣi` in plaats van `aɣi`?:** `aɣi` "melk" verschijnt in de post-topic-positie als `uɣi` — dat is de Annexed-State-vorm (M:SG a- wordt u- ). Naamwoorden ná de kern staan in AS, dus `uɣi-ɣa` volgt automatisch uit de algemene staatregel.
-
-## Hoofdstuk 15 — Betrekkelijke bijzinnen
-
-📖 Boek p. 135–138
-
-*Hoe je zegt "de man die kwam " of "de auto die ik kocht ". Het onderscheid tussen onbepaalde en bepaalde bijzinnen kent eigen syntactische regels — bepaalde bijzinnen hebben er vijf.*
-
----
-
-### Hoofdstuk 15 — Betrekkelijke bijzinnen
-
-*Hoe je zegt "de man die kwam " of "de auto die ik kocht ". Het onderscheid tussen onbepaalde en bepaalde bijzinnen kent eigen syntactische regels — bepaalde bijzinnen hebben er vijf.*
-
-### 15.1 Onbepaalde betrekkelijke bijzinnen
-
-Wanneer het hoofdwoord onbepaald is ("een man die…", "sommige mensen die…") — gewoon zin achter elkaar plakken, normale werkwoordvorm.
-
-- `qa yewt-ayi ijjen sseyyed [ucaay-as aysum]` "een man waar ik vlees van had gestolen heeft me geslagen"
-- `iwden ɣaa ijjen ṯaḏḏarṯ [ṯexřa]` "ze kwamen aan bij een huis dat verlaten was"
-
-### 15.2 Bepaalde betrekkelijke bijzinnen
-
-Bij bepaalde hoofdwoorden gelden vijf kenmerken:
-
-1. Geen voornaamwoord dat verwijst naar het hoofdwoord
-2. Bij onderwerps-bijzinnen: het werkwoord krijgt de participium -vorm
-3. Clitic-fronting: voornaamwoorden staan vóór het werkwoord
-4. `ad` wordt `ɣa`
-5. Bij voorzetsel-bijzinnen staat het voorzetsel (in zijn isolated form, zonder voornaamwoord-suffix) direct na de relatieve marker `i`
-
-#### Onderwerp-bijzin (met participium)
-
-- `āryaz-enni [d ɣa yasen] ḏ Mimun` "de man die gaat komen is Mimoun"
-- `wenni [ixeddmen řebda] ad yedweř ḏ aṛṛzeq` "wie altijd werkt zal welvarend worden"
-- `wenni [waa ixeddmen ca] ad yeqqim ḏ řmeskin` "wie niet werkt blijft arm"
-
-#### Lijdend-voorwerp-bijzin (met `i` )
-
-- `xeǧseɣ s ttmenyaṯ [i ḏayi-yewca baba]` "ik betaalde met het geld dat mijn vader me gaf"
-
-#### Meewerkend-voorwerp-bijzin (met `umi` )
-
-- `ṯenni [umi ɣa yegg ṯiggesṯ]` "elke vrouw aan wie hij een tatoeage maakt…"
-- `āryaz [umi ṯ-wciɣ] ḏ ameddukeř inu` "de man aan wie ik het gaf is mijn vriend"
-
-#### Voorzetsel-bijzin — voorzetsel direct na `i`
-
-Het vijfde kenmerk in actie: het voorzetsel staat ongewoon — direct na de relatieve marker, zonder pronominaal suffix.
-
-- `missa [i x ssaaseɣ řkas-nni] ṯ ṯameqqranṯ` "de tafel waar ik dat glas op heb gezet is groot"
-- `ṯaḥenjiaṯ [i ɣaa ǧa umeddukeř]` "een meisje dat een vrienǧe heeft" (letterlijk: "een meisje bij wie er een vrienǧe is")
-
-### 15.3 Cleft-zinnen — "het is X die…"
-
-Een cleft splitst de zin in een voorzin met `ḏ` + element en een bijzin met de relatieve `i`.
-
-- `(d) netta i ḏ-yusin nhar-a` "het is hij die vandaag gekomen is"
-- `(d) Mimun i ẓṛiɣ` "het is Mimoun die ik zag"
-
-### 15.4 Vraagwoord-vragen als cleft
-
-Vraagwoord-vragen lijken syntactisch op cleft-zinnen, met twee verschillen:
-
-- Geen `ḏ` vóór het vraagwoord
-- Geen `i` als relatieve marker
-
-Voorbeelden:
-
-- `wi ḏawem-ṯ-yennan?` "wie heeft het jullie gezegd?"
-- `min ḏ-yesya zi ssuq?` "wat heeft hij van de markt meegebracht?"
-- `meřmi ḏ ɣa ṯawḏenṯ?` "wanneer komen jullie hier aan?"
-
-## Hoofdstuk 16 — Hulpwerkwoorden
-
-📖 Boek p. 139–140
-
-*"Ik wil gaan", "ik begin te eten", "ik kan zwemmen". Tarifit construeert hulpwerkwoorden anders dan Nederlands: met twee volledig vervoegde werkwoorden naast elkaar.*
-
----
-
-### Hoofdstuk 16 — Hulpwerkwoorden
-
-*"Ik wil gaan", "ik begin te eten", "ik kan zwemmen". Tarifit construeert hulpwerkwoorden anders dan Nederlands: met twee volledig vervoegde werkwoorden naast elkaar.*
-
-### 16.1 Twee volledige werkwoorden naast elkaar
-
-Waar Nederlands "ik wil gaan " gebruikt — met "gaan" in de infinitief — gebruikt Tarifit twee vervoegde werkwoorden, beide voor 1SG. Een verbale infinitief bestaat niet in Tarifit.
-
-Voorbeelden:
-
-- `yebda yetxemmem` "hij begon na te denken" (letterlijk: "hij begon hij denkt na")
-- `xseɣ ad meřcey` "ik wil trouwen" (letterlijk: "ik wil ik zal trouwen")
-
-#### Welk aspect bij welk hulpwerkwoord?
-
-| Hulpwerkwoord | Vervolg | Betekenis |
-| --- | --- | --- |
-| `xes` | `ad` + Aorist | willen |
-| `zemmaa` | `ad` + Aorist | kunnen |
-| `ḇḏa` | Imperfectief | beginnen |
-| `qqim` | Imperfectief | doorgaan met, blijven |
-| `af` | P of I, naar context | vinden, aantreffen |
-
-Voorbeelden:
-
-- `yebda usaaḏun-nnes itett-iṯ` "zijn muildier begon het op te eten"
-- `yeqqim yeccat-iṯ itazzeř xas` "hij bleef hem maar slaan en achter hem aan rennen"
-- `yufi-ṯ yetxemmem` "hij vond hem nadenkend (lopend, niet afgerond)"
-- `yuf-iṯ yeffeɣ` "hij vond hem (al) naar buiten gegaan (afgerond)"
-
-#### "Worden" — `dweř`
-
-Voor verandering van toestand:
-
-- `qa yedweř ḏ aḏbib` "hij is dokter geworden"
-- `yedweř qaɛ yeggenfa` "hij is helemaal genezen"
-
-### 16.2 `illa` / `belli` "dat" — voegwoord van inhoud
-
-Voor "[ik weet] dat…" gebruik je `illa` of `belli`:
-
-- `yessen illa ad ariɣ` "hij weet dat ik zal schrijven"
-- `qa ṯessned illa ḏ mmi-m` "je weet dat het je zoon is"
-- `teɛqr-iṯ illa ḏ mmi-s` "ze herkende dat hij haar zoon was"
-
-Bij ontkenning gebruik je `ma` in plaats van `illa`:
-
-- `waa ssineɣ ma yus-d` "ik weet niet of hij gekomen is"
-
-> **Twee soorten "dat"-zinnen:** Het verschil tussen `yessen illa…` "hij weet dat…" (positief) en `waa ssineɣ ma…` "ik weet niet of…" (negatief) is een echte syntactische tweedeling: een feitelijke bewering vraagt `illa` / `belli`; een onbekend feit (twijfel of negatie) vraagt `ma`. Dat is hetzelfde patroon als bij vraagwoorden in indirecte vragen — zie Hoofdstuk 12.4.
-
-## Hoofdstuk 17 — Voegwoorden
-
-📖 Boek p. 141–146
-
-*"En, of, maar, als, wanneer, omdat, zodat" — coördinatie en subordinatie. Een paar voegwoorden veroorzaken clitic-fronting (zie Hoofdstuk 7.3), de meeste niet.*
-
----
-
-### Hoofdstuk 17 — Voegwoorden
-
-*"En, of, maar, als, wanneer, omdat, zodat" — coördinatie en subordinatie. Een paar voegwoorden veroorzaken clitic-fronting (zie Hoofdstuk 7.3), de meeste niet.*
-
-### 17.1 Coördinatie — "en, of, maar"
-
-#### `ḏ` "en" — alleen voor naamwoorden
-
-- `netta ḏ umeddukeř nnes` "hij en zijn vriend"
-- `imendi ḏ farina ḏ yārḏen` "gerst, zacht graan en tarwe"
-
-`ḏ` verbindt nooit hele zinnen. Voor "en daarna" tussen zinnen gebruik je intonatie.
-
-#### `niɣ` "of"
-
-- `ma yettef mliḥ niɣ lla?` "houdt het goed, of niet?"
-- `ma ḏ azeggwaɣ niɣ ḏ acemřař?` "is het rood of wit?"
-
-#### "Maar" — `macca, walakin, walayenni, seɛɛa`
-
-Vier varianten met subtiel verschillende toon. `maca` en `walakin` zijn neutraal; `walayenni` klinkt formeler; `seɛɛa` introduceert vaak een onverwachte wending ("…maar in werkelijkheid").
-
-- `qa ɣari mmi ḏ waɛabib-inu, macca waa ssineɣ mmi zeggw aɛabib-inu` "ik heb een zoon en een stiefzoon, maar ik kan ze niet uit elkaar houden"
-- `… seɛɛa yiwi-ṯ-id yeddaa` "…maar hij bracht hem levend terug"
-
-#### "Noch … noch" — `řa … řa` (in negatie)
-
-- `waa ɣaawem řa yemma-twem řa ɛenti-twem` "jullie hebben noch een moeder noch een tante"
-
-### 17.2 Subordinatie
-
-#### Hypothese — `mařa` "als"
-
-Voor reële conditie ("als / wanneer X gebeurt, dan Y"):
-
-- `mařa ṯexseḏ a ḏam-ṯ-newc` "als je wilt, geven we hem aan jou"
-- `mařa waa ffiyenṯ ad ffɣeɣ necc` "als ze niet uitgaan, zal ik zelf uitgaan"
-
-#### Counterfactueel — `mři, meɛlik` "als (maar niet)"
-
-Voor irreële voorwaarden — situaties die niet zijn gebeurd of niet kunnen gebeuren:
-
-- `mři ḏ-usiɣ ifi cciɣ` "als ik gekomen was, zou ik gegeten hebben"
-- `meɛlik c-ṯuɣa ḏ uma…` "als je mijn broer was geweest…"
-
-Het partikel `ifi` (zoals in `ifi cciɣ` ) markeert hier de hypothetische uitkomst.
-
-#### "Zelfs als" — `waxxa`
-
-- `waxxa ṯemmuṯ waa nzemmaa a ṯ-necc` "zelfs als ze dood was, konden we haar niet eten"
-
-#### Tijd — `umi, fami` "toen (verleden)"
-
-- `umi ṯ-yenɣa, ṯḥedd` "toen hij hem gedood had, stond ze op"
-
-#### Tijd — `xmi, xemmi` "wanneer (heden / toekomst)"
-
-- `xemmi traggwaḥen ɣaa ṯaḏḏarṯ teqqar-asen attas` "wanneer ze naar huis gaan, vertelt ze ze veel"
-
-#### Andere voegwoorden
-
-| Voegwoord | Betekenis | Triggert clitic-fronting? |
-| --- | --- | --- |
-| `amen` | terwijl, zoals | nee |
-| `aṛ` | tot | ja |
-| `aḥami` | tot (verleden) | ja |
-| `ḥama` | tot, zodat | nee |
-| `qbeř` | voordat | ja |
-| `zegga, zeggw ami` | sinds | nee |
-| `awaṛn umi` | nadat | nee |
-| `puřki, lianna, laxataa` | omdat | nee |
-| `ḥuma, ḥima, baš` | zodat, om te | nee |
-
-Voorbeelden:
-
-- `ɛefseɣ x uma amen yettes` "ik stapte op mijn broer terwijl hij sliep"
-- `yeggwa itett` "hij liep en at (tegelijk)"
-- `qbeř ɣa xeřgeɣ usin-d lwalidin-inu ɣaa Hulanḏa` "voordat ik geboren werd, kwamen mijn ouders naar Nederland"
-- `teggen řfaxaa ḥuma ad ssenwen lmakla` "ze maken houtskool om eten te kunnen koken"
-
-> **Welke voegwoorden triggeren clitic-fronting?:** De temporele voegwoorden `umi`, `xemmi`, `qbeř`, `aṛ` én de counterfactuele `mři`, `meɛlik` veroorzaken clitic-fronting (clitica vóór het werkwoord). De doel-voegwoorden `ḥuma`, `baš`, `puřki` doen dat niet — daar blijft `ad` gewoon `ad`. Dat is geen willekeurige eigenaardigheid: de fronting-groep zijn allemaal voegwoorden die een gepresupponeerde of factieve clausule introduceren.
-
-## Hoofdstuk 18 — Voorbeeldteksten en dialogen
-
-📖 Boek p. 147+
-
-*Het boek geeft volledige teksten waarin alles wat eerder behandeld is samenkomt. Hieronder een aantal handige zinnen, met verwijzingen waar in de cursus de constructie behandeld wordt.*
-
----
-
-### Hoofdstuk 18 — Voorbeeldteksten en dialogen
-
-*Het boek geeft volledige teksten waarin alles wat eerder behandeld is samenkomt. Hieronder een aantal handige zinnen, met verwijzingen waar in de cursus de constructie behandeld wordt.*
-
-### 18.1 Wat staat er in het boek
-
-1. Een autobiografische tekst over hoe sprookjes werden verteld in de Rif
-2. Een traditioneel sprookje "De parel-jongen en zijn moeder"
-3. Een fragment uit een Islamitische preek
-4. Korte traditionele `izřan` (tweeregelige lieǧes)
-5. Dialogen — onder andere begroetingen
-
-### 18.2 Handige zinnen uit de dialogen
-
-#### Begroeting
-
-- `aqq-ec mliḥ?` "hoe gaat het met je? / ben je goed?" — pseudo-werkwoord `aqqa` (Hoofdstuk 8.3)
-
-#### Uit het verhaal van Eali Amaziɣ
-
-- `ma ṯettsed niɣ ɛaḏ waa ṯettiseḏ?` "slaap je al, of nog niet?" — ja/nee-vraag (Hoofdstuk 12.1)
-- `necc ɛaḏ waa ttiseɣ ca` "ik slaap nog niet" — Negatief Imperfectief (Hoofdstuk 13.5)
-
-#### Uit het sprookje
-
-- `yekkaa ijj uzeǧid` "er was eens een koning" — verhaal-opener met Perfectief
-- `ɣaas ijjen yiyyaa n yārḏen yemyaa` "hij had een groot tarweveld" — bezit met `ɣaa` (Hoofdstuk 13.4)
-
-> **Aanbevolen leesvolgorde:** Begin met de korte dialogen — daar herken je het meest van wat in deze cursus aan bod is gekomen. Het sprookje is ideaal voor het oefenen van clitic-fronting na `umi` (Hoofdstuk 7.3). De Islamitische preek bevat veel formele Arabische leenwoorden en is qua spreektaal het minst direct bruikbaar.
-
-## Eindsamenvatting — De belangrijkste lessen
-
-*Een compacte terugblik op alle hoofdconcepten uit Mourigh & Kossmann (2019), in de volgorde waarin ze elkaar steunen.*
-
----
-
-### Eindsamenvatting — De belangrijkste lessen
-
-*Een compacte terugblik op alle hoofdconcepten uit Mourigh & Kossmann (2019), in de volgorde waarin ze elkaar steunen.*
-
-### De tien belangrijkste concepten
-
-1. Klinkers — drie echte ( a, i, u ) plus de schwa e. Donkere medeklinkers maken klinkers doffer.
-2. Drie r's — r (gewone), ř (uit historisch l ), ṛ (donker). De r verdwijnt vaak en wordt een lange klinker ( `ɣaa` uit oudere yar ).
-3. Drie naamwoordklassen — Klasse I (Berber-stijl, met a-/ṯa- ), Klasse II (Arabisch, met ř-, l- of verdubbeling), Klasse III (familietermen zonder voorvoegsel, met "mijn" ingebakken).
-4. Geslacht — ṯa-…-ṯ maakt een Klasse-I-woord vrouwelijk. Talen zijn altijd vrouwelijk; soms drukt M/V een groot-klein-onderscheid uit.
-5. Staat (FS / AS) — alleen Klasse I. Free State op zichzelf, vóór werkwoord, als direct object, getopicaliseerd, en na `aṛ` / `ḇřa` / `amecnaw`. Annexed State na werkwoord, na alle andere voorzetsels, post-topic, en na `u-`, `ayṯ-`, `bu-`, `m(u)-`.
-6. Werkwoord — vijf vormen — Aorist, Perfectief, Imperfectief, Negatief Perfectief, Negatief Imperfectief.
-7. Aspect, niet tijd — Tarifit codeert "hoe staat de actie ervoor" (afgerond / lopend / niet-gerealiseerd), niet wanneer. Tijd is een combinatie van aspect + partikels.
-8. VSO-woordvolgorde — Werkwoord eerst, dan onderwerp, dan rest. Onderwerp na werkwoord staat in AS.
-9. Voornaamwoorden plakken vast — aan werkwoord, voorzetsel of familiewoord. Vaste volgorde: Indirect Object — Direct Object — `ḏ` "hierheen". Springen naar voren in vijf situaties (Hoofdstuk 7.3).
-10. Vijf pseudo-werkwoorden — `qa` (huidig relevant), `ṯuɣa` (verleden), `aqqa` (presentatief), `tɣiř` (perceptief), `aɣ` (aanbiedend). Geen aspect-vervoeging, wel clitic-suffixen.
-
-### Wat je nu hebt
-
-Met deze samenvatting heb je de academische basis die Mourigh & Kossmann (2019) biedt. Je weet:
-
-- Welke woorden in welke klasse vallen, en hoe je hun staat herkent.
-- Hoe je zinnen vormt in elk van de aspectvormen.
-- Hoe pronominalisatie werkt — drie sets clitica, met clitic-fronting in vijf situaties.
-- Hoe ja/nee-vragen, vraagwoord-vragen en cleft-zinnen syntactisch verschillen.
-- Welke voegwoorden welke aspect- en clitic-gevolgen hebben.
-
-### Volgende stap
-
-Dit is grammaticaal de complete basis. De volgende stap is van grammatica naar cursusmateriaal — uit deze structuren oefenblokken bouwen voor familie en mensen in de diaspora die Tarifit als heritage-taal willen leren of versterken.
+| Zij gaf het hem. | `ṯewc-as-ṯ` | "aan hem" + "het"; de a van wca valt weg |
+| Zij gaf het hem niet. | `waa ḏas-ṯ-ṯewci ca` | waa ervoor: de woordjes springen naar voren, wca wordt wci |
+| Zij zal het hem geven. | `a ḏas-ṯ-ṯewc` | aḏ + basis, de woordjes ervoor |
+| Gaf zij het hem? | `ma ṯewc-as-ṯ?` | alleen ma ervoor |
+| Wie gaf het hem? | `wi ḏas-ṯ-yewcin?` | vraagwoord: woordjes ervoor, vaste vorm met y- en -n |
+
+### Controlelijst
+
+1. Staan alle woorden in de woordenlijst? Zo niet, verzin ze niet.
+2. Klopt de stam: basis, verleden, nu, of na waa?
+3. Klopt de persoon: het stukje ervoor en erachter?
+4. Staat het onderwerp achter het werkwoord? Dan de verbonden vorm.
+5. Staat er een voorzetsel, `n` of `ijjen` voor? Dan ook de verbonden vorm.
+6. Staat er `aḏ`, `waa` of een vraagwoord? Dan gaan "hem" en "aan jou" naar voren.
+7. Is het toekomst, na een vraagwoord? Dan `ɣa` in plaats van `aḏ`.

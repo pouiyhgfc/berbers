@@ -11,7 +11,7 @@ Iemand begroeten en afscheid nemen.
 
 boek p.168–169
 
-Uitleg: §18.2 (uitleg.html#s18-2)
+Uitleg: Hoofdstuk 18 (uitleg.html#h18)
 
 Zo begroet je iemand en neem je afscheid. De zinnen in deze les komen letterlijk uit de dialogen in het boek (hoofdstuk 18) — dit is wat je dagelijks in Riffijnse families hoort.
 
@@ -65,7 +65,7 @@ De drie klinkers, de schwa en w/y lezen en uitspreken.
 
 boek p.23–28
 
-Uitleg: §2.2 (uitleg.html#s2-2) · §2.7 (uitleg.html#s2-7)
+Uitleg: Hoofdstuk 2 (uitleg.html#h2)
 
 Voor we woorden gaan leren: eerst de klanken. Als de klinkers kloppen, klink je meteen veel natuurlijker.
 
@@ -137,7 +137,7 @@ Jezelf voorstellen: naam, herkomst, beroep.
 
 boek p.62–112
 
-Uitleg: §13.4 (uitleg.html#s13-4) · §5.1 (uitleg.html#s5-1)
+Uitleg: Hoofdstuk 12 (uitleg.html#h12) · Hoofdstuk 8 (uitleg.html#h8)
 
 Het mooie aan Tarifit: voor "ik ben X" heb je geen werkwoord nodig. Met de vrije voornaamwoorden en één klein partikel stel je jezelf meteen voor.
 
@@ -265,7 +265,7 @@ r, rr en ř horen en lezen.
 
 boek p.26–27
 
-Uitleg: §2.4 (uitleg.html#s2-4) · §2.5 (uitleg.html#s2-5)
+Uitleg: Hoofdstuk 2 (uitleg.html#h2)
 
 Tarifit heeft drie verschillende R'en — en één ervan was vroeger een l. Deze korte les leert je ze uit elkaar te houden.
 
@@ -315,7 +315,7 @@ Over je familie praten met bezitsuitgangen.
 
 boek p.64
 
-Uitleg: §5.2 (uitleg.html#s5-2)
+Uitleg: Hoofdstuk 6 (uitleg.html#h6)
 
 Familiewoorden zijn de dankbaarste woorden om mee te beginnen — je gebruikt ze dagelijks, en ze hebben een cadeautje ingebouwd: "mijn" zit er al in.
 
@@ -371,7 +371,7 @@ Een werkwoord vervoegen voor ik t/m zij-mv.
 
 boek p.48–50
 
-Uitleg: §4.1 (uitleg.html#s4-1)
+Uitleg: Hoofdstuk 9 (uitleg.html#h9)
 
 Eén patroon, alle werkwoorden. Wie deze les kent, kan elk werkwoord in deze cursus vervoegen.
 
@@ -444,7 +444,7 @@ Zeggen of iets gebeurd is of aan de gang is.
 
 boek p.103–105
 
-Uitleg: §4.3 (uitleg.html#s4-3) · §13.1 (uitleg.html#s13-1)
+Uitleg: Hoofdstuk 10 (uitleg.html#h10)
 
 Het grootste verschil met het Nederlands: Tarifit-werkwoorden draaien niet om wanneer iets gebeurt (tijd), maar om hoe de handeling ervoor staat (aspect). Eenmaal begrepen, klopt ineens alles.
 
@@ -541,7 +541,7 @@ Zeggen wat je gaat doen of wilt dat gebeurt.
 
 boek p.72–103
 
-Uitleg: §7.1 (uitleg.html#s7-1)
+Uitleg: Hoofdstuk 10 (uitleg.html#h10)
 
 Voor "ik zal…", "ik ga…" en "moge het…" heeft Tarifit één klein woord: `ad`, gevolgd door de aorist — de basisvorm uit les 07.
 
@@ -627,7 +627,7 @@ Heden benadrukken en over vroeger praten.
 
 boek p.77–108
 
-Uitleg: §8.1 (uitleg.html#s8-1) · §8.2 (uitleg.html#s8-2)
+Uitleg: Hoofdstuk 10 (uitleg.html#h10)
 
 Twee kleine woorden die overal opduiken: `qa` maakt iets relevant voor nú, `tuɣa` zet het in vroeger.
 
@@ -738,7 +738,7 @@ Presenteren, schijnen en aanreiken.
 
 boek p.78–79
 
-Uitleg: §8.3 (uitleg.html#s8-3) · §8.4 (uitleg.html#s8-4) · §8.5 (uitleg.html#s8-5)
+Uitleg: Hoofdstuk 12 (uitleg.html#h12)
 
 Drie presenteer-woordjes: iets aanwijzen ( `aqqa` ), zeggen hoe iets lijkt ( `tɣiř` ), en iets aanreiken ( `aɣ` ). Ze vervoegen niet, maar nemen wél voornaamwoord-uitgangen — vergelijk het Franse voici: geen werkwoord, en toch le voici "hier is hij".
 
@@ -808,7 +808,7 @@ Het geslacht van naamwoorden herkennen.
 
 boek p.95–96
 
-Uitleg: §3.2 (uitleg.html#s3-2)
+Uitleg: Hoofdstuk 4 (uitleg.html#h4)
 
 Net als Frans of Duits heeft Tarifit twee geslachten. Fijn nieuws: je kunt het bijna altijd aan de vorm zien.
 
@@ -876,7 +876,7 @@ Meervouden herkennen en vormen.
 
 boek p.95–96
 
-Uitleg: §3.3 (uitleg.html#s3-3)
+Uitleg: Hoofdstuk 4 (uitleg.html#h4)
 
 Tarifit heeft niet één manier om meervoud te maken — er zijn meerdere patronen. Deze les leert je ze herkennen.
 
@@ -939,7 +939,7 @@ Weten wanneer een naamwoord van vorm wisselt.
 
 boek p.35–47
 
-Uitleg: §3.4 (uitleg.html#s3-4)
+Uitleg: Hoofdstuk 5 (uitleg.html#h5)
 
 Het belangrijkste concept van Tarifit dat het Nederlands niet kent: een naamwoord verandert van vorm afhankelijk van waar het in de zin staat.
 
@@ -1014,7 +1014,7 @@ Na een voorzetsel ook verbonden: `baba-s n waayaz` — "de vader van de man"; `s
 
 boek p.31–86
 
-Uitleg: §9.1 (uitleg.html#s9-1)
+Uitleg: Hoofdstuk 14 (uitleg.html#h14)
 
 "De zoon van de koning", "het huis van die vrouw" — bezit tussen twee naamwoorden gaat met het kleine woordje `n` "van". Klein, maar met verrassend veel gezichten.
 
@@ -1094,7 +1094,7 @@ Aanwijzen wat dichtbij of ver is.
 
 boek p.68
 
-Uitleg: §6.1 (uitleg.html#s6-1)
+Uitleg: Hoofdstuk 6 (uitleg.html#h6)
 
 Iets aanwijzen doet Tarifit met achtervoegsels — en het kent drie afstanden in plaats van twee.
 
@@ -1138,7 +1138,7 @@ Eigenschappen geven aan mensen en dingen.
 
 boek p.96–97
 
-Uitleg: §11.2 (uitleg.html#s11-2)
+Uitleg: Hoofdstuk 7 (uitleg.html#h7)
 
 "De grote man", "een nieuw huis" — in Tarifit zijn bijvoeglijke naamwoorden eigenlijk een soort naamwoord: ze verbuigen mee in geslacht en getal.
 
@@ -1211,7 +1211,7 @@ Tellen tot tien en 'één' correct gebruiken.
 
 boek p.31–92
 
-Uitleg: §10.1 (uitleg.html#s10-1)
+Uitleg: Hoofdstuk 15 (uitleg.html#h15)
 
 Op één na zijn alle telwoorden geleend uit het Arabisch — ken je Arabisch, dan is dit een cadeautje.
 
@@ -1310,7 +1310,7 @@ Hoeveelheden en 'iedereen/niemand' uitdrukken.
 
 boek p.89–94
 
-Uitleg: §10.3 (uitleg.html#s10-3)
+Uitleg: Hoofdstuk 15 (uitleg.html#h15)
 
 Veel, weinig, alles, iets, niets — met een handvol woordjes zeg je elke hoeveelheid.
 
@@ -1455,7 +1455,7 @@ Een basiszin bouwen in VSO-volgorde.
 
 boek p.118–119
 
-Uitleg: §14.1 (uitleg.html#s14-1)
+Uitleg: Hoofdstuk 3 (uitleg.html#h3)
 
 Tarifit zet het werkwoord voorop. Niet "mijn vader heeft geld gegeven", maar "heeft-gegeven mijn-vader geld".
 
@@ -1536,7 +1536,7 @@ Nadruk geven door topicalisatie.
 
 boek p.119–121
 
-Uitleg: §14.2 (uitleg.html#s14-2) · §14.3 (uitleg.html#s14-3)
+Uitleg: Hoofdstuk 3 (uitleg.html#h3)
 
 Wil je iets benadrukken, dan haal je het naar voren — vóór het werkwoord. Dat heet topicalisatie: "wat X betreft, …".
 
@@ -1632,7 +1632,7 @@ Ja/nee-vragen en vraagwoordvragen maken.
 
 boek p.98–125
 
-Uitleg: §12.1 (uitleg.html#s12-1)
+Uitleg: Hoofdstuk 16 (uitleg.html#h16)
 
 Wie, wat, waar, wanneer, hoe, waarom — met deze woorden stel je elke vraag.
 
@@ -1762,7 +1762,7 @@ Zinnen ontkennen met war … ca en verwanten.
 
 boek p.113–117
 
-Uitleg: §13.5 (uitleg.html#s13-5)
+Uitleg: Hoofdstuk 11 (uitleg.html#h11)
 
 Ontkennen doet Tarifit meestal met twee woorden, net als het Franse ne … pas: `waa` vóór het werkwoord, en `ca` of `bu` erachter.
 
@@ -1902,7 +1902,7 @@ De vijf kernvoorzetsels gebruiken.
 
 boek p.81–84
 
-Uitleg: §9.1 (uitleg.html#s9-1)
+Uitleg: Hoofdstuk 14 (uitleg.html#h14)
 
 Vijf kleine woordjes voor de meest voorkomende relaties: in, op, uit, naar, met.
 
@@ -2032,7 +2032,7 @@ Overige en samengestelde voorzetsels gebruiken.
 
 boek p.84–88
 
-Uitleg: §9.1 (uitleg.html#s9-1) · §9.2 (uitleg.html#s9-2)
+Uitleg: Hoofdstuk 14 (uitleg.html#h14)
 
 Na de vijf kernvoorzetsels van les 23: de rest, plus de samengestelde vormen.
 
@@ -2188,7 +2188,7 @@ Objectsuffixen en de richtingsclitic gebruiken.
 
 boek p.64–66
 
-Uitleg: §5.2 (uitleg.html#s5-2)
+Uitleg: Hoofdstuk 6 (uitleg.html#h6)
 
 "Hem, haar, aan mij" zijn in Tarifit geen losse woorden maar achtervoegsels: ze plakken aan het werkwoord vast. Zodra je het patroon doorhebt, wordt de taal ineens een stuk compacter.
 
@@ -2301,7 +2301,7 @@ Cliticasprong herkennen en toepassen.
 
 boek p.73–76
 
-Uitleg: §7.2 (uitleg.html#s7-2) · §7.3 (uitleg.html#s7-3)
+Uitleg: Hoofdstuk 13 (uitleg.html#h13)
 
 De achtervoegsels uit les 25 zitten normaal ná het werkwoord — maar bij bepaalde woorden springen ze er ineens vóór. Dat heet cliticasprong, en het is een van de meest kenmerkende trekjes van Tarifit.
 
@@ -2397,7 +2397,7 @@ Zinnen en woorden verbinden.
 
 boek p.87–129
 
-Uitleg: §17.1 (uitleg.html#s17-1)
+Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
 De kleinste bouwstenen van een verhaal: woorden en zinnen aan elkaar knopen.
 
@@ -2491,7 +2491,7 @@ Tijd- en voorwaardelijke bijzinnen maken.
 
 boek p.130–133
 
-Uitleg: §17.2 (uitleg.html#s17-2)
+Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
 Met bijzinnen wordt je Tarifit pas echt verhalend: als…, toen…, totdat…, omdat….
 
@@ -2628,7 +2628,7 @@ Werkwoorden combineren met een tweede werkwoord.
 
 boek p.126–127
 
-Uitleg: §16.1 (uitleg.html#s16-1)
+Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
 "Ik wil gaan", "hij begon na te denken" — twee werkwoorden in één zin. Tarifit doet dat anders dan het Nederlands: er komt geen infinitief, maar een tweede vervoegd werkwoord.
 
@@ -2706,7 +2706,7 @@ Bij twijfel neemt `ma` het over (zie ook les 21): `waa ssineɣ ma yus-d` — "ik
 
 boek p.123–125
 
-Uitleg: §15.1 (uitleg.html#s15-1) · §15.2 (uitleg.html#s15-2)
+Uitleg: Hoofdstuk 17 (uitleg.html#h17)
 
 "De man die kwam", "het geld dat mijn vader me gaf" — betrekkelijke bijzinnen. Tarifit kiest een andere constructie naargelang het hoofdwoord bepaald of onbepaald is.
 
@@ -2824,7 +2824,7 @@ Nadruk leggen met cleft-zinnen.
 
 boek p.122–125
 
-Uitleg: §15.3 (uitleg.html#s15-3) · §15.4 (uitleg.html#s15-4)
+Uitleg: Hoofdstuk 17 (uitleg.html#h17) · Hoofdstuk 16 (uitleg.html#h16)
 
 "Hij kwam" is neutraal. "Het is hij die kwam" legt de nadruk ergens op. Die tweede constructie heet een cleft-zin, en in het Tarifit hoor je hem voortdurend.
 
@@ -2905,7 +2905,7 @@ De twee lijken op elkaar, maar in een vraag vervalt zowel de `d` als de `i`. Ver
 
 boek p.52–53
 
-Uitleg: §4.2 (uitleg.html#s4-2)
+Uitleg: Hoofdstuk 9 (uitleg.html#h9)
 
 Eén voorvoegsel verandert "rennen" in "laten rennen" en "eten" in "voeren". Waar het Nederlands twee losse werkwoorden nodig heeft, bouwt Tarifit ze uit één stam.
 
@@ -2999,7 +2999,7 @@ Middel- en passiefvormen herkennen.
 
 boek p.53–55
 
-Uitleg: §4.2 (uitleg.html#s4-2)
+Uitleg: Hoofdstuk 9 (uitleg.html#h9)
 
 Na de causatief van les 32 nog twee voorvoegsels: `mm-` voor "elkaar" en `twa-` voor "gedaan worden".
 
@@ -3147,7 +3147,7 @@ De 'moeilijke' medeklinkers horen en lezen.
 
 boek p.24–30
 
-Uitleg: §2.3 (uitleg.html#s2-3)
+Uitleg: Hoofdstuk 2 (uitleg.html#h2)
 
 Les 02 ging over de klinkers. Nu de medeklinkers die het Nederlands niet kent — precies de klanken die Tarifit zo herkenbaar maken.
 
@@ -3240,7 +3240,7 @@ Geminaten en assimilaties herkennen.
 
 boek p.27–30
 
-Uitleg: §2.6 (uitleg.html#s2-6) · §2.8 (uitleg.html#s2-8)
+Uitleg: Hoofdstuk 2 (uitleg.html#h2)
 
 Twee klankverschijnselen die je overal tegenkomt: medeklinkers die verdubbelen, en woorden die aan elkaar plakken.
 
@@ -3342,7 +3342,7 @@ Een heel gesprek volgen.
 
 boek p.169–174
 
-Uitleg: §18.2 (uitleg.html#s18-2)
+Uitleg: Hoofdstuk 18 (uitleg.html#h18)
 
 Alles wat je geleerd hebt, in echte gesprekken. Deze dialogen komen uit hoofdstuk 18 van het boek — dit is hoe mensen werkelijk met elkaar praten.
 
@@ -3585,7 +3585,7 @@ Een doorlopend verhaal lezen.
 
 boek p.134–141
 
-Uitleg: §18.1 (uitleg.html#s18-1)
+Uitleg: Hoofdstuk 18 (uitleg.html#h18)
 
 Een doorlopend verhaal: een jeugdherinnering over hoe grootmoeder 's avonds sprookjes vertelde. Dit is echt, geschreven Tarifit — geen lesvoorbeelden meer, maar literatuur.
 
@@ -3912,7 +3912,7 @@ Coupletten lezen en herkennen.
 
 boek p.164–168
 
-Uitleg: §18.1 (uitleg.html#s18-1)
+Uitleg: Hoofdstuk 18 (uitleg.html#h18)
 
 Izran zijn korte Riffijnse liederen — twee regels, gezongen bij bruiloften, tijdens het werk, of gewoon om je hart te luchten. Ze zijn eeuwenoud en tegelijk springlevend.
 

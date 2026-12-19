@@ -46,6 +46,7 @@ from _bron_data import (  # noqa: E402
     woordenlijst_lemma_index,
 )
 from _manifest import Manifest, load_kaarten, load_lessen  # noqa: E402
+from _grammatica_ankers import anker_label, map_anker  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 LESSEN_DIR = REPO_ROOT / "bron" / "lessen"
@@ -446,9 +447,14 @@ def render_les_sectie(
     if pagina:
         delen.append(f'<p class="source">{pagina}</p>')
     if m.grammatica:
+        gezien_doelen: list[str] = []
+        for a in m.grammatica:
+            doel = map_anker(a)
+            if doel not in gezien_doelen:
+                gezien_doelen.append(doel)
         links = " · ".join(
-            f'<a href="{labels["uitleg_bestand"]}#{a}">§{a[1:].replace("-", ".")}</a>'
-            for a in m.grammatica
+            f'<a href="{labels["uitleg_bestand"]}#{d}">{anker_label(d, taal)}</a>'
+            for d in gezien_doelen
         )
         delen.append(f'<p class="source">{labels["uitleg_label"]}: {links}</p>')
     delen.append(body_html)

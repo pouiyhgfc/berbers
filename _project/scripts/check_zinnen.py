@@ -28,6 +28,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _grammatica_ankers import OUD_ANKER_NAAR_NIEUW  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 CSV_PATH = ROOT / "assets/zinnen/zinnen.csv"
 GRAMMATICA_MD = ROOT / "_ai/grammatica.md"
@@ -44,8 +47,13 @@ def geldige_hoofdstukken() -> set[str]:
     if not GRAMMATICA_MD.exists():
         sys.exit(f"FOUT: {GRAMMATICA_MD.relative_to(ROOT)} ontbreekt — draai eerst `make build`.")
     text = GRAMMATICA_MD.read_text(encoding="utf-8")
-    geldig = set(_HOOFDSTUK_KOP_RE.findall(text))
+    hoofdstuk_nums = set(_HOOFDSTUK_KOP_RE.findall(text))
+    geldig = set(hoofdstuk_nums)
     geldig |= set(_SECTIE_KOP_RE.findall(text))
+    # Oude boek-§-nummers in zinnen.csv blijven geldig zolang ze mappen naar een bestaand hoofdstuk
+    for oud_anker, nieuw_anker in OUD_ANKER_NAAR_NIEUW.items():
+        if nieuw_anker.startswith("h") and nieuw_anker[1:] in hoofdstuk_nums and oud_anker.startswith("s"):
+            geldig.add(oud_anker[1:].replace("-", "."))
     return geldig
 
 

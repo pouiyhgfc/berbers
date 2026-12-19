@@ -38,9 +38,8 @@ ROOT = Path(__file__).resolve().parents[2]
 ZINNEN_PAIR = (ROOT / "nl/zinnen.html", ROOT / "en/zinnen.html")
 _CSV_FETCH_RE = re.compile(r"fetchTarifitCSV\(\s*['\"]([^'\"]+)['\"]")
 
-# "warn"  = verschillen melden maar exit 0 (gekalibreerd: NL/EN lopen nu nog uiteen).
-# "strict" = falen (exit 1) bij elk verschil. Zet op "strict" zodra de paren gelijk zijn.
-PARITY_MODE = "warn"
+# "strict" = falen (exit 1) bij elk verschil. Alle NL/EN-paren zijn sinds fase 4 gelijk.
+PARITY_MODE = "strict"
 
 PAIRS = [
     (f"blok-{n} ↔ blok-{n}", ROOT / f"nl/blok-{n}.html", ROOT / f"en/blok-{n}.html")

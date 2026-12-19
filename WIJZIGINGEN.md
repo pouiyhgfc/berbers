@@ -85,4 +85,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `check_zinnen.py`, `check_spelling_zinnen.py`, `bouw_cursus.py`, `gen_zinnen_md.py` en `check_bronnen.py` aangepast op de nieuwe spelling en gemaakte zinnen.
 - Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt: fase 3 staat op `klaar`.
 
+## Revamp fase 4 (2026-12-19)
+- `bron/nieuw/grammatica.md` (18 hoofdstukken in gewone taal) vertaald naar `bron/nieuw/grammatica-en.md` met identieke structuur en 838 byte-gelijke Tarifit-fragmenten.
+- `_project/scripts/bouw_grammatica.py` gebouwd en gedraaid: genereert `nl/uitleg.html` en `en/grammar.html` in de stijl van de site (oude pagina's bewaard in `_project/archief/`).
+- `_project/scripts/_grammatica_ankers.py` toegevoegd om oude `sN-M`-ankers en boek-§-nummers te mappen naar `h1`..`h18`; aangesloten in `bouw_cursus.py`, `check_bronnen.py` en `check_zinnen.py`.
+- `check_parity.py` op `strict`-modus gezet: alle 9 NL/EN-paren (inclusief `uitleg ↔ grammar`) zijn nu exact gelijk.
+- `gen_grammatica_md.py` schrijft LF; tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

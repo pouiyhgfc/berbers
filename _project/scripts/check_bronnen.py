@@ -26,6 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _bron_data import laad_morfemen, tarifit_tokens  # noqa: E402
 from _manifest import Manifest, ManifestError, load_manifest  # noqa: E402
+from _grammatica_ankers import map_anker  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 LESSEN_DIR = REPO_ROOT / "bron" / "lessen"
@@ -35,8 +36,10 @@ ZINNEN_CSV = REPO_ROOT / "assets" / "zinnen" / "zinnen.csv"
 ZINNEN_OUD_CSV = REPO_ROOT / "_project" / "archief" / "zinnen-oud.csv"
 WOORDENLIJST_CSV = REPO_ROOT / "assets" / "woordenlijst" / "woordenlijst.csv"
 UITLEG_HTML = REPO_ROOT / "nl" / "uitleg.html"
+GRAMMAR_HTML = REPO_ROOT / "en" / "grammar.html"
 
-ANKER_ID_RE = re.compile(r'<h[23]\s+id="(s\d+(?:-\d+)*)"')
+SECTION_ID_RE = re.compile(r'<section\s+id="(h\d+)"')
+ANKER_ID_RE = re.compile(r'<h[23]\s+id="(h\d+-\d+|s\d+(?:-\d+)*)"')
 
 # §4.4 — detectieset voor "vrij Tarifit in proza".
 TAR_CHARS = "ḏṯřǧčɛɣƔḥṛṣṭẓḍạẹịụʷ"
@@ -128,22 +131,27 @@ def laad_woordenlijst() -> tuple[list[dict], Fouten]:
 
 
 def laad_ankers() -> set[str]:
-    """Alle s{n1}-{n2}(-{n3}) §-ankers die gen_ankers.py in nl/uitleg.html heeft gezet."""
+    """Alle hoofdstuk-ankers (hN) en subkop-ankers (hN-M / sN-M) uit nl/uitleg.html
+    (doorsnede met en/grammar.html als die bestaat)."""
     if not UITLEG_HTML.exists():
-        sys.exit(f"FOUT: {UITLEG_HTML} ontbreekt (draai eerst gen_ankers.py)")
-    html = UITLEG_HTML.read_text(encoding="utf-8")
-    return set(ANKER_ID_RE.findall(html))
+        sys.exit(f"FOUT: {UITLEG_HTML} ontbreekt (draai eerst bouw_grammatica.py)")
+    nl_html = UITLEG_HTML.read_text(encoding="utf-8")
+    nl_ids = set(SECTION_ID_RE.findall(nl_html)) | set(ANKER_ID_RE.findall(nl_html))
+    if GRAMMAR_HTML.exists():
+        en_html = GRAMMAR_HTML.read_text(encoding="utf-8")
+        en_ids = set(SECTION_ID_RE.findall(en_html)) | set(ANKER_ID_RE.findall(en_html))
+        return nl_ids & en_ids
+    return nl_ids
 
 
 def check_grammatica(m: Manifest, ankers: set[str], fouten: Fouten) -> None:
     for anker in m.grammatica:
-        if anker in ankers:
+        doel = map_anker(anker)
+        if doel in ankers:
             continue
-        hoofdstuk = anker.split("-")[0]
-        beschikbaar = sorted(a for a in ankers if a.split("-")[0] == hoofdstuk)
         fouten.add(
-            f"{m.path.name}: grammatica-anker '{anker}' bestaat niet in nl/uitleg.html "
-            f"— beschikbaar in hoofdstuk {hoofdstuk}: {beschikbaar}"
+            f"{m.path.name}: grammatica-anker '{anker}' (gemapt naar '{doel}') "
+            f"bestaat niet in nl/uitleg.html / en/grammar.html"
         )
 
 

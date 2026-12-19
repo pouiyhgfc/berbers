@@ -176,7 +176,8 @@ def build_markdown(main: Tag) -> tuple[str, int]:
 def main() -> None:
     soup, main = load_main(SRC)
     md, n = build_markdown(main)
-    OUT.write_text(md, encoding="utf-8")
+    with OUT.open("w", encoding="utf-8", newline="\n") as f:
+        f.write(md)
     print(f"Geschreven: {OUT.relative_to(ROOT)}  ({n} hoofdstukken/secties)")
     roundtrip_check("grammatica", main, md)
 
