@@ -39,9 +39,9 @@
 | 33 | mm-twa | 15 | 12 | 0 | af | — |
 | 34 | keelklanken | 15 | 11 | 0 | af | — |
 | 35 | geminatie | 15 | 11 | 0 | af | — |
-| 36 | dialogen | 70 | 75 | 0 | af | — |
-| 37 | sprookje | 96 | 93 | 0 | concept | — |
-| 38 | izran | 42 | 77 | 0 | af | — |
+| 36 | dialogen | 70 | 13 | 0 | af | — |
+| 37 | sprookje | 96 | 13 | 0 | af | — |
+| 38 | izran | 42 | 13 | 0 | af | — |
 
 ## Per contextstring
 
@@ -76,7 +76,7 @@
 
 ## Dunne / concept-lessen
 
-- les 37 (sprookje): status concept
+(geen)
 
 ## Buiten-cursus (3 zin(nen))
 

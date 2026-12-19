@@ -80,3 +80,14 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
    - `p24-01`: `yeddaa` is vertaald als "hij woont" ("he lives"), terwijl `ddaa` (`w0503`) "leven" betekent (en `zḏeɣ` "wonen").
    - `p54-06`: Engelse vertaling heeft `"to be fold"` in plaats van `"to be folded"`.
    - `p54-10`: Engelse vertaling heeft `"to be hid"` in plaats van `"to be hidden"`.
+
+## Fase 5, blok 8 (lessen 36–38)
+
+1. **Spellingverschillen tussen boekzinnen en `woorden.csv`:**
+   - `nenṭeq` (`p164-05`) tegenover `nḍeq` (`w1037`).
+   - `aṛebbi` (izran, p. 166) tegenover `aabbi` / `aṛṛebbi` (`w0004`).
+   - `waṭṭas` / `aṭṭas` (`p134-01`, dialogen) tegenover `aṭṭaṣ` (`w0292`).
+   - In de kernwoorden volgen we `woorden.csv`; in de boekzinnen blijft de boekvorm staan.
+
+2. **Omvang en status van les 37 (`37-sprookje.md`):**
+   - Les 37 is op `status: af` gezet (nu zijn alle 38 lessen `af`). De les toont pagina 134–141 (96 regels via `bron/besluiten/les-37-sprookje.txt`); de overige 294 regels blijven op `nl/lezen.html` en `en/lezen.html`. Wil je die verdeling zo houden?

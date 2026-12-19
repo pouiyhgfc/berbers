@@ -141,4 +141,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - Engelse versies aangemaakt in `bron/lessen/en/32.md` t/m `35.md` met Engelse titels/doelen en identieke Tarifit-tokens voor strikte pariteit.
 - `plan/VRAGEN.md` aangevuld met spelling- en vertaalpunten uit blok 7 (`sekkaa`/`ssekkaa`, `nɣ`/`neɣ`, `nẓum`/`zum`, `yeŋwa`/`yeŋʷa`, `p24-01`, `p54-06`, `p54-10`) en tabel `Stand` bijgewerkt naar `blok 7/8 klaar`.
 
+## Revamp fase 5, blok 8 (2026-12-19)
+- Lessen 36–38 (`bron/lessen/36-dialogen.md` t/m `38-izran.md`) herschreven in gewone taal (hoofdstuk 18 van `bron/nieuw/grammatica.md`), met de bestaande weergaves `dialoog`, `leesregels` en `couplet` behouden.
+- Oude spelling en OCR-fouten in de uitleg hersteld (`ḏ wenni netta`, `Am neccin am waṭṭas n yewḏan mammec i ɛeqřeɣ`, `tuɣa xminni i ɣa ṛaḥeɣ aḏ ṭṭṣeɣ ḏeggʷ xxam`, `kkiɣ sadu wuaṯu ḥesḇeɣ ṯifray nnes`, `bismillah a neḇḏa, bismillah a nenṭeq`, `mařa ṯṛuḥeḏ Aliman aabbi waa ḏac-isemmeḥ`).
+- Per les 13 gerichte kernwoorden gekozen (inclusief `w0632` `ɣaa`, `w1928` `ɛafak` en `w1934` `ɛaweḏ`); les 37 is nu `status: af` (alle 38 lessen zijn `af` en vertaald naar het Engels).
+- Engelse versies aangemaakt in `bron/lessen/en/36.md` t/m `38.md` met Engelse titels/doelen en identieke Tarifit-tokens voor strikte pariteit.
+- `plan/VRAGEN.md` aangevuld met punten uit blok 8 (`nenṭeq`/`nḍeq`, `aṛebbi`/`aabbi`, `waṭṭas`/`aṭṭaṣ` en de splitsing les 37 vs. `lezen.html`) en tabel `Stand` bijgewerkt naar `klaar` (fase 5 compleet).
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

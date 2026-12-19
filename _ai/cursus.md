@@ -3305,7 +3305,7 @@ In `ḏeggʷ` en `zeggʷ` herken je de geronde lipklank ( `ʷ` ) uit les 34: de 
 
 *Blok 8 · Les 36 · af*
 
-Een heel gesprek volgen.
+Echte gesprekken in het Tarifit volgen en zelf oefenen.
 
 ---
 
@@ -3313,17 +3313,17 @@ boek p.169–174
 
 Uitleg: Hoofdstuk 18 (uitleg.html#h18)
 
-Alles wat je geleerd hebt, in echte gesprekken. Deze dialogen komen uit hoofdstuk 18 van het boek — dit is hoe mensen werkelijk met elkaar praten.
+Alles wat je geleerd hebt, komt hier samen in echte gesprekken. Deze dialogen komen uit hoofdstuk 18 van het boek — zo praten mensen werkelijk met elkaar.
 
 #### Waar je op kunt letten
 
-Terwijl je meeleest, herken je de bouwstenen uit de hele cursus terug: de begroetingen van les 01, het partikel `qa` uit les 09, de vraagwoorden van les 21, de ontkenning met `waa … ca` uit les 22. Een echt gesprek gebruikt alles tegelijk, en juist daarom is dit de beste oefening.
+Tijdens het lezen herken je de bouwstenen uit de hele cursus terug: de begroetingen uit les 01, het woordje `qa` uit les 09, de vraagwoorden uit les 21 en de ontkenning met `waa … ca` uit les 22. In een echt gesprek loopt alles door elkaar, en juist daarom is dit zo'n goede oefening.
 
-Let ook op de gespreksvulling die in geen enkele grammatica staat maar overal opduikt: `iwa` "nou…", `waxxa` "oké", `wah` "ja", en `d Wenni netta` — "dat is prima", het vaste afsluitertje voordat mensen afscheid nemen.
+Let ook op de korte stopwoordjes die je overal hoort: `iwa` ("nou…"), `waxxa` ("oké"), `wah` ("ja") en `ḏ wenni netta` ("dat is prima"), het vaste afsluitertje voordat mensen afscheid nemen.
 
 #### Zelf oefenen
 
-Lees eerst alleen de Tarifit-kolom en kijk hoe ver je komt. Dek daarna de Tarifit af en probeer vanuit het Nederlands terug te bouwen. De dialogen zijn kort genoeg om uit je hoofd te leren — en dat is precies wat je nodig hebt om je eerste echte gesprek te voeren.
+Lees eerst alleen het Tarifit en kijk hoe ver je komt. Dek daarna het Tarifit af en probeer de zin vanuit het Nederlands terug te bouwen. De dialogen zijn kort genoeg om hardop te oefenen — precies wat je nodig hebt voor je eerste echte gesprek.
 
 - familya maṛṛa mliḥ? — gaat het goed met je familie?
 
@@ -3467,88 +3467,25 @@ Lees eerst alleen de Tarifit-kolom en kijk hoe ver je komt. Dek daarna de Tarifi
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `aabbi` · God, de Heer · ook: `aṛṛebbi` · A1 · religie & leven-dood
-- `anẓaa` · regen · A1 · natuur & weer
-- `arristuran` · restaurant · mv: `arristuraniṯ` · A1 · eten & drinken
-- `atay` · thee · A1 · eten & drinken
-- `aɣṛum` · brood · A1 · eten & drinken
-- `aḇriḏ` · weg, pad · mv: `iḇriḏen` · A1 · vervoer & reizen
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `b-eslama` · tot ziens, doei · A1 · taal & school & communicatie
-- `b-ism-illah` · in de naam van God (voor het eten) · A1 · religie & leven-dood
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `cek` · jij (m) · ook: `cekk` · A1 · functiewoorden
-- `familya` · familie · A1 · familie & mensen
-- `Hulanḍa` · Nederland · A1 · plaats & richting & geografie
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-
-- `in-caɛ-eḷḷah` · als God het wil · A1 · religie & leven-dood
 - `iwa` · nou, goed · A1 · functiewoorden
-- `kuka` · cola · mv: `kukaṯ` · A1 · eten & drinken
-- `kuřci` · alles · ook: `kucci` · A1 · functiewoorden
-- `ljamiɛa` · universiteit · mv: `ljamiɛaṯ` · A1 · taal & school & communicatie
-- `lla` · nee · A1 · functiewoorden
-- `maca` · maar · ook: `walakin` · A1 · functiewoorden
-- `mamec` · hoe · ook: `mammec` · A1 · functiewoorden
-- `mani` · waar · A1 · functiewoorden
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-- `maǧa` · als · ook: `mařa` · A1 · functiewoorden
-- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
-- `mecḥař` · hoeveel · A1 · functiewoorden
-- `mliḥ` · goed · ook: `aṣebḥan / cen` · A1 · eigenschappen & kleuren
-- `n` · van · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `netta` · hij · A1 · functiewoorden
-- `niɣ` · of · A1 · functiewoorden
-- `uřa` · ook, ook niet (+ ḏ) · ook: `rented` · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `wah` · ja · A1 · functiewoorden
-- `waha` · alleen maar, gewoon · ook: `waḥḏi` · A1 · functiewoorden
-- `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
-- `zi` · van, uit, vanaf · ook: `zzi / zeg / zegg / zeggʷ / zzay-` · A1 · functiewoorden
-- `řexxu` · nu · A1 · tijd
-- `řeḥsaḇ` · rekening · mv: `řeḥsaḇaṯ` · A1 · handel & geld
-- `řmus` · mes · mv: `řemwas` · A1 · eten & drinken
-- `ɛafak` · alstublieft · A1 · taal & school & communicatie
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏa` · hier · ook: `ḏanita / ḏaniti` · A1 · plaats & richting & geografie
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `ḏin` · daar · ook: `ḏinni` · A1 · plaats & richting & geografie
-- `ṯaɣenjact` · lepel · mv: `ṯiɣenjayin` · A1 · eten & drinken
-- `ṯfuct` · zon · A1 · natuur & weer
-- `aṛṛebbi` · God, de Heer · A2 · religie & leven-dood
-- `cemm` · ruiken · A2 · lichaam
-- `i` · aan, voor · A2 · functiewoorden
-- `inu` · mijn · A2 · functiewoorden
-- `lakṣiḍa` · ongeluk · mv: `lakṣiḍaṯ` · A2 · overig
-- `lmakla` · eten · A2 · eten & drinken
-- `manis` · waarvandaan · A2 · functiewoorden
-- `siḏi` · meneer · A2 · samenleving & volken
-- `ssṭupp` · verkeerslicht · mv: `ssṭuppaṯ` · A2 · vervoer & reizen
-- `uca` · toen, dan · A2 · functiewoorden
 - `waxxa` · ook al; oké · A2 · functiewoorden
-- `zid` · ga door! · A2 · taal & school & communicatie
-- `řeḥmu` · hitte · A2 · natuur & weer
-- `ɛaweḏ` · vertellen · A2 · taal & school & communicatie
-- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
-- `ḷḷa` · God · ook: `ḷḷah / aḷḷah` · A2 · religie & leven-dood
-- `ṭṭumuḇin` · auto · mv: `ṭṭumuḇinaṯ` · A2 · vervoer & reizen
-- `ṯmazixt` · Berberse vrouw, Berbers (taal) · mv: `ṯimaziɣin` · A2 · samenleving & volken
+- `wah` · ja · A1 · functiewoorden
+- `mliḥ` · goed · ook: `aṣebḥan / cen` · A1 · eigenschappen & kleuren
+- `řexxu` · nu · A1 · tijd
 - `ccɣeř` · bezigheid · B1 · overig
-- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
-- `sna` · jaar · mv: `snin` · B1 · tijd
-- `ɛini` · waarschijnlijk · B1 · functiewoorden
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
-- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `ṯmazixt` · Berberse vrouw, Berbers (taal) · mv: `ṯimaziɣin` · A2 · samenleving & volken
+- `ssiweř` · praten, spreken · A1 · taal & school & communicatie
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ljamiɛa` · universiteit · mv: `ljamiɛaṯ` · A1 · taal & school & communicatie
+- `b-eslama` · tot ziens, doei · A1 · taal & school & communicatie
+- `ɛafak` · bedankt · ook: `cukran` · A1 · taal & school & communicatie
+- `mẓaa` · elkaar zien, afspreken · B1 · samenleving & volken
 
 ## Les 37 — Het sprookje
 
-*Blok 8 · Les 37 · concept concept*
+*Blok 8 · Les 37 · af*
 
-Een doorlopend verhaal lezen.
+Een doorlopend verhaal in het Tarifit lezen.
 
 ---
 
@@ -3556,31 +3493,31 @@ boek p.134–141
 
 Uitleg: Hoofdstuk 18 (uitleg.html#h18)
 
-Een doorlopend verhaal: een jeugdherinnering over hoe grootmoeder 's avonds sprookjes vertelde. Dit is echt, geschreven Tarifit — geen lesvoorbeelden meer, maar literatuur.
+Een doorlopend verhaal: een jeugdherinnering over hoe grootmoeder 's avonds verhalen vertelde, gevolgd door een sprookje. Dit is echt, geschreven Tarifit — geen korte losse voorbeeldzinnen meer, maar een doorlopende tekst.
 
 #### De openingszin ontleed
 
 Het verhaal begint zo:
 
-> `Am neccin am wattas n yewdan mammec i ɛeqreɣ` — "ik, zoals veel mensen, zoals ik het me herinner…"
+> `Am neccin am waṭṭas n yewḏan mammec i ɛeqřeɣ` — "ik, zoals veel mensen, zoals ik het me herinner…"
 
-Stuk voor stuk herken je wat je geleerd hebt:
+Stuk voor stuk herken je wat je eerder hebt geleerd:
 
 - `am` — "zoals", het voorzetsel uit les 24
-- `neccin` — "wij/ik", vrij voornaamwoord (les 03)
-- `wattas` — "veel" in de verbonden staat na `am` (les 13)
-- `n yewdan` — "van mensen", bezit met `n` (les 14)
-- `mammec` — "hoe", vraagwoord dat hier als voegwoord dienstdoet (les 21)
-- `i` — de relatiefmarker (les 30)
-- `ɛeqreɣ` — "ik herinner mij", vervoegd op `-eɣ` (les 06)
+- `neccin` — "wij/ik", los voornaamwoord (les 03)
+- `waṭṭas` — "veel" in de verbonden vorm na `am` (les 13)
+- `n yewḏan` — "van mensen", bezit met `n` (les 14)
+- `mammec` — "hoe", vraagwoord dat hier zinnen verbindt (les 21)
+- `i` — het verbindingswoordje uit les 30
+- `ɛeqřeɣ` — "ik herinner mij", met de ik-uitgang `-eɣ` (les 06)
 
-Zeven lessen in één regel van acht woorden. Zo dicht is natuurlijk Tarifit.
+Zeven lessen in één zin van acht woorden. Zo compact is natuurlijk Tarifit.
 
 #### Nog een patroon om op te letten
 
-In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer ging slapen" — zie je drie dingen tegelijk: `tuɣa` zet het geheel in het verleden (les 09), na het voegwoord `xminni` wordt `ad` netjes `ɣa` (les 26), en `deggwxxam` is een samengesmolten voorzetsel plus naamwoord (les 35).
+In `tuɣa xminni i ɣa ṛaḥeɣ aḏ ṭṭṣeɣ ḏeggʷ xxam` ("wanneer ik in de kamer ging slapen") zie je drie dingen tegelijk: `tuɣa` zet het verhaal in het verleden (les 09), na `xminni` verandert `aḏ` in `ɣa` (les 26), en `ḏeggʷ xxam` is een samengesmolten voorzetsel met zelfstandig naamwoord (les 35).
 
-> **Lees het als een verhaal** — probeer niet elk woord te ontleden. Lees een alinea door, pak de draad, en kijk pas daarna naar de details. Verhalen leren je taal op een andere manier dan tabellen dat doen.
+> **Lees het als een verhaal** — probeer niet elk woord los te ontleden. Lees eerst een stuk door voor de draad, en kijk pas daarna naar de details.
 
 - Am neccin am waṭṭas n yewḏan mammec i ɛeqřeɣ — ik, zoals veel mensen, zoals ik het me herinner,
 
@@ -3776,106 +3713,25 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `adu` · onder · ook: `sadu` · A1 · plaats & richting & geografie
-- `am` · als, zoals · A1 · functiewoorden
-- `aseymi` · baby · mv: `iseyman` · A1 · familie & mensen
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `cway` · een beetje · ook: `cwayt` · A1 · getallen & hoeveelheid
-- `ggua` · bijna · ook: `ɛṛahaṛ` · A1 · functiewoorden
-- `ict` · één (v) · ook: `icten` · A1 · getallen & hoeveelheid
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `kkaa` · opstaan · A1 · handelingen
-- `kuř` · elke · ook: `mkuř` · A1 · functiewoorden
-- `maca` · maar · ook: `walakin` · A1 · functiewoorden
-- `mamec` · hoe · ook: `mammec` · A1 · functiewoorden
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-
-- `maǧa` · als · ook: `mařa` · A1 · functiewoorden
-- `maṛṛa` · allemaal · ook: `mmaṛṛa` · A1 · functiewoorden
-- `mbeɛd` · later, daarna · A1 · tijd
-- `muhimm` · belangrijk · A1 · eigenschappen & kleuren
-- `n` · van · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `neccin` · wij · A1 · functiewoorden
-- `netta` · hij · A1 · functiewoorden
-- `nettaṯ` · zij (ev) · A1 · functiewoorden
-- `niɣ` · of · A1 · functiewoorden
-- `nnec` · jouw · ook: `nnem` · A1 · functiewoorden
-- `seḇɛa` · zeven · ook: `sḇeɛ` · A1 · getallen & hoeveelheid
-- `tesɛa` · negen · ook: `tsɛa / tseɛ` · A1 · getallen & hoeveelheid
-- `umi` · aan wie · A1 · functiewoorden
-- `uřa` · ook, ook niet (+ ḏ) · ook: `rented` · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `wah` · ja · A1 · functiewoorden
-- `x` · op · ook: `xef / xaf-` · A1 · functiewoorden
-- `xači` · tante (moederskant) · mv: `xwači` · A1 · familie & mensen
-- `yemma` · mijn moeder · mv: `ṯiyemmaṯin` · A1 · familie & mensen
-- `zi` · van, uit, vanaf · ook: `zzi / zeg / zegg / zeggʷ / zzay-` · A1 · functiewoorden
-- `ǧiřeṯ` · nacht · mv: `ǧyaři` · A1 · tijd
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏa` · hier · ook: `ḏanita / ḏaniti` · A1 · plaats & richting & geografie
-- `ḏeɣya` · snel · A1 · eigenschappen & kleuren
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `ḏin` · daar · ook: `ḏinni` · A1 · plaats & richting & geografie
-- `ḥenna` · oma · mv: `ṯiḥennaṯin` · A1 · familie & mensen
-- `ṣafi` · genoeg, klaar · A1 · taal & school & communicatie
-- `ṯamɣaaṯ` · vrouw · mv: `ṯimɣaṛin` · A1 · familie & mensen
-- `ṯiwecca` · morgen · A1 · tijd
-- `ṯwařa` · keer · ook: `muṛ` · mv: `ṯiwařaṯin` · A1 · tijd
-- `ṯřaṯa` · drie · ook: `ṯeřṯ` · A1 · getallen & hoeveelheid
-- `aan` · meel, bloem · A2 · eten & drinken
-- `ajeǧaḇ` · gewaad, djellaba · mv: `ijeǧaḇen` · A2 · kleding & sieraad
-- `amecnaw` · zoals · A2 · functiewoorden
-- `amen` · geloven · A2 · gevoel & denken
-- `ař` · tot · A2 · functiewoorden
-- `belli` · dat (voegwoord) · A2 · functiewoorden
-- `ddhen` · boter · A2 · eten & drinken
-- `i` · aan, voor · A2 · functiewoorden
-- `inu` · mijn · A2 · functiewoorden
-- `seḵsu` · couscous · ook: `seysu` · A2 · eten & drinken
-- `siḏi` · meneer · A2 · samenleving & volken
-- `uca` · toen, dan · A2 · functiewoorden
-- `waa-ssi` · ik weet het niet · A2 · taal & school & communicatie
-- `xemmi` · wanneer, als · ook: `xemminni / xmi / xminni` · A2 · functiewoorden
-- `xenni` · toen, dan · A2 · functiewoorden
-- `xyaa` · aha, goed · A2 · taal & school & communicatie
-- `řa` · ook · A2 · functiewoorden
-- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
-- `ḏiha` · daar · A2 · functiewoorden
-- `ḥama` · zodat, om te · ook: `ḥuma / ḥima` · A2 · functiewoorden
-- `mix` · waarop, waarvoor · B1 · functiewoorden
-- `mři` · als (onwerkelijk) · B1 · functiewoorden
-- `senni` · daarvandaan · ook: `ssenni` · B1 · functiewoorden
-- `tiři` · waarschijnlijk · B1 · functiewoorden
-- `řqebb` · capuchon · mv: `řeqbub` · B1 · kleding & sieraad
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ḇaḇ` · eigenaar · mv: `aṯ-ḇaḇ` · B1 · functiewoorden
-- `ṯiyuqit` · parel · ook: `ṯyaqut` · mv: `ṯiyaquṯin` · B1 · kleding & sieraad
-- `ṯɣuyyiṯ` · schreeuw · mv: `ṯiɣuyya` · B1 · taal & school & communicatie
 - `ṯḥajit` · verhaal, sprookje · mv: `ṯiḥuja` · B1 · taal & school & communicatie
-- `aḇarraḥ` · omroeper op de markt · mv: `iḇarraḥen` · B2 · handel & geld
-- `illa` · dat (voegwoord) · B2 · functiewoorden
-- `iwzan` · grof gemalen tarwe · B2 · eten & drinken
-- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
-- `qa` · (nu van belang), namelijk · B2 · functiewoorden
-- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
-- `zeɛma` · alsof, zogenaamd · B2 · functiewoorden
-- `řmudd` · graanmaat · B2 · landbouw & veeteelt & visserij
-- `řqendiř` · olielamp · mv: `řeqnadeř` · B2 · huis & huishouden
-- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
-- `ṯafṯič` · lont · mv: `ṯifṯiřin` · B2 · overig
-- `ṯamesɛect` · bedelares · mv: `ṯimesɛin` · B2 · samenleving & volken
-- `ṯiřeṭṭeṭṭ` · pink · mv: `ṯiřeḍwin` · B2 · lichaam
-- `ṯiḏaatt` · aar (graan) · mv: `ṯiḏrin` · B2 · landbouw & veeteelt & visserij
+- `ḥenna` · oma · mv: `ṯiḥennaṯin` · A1 · familie & mensen
+- `yemma` · mijn moeder · mv: `ṯiyemmaṯin` · A1 · familie & mensen
+- `axxam` · kamer · mv: `ixxamen` · A2 · huis & huishouden
+- `iḍeṣ` · slaap · A1 · lichaam
+- `ṭṭeṣ` · slapen · A1 · lichaam
+- `ssexsi` · doven, uitdoen · B1 · handelingen
+- `ssenta` · beginnen · A2 · handelingen
+- `sqaa` · stil zijn · A2 · eigenschappen & kleuren
+- `ɛaweḏ` · vertellen · A2 · taal & school & communicatie
+- `ssiggʷeḏ` · bang maken · B1 · gevoel & denken
+- `amẓiw` · reus, monster · mv: `amẓiwen` · A2 · religie & leven-dood
+- `ajeǧiḏ` · koning · mv: `ijeǧiḏen` · A2 · samenleving & volken
 
 ## Les 38 — Izran: Riffijnse liederen
 
 *Blok 8 · Les 38 · af*
 
-Coupletten lezen en herkennen.
+Korte Riffijnse liedregels (coupletten) lezen en herkennen.
 
 ---
 
@@ -3883,21 +3739,21 @@ boek p.164–168
 
 Uitleg: Hoofdstuk 18 (uitleg.html#h18)
 
-Izran zijn korte Riffijnse liederen — twee regels, gezongen bij bruiloften, tijdens het werk, of gewoon om je hart te luchten. Ze zijn eeuwenoud en tegelijk springlevend.
+Izran zijn korte Riffijnse liederen — twee regels per couplet, gezongen bij bruiloften, tijdens het werk of gewoon om je hart te luchten. Ze zijn eeuwenoud en tegelijk springlevend.
 
 #### Hoe een izri werkt
 
-Elk couplet bestaat uit twee regels die op elkaar rijmen of elkaar spiegelen. De taal is compact en beeldend: één regel schetst een beeld uit de natuur, de volgende slaat dat om naar een gevoel. Zo staat er in `kkiɣ sadu wuatu ḥesbeɣ ṯifray nnes` — "ik liep onder de vijgenboom door en telde zijn bladeren" — een beeld dat pas in de volgende regel zijn betekenis krijgt.
+Elk couplet bestaat uit twee regels die op elkaar rijmen of elkaar spiegelen. De taal is beeldend en kort: de eerste regel schetst vaak een beeld uit de natuur, de tweede koppelt dat aan een gevoel. Zo lees je `kkiɣ sadu wuaṯu ḥesḇeɣ ṯifray nnes` ("ik liep onder de vijgenboom door en telde zijn bladeren") — een beeld dat in de volgende regel zijn betekenis krijgt.
 
 #### De opening
 
-Veel izran beginnen met een aanroeping van God, precies zoals verhalen dat doen: `bismillah a nebda, bismillah a nenteq` — "in Gods naam zullen wij beginnen, in Gods naam zullen wij spreken".
+Veel izran beginnen met een aanroeping van God, net als verhalen: `bismillah a neḇḏa, bismillah a nenṭeq` ("in Gods naam zullen wij beginnen, in Gods naam zullen wij spreken").
 
 #### Terugkerende thema's
 
-Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok. `mařa truḥed Aliman qqbbi waa das-isemmeh` — "als je naar Duitsland gaat, moge de Heer je niet vergeven" — is geen vloek maar liefdesverdriet: emigratie is in het Rif een vertrouwd verdriet.
+Liefde, bruiloften en gemis staan centraal — vaak over iemand die naar Europa vertrok. `mařa ṯṛuḥeḏ Aliman aabbi waa ḏac-isemmeḥ` ("als je naar Duitsland gaat, moge de Heer je niet vergeven") is geen vloek maar liefdesverdriet: afscheid nemen is in het Rif een bekend thema.
 
-> **Poëzie speelt met de regels** — in liederen wordt de woordvolgorde vrijer en verdwijnen woordjes die in gewoon proza verplicht zijn. Verbaas je niet als een regel de grammatica uit deze cursus oprekt; dat hoort erbij.
+> **Poëzie speelt met de regels** — in liederen is de woordvolgorde vrijer en vallen woordjes weg die in gewone zinnen verplicht zijn. Verbaas je niet als een regel iets anders in elkaar zit dan in de eerdere lessen; dat hoort erbij.
 
 - bismillah a neḇḏa, bismillah a nenṭeq — in Gods naam zullen wij beginnen, in Gods naam zullen wij spreken,
 
@@ -3993,81 +3849,16 @@ Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok
 
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `aabbi` · God, de Heer · ook: `aṛṛebbi` · A1 · religie & leven-dood
-- `adu` · onder · ook: `sadu` · A1 · plaats & richting & geografie
-- `ak` · met (samen) · ook: `akeḏ / keḏ` · A1 · functiewoorden
-- `Aliman` · Duitsland, Duitser · A1 · plaats & richting & geografie
-- `am` · als, zoals · A1 · functiewoorden
-- `aɣaṛṛaḇu` · boot · ook: `fluka` · mv: `iɣaṛṛuḇa` · A1 · vervoer & reizen
-- `aḏ` · zullen, niet-gerealiseerd (voor ww.) · A1 · functiewoorden
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `ddat` · lichaam · A1 · lichaam
-- `iḍeṣ` · slaap · A1 · lichaam
-- `ktaa` · meer · A1 · functiewoorden
-- `lḥubb` · liefde · A1 · gevoel & denken
-- `mani` · waar · A1 · functiewoorden
-- `mayemmi` · waarom · A1 · functiewoorden
-
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-- `maǧa` · als · ook: `mařa` · A1 · functiewoorden
-- `n` · van · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `neccin` · wij · A1 · functiewoorden
-- `netta` · hij · A1 · functiewoorden
-- `niɣ` · of · A1 · functiewoorden
-- `nnec` · jouw · ook: `nnem` · A1 · functiewoorden
-- `učma` · zus · ook: `wečma` · mv: `issma` · A1 · familie & mensen
 - `uř` · hart · mv: `uřawen` · A1 · lichaam
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `walu` · niets · A1 · functiewoorden
-- `wi` · wie · A1 · functiewoorden
-- `yemma` · mijn moeder · mv: `ṯiyemmaṯin` · A1 · familie & mensen
-- `zi` · van, uit, vanaf · ook: `zzi / zeg / zegg / zeggʷ / zzay-` · A1 · functiewoorden
-- `řalla` · mevrouw, tante (vrouw van oom) · A1 · taal & school & communicatie
-- `řeḇḥaa` · zee · mv: `řeḇḥuṛaṯ` · A1 · natuur & weer
-- `ɛam` · jaar · ook: `aseggwas` · mv: `snin` · A1 · tijd
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ḏa` · hier · ook: `ḏanita / ḏaniti` · A1 · plaats & richting & geografie
-- `ḏi` · in · ook: `ḏeg / ḏegg / ḏeggʷ` · A1 · functiewoorden
-- `ṯaddaaṯ` · huis · mv: `ṯuḏrin` · A1 · huis & huishouden
-- `ammu` · zo, op deze manier · A2 · functiewoorden
-- `arriɣalu` · cadeau · mv: `arriɣaluṯ` · A2 · overig
-- `chaa` · maand (één maand) · ook: `cḥaṛ` · mv: `chuṛaṯ` · A2 · tijd
-- `i` · aan, voor · A2 · functiewoorden
-- `inu` · mijn · A2 · functiewoorden
-- `iwḏan` · mensen · A2 · familie & mensen
-- `iḇedd` · rechtop · A2 · plaats & richting & geografie
-- `muřay` · bruidegom · A2 · familie & mensen
-- `sennej` · boven · A2 · plaats & richting & geografie
-- `siḏi` · meneer · A2 · samenleving & volken
-- `sseɛḏ` · geluk · A2 · gevoel & denken
-- `uma` · broer · mv: `ayeṯma ~ awmaṯen` · A2 · familie & mensen
-- `zzin` · schoonheid · A2 · eigenschappen & kleuren
-- `řehna` · rust, kalmte · A2 · gevoel & denken
-- `řejḇuḇ` · zakken (meervoud van jjiḇ) · A2 · handelingen
-- `řeɛqeř` · verstand · mv: `řeɛquř ~ řeɛquřaṯ` · A2 · gevoel & denken
-- `řeɛḏu` · vijand · mv: `řeɛḏawaṯ` · A2 · samenleving & volken
-- `řqanun` · wet · ook: `sharia` · mv: `lqawanin` · A2 · samenleving & volken
-- `ɛaḏ` · nog, nog niet · A2 · functiewoorden
-- `ṃaṃi` · liefje · A2 · functiewoorden
-- `arifi` · Riffijn · mv: `irifiyen` · B1 · samenleving & volken
-- `kukayin` · cocaïne · B1 · samenleving & volken
+- `ru` · huilen · A1 · gevoel & denken
+- `ttu` · vergeten · A1 · gevoel & denken
 - `leɛziz` · geliefde · B1 · familie & mensen
 - `llif` · liefje · B1 · gevoel & denken
-- `Mřič` · Melilla · B1 · plaats & richting & geografie
-- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
-- `weḷḷah` · bij God! · B1 · religie & leven-dood
-- `řmaaṣa` · haven · mv: `řmaaṣaṯ` · B1 · vervoer & reizen
-- `řḇař` · gedachten, aandacht · B1 · gevoel & denken
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
-- `ṯalimaniyyet` · Duitse vrouw · B1 · samenleving & volken
-- `ṯaqedduḥt` · blik, plastic bak · mv: `ṯiqedduḥin` · B1 · huis & huishouden
+- `aabbi` · God, de Heer · ook: `aṛṛebbi` · A1 · religie & leven-dood
+- `smeḥ` · vergeven, excuseren · ook: `ɛfu` · B1 · gezondheid
+- `uaṯu` · vijgenboom · mv: `uaṯan` · B1 · natuur & weer
+- `ṯifaact` · blad · ook: `ṯawriqṯ / ṛciƔeḏ` · mv: `ṯifray` · A1 · taal & school & communicatie
+- `iṯri` · ster · mv: `iṯran` · A1 · natuur & weer
+- `aɣaṛṛaḇu` · boot · ook: `fluka` · mv: `iɣaṛṛuḇa` · A1 · vervoer & reizen
 - `ṯasřiṯ` · bruid · mv: `ṯisřaṯin` · B1 · familie & mensen
-- `ṯemẓi` · jeugd, kindertijd · B1 · tijd
-- `illa` · dat (voegwoord) · B2 · functiewoorden
-- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
-- `meskin` · arm, zielig (v: meskina) · vr: `meskina` · B2 · overig
-- `nehřa` · niet nodig · B2 · gevoel & denken
-- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
-- `ḇu` · ontkenning voor znw. (na ww.) · B2 · functiewoorden
+- `muřay` · bruidegom · A2 · familie & mensen
