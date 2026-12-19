@@ -44,7 +44,11 @@ VERDIEPING_KOP_RE = re.compile(r'^::: verdieping ".*"$')
 BACKTICK_RE = re.compile(r"`([^`]+)`")
 _TOKEN_RANDTEKENS = '.,;:!?()«»„“”"\'-…'
 
-WOORDENLIJST_HEADER = ["tarifit", "nl", "en", "cefr", "woordsoort", "thema", "tags"]
+WOORDENLIJST_HEADER = [
+    "tarifit", "nl", "en", "cefr", "woordsoort", "thema", "tags",
+    "andere_versies", "meervoud", "vrouwelijk", "id",
+]
+NIEUW_WOORDEN_CSV = REPO_ROOT / "bron" / "nieuw" / "woorden.csv"
 CEFR_DOMEIN = {"A1", "A2", "B1", "B2"}
 THEMA_DOMEIN = {
     "dieren", "eigenschappen & kleuren", "eten & drinken", "familie & mensen",
@@ -145,8 +149,21 @@ def check_grammatica(m: Manifest, ankers: set[str], fouten: Fouten) -> None:
 def woordenlijst_lemma_set(rows: list[dict]) -> set[str]:
     lemmas: set[str] = set()
     for r in rows:
-        for variant in r["tarifit"].split(" / "):
-            lemmas.add(variant.strip().lower())
+        for col in ("tarifit", "andere_versies", "meervoud", "vrouwelijk"):
+            val = r.get(col) or ""
+            for variant in re.split(r"\s*[/;~]\s*", val):
+                v = variant.strip().lower()
+                if v:
+                    lemmas.add(v)
+    # Overgang fase 2 -> fase 5: oude lesbestanden gebruiken soms nog spelling uit `oude_spelling`.
+    if NIEUW_WOORDEN_CSV.exists():
+        with NIEUW_WOORDEN_CSV.open(encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                val = r.get("oude_spelling") or ""
+                for variant in re.split(r"\s*[/;~]\s*", val):
+                    v = variant.strip().lower()
+                    if v:
+                        lemmas.add(v)
     return lemmas
 
 

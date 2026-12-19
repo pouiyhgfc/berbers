@@ -46,9 +46,12 @@ Naast `mamec teǧid?` hoor je drie korte vragen die allemaal ongeveer "alles goe
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `aṣebḥan / mliḥ / cen` · goed · A1 · eigenschappen & kleuren
-- `mamec` · Hoe · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `bi-xir` · goed (gaat het goed?) · A1 · taal & school & communicatie
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `la-bas` · gaat het goed? · A1 · taal & school & communicatie
+- `mamec` · hoe · A1 · functiewoorden
+- `mliḥ` · goed · A1 · eigenschappen & kleuren
 - `niɣ` · of · A1 · functiewoorden
 
 ## Les 02 — Klank & spelling I: klinkers, e, w/y
@@ -119,9 +122,9 @@ De w en y zijn de medeklinker-versies van u en i. Je ziet ze vaak aan het begin 
 
 #### Kernwoorden
 
-- `n` · van (bezit) · A1 · functiewoorden
-- `ayyaw` · kleinkind, kleinzoon · A2 · familie & mensen
-- `inu` · van mij · A2 · functiewoorden
+- `n` · van · A1 · functiewoorden
+- `ayyaw` · kleinzoon · A2 · familie & mensen
+- `inu` · mijn · A2 · functiewoorden
 - `iřes` · tong · A2 · lichaam
 
 ## Les 03 — Zeggen wie je bent
@@ -215,30 +218,31 @@ Volgt er geen naamwoord, dan vervalt het partikel: `wanita nnes` — "dit hier i
 #### Kernwoorden
 
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
-- `ad` · zullen · A1 · functiewoorden
-- `am` · zoals · A1 · functiewoorden
-- `baba` · Papa · A1 · familie & mensen
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
+- `am` · als, zoals · A1 · functiewoorden
+- `cek` · jij (m) · A1 · functiewoorden
+- `cem` · jij (v) · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `lmalik` · koning · A1 · samenleving & volken
 - `mani` · waar · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
 - `ttmenyaṯ` · geld · A1 · handel & geld
-- `wi` · wie? · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
 
+- `wi` · wie · A1 · functiewoorden
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 - `ḏin` · daar · A1 · plaats & richting & geografie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `aḏḇiḇ` · de arts · A2 · gezondheid
-- `iri` · hals, nek, zijn · A2 · lichaam
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `iri` · nek, hals · A2 · lichaam
 - `pintura` · verf · A2 · huis & huishouden
-- `ttumubin` · car · A2 · vervoer & reizen
-- `yegga` · Gedaan · A2 · handelingen
+- `yegga` · gedaan · A2 · handelingen
 - `arifi` · Riffijn · B1 · samenleving & volken
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
-- `i` · relatief-marker · B2 · functiewoorden
-- `iɣeyḏ` · het geitje · B2 · dieren
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
+- `iɣeyḏ` · geitenbok · B2 · dieren
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 04 — Klank & spelling II: de drie R's en ř
 
@@ -343,7 +347,7 @@ Diezelfde korte uitgangen bestaan ook bij werkwoorden: "hem", "het" en "hen" han
 
 #### Kernwoorden
 
-- `wi` · wie? · A1 · functiewoorden
+- `wi` · wie · A1 · functiewoorden
 
 ## Les 06 — De vervoeging: alle personen
 
@@ -415,7 +419,7 @@ In Nederlandse woordenboeken staat de infinitief ("zitten"); in Tarifit is de ba
 
 #### Kernwoorden
 
-- `qqim` · blijven, zitten · A1 · handelingen
+- `qqim` · zitten, blijven · A1 · handelingen
 
 ## Les 07 — Afgerond of bezig: perfectief & imperfectief
 
@@ -482,28 +486,31 @@ De imperfectief heeft vaak een eigen stamvorm (met verdubbeling of een t -voorvo
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `amenni` · zo, op die manier · A1 · functiewoorden
 - `aqzin` · hond · A1 · dieren
 - `ari` · schrijven · A1 · taal & school & communicatie
 - `asřem` · vis · A1 · dieren
-- `baba` · Papa · A1 · familie & mensen
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `mařa` · als · A1 · functiewoorden
-- `yeği` · dochter · A1 · familie & mensen
-- `řeḇḥaa` · zee, de oceaan · A1 · natuur & weer
-- `řxeḏmeṯ` · werk · A1 · werk & beroep & ambacht
+- `ict` · één (v) · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `mayen` · wat · A1 · functiewoorden
+- `maǧa` · als · A1 · functiewoorden
+- `uřa` · ook, ook niet (+ ḏ) · A1 · functiewoorden
+- `zi` · van, uit, vanaf · A1 · functiewoorden
+- `řeḇḥaa` · zee · A1 · natuur & weer
 
-- `iri` · hals, nek, zijn · A2 · lichaam
-- `aɣarraf` · de kruik · B1 · huis & huishouden
-- `jjenn` · geest, ǧinn · B1 · religie & leven-dood
+- `řxeḏmeṯ` · werk · A1 · werk & beroep & ambacht
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `iri` · nek, hals · A2 · lichaam
+- `nnhaa` · dag · A2 · tijd
+- `xemmi` · wanneer, als · A2 · functiewoorden
+- `jjenn` · geest, djinn · B1 · religie & leven-dood
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
-- `qaɛ` · Absoluut, totaal, geheel · B1 · functiewoorden
-- `i` · relatief-marker · B2 · functiewoorden
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `qaɛ` · helemaal · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 08 — Toekomst en wens: ad + aorist
 
@@ -568,21 +575,22 @@ Wil je een stelliger toekomst, gebruik dan `xa`: `xa d-yas ɛad` — "hij zal ze
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `gg` · doen, maken, lijken op · A1 · handelingen
-- `ifassen` · Handen · A1 · lichaam
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `ixef` · zelf (reflexief) · A1 · functiewoorden
-- `nnec / nnem` · Jouw · A1 · functiewoorden
-- `ssefṯ` · zaterdag · A1 · tijd
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `ixef` · zelf · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
+- `nnec` · jouw · A1 · functiewoorden
 - `umi` · aan wie · A1 · functiewoorden
-- `x` · op (~ xef ~ xaf-) · A1 · functiewoorden
+- `x` · op · A1 · functiewoorden
 - `ṯiwecca` · morgen · A1 · tijd
+- `d` · hierheen · A2 · functiewoorden
+- `xaḏ` · zeker zullen · A2 · functiewoorden
 - `řfaxaa` · houtskool · B1 · natuur & weer
 
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `yawm-lqiyyama` · Oordeelsdag · B2 · religie & leven-dood
 - `řḥenni` · henna · B2 · kleding & sieraad
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
 
 ## Les 09 — Nu en vroeger: qa en ṯuɣa
 
@@ -660,34 +668,28 @@ Twee kleine woorden die overal opduiken: `qa` maakt iets relevant voor nú, `tu�
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `ameddukeř` · vriend · A1 · familie & mensen
-- `azyen` · helft · A1 · getallen & hoeveelheid
-- `baba` · Papa · A1 · familie & mensen
-- `Hulanḏa` · Nederland · A1 · plaats & richting & geografie
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `mamec` · Hoe · A1 · functiewoorden
+- `azyen` · helft, half · A1 · getallen & hoeveelheid
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `mamec` · hoe · A1 · functiewoorden
 - `mani` · waar · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
+- `n` · van · A1 · functiewoorden
 - `neccin` · wij · A1 · functiewoorden
-- `uma` · Broer · A1 · familie & mensen
-
+- `waa` · niet (voor ww.) · A1 · functiewoorden
 - `xzaa` · kijken · A1 · lichaam
-- `ḇarra` · buiten · A1 · plaats & richting & geografie
-- `Ḍuru` · 0,5 dirham (munt) · A1 · getallen & hoeveelheid
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
+
 - `ṯnayen` · twee · A1 · getallen & hoeveelheid
-- `inu` · van mij · A2 · functiewoorden
-- `seksu` · Couscous · A2 · eten & drinken
-- `aaweř` · terugtrekken, vluchten · B1 · handelingen
-- `aɣarraf` · de kruik · B1 · huis & huishouden
+- `d` · hierheen · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `uma` · broer · A2 · familie & mensen
+- `aaweř` · vluchten · B1 · handelingen
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
-- `ttřam` · duisternis · B1 · natuur & weer
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `tuɣa` · verleden-partikel · B2 · functiewoorden
-- `zzman` · vroegere tijden, het verleden · B2 · tijd
-- `ṯamza` · ogress (vrouwelijk monster) · B2 · religie & leven-dood
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `zzman` · vroeger, verleden · B2 · tijd
 
 ## Les 10 — Kijk! Lijkt! Alsjeblieft: aqqa, tɣiř, aɣ
 
@@ -747,11 +749,13 @@ Bij het overhandigen van iets, ook altijd met meewerkend voorwerp: `aɣ-am` — 
 #### Kernwoorden
 
 - `necc` · ik · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
 - `řexxu` · nu · A1 · tijd
 - `ṯxaḏent` · ring · A1 · kleding & sieraad
-- `sseḥḥ` · waarheid · A2 · overig
+- `aqa` · kijk, hier is · A2 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
+- `ha` · kijk, hier is · A2 · functiewoorden
 - `yumayen` · twee dagen · B1 · tijd
-- `bu` · (ontkennend partikel), dus bvb hij kan geen tmazight · B2 · functiewoorden
 
 ## Les 11 — Mannelijk & vrouwelijk
 
@@ -810,14 +814,13 @@ De zinnen hieronder tonen het naamwoord in actie binnen de woordgroep — met be
 
 #### Kernwoorden
 
-- `ameqqṛan` · Groot · A1 · eigenschappen & kleuren
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `marra` · Iedereen · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
+- `ameqqṛan` · groot · A1 · eigenschappen & kleuren
+- `cway` · een beetje · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `n` · van · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
 - `ṯnayen` · twee · A1 · getallen & hoeveelheid
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
-- `paṭrun` · baas, manager · A2 · werk & beroep & ambacht
-- `aṛṛzeq` · (financieel) fortuin · B1 · handel & geld
 
 ## Les 12 — Meervoud
 
@@ -871,14 +874,13 @@ In de zinnen hieronder zie je meervouden in hun natuurlijke omgeving — binnen 
 
 #### Kernwoorden
 
-- `ameqqṛan` · Groot · A1 · eigenschappen & kleuren
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `marra` · Iedereen · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
+- `ameqqṛan` · groot · A1 · eigenschappen & kleuren
+- `cway` · een beetje · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `n` · van · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
 - `ṯnayen` · twee · A1 · getallen & hoeveelheid
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
-- `paṭrun` · baas, manager · A2 · werk & beroep & ambacht
-- `aṛṛzeq` · (financieel) fortuin · B1 · handel & geld
 
 ## Les 13 — De staat: vrij & verbonden
 
@@ -944,12 +946,12 @@ Na een voorzetsel ook verbonden: `baba-s n waayaz` — "de vader van de man"; `s
 #### Kernwoorden
 
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
-- `ameqqṛan` · Groot · A1 · eigenschappen & kleuren
-- `n` · van (bezit) · A1 · functiewoorden
-- `ḇarra` · buiten · A1 · plaats & richting & geografie
+- `ameqqṛan` · groot · A1 · eigenschappen & kleuren
+- `n` · van · A1 · functiewoorden
 - `ḇřa` · zonder · A1 · functiewoorden
 - `asemmam` · zuur · A2 · eten & drinken
-- `ayyaw` · kleinkind, kleinzoon · A2 · familie & mensen
+- `ayyaw` · kleinzoon · A2 · familie & mensen
+- `d` · hierheen · A2 · functiewoorden
 
 ## Les 14 — Bezit met n
 
@@ -1013,15 +1015,21 @@ De bezitsvormen na een naamwoord horen bij dezelfde familie: `inu` "van mij" (de
 #### Kernwoorden
 
 - `ameddukeř` · vriend · A1 · familie & mensen
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `n` · van (bezit) · A1 · functiewoorden
-- `xači` · tante (moederszijde) · A1 · familie & mensen
-- `řeḇḥaa` · zee, de oceaan · A1 · natuur & weer
-- `ɛenti` · de tante (vaderszijde) · A1 · familie & mensen
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cway` · een beetje · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `n` · van · A1 · functiewoorden
+- `pulisiyya` · politie · A1 · samenleving & volken
+- `xači` · tante (moederskant) · A1 · familie & mensen
+- `řeḇḥaa` · zee · A1 · natuur & weer
+- `ɛenti` · tante (vaderskant) · A1 · familie & mensen
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `imendi` · gerst, graan · B1 · landbouw & veeteelt & visserij
-- `i` · relatief-marker · B2 · functiewoorden
-- `lalla` · vrouw paternale oom; aanhef voor dame · B2 · familie & mensen
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+
+- `midden` · mensen (anderen) · A2 · familie & mensen
+- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `lalla` · tante (vrouw van oom), mevrouw · B2 · familie & mensen
 
 ## Les 15 — Deze & die
 
@@ -1059,12 +1067,12 @@ Aanwijzen kan ook met nadruk op de persoon — "ik zélf, hij zélf". Daarvoor h
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
-- `inu` · van mij · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
 - `insi` · egel · B1 · dieren
-- `nniṭ` · juist die (nadrukker) · B2 · functiewoorden
-- `tuɣa` · verleden-partikel · B2 · functiewoorden
+- `simant` · zelf · B1 · functiewoorden
+- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
 
 ## Les 16 — Bijvoeglijke naamwoorden
 
@@ -1128,15 +1136,15 @@ Veel eigenschappen drukt Tarifit uit als werkwoord + betrekkelijke bijzin: `quci
 
 #### Kernwoorden
 
-- `ameqqṛan` · Groot · A1 · eigenschappen & kleuren
-- `as` · komen · A1 · handelingen
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `jjdiḏ` · nieuw · A1 · eigenschappen & kleuren
-- `n` · van (bezit) · A1 · functiewoorden
-- `nneɣni` · ander · A1 · functiewoorden
+- `ameqqṛan` · groot · A1 · eigenschappen & kleuren
+- `as` · komen (met d hierheen: yus-d) · A1 · handelingen
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `n` · van · A1 · functiewoorden
+- `nneḍni` · ander · A1 · functiewoorden
 - `qama` · bed · A1 · huis & huishouden
 - `aɣyuř` · ezel · A2 · dieren
-- `ṯammuaṯ` · land, vloer · A2 · natuur & weer
+- `d` · hierheen · A2 · functiewoorden
+- `ṯammuaṯ` · land · A2 · natuur & weer
 
 ## Les 17 — Telwoorden 1–10 en ijjen
 
@@ -1214,19 +1222,23 @@ Vanaf twee komt `n` "van" (les 14) tussen telwoord en naamwoord, met het naamwoo
 
 - `aaḇɛa` · vier · A1 · getallen & hoeveelheid
 - `ameddukeř` · vriend · A1 · familie & mensen
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `n` · van (bezit) · A1 · functiewoorden
-- `xači` · tante (moederszijde) · A1 · familie & mensen
-- `řeḇḥaa` · zee, de oceaan · A1 · natuur & weer
-- `ɛenti` · de tante (vaderszijde) · A1 · familie & mensen
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cway` · een beetje · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `n` · van · A1 · functiewoorden
+- `pulisiyya` · politie · A1 · samenleving & volken
+- `xači` · tante (moederskant) · A1 · familie & mensen
+- `řeḇḥaa` · zee · A1 · natuur & weer
+- `ɛenti` · tante (vaderskant) · A1 · familie & mensen
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `sseǧum` · ladder · A2 · gereedschap & materiaal
-- `imendi` · gerst, graan · B1 · landbouw & veeteelt & visserij
-- `ɣaḇyuta` · de meeuw · B1 · dieren
-- `i` · relatief-marker · B2 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
 
-- `lalla` · vrouw paternale oom; aanhef voor dame · B2 · familie & mensen
-- `wiss` · rangtelwoord-vormer (~ uss) · B2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `midden` · mensen (anderen) · A2 · familie & mensen
+- `sseǧum` · ladder · A2 · gereedschap & materiaal
+- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `lalla` · tante (vrouw van oom), mevrouw · B2 · familie & mensen
+- `wiss` · -de (rangtelwoord) · B2 · functiewoorden
 
 ## Les 18 — Alles, veel, weinig, niets
 
@@ -1332,36 +1344,35 @@ Met een voornaamwoord erachter: `attas itsen` — "veel van hen", `ḏrus itsen`
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ameqqṛan` · Groot · A1 · eigenschappen & kleuren
-- `aneggaru` · het einde, laatste · A1 · tijd
-- `arruḏ` · kleren, kleding · A1 · kleding & sieraad
-- `attas` · vaak, voor lange tijd, veel, een hoop · A1 · tijd
-- `aɛecci` · middag · A1 · tijd
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `ameqqṛan` · groot · A1 · eigenschappen & kleuren
+- `aneggaa` · laatste · A1 · tijd
+- `aɛecci` · namiddag · A1 · tijd
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cway` · een beetje · A1 · getallen & hoeveelheid
 - `familya` · familie · A1 · familie & mensen
-- `ijjen` · één · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `kuř` · elke · A1 · functiewoorden
-- `mamec` · Hoe · A1 · functiewoorden
+- `mamec` · hoe · A1 · functiewoorden
 - `mani` · waar · A1 · functiewoorden
-- `marra` · Iedereen · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
 
-- `mařa` · als · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
-- `nnec / nnem` · Jouw · A1 · functiewoorden
-- `řebɛaḏ` · een paar · A1 · getallen & hoeveelheid
+- `maǧa` · als · A1 · functiewoorden
+- `n` · van · A1 · functiewoorden
+- `nnec` · jouw · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `waha` · alleen maar, gewoon · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
 - `řexxu` · nu · A1 · tijd
-- `ḇḏa` · beginnen, delen · A1 · handelingen
+- `ḇḏa` · beginnen · A1 · handelingen
 - `ḏrus` · weinig · A1 · getallen & hoeveelheid
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
-- `jmeɛ` · opruimen, verzamelen · A2 · huis & huishouden
-- `ɣaas / carreg / qqaas` · scheuren · A2 · handelingen
-- `arriš` · veren, pluimage · B1 · dieren
-- `qaɛ` · Absoluut, totaal, geheel · B1 · functiewoorden
-- `ṯaḥebbucṯ` · korrel, puistje, vlek · B1 · landbouw & veeteelt & visserij
-- `bu` · (ontkennend partikel), dus bvb hij kan geen tmazight · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `jmeɛ` · verzamelen · A2 · huis & huishouden
+- `mi` · toen, wanneer · B1 · functiewoorden
+- `qaɛ` · helemaal · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 19 — Volgorde: het werkwoord voorop
 
@@ -1422,22 +1433,22 @@ Uit les 03 ken je ze al: `d uma` "het is mijn broer", `necc ammu` "ik ben zo". O
 
 #### Kernwoorden
 
-- `ameḥḏaa` · leerling, student · A1 · taal & school & communicatie
-- `aṛṛebbi` · God, de Heer · A1 · religie & leven-dood
-- `baba` · Papa · A1 · familie & mensen
-- `n` · van (bezit) · A1 · functiewoorden
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
-- `nettaṯ` · zij · A1 · functiewoorden
-- `nneɣni` · ander · A1 · functiewoorden
+- `nettaṯ` · zij (ev) · A1 · functiewoorden
+- `nneḍni` · ander · A1 · functiewoorden
 - `ttmenyaṯ` · geld · A1 · handel & geld
-- `uma` · Broer · A1 · familie & mensen
-- `yemma` · Mama, Moeder · A1 · familie & mensen
+- `yemma` · mijn moeder · A1 · familie & mensen
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
+- `ammu` · zo, op deze manier · A2 · functiewoorden
+- `aṛṛebbi` · God, de Heer · A2 · religie & leven-dood
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
 
-- `inu` · van mij · A2 · functiewoorden
-- `i` · relatief-marker · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `uma` · broer · A2 · familie & mensen
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 20 — Iets vooraan zetten
 
@@ -1507,28 +1518,31 @@ Het omgekeerde kan ook — je zet het benadrukte deel juist achteraan, als naged
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
-- `aḥenjia` · Kind · A1 · familie & mensen
-- `ijjen` · één · A1 · getallen & hoeveelheid
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aḥenjia` · jongen · A1 · familie & mensen
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cek` · jij (m) · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `landris` · adres · A1 · huis & huishouden
-- `mařa` · als · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
+- `maǧa` · als · A1 · functiewoorden
 - `mucc` · kat · A1 · dieren
-- `n` · van (bezit) · A1 · functiewoorden
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
-- `nettaṯ` · zij · A1 · functiewoorden
-- `walu` · geen, niets · A1 · functiewoorden
 
-- `yemma` · Mama, Moeder · A1 · familie & mensen
-- `řeḇḏa` · Altijd · A1 · tijd
+- `nettaṯ` · zij (ev) · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `walu` · niets · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
+- `yemma` · mijn moeder · A1 · familie & mensen
+- `řeḇḏa` · altijd · A1 · tijd
 - `asemmam` · zuur · A2 · eten & drinken
-- `inu` · van mij · A2 · functiewoorden
-- `ɣaas / carreg / qqaas` · scheuren · A2 · handelingen
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
 - `hwa` · naar beneden gaan, afdalen · B1 · handelingen
-- `i` · relatief-marker · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `ṯaḥraymecṯ` · sluwheid · B2 · eigenschappen & kleuren
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 21 — Vragen stellen
 
@@ -1627,27 +1641,35 @@ Dezelfde woorden dienen als voegwoord in een indirecte vraag: `ad xzaaɣ ma a d-
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
-- `ad` · zullen · A1 · functiewoorden
-- `am` · zoals · A1 · functiewoorden
-- `aṣebḥan / mliḥ / cen` · goed · A1 · eigenschappen & kleuren
-- `mamec` · Hoe · A1 · functiewoorden
+- `am` · als, zoals · A1 · functiewoorden
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cek` · jij (m) · A1 · functiewoorden
+- `mamec` · hoe · A1 · functiewoorden
 - `man` · welke · A1 · functiewoorden
 - `mani` · waar · A1 · functiewoorden
 - `mayemmi` · waarom · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
 - `mecḥař` · hoeveel · A1 · functiewoorden
 - `meřmi` · wanneer · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
 
+- `mliḥ` · goed · A1 · eigenschappen & kleuren
+- `n` · van · A1 · functiewoorden
 - `ssuq` · markt · A1 · handel & geld
-- `wi` · wie? · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `wi` · wie · A1 · functiewoorden
+- `x` · op · A1 · functiewoorden
+- `zi` · van, uit, vanaf · A1 · functiewoorden
 - `ṯxaḏent` · ring · A1 · kleding & sieraad
-- `manis` · waar vandaan · A2 · functiewoorden
-- `yegga` · Gedaan · A2 · handelingen
-- `i` · relatief-marker · B2 · functiewoorden
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `manis` · waarvandaan · A2 · functiewoorden
+- `maɣar` · waarom · A2 · functiewoorden
+- `yegga` · gedaan · A2 · handelingen
+- `mi` · toen, wanneer · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
 
 ## Les 22 — Ontkenning
 
@@ -1752,33 +1774,36 @@ Voor het ontkennen van een zin zonder werkwoord (les 03) gebruik je `waaǧi`: `c
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `amenni` · zo, op die manier · A1 · functiewoorden
 - `aqzin` · hond · A1 · dieren
-- `arruḏ` · kleren, kleding · A1 · kleding & sieraad
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `n` · van (bezit) · A1 · functiewoorden
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cem` · jij (v) · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
-- `walu` · geen, niets · A1 · functiewoorden
-- `wi` · wie? · A1 · functiewoorden
-- `x` · op (~ xef ~ xaf-) · A1 · functiewoorden
-- `yemma` · Mama, Moeder · A1 · familie & mensen
+- `uřa` · ook, ook niet (+ ḏ) · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `walu` · niets · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
 
+- `wi` · wie · A1 · functiewoorden
+- `x` · op · A1 · functiewoorden
+- `yemma` · mijn moeder · A1 · familie & mensen
 - `řfaaq` · verschil · A1 · overig
 - `ɛemmaas` · nooit · A1 · tijd
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `řxaḏaa` · wens · A2 · gevoel & denken
-- `řḥeqq` · gelijk, recht · A2 · eigenschappen & kleuren
-- `ɣaas / carreg / qqaas` · scheuren · A2 · handelingen
-- `qaɛ` · Absoluut, totaal, geheel · B1 · functiewoorden
-- `ssiɣ / ceɛ` · aansteken · B1 · handelingen
-- `welleh` · bij God · B1 · religie & leven-dood
-- `bu` · (ontkennend partikel), dus bvb hij kan geen tmazight · B2 · functiewoorden
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `wiř` · verbods-partikel · B2 · functiewoorden
-- `ḥedd` · begrenzen, iemand · B2 · plaats & richting & geografie
+- `d` · hierheen · A2 · functiewoorden
+- `uca` · toen, dan · A2 · functiewoorden
+- `řḥeqq` · recht · A2 · eigenschappen & kleuren
+- `ɣia` · jaloers zijn · A2 · gevoel & denken
+- `cceɛ` · aansteken, aandoen · B1 · handelingen
+- `qaɛ` · helemaal · B1 · functiewoorden
+- `waaǧi` · is niet (geen ww.) · B1 · functiewoorden
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `wi` · niet! (verbod) · B2 · functiewoorden
+- `ḥedd` · beperken · B2 · plaats & richting & geografie
 
 ## Les 23 — Voorzetsels I: di, x, zi, ɣaa, s
 
@@ -1882,26 +1907,28 @@ Tarifit kent geen werkwoord "hebben". In plaats daarvan zeg je "bij X is Y", met
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `gg` · doen, maken, lijken op · A1 · handelingen
 - `ggw` · bakken · A1 · eten & drinken
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `n` · van (bezit) · A1 · functiewoorden
-- `nettaṯ` · zij · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `mayen` · wat · A1 · functiewoorden
+- `n` · van · A1 · functiewoorden
+- `nettaṯ` · zij (ev) · A1 · functiewoorden
 - `seḇɛa` · zeven · A1 · getallen & hoeveelheid
 - `ssuq` · markt · A1 · handel & geld
-- `x` · op (~ xef ~ xaf-) · A1 · functiewoorden
-- `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `ṯiɣiṯ` · slim · A1 · eigenschappen & kleuren
+- `x` · op · A1 · functiewoorden
+- `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 
-- `iri` · hals, nek, zijn · A2 · lichaam
-- `ɣaas / carreg / qqaas` · scheuren · A2 · handelingen
-- `aaḇiḇ` · de stiefzoon · B1 · familie & mensen
+- `ṯaddaaṯ` · huis · A1 · huis & huishouden
+- `ṯiɣiṯ` · wijsheid · A1 · eigenschappen & kleuren
+- `axxam` · kamer · A2 · huis & huishouden
+- `i` · aan, voor · A2 · functiewoorden
+- `iri` · nek, hals · A2 · lichaam
+- `nnhaa` · dag · A2 · tijd
+- `aaḇiḇ` · stiefzoon · B1 · familie & mensen
 - `řeḥria` · zijde · B1 · kleding & sieraad
-- `i` · relatief-marker · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
-- `ṯamza` · ogress (vrouwelijk monster) · B2 · religie & leven-dood
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
 
 ## Les 24 — Voorzetsels II: de rest & samengesteld
 
@@ -2026,29 +2053,31 @@ Voor preciezere plaatsbepalingen combineert Tarifit een naamwoord met `n` of `i`
 #### Kernwoorden
 
 - `adu` · onder · A1 · plaats & richting & geografie
-- `akeḏ / ak` · met (samen) · A1 · functiewoorden
-- `am` · zoals · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `mmi` · de zoon · A1 · familie & mensen
-- `n` · van (bezit) · A1 · functiewoorden
+- `ak` · met (samen) · A1 · functiewoorden
+- `am` · als, zoals · A1 · functiewoorden
+- `cek` · jij (m) · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `mmi` · zoon (mijn) · A1 · familie & mensen
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
+- `niṯni` · zij (mv, m) · A1 · functiewoorden
 - `ttaaf (i) / zzaṭ` · naast · A1 · plaats & richting & geografie
 - `umi` · aan wie · A1 · functiewoorden
-- `ḏa / ḏaniṯa` · hier · A1 · plaats & richting & geografie
-- `ḏin` · daar · A1 · plaats & richting & geografie
 
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `ḏin` · daar · A1 · plaats & richting & geografie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
 - `ṯameddiṯ` · avond · A1 · tijd
+- `amecnaw` · zoals · A2 · functiewoorden
 - `amesřem` · moslim · A2 · religie & leven-dood
-- `aɣirin` · daarheen · A2 · plaats & richting & geografie
-- `mbra` · Behalve · A2 · functiewoorden
-- `sennej` · Hierboven · A2 · plaats & richting & geografie
-- `swadday` · naar beneden, omlaag · A2 · plaats & richting & geografie
-- `ttumubin` · car · A2 · vervoer & reizen
-- `qaɛ` · Absoluut, totaal, geheel · B1 · functiewoorden
-- `i` · relatief-marker · B2 · functiewoorden
-- `uccen` · jakhals, de wolf · B2 · dieren
+- `aɣirin` · daarheen, daar · A2 · plaats & richting & geografie
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `sennej` · boven · A2 · plaats & richting & geografie
+- `swadday` · beneden · A2 · plaats & richting & geografie
+- `qaɛ` · helemaal · B1 · functiewoorden
+- `uccen` · jakhals · B2 · dieren
 
 ## Les 25 — Hem, haar, aan mij + richting-ḏ
 
@@ -2152,12 +2181,13 @@ In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het v
 
 #### Kernwoorden
 
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `mayen` · wat · A1 · functiewoorden
 - `ssuq` · markt · A1 · handel & geld
-- `wi` · wie? · A1 · functiewoorden
+- `wi` · wie · A1 · functiewoorden
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `i` · aan, voor · A2 · functiewoorden
 - `zzi` · melken · B1 · landbouw & veeteelt & visserij
-- `i` · relatief-marker · B2 · functiewoorden
 
 ## Les 26 — Wanneer clitica naar voren springen
 
@@ -2233,17 +2263,23 @@ Nadrukzinnen van het type "het is X die…" (les 31) lokken de sprong eveneens u
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
-- `baba` · Papa · A1 · familie & mensen
-- `mamec` · Hoe · A1 · functiewoorden
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `mamec` · hoe · A1 · functiewoorden
 - `mayemmi` · waarom · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `umi` · aan wie · A1 · functiewoorden
-- `wi` · wie? · A1 · functiewoorden
-- `qbeř` · accepteren · A2 · gevoel & denken
-- `i` · relatief-marker · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
+- `wi` · wie · A1 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+
+- `xemmi` · wanneer, als · A2 · functiewoorden
+- `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
+- `senni` · daarvandaan · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
 
 ## Les 27 — En, of, maar
 
@@ -2303,32 +2339,36 @@ Het werkt ook als dreigement of aansporing: `ḏebbaa xasent niɣ ad uyuaɣ necc
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `acemřař` · wit · A1 · eigenschappen & kleuren
-- `ad` · zullen · A1 · functiewoorden
-- `akeḏ / ak` · met (samen) · A1 · functiewoorden
-- `aɣrum` · brood · A1 · eten & drinken
-- `aṣebḥan / mliḥ / cen` · goed · A1 · eigenschappen & kleuren
+- `ak` · met (samen) · A1 · functiewoorden
 - `ggw` · bakken · A1 · eten & drinken
 - `lla` · nee · A1 · functiewoorden
-- `mmi` · de zoon · A1 · familie & mensen
-- `n` · van (bezit) · A1 · functiewoorden
+- `maca` · maar · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
+- `mliḥ` · goed · A1 · eigenschappen & kleuren
+- `mmi` · zoon (mijn) · A1 · familie & mensen
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `neccin` · wij · A1 · functiewoorden
 
 - `netta` · hij · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
 - `umi` · aan wie · A1 · functiewoorden
-- `inu` · van mij · A2 · functiewoorden
-- `manis` · waar vandaan · A2 · functiewoorden
-- `ɣaas / carreg / qqaas` · scheuren · A2 · handelingen
-- `ḏebbaa / ḥkem` · regelen, regeren · A2 · handelingen
-- `aaḇiḇ` · de stiefzoon · B1 · familie & mensen
-- `imendi` · gerst, graan · B1 · landbouw & veeteelt & visserij
-- `farina` · zacht graan · B2 · landbouw & veeteelt & visserij
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
+- `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ammu` · zo, op deze manier · A2 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `manis` · waarvandaan · A2 · functiewoorden
+- `aaḇiḇ` · stiefzoon · B1 · familie & mensen
+- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `seɛɛa` · echter · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `farina` · zachte tarwe · B2 · landbouw & veeteelt & visserij
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 28 — Als, wanneer, omdat
 
@@ -2422,35 +2462,39 @@ Merk op hoe vaak `ɣa` en `ad` opduiken in die bijzinnen — na een voegwoord ve
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
-- `attas` · vaak, voor lange tijd, veel, een hoop · A1 · tijd
-- `Hulanḏa` · Nederland · A1 · plaats & richting & geografie
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `lwaliḏin` · ouders · A1 · familie & mensen
-- `marra` · Iedereen · A1 · functiewoorden
-- `mařa` · als · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `maǧa` · als · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
-- `puřki / minzi / laxataa` · omdat · A1 · functiewoorden
-- `uma` · Broer · A1 · familie & mensen
-
+- `puřki` · omdat · A1 · functiewoorden
 - `umi` · aan wie · A1 · functiewoorden
-- `x` · op (~ xef ~ xaf-) · A1 · functiewoorden
-- `řeḇḏa` · Altijd · A1 · tijd
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `x` · op · A1 · functiewoorden
+- `řeḇḏa` · altijd · A1 · tijd
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
+
 - `amen` · geloven · A2 · gevoel & denken
-- `inu` · van mij · A2 · functiewoorden
-- `iri` · hals, nek, zijn · A2 · lichaam
-- `lmakla` · voedsel · A2 · eten & drinken
-- `qbeř` · accepteren · A2 · gevoel & denken
-- `waxxa` · hoewel, zelfs als, oké · A2 · functiewoorden
-- `ssiɣ / ceɛ` · aansteken · B1 · handelingen
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `iri` · nek, hals · A2 · lichaam
+- `jj` · laten, achterlaten · A2 · handelingen
+- `lmakla` · eten · A2 · eten & drinken
+- `uca` · toen, dan · A2 · functiewoorden
+- `uma` · broer · A2 · familie & mensen
+- `waxxa` · ook al; oké · A2 · functiewoorden
+- `xemmi` · wanneer, als · A2 · functiewoorden
+- `ḥama` · zodat, om te · A2 · functiewoorden
+- `cceɛ` · aansteken, aandoen · B1 · handelingen
+- `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
 - `řfaxaa` · houtskool · B1 · natuur & weer
-- `i` · relatief-marker · B2 · functiewoorden
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `tuɣa` · verleden-partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
+- `Nunja` · Nunja (naam) · B2 · overig
+- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `zeggʷami` · sinds, vanaf dat · B2 · tijd
 
 ## Les 29 — Willen, kunnen, beginnen
 
@@ -2514,17 +2558,18 @@ Bij twijfel neemt `ma` het over (zie ook les 21): `waa ssineɣ ma yus-d` — "ik
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `lla` · nee · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
-- `walu` · geen, niets · A1 · functiewoorden
-- `aḏḇiḇ` · de arts · A2 · gezondheid
-- `waa-ssi` · ik weet niet · A2 · taal & school & communicatie
-- `lmuhimm` · in elk geval · B1 · functiewoorden
-- `qaɛ` · Absoluut, totaal, geheel · B1 · functiewoorden
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `walu` · niets · A1 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
+- `waa-ssi` · ik weet het niet · A2 · taal & school & communicatie
+- `lmuhimm` · hoe dan ook · B1 · functiewoorden
+- `qaɛ` · helemaal · B1 · functiewoorden
+- `illa` · dat (voegwoord) · B2 · functiewoorden
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 30 — Betrekkelijke bijzinnen
 
@@ -2610,30 +2655,30 @@ Zie ook hoe de voornaamwoorden in `dayi-yewca` en `das-yewsin` vóór het werkwo
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `aayaz` · man, echtgenoot · A1 · familie & mensen
-- `ad` · zullen · A1 · functiewoorden
 - `ameddukeř` · vriend · A1 · familie & mensen
 - `aysum` · vlees · A1 · eten & drinken
-- `baba` · Papa · A1 · familie & mensen
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `marra` · Iedereen · A1 · functiewoorden
-- `missa / ṭabṛa` · tafel · A1 · huis & huishouden
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `missa` · tafel · A1 · huis & huishouden
 - `ttmenyaṯ` · geld · A1 · handel & geld
 - `umi` · aan wie · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
+- `x` · op · A1 · functiewoorden
 
-- `x` · op (~ xef ~ xaf-) · A1 · functiewoorden
-- `řeḇḏa` · Altijd · A1 · tijd
+- `řeḇḏa` · altijd · A1 · tijd
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 - `ḏin` · daar · A1 · plaats & richting & geografie
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `inu` · van mij · A2 · functiewoorden
-- `ɛaweḏ` · Herhalen, vertellen, navertellen · A2 · taal & school & communicatie
-- `řeḥrua` · specerijen (alleen mv.) · B1 · eten & drinken
-- `ṯiggesṯ` · tatoeage · B1 · lichaam
-- `i` · relatief-marker · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `sseyyed` · meneer, heilige · A2 · samenleving & volken
+- `ɛaweḏ` · vertellen · A2 · taal & school & communicatie
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
 
 ## Les 31 — Het is X die…
 
@@ -2699,16 +2744,20 @@ De twee lijken op elkaar, maar in een vraag vervalt zowel de `d` als de `i`. Ver
 #### Kernwoorden
 
 - `amenni` · zo, op die manier · A1 · functiewoorden
+- `cek` · jij (m) · A1 · functiewoorden
 - `lmalik` · koning · A1 · samenleving & volken
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
-- `řqaḏi` · de rechter · A2 · samenleving & volken
-- `imendi` · gerst, graan · B1 · landbouw & veeteelt & visserij
-- `bu` · (ontkennend partikel), dus bvb hij kan geen tmazight · B2 · functiewoorden
-- `i` · relatief-marker · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `tuɣa` · verleden-partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `ammu` · zo, op deze manier · A2 · functiewoorden
+- `cemm` · ruiken · A2 · lichaam
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `imendi` · gerst · B1 · landbouw & veeteelt & visserij
+- `waaǧi` · is niet (geen ww.) · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
 
 ## Les 32 — Causatief ss-
 
@@ -2786,21 +2835,20 @@ Zelfde werkwoordsvorm, maar de verbonden staat maakt van de kruik het onderwerp 
 
 #### Kernwoorden
 
-- `aman` · Water · A1 · eten & drinken
-- `azzeř` · rennen, stromen · A1 · handelingen
+- `aman` · water (mv.) · A1 · eten & drinken
+- `azzeř` · rennen · A1 · handelingen
 - `cc` · eten · A1 · eten & drinken
 - `kkaa` · opstaan · A1 · handelingen
-- `ssiaḏ / sird` · wassen, kleden · A1 · huis & huishouden
-- `aḏef` · binnengaan, binnenkomen · A2 · handelingen
-- `ffeɣ` · uitgaan, Buitengaan · A2 · handelingen
-- `iaḏ` · aantrekken · A2 · kleding & sieraad
-- `ggenfa` · genezen, beter worden · B1 · gezondheid
-- `ssecc` · voeren, te eten geven · B1 · landbouw & veeteelt & visserij
-- `ssidef` · binnenlaten, naar binnen brengen · B1 · handelingen
-- `aqbuc` · kruik voor water · B2 · huis & huishouden
+- `ssiaḏ` · wassen · A1 · huis & huishouden
+- `aḏef` · binnengaan · A2 · handelingen
+- `ffeɣ` · uitgaan, naar buiten gaan · A2 · handelingen
+- `i` · aan, voor · A2 · functiewoorden
+- `ssufeɣ` · naar buiten brengen, uitlaten · A2 · handelingen
+- `ggenfa` · genezen · B1 · gezondheid
+- `sgenfa` · beter maken, genezen · B1 · gezondheid
+- `ssecc` · voeden, te eten geven · B1 · landbouw & veeteelt & visserij
 
-- `i` · relatief-marker · B2 · functiewoorden
-- `ssizzeř` · doen rennen · B2 · handelingen
+- `ssizzeř` · laten rennen · B2 · handelingen
 
 ## Les 33 — mm- en twa-
 
@@ -2912,36 +2960,32 @@ De voorvoegsels laten zich combineren: `azzeř` "rennen" → `ssizzeř` "laten r
 
 #### Kernwoorden
 
-- `aazem` · openen · A1 · handelingen
 - `ayawya` · elkaar · A1 · functiewoorden
-- `azzeř` · rennen, stromen · A1 · handelingen
-- `aḏes` · dichtbij · A1 · plaats & richting & geografie
+- `azzeř` · rennen · A1 · handelingen
+- `aḏes` · dichtbij zijn · A1 · plaats & richting & geografie
 - `cc` · eten · A1 · eten & drinken
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `ixef` · zelf (reflexief) · A1 · functiewoorden
-- `mseřqa` · ontmoeten · A1 · samenleving & volken
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `ixef` · zelf · A1 · functiewoorden
+- `mseřqa` · elkaar ontmoeten · A1 · samenleving & volken
 - `řaɣa` · roepen · A1 · taal & school & communicatie
 - `aani` · toevoegen · A2 · handelingen
-- `ffaa` · verbergen · A2 · handelingen
-- `iyyaa` · veld · A2 · landbouw & veeteelt & visserij
+- `d` · hierheen · A2 · functiewoorden
+- `ffaa` · verstoppen · A2 · handelingen
+- `iyyaa` · veld, akker · A2 · landbouw & veeteelt & visserij
 
+- `mneɣ` · vechten, (elkaar) doden · A2 · samenleving & volken
 - `neɣ` · doden · A2 · samenleving & volken
-- `wweṯ` · slaan of raken · A2 · handelingen
-- `ḏfes` · (op)vouwen · A2 · handelingen
+- `wweṯ` · slaan, raken · A2 · handelingen
 - `ẓẓu` · planten · A2 · landbouw & veeteelt & visserij
-- `mmaani` · toegevoegd worden · B2 · handelingen
+- `mmaani` · toenemen · B2 · handelingen
 - `mmenḍaa` · weggegooid worden · B2 · handelingen
 - `mřaɣa` · elkaar roepen · B2 · taal & school & communicatie
-- `mřaḏas` · naderen tot elkaar · B2 · handelingen
+- `mřaḏas` · elkaar naderen · B2 · handelingen
 - `mřewṯa` · elkaar slaan · B2 · handelingen
 - `nneḍfes` · gevouwen worden · B2 · handelingen
 - `nnuaẓem` · geopend worden · B2 · handelingen
-- `ssemneɣ` · doen vechten · B2 · handelingen
-- `ssizzeř` · doen rennen · B2 · handelingen
-- `ṛqa` · tegen iets aanlopen, spontaan ontmoeten · B2 · handelingen
-- `ṯwacc` · gegeten worden · B2 · eten & drinken
-- `ṯwasizzeř` · gemaakt worden te rennen · B2 · handelingen
-- `ṯwazzu` · geplant worden · B2 · landbouw & veeteelt & visserij
+- `ssemneɣ` · laten vechten · B2 · handelingen
+- `ssizzeř` · laten rennen · B2 · handelingen
 
 ## Les 34 — Keelklanken & emfatische medeklinkers
 
@@ -3029,11 +3073,11 @@ Dat lipronden ontstaat vaak uit een samensmelting met een naburig woord — `gwa
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `n` · van (bezit) · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `n` · van · A1 · functiewoorden
 - `uyua` · lopen · A1 · handelingen
-- `ndeh / gewweḏ` · leiden · A2 · handelingen
+- `gewweḏ` · leiden · B1 · handelingen
 
 ## Les 35 — Verdubbeling & versmelting
 
@@ -3125,10 +3169,10 @@ Zie je in die laatste twee de lipronding uit les 34 terugkomen? De u en w van he
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
 - `ifri` · grot · B1 · natuur & weer
 - `zzi` · melken · B1 · landbouw & veeteelt & visserij
 
@@ -3298,61 +3342,64 @@ Lees eerst alleen de Tarifit-kolom en kijk hoe ver je komt. Dek daarna de Tarifi
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
-- `anzaa` · regen · A1 · natuur & weer
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aabbi` · God, de Heer · A1 · religie & leven-dood
 - `arristuran` · restaurant · A1 · eten & drinken
 - `atay` · thee · A1 · eten & drinken
-- `attas` · vaak, voor lange tijd, veel, een hoop · A1 · tijd
-- `aɣrum` · brood · A1 · eten & drinken
 - `aḇriḏ` · weg, pad · A1 · vervoer & reizen
-- `aṛṛebbi` · God, de Heer · A1 · religie & leven-dood
-- `aṣebḥan / mliḥ / cen` · goed · A1 · eigenschappen & kleuren
+- `b-eslama` · tot ziens, doei · A1 · taal & school & communicatie
+- `b-ism-illah` · in de naam van God (voor het eten) · A1 · religie & leven-dood
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cek` · jij (m) · A1 · functiewoorden
 - `familya` · familie · A1 · familie & mensen
-- `fuřcita` · vork · A1 · eten & drinken
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
+- `iwa` · nou, goed · A1 · functiewoorden
 
-- `Hulanḏa` · Nederland · A1 · plaats & richting & geografie
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
-- `iwa` · Dus, wel! (uitroep) · A1 · functiewoorden
-- `iḏennaḏ` · gisteren · A1 · tijd
-- `kuka` · Coca-Cola, frisdrank · A1 · eten & drinken
-- `kuřci` · Alles · A1 · functiewoorden
+- `kuka` · cola · A1 · eten & drinken
+- `kuřci` · alles · A1 · functiewoorden
+- `ljamiɛa` · universiteit · A1 · taal & school & communicatie
 - `lla` · nee · A1 · functiewoorden
-- `mamec` · Hoe · A1 · functiewoorden
+- `maca` · maar · A1 · functiewoorden
+- `mamec` · hoe · A1 · functiewoorden
 - `mani` · waar · A1 · functiewoorden
-- `marra` · Iedereen · A1 · functiewoorden
-- `mařa` · als · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
+- `maǧa` · als · A1 · functiewoorden
 - `mecḥař` · hoeveel · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
+- `mliḥ` · goed · A1 · eigenschappen & kleuren
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
+- `uřa` · ook, ook niet (+ ḏ) · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
 - `wah` · ja · A1 · functiewoorden
+- `waha` · alleen maar, gewoon · A1 · functiewoorden
+- `wenni` · dat, deze · A1 · functiewoorden
+- `zi` · van, uit, vanaf · A1 · functiewoorden
 - `řexxu` · nu · A1 · tijd
-- `řeḥsaḇ` · rekening, telling · A1 · handel & geld
+- `řeḥsaḇ` · rekening · A1 · handel & geld
 - `řmus` · mes · A1 · eten & drinken
-- `ɛafak` · Alstublieft · A1 · taal & school & communicatie
-- `ḏa / ḏaniṯa` · hier · A1 · plaats & richting & geografie
+- `ɛafak` · alstublieft · A1 · taal & school & communicatie
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
 - `ḏin` · daar · A1 · plaats & richting & geografie
-- `ṯaɣenjacṯ` · lepel · A1 · eten & drinken
-- `ṯfucṯ` · Zon · A1 · natuur & weer
-- `inu` · van mij · A2 · functiewoorden
-- `laksiḏa` · Ongeluk · A2 · overig
-- `lmakla` · voedsel · A2 · eten & drinken
-- `manis` · waar vandaan · A2 · functiewoorden
-- `siḏi` · de heer, meester, majesteit · A2 · samenleving & volken
-- `ttumubin` · car · A2 · vervoer & reizen
-- `waxxa` · hoewel, zelfs als, oké · A2 · functiewoorden
-- `zid` · ga door! (uitroep) · A2 · taal & school & communicatie
-- `řeḥmu` · warmte · A2 · natuur & weer
-- `ɛaweḏ` · Herhalen, vertellen, navertellen · A2 · taal & school & communicatie
-- `ṣṣṭupp` · verkeerslicht · A2 · vervoer & reizen
-- `ccɣeṛ` · Bezigheid · B1 · overig
-- `i` · relatief-marker · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `tuɣa` · verleden-partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `aṛṛebbi` · God, de Heer · A2 · religie & leven-dood
+- `cemm` · ruiken · A2 · lichaam
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `lmakla` · eten · A2 · eten & drinken
+- `manis` · waarvandaan · A2 · functiewoorden
+- `siḏi` · meneer · A2 · samenleving & volken
+- `uca` · toen, dan · A2 · functiewoorden
+- `waxxa` · ook al; oké · A2 · functiewoorden
+- `zid` · ga door! · A2 · taal & school & communicatie
+- `řeḥmu` · hitte · A2 · natuur & weer
+- `ɛaweḏ` · vertellen · A2 · taal & school & communicatie
+- `sna` · jaar · B1 · tijd
+- `ɛini` · waarschijnlijk · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
 
 ## Les 37 — Het sprookje
 
@@ -3586,67 +3633,72 @@ In `tuɣa xminni i ɣa raheɣ ad ttseɣ deggwxxam` — "wanneer ik in de kamer g
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
 - `adu` · onder · A1 · plaats & richting & geografie
-- `am` · zoals · A1 · functiewoorden
+- `am` · als, zoals · A1 · functiewoorden
 - `aseymi` · baby · A1 · familie & mensen
-- `attas` · vaak, voor lange tijd, veel, een hoop · A1 · tijd
-- `cway` · een beetje (~ cwayṯ) · A1 · getallen & hoeveelheid
-- `i / ɣaa` · Aan (Naar) · A1 · functiewoorden
-- `ijjen` · één · A1 · getallen & hoeveelheid
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
+- `cway` · een beetje · A1 · getallen & hoeveelheid
+- `ggua` · bijna · A1 · functiewoorden
+- `ict` · één (v) · A1 · getallen & hoeveelheid
+- `ijjen` · één (m) · A1 · getallen & hoeveelheid
 - `kkaa` · opstaan · A1 · handelingen
 - `kuř` · elke · A1 · functiewoorden
-- `mamec` · Hoe · A1 · functiewoorden
+- `maca` · maar · A1 · functiewoorden
 
-- `marra` · Iedereen · A1 · functiewoorden
-- `mařa` · als · A1 · functiewoorden
-- `muhimm` · Belangrijk · A1 · eigenschappen & kleuren
-- `n` · van (bezit) · A1 · functiewoorden
+- `mamec` · hoe · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
+- `maǧa` · als · A1 · functiewoorden
+- `mbeɛd` · later, daarna · A1 · tijd
+- `muhimm` · belangrijk · A1 · eigenschappen & kleuren
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `neccin` · wij · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
-- `nettaṯ` · zij · A1 · functiewoorden
+- `nettaṯ` · zij (ev) · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
-- `ruḥ` · gaan · A1 · handelingen
 - `seḇɛa` · zeven · A1 · getallen & hoeveelheid
 - `umi` · aan wie · A1 · functiewoorden
+- `uřa` · ook, ook niet (+ ḏ) · A1 · functiewoorden
+- `waa` · niet (voor ww.) · A1 · functiewoorden
 - `wah` · ja · A1 · functiewoorden
-- `x` · op (~ xef ~ xaf-) · A1 · functiewoorden
-- `xači` · tante (moederszijde) · A1 · familie & mensen
-- `yemma` · Mama, Moeder · A1 · familie & mensen
-- `ɛṛahaṛ / ggua` · bijna · A1 · functiewoorden
-- `ḏeɣya` · snel, binnenkort · A1 · eigenschappen & kleuren
-- `ḥenna` · Grootmoeder · A1 · familie & mensen
+- `x` · op · A1 · functiewoorden
+- `xači` · tante (moederskant) · A1 · familie & mensen
+- `yemma` · mijn moeder · A1 · familie & mensen
+- `zi` · van, uit, vanaf · A1 · functiewoorden
+- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ḏeɣya` · snel · A1 · eigenschappen & kleuren
+- `ḥenna` · oma · A1 · familie & mensen
 - `ṯiwecca` · morgen · A1 · tijd
-- `ṯwaṛa / muṛ` · Keer · A1 · tijd
 - `ṯřaṯa` · drie · A1 · getallen & hoeveelheid
-- `aan` · meel · A2 · eten & drinken
+- `aan` · meel, bloem · A2 · eten & drinken
+- `amecnaw` · zoals · A2 · functiewoorden
 - `amen` · geloven · A2 · gevoel & denken
-- `ddiseṭ` · zwangerschap · A2 · familie & mensen
-- `inu` · van mij · A2 · functiewoorden
-- `seksu` · Couscous · A2 · eten & drinken
-- `siḏi` · de heer, meester, majesteit · A2 · samenleving & volken
-- `waa-ssi` · ik weet niet · A2 · taal & school & communicatie
-- `ɣaas / carreg / qqaas` · scheuren · A2 · handelingen
+- `belli` · dat (voegwoord) · A2 · functiewoorden
+- `d` · hierheen · A2 · functiewoorden
+- `ddhen` · boter · A2 · eten & drinken
+- `i` · aan, voor · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `seḵsu` · couscous · A2 · eten & drinken
+- `siḏi` · meneer · A2 · samenleving & volken
+- `uca` · toen, dan · A2 · functiewoorden
+- `waa-ssi` · ik weet het niet · A2 · taal & school & communicatie
+- `xemmi` · wanneer, als · A2 · functiewoorden
+- `xenni` · toen, dan · A2 · functiewoorden
+- `xyaa` · aha, goed · A2 · taal & school & communicatie
+- `ḥama` · zodat, om te · A2 · functiewoorden
 - `ṯiři` · schaduw · A2 · natuur & weer
-- `ṛqebb` · kap (van ǧellaba) · B1 · kleding & sieraad
-- `ṯanexxač` · stro · B1 · landbouw & veeteelt & visserij
-- `ṯiyuqiṯ` · parel · B1 · kleding & sieraad
-- `abarraḥ` · marktomroeper · B2 · handel & geld
-- `i` · relatief-marker · B2 · functiewoorden
-- `iwzan` · ruw gemalen tarwe · B2 · eten & drinken
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `qa` · huidige relevantie partikel · B2 · functiewoorden
-- `tuɣa` · verleden-partikel · B2 · functiewoorden
-- `zeɛma` · als het ware, zogezegd · B2 · functiewoorden
-- `řmuḏḏ` · graanmaat · B2 · landbouw & veeteelt & visserij
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
-- `ṯaftic` · wiek (van olielamp) · B2 · overig
-- `ṯameṣɛecṯ` · vrouwelijke bedelaar · B2 · samenleving & volken
-- `ṯiwzaṭin` · onrijpe tarwe (alleen mv.) · B2 · landbouw & veeteelt & visserij
-- `ṯiḏaatṯ` · korenaar, korrel · B2 · landbouw & veeteelt & visserij
-- `ṯrist` · schapenwol · B2 · landbouw & veeteelt & visserij
+- `mix` · waarop, waarvoor · B1 · functiewoorden
+- `senni` · daarvandaan · B1 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ṯanexxač` · kaf (graan) · B1 · landbouw & veeteelt & visserij
+- `illa` · dat (voegwoord) · B2 · functiewoorden
+- `iwzan` · grof gemalen tarwe · B2 · eten & drinken
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
+- `qa` · (nu van belang), namelijk · B2 · functiewoorden
+- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden
+- `zeɛma` · alsof, zogenaamd · B2 · functiewoorden
+- `ṯrist` · schapenvacht · B2 · landbouw & veeteelt & visserij
 
 ## Les 38 — Izran: Riffijnse liederen
 
@@ -3770,59 +3822,60 @@ Liefde en gemis voeren de boventoon — vaak over iemand die naar Europa vertrok
 
 #### Kernwoorden
 
-- `a / wa / waḏ` · Deze · A1 · functiewoorden
-- `ad` · zullen · A1 · functiewoorden
-- `akeḏ / ak` · met (samen) · A1 · functiewoorden
+- `a` · deze, dit (achter znw.) · A1 · functiewoorden
+- `aabbi` · God, de Heer · A1 · religie & leven-dood
+- `adu` · onder · A1 · plaats & richting & geografie
+- `ak` · met (samen) · A1 · functiewoorden
 - `Aliman` · Duitsland, Duitser · A1 · plaats & richting & geografie
-- `am` · zoals · A1 · functiewoorden
+- `am` · als, zoals · A1 · functiewoorden
+- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
 - `ddat` · lichaam · A1 · lichaam
-- `fluka / ayaṛṛabu` · boot · A1 · vervoer & reizen
-- `iwḏan` · mensen, het volk · A1 · familie & mensen
-- `iḍes` · slaap · A1 · lichaam
-- `kṯaa` · meer · A1 · functiewoorden
 - `lḥubb` · liefde · A1 · gevoel & denken
 - `mani` · waar · A1 · functiewoorden
-
 - `mayemmi` · waarom · A1 · functiewoorden
-- `mařa` · als · A1 · functiewoorden
-- `n` · van (bezit) · A1 · functiewoorden
+- `mayen` · wat · A1 · functiewoorden
+
+- `maǧa` · als · A1 · functiewoorden
+- `n` · van · A1 · functiewoorden
 - `necc` · ik · A1 · functiewoorden
 - `neccin` · wij · A1 · functiewoorden
 - `netta` · hij · A1 · functiewoorden
 - `niɣ` · of · A1 · functiewoorden
-- `nnec / nnem` · Jouw · A1 · functiewoorden
-- `ruḥ` · gaan · A1 · handelingen
-- `uma` · Broer · A1 · familie & mensen
+- `nnec` · jouw · A1 · functiewoorden
 - `uř` · hart · A1 · lichaam
-- `walu` · geen, niets · A1 · functiewoorden
-- `wi` · wie? · A1 · functiewoorden
-- `yemma` · Mama, Moeder · A1 · familie & mensen
-- `řeḇḥaa` · zee, de oceaan · A1 · natuur & weer
-- `ṛalla` · mevrouw, vrouw paternale oom · A1 · taal & school & communicatie
+- `waa` · niet (voor ww.) · A1 · functiewoorden
+- `walu` · niets · A1 · functiewoorden
+- `wi` · wie · A1 · functiewoorden
+- `yemma` · mijn moeder · A1 · familie & mensen
+- `zi` · van, uit, vanaf · A1 · functiewoorden
+- `řeḇḥaa` · zee · A1 · natuur & weer
 - `ṯaddaaṯ` · huis · A1 · huis & huishouden
-- `aan` · meel · A2 · eten & drinken
-- `ibedd` · Rechtop · A2 · plaats & richting & geografie
-- `inu` · van mij · A2 · functiewoorden
-- `mami` · terwijl, lieveling · A2 · functiewoorden
+- `aan` · meel, bloem · A2 · eten & drinken
+- `ammu` · zo, op deze manier · A2 · functiewoorden
+- `arriɣalu` · cadeau · A2 · overig
+- `d` · hierheen · A2 · functiewoorden
+- `i` · aan, voor · A2 · functiewoorden
+- `inu` · mijn · A2 · functiewoorden
+- `iwḏan` · mensen · A2 · familie & mensen
 - `muřay` · bruidegom · A2 · familie & mensen
-- `sennej` · Hierboven · A2 · plaats & richting & geografie
-- `siḏi` · de heer, meester, majesteit · A2 · samenleving & volken
+- `sennej` · boven · A2 · plaats & richting & geografie
+- `siḏi` · meneer · A2 · samenleving & volken
 - `sseɛḏ` · geluk · A2 · gevoel & denken
-- `zzin` · schoonheid, mooi persoon · A2 · eigenschappen & kleuren
+- `uma` · broer · A2 · familie & mensen
+- `zzin` · schoonheid · A2 · eigenschappen & kleuren
 - `řehna` · rust, kalmte · A2 · gevoel & denken
-- `řejbub` · zakken (mv. van ǧǧib) · A2 · handelingen
 - `řeɛḏu` · vijand · A2 · samenleving & volken
-- `řqanun / sharia` · wet · A2 · samenleving & volken
-- `ṯifray` · Bladeren · A2 · natuur & weer
+- `řqanun` · wet · A2 · samenleving & volken
 - `arifi` · Riffijn · B1 · samenleving & volken
 - `kukayin` · cocaïne · B1 · samenleving & volken
+- `leɛziz` · geliefde · B1 · familie & mensen
+- `llif` · liefje · B1 · gevoel & denken
 - `Mřič` · Melilla · B1 · plaats & richting & geografie
-- `ṯasřiṯ` · de schoondochter (van een man) · B1 · familie & mensen
-- `ṯemẓi` · kindertijd · B1 · tijd
-- `bu` · (ontkennend partikel), dus bvb hij kan geen tmazight · B2 · functiewoorden
-- `i` · relatief-marker · B2 · functiewoorden
-- `ma` · vraagpartikel (ja, nee) · B2 · functiewoorden
-- `meskin` · arme stakker (medelijden) · B2 · overig
-- `nehřa` · geen behoefte · B2 · gevoel & denken
-- `tuɣa` · verleden-partikel · B2 · functiewoorden
-- `ɣa` · exclamatief partikel ('wat een!') · B2 · functiewoorden
+- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
+- `ṯasřiṯ` · bruid · B1 · familie & mensen
+- `ṯemẓi` · jeugd, kindertijd · B1 · tijd
+- `illa` · dat (voegwoord) · B2 · functiewoorden
+- `ma` · vraagwoord voor ja/nee-vraag · B2 · functiewoorden
+- `meskin` · arm, zielig (v: meskina) · B2 · overig
+- `nehřa` · niet nodig · B2 · gevoel & denken
+- `tuɣa` · was (verleden; ontkend: tuɣi) · B2 · functiewoorden

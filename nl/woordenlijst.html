@@ -85,6 +85,14 @@
     }.wl-meaning {
       color: var(--text);
       margin-left: 4px;
+    }.wl-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.45;
+    }.wl-sub-tar {
+      font-family: var(--font-serif);
+      color: var(--text-soft);
     }.wl-empty {
       text-align: center;
       padding: 48px;
@@ -250,7 +258,8 @@
       <div class="wl-info">
         <p><strong>Notatie:</strong> de lijst volgt het learntarifit-alfabet. Eén teken per klank: <em class="tar">c</em> = sj, <em class="tar">ǧ</em> = dj, <em class="tar">tc</em> = ch. Donkere medeklinkers (puntje onder: <em class="tar">ḍ ṣ ṭ ẓ ṛ</em>) kleuren het hele woord. Spiranten (streepje onder: <em class="tar">ṯ ḏ ḇ ḵ</em>) klinken blazend. <em class="tar">ř</em> was historisch een <em>l</em>.</p>
         <p><strong>Varianten:</strong> woorden gescheiden door een schuine streep (bijv. <em class="tar">ssiɣ / ccel</em>) zijn gelijkwaardige alternatieven — beide vormen zijn correct.</p>
-        <p><strong>Zoeken &amp; filteren:</strong> diakritische tekens worden genegeerd, dus <code>tmazight</code> vindt zowel <em class="tar">ṯmazixt</em> als <em class="tar">ṯmazixṯ</em>. Filter op CEFR-niveau (A1–C2) of op woordsoort om gericht te leren.</p>
+        <p><strong>Andere vormen:</strong> waar bekend staan andere versies (<em class="tar">ook</em>), meervoud (<em class="tar">mv</em>) en vrouwelijke vorm (<em class="tar">vr</em>) klein onder het woord. Je kunt op al die vormen zoeken.</p>
+        <p><strong>Zoeken &amp; filteren:</strong> diakritische tekens worden genegeerd, dus <code>tmazight</code> vindt zowel <em class="tar">ṯmazixt</em> als <em class="tar">ṯmazixṯ</em>. Filter op CEFR-niveau (A1–B2) of op woordsoort om gericht te leren.</p>
         <p><strong>Anki-export:</strong> de exportknop maakt een tab-gescheiden bestand met hierarchische tags (<code>tarifit::cefr::A1</code>, <code>tarifit::woordsoort::znw_m_ev</code>). Importeer in Anki via <em>File → Import</em>; de filters (niveau, woordsoort, zoekterm) bepalen welke woorden worden meegenomen.</p>
         <p><strong>Woord mist?</strong> Stel een aanvulling voor via <a href="woord-inzenden.html">woord voorstellen</a>.</p>
       </div>
@@ -267,27 +276,17 @@
           <button class="wl-filter-btn" data-niveau="A2">A2</button>
           <button class="wl-filter-btn" data-niveau="B1">B1</button>
           <button class="wl-filter-btn" data-niveau="B2">B2</button>
-          <button class="wl-filter-btn" data-niveau="C1">C1</button>
-          <button class="wl-filter-btn" data-niveau="C2">C2</button>
         </div>
         <div class="wl-filter-group" id="soortFilter">
           <span class="wl-filter-label">Woordsoort:</span>
           <select id="soortSelect" class="wl-filter-btn" style="font-family: var(--font-display); padding: 4px 9px;">
             <option value="">alle</option>
-            <option value="ww">werkwoord</option>
-            <option value="znw_m_ev">zelfst.nw. (m, ev)</option>
-            <option value="znw_m_mv">zelfst.nw. (m, mv)</option>
-            <option value="znw_v_ev">zelfst.nw. (v, ev)</option>
-            <option value="znw_v_mv">zelfst.nw. (v, mv)</option>
-            <option value="znw">zelfst.nw. (overig)</option>
-            <option value="vnw_pers">pers. vnw.</option>
-            <option value="vnw_bez">bezit. vnw.</option>
-            <option value="vnw_aanw">aanw. vnw.</option>
-            <option value="vraagw">vraagwoord</option>
-            <option value="vz">voorzetsel</option>
-            <option value="voegw">voegwoord</option>
-            <option value="telw">telwoord</option>
-            <option value="ontk">ontkenning</option>
+            <option value="naamwoord">naamwoord</option>
+            <option value="werkwoord">werkwoord</option>
+            <option value="bijv. naamwoord">bijv. naamwoord</option>
+            <option value="klein woord">klein woord</option>
+            <option value="telwoord">telwoord</option>
+            <option value="uitdrukking">uitdrukking</option>
           </select>
         </div>
         <button class="wl-export-btn" id="exportBtn" title="Exporteer als tab-gescheiden bestand voor Anki (File → Import)">
@@ -325,6 +324,12 @@
     let FILTER_QUERY = '';
 
     const SOORT_LABELS = {
+      'naamwoord': 'znw',
+      'werkwoord': 'ww',
+      'bijv. naamwoord': 'bvnw',
+      'klein woord': 'klein',
+      'telwoord': 'telw',
+      'uitdrukking': 'uitdr',
       ww: 'ww',
       znw_m_ev: 'znw m·ev',
       znw_m_mv: 'znw m·mv',
@@ -346,11 +351,19 @@
       // hint. Niveau zit wel in de data (filterbaar) en gaat mee in de
       // Anki-export.
       const soortLabel = SOORT_LABELS[e.soort] || e.soort || '';
-      const soortTag = soortLabel? `<span class="wl-tags"><span class="wl-tag">${soortLabel}</span></span>`: '';
+      const soortTag = soortLabel? `<span class="wl-tags"><span class="wl-tag">${escapeHtml(soortLabel)}</span></span>`: '';
+      const oldTag = e.isOldSite? `<span class="wl-tags"><span class="wl-tag">oude site</span></span>`: '';
+      const subParts = [];
+      if (e.andereVersies) subParts.push(`ook: <span class="wl-sub-tar">${escapeHtml(e.andereVersies)}</span>`);
+      if (e.meervoud) subParts.push(`mv: <span class="wl-sub-tar">${escapeHtml(e.meervoud)}</span>`);
+      if (e.vrouwelijk) subParts.push(`vr: <span class="wl-sub-tar">${escapeHtml(e.vrouwelijk)}</span>`);
+      const subHtml = subParts.length? `<div class="wl-sub">${subParts.join(' · ')}</div>`: '';
       return `<div class="wl-entry">`
         + `<span class="wl-word">${escapeHtml(e.word)}</span>`
         + `<span class="wl-meaning">— ${escapeHtml(e.meaning)}</span>`
         + soortTag
+        + oldTag
+        + subHtml
         + `</div>`;
     }
 
@@ -434,8 +447,15 @@
     }
 
     function updateStats(entries) {
-      document.getElementById('stats').textContent =
-        `${entries.length} van ${ENTRIES.length} woorden`;
+      const el = document.getElementById('stats');
+      const noFilter = !FILTER_NIVEAU && !FILTER_SOORT && !FILTER_QUERY.trim();
+      const oudCount = entries.filter(e => e.isOldSite).length;
+      if (noFilter && oudCount > 0) {
+        const nieuwCount = entries.length - oudCount;
+        el.textContent = `${entries.length} woorden (${nieuwCount} nieuw + ${oudCount} oude site)`;
+      } else {
+        el.textContent = `${entries.length} van ${ENTRIES.length} woorden`;
+      }
     }
 
     function applyFilters() {
@@ -459,7 +479,7 @@
 
     function setNiveauFilter(niveau) {
       FILTER_NIVEAU = niveau;
-      document.querySelectorAll('#niveauFilter.wl-filter-btn').forEach(b => {
+      document.querySelectorAll('#niveauFilter .wl-filter-btn').forEach(b => {
         b.classList.toggle('is-active', b.dataset.niveau === niveau);
       });
       applyFilters();
@@ -535,17 +555,37 @@
     // ==============================================================
     fetchTarifitCSV('/assets/woordenlijst/woordenlijst.csv', {
       onSuccess: rows => {
+        const header = (rows[0] || []).map(h => h.trim().toLowerCase());
+        const col = name => header.indexOf(name);
+        const iTar = col('tarifit');
+        const iNl = col('nl');
+        const iCefr = col('cefr');
+        const iSoort = col('woordsoort');
+        const iTags = col('tags');
+        const iAv = col('andere_versies');
+        const iMv = col('meervoud');
+        const iVr = col('vrouwelijk');
+        const get = (r, i) => (i >= 0 && i < r.length ? (r[i] || '').trim() : '');
+        const splitVariants = s => s.split(/\s*[/;~]\s*/).map(v => v.trim()).filter(Boolean);
+
         const dataRows = rows.slice(1);
-        ENTRIES = dataRows.filter(r => r.length >= 2 && r[0].trim() && r[1].trim()).map(r => {
-            const word = r[0].trim();
-            const meaning = r[1].trim();
-            const niveau = (r[3] || '').trim();
-            const soort = (r[4] || '').trim();
-            const ankiTag = (r[5] || '').trim();
-            const variants = word.split('/').map(s => s.trim()).filter(Boolean);
-            const searchText = variants.map(normalize).join(' ');
+        ENTRIES = dataRows.filter(r => get(r, iTar) && get(r, iNl)).map(r => {
+            const word = get(r, iTar);
+            const meaning = get(r, iNl);
+            const niveau = get(r, iCefr);
+            const soort = get(r, iSoort);
+            const ankiTag = get(r, iTags);
+            const andereVersies = get(r, iAv);
+            const meervoud = get(r, iMv);
+            const vrouwelijk = get(r, iVr);
+            const isOldSite = ankiTag.split(/\s+/).includes('alleen_oude_site');
+            const allForms = [word, andereVersies, meervoud, vrouwelijk]
+              .filter(Boolean)
+              .flatMap(splitVariants);
+            const searchText = allForms.map(normalize).join(' ');
             return {
               word, meaning, niveau, soort, ankiTag,
+              andereVersies, meervoud, vrouwelijk, isOldSite,
               letter: getLetter(word),
               searchText: searchText,
               meaningLower: meaning.toLowerCase(),
@@ -558,7 +598,7 @@
         document.getElementById('searchBox').addEventListener('input', e => {
           setSearchQuery(e.target.value);
         });
-        document.querySelectorAll('#niveauFilter.wl-filter-btn').forEach(b => {
+        document.querySelectorAll('#niveauFilter .wl-filter-btn').forEach(b => {
           b.addEventListener('click', () => setNiveauFilter(b.dataset.niveau));
         });
         document.getElementById('soortSelect').addEventListener('change', e => {

@@ -70,12 +70,20 @@ def laad_woordenlijst() -> list[dict]:
 
 def woordenlijst_lemma_index(rows: list[dict]) -> dict[str, dict]:
     """lemma (lowercase variant) -> woordenlijst-rij. Bij meerdere rijen met dezelfde
-    variant wint de eerste (rijvolgorde van het bestand)."""
+    variant wint de eerste (rijvolgorde van het bestand). Primaire vorm uit `tarifit`
+    krijgt voorrang boven `andere_versies`."""
     index: dict[str, dict] = {}
     for r in rows:
         for variant in r["tarifit"].split(" / "):
             key = variant.strip().lower()
-            index.setdefault(key, r)
+            if key:
+                index.setdefault(key, r)
+    for r in rows:
+        av = r.get("andere_versies") or ""
+        for variant in av.split(" / "):
+            key = variant.strip().lower()
+            if key:
+                index.setdefault(key, r)
     return index
 
 

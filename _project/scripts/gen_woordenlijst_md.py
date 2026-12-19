@@ -28,8 +28,8 @@ BANNER = (
 )
 
 LEGEND = (
-    "**Afkortingen woordsoort:** ww = werkwoord · znw = zelfstandig naamwoord · "
-    "vnw = voornaamwoord · voegw = voegwoord · bvnw = bijvoeglijk naamwoord · byw = bijwoord"
+    "**Afkortingen woordsoort:** naamwoord · werkwoord · bijv. naamwoord · klein woord · "
+    "telwoord · uitdrukking (en oude codes bij `alleen_oude_site`-rijen: ww, znw_m_ev, enz.)"
 )
 
 
@@ -63,6 +63,17 @@ def cell(value: str) -> str:
     return " ".join((value or "").split()).replace("|", "\\|")
 
 
+def vormen_cell(e: dict) -> str:
+    delen = []
+    if (e.get("andere_versies") or "").strip():
+        delen.append(f"ook: {cell(e['andere_versies'])}")
+    if (e.get("meervoud") or "").strip():
+        delen.append(f"mv: {cell(e['meervoud'])}")
+    if (e.get("vrouwelijk") or "").strip():
+        delen.append(f"vr: {cell(e['vrouwelijk'])}")
+    return " · ".join(delen) if delen else "—"
+
+
 def build_markdown(rows: list[dict]) -> str:
     out: list[str] = [BANNER, ""]
     out.append("# Tarifit Woordenlijst")
@@ -82,13 +93,13 @@ def build_markdown(rows: list[dict]) -> str:
             continue
         out.append(f"## Niveau {niveau}")
         out.append("")
-        out.append("| Tarifit | Nederlands | Engels | Soort |")
-        out.append("|---------|------------|--------|-------|")
+        out.append("| Tarifit | Nederlands | Engels | Soort | Vormen |")
+        out.append("|---------|------------|--------|-------|--------|")
         for e in entries:
-            # Kolom 0 (tarifit) wordt LETTERLIJK overgenomen — alleen tabel-escaping.
+            # Kolom 0 (tarifit) en vormen worden LETTERLIJK overgenomen — alleen tabel-escaping.
             out.append(
                 f"| {cell(e['tarifit'])} | {cell(e['nl'])} | "
-                f"{cell(e['en'])} | {cell(e['woordsoort'])} |"
+                f"{cell(e['en'])} | {cell(e['woordsoort'])} | {vormen_cell(e)} |"
             )
         out.append("")
 
@@ -98,7 +109,8 @@ def build_markdown(rows: list[dict]) -> str:
 def main() -> None:
     rows = load_rows()
     md = build_markdown(rows)
-    OUT_PATH.write_text(md, encoding="utf-8")
+    with OUT_PATH.open("w", encoding="utf-8", newline="\n") as f:
+        f.write(md)
     print(f"Geschreven: {OUT_PATH.relative_to(ROOT)}  ({len(rows)} woorden)")
 
 

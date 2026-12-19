@@ -45,19 +45,20 @@ function parseCSV(text) {
 // --------------------------------------------------------------
 const LETTER_MAP = {
   'a': 'A', 'b': 'B', 'ḇ': 'B',
-  'c': 'C',
+  'c': 'C', 'č': 'C',
   'd': 'D', 'ḍ': 'D', 'ḏ': 'D',
   'e': 'E',
   'f': 'F',
   'g': 'G',
   'h': 'H', 'ḥ': 'Ḥ',
   'i': 'I',
+  'j': 'J',
   'k': 'K', 'ḵ': 'K',
   'l': 'L', 'ḷ': 'L',
-  'm': 'M',
-  'n': 'N',
+  'm': 'M', 'ṃ': 'M',
+  'n': 'N', 'ŋ': 'N',
   'o': 'O',
-  'p': 'P',
+  'p': 'P', 'ṗ': 'P',
   'q': 'Q',
   'r': 'R', 'ř': 'Ř', 'ṛ': 'R',
   's': 'S', 'ṣ': 'S',
@@ -74,7 +75,7 @@ const LETTER_MAP = {
 
 const LETTERS_ORDER = [
   'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'Ḥ',
-  'I', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'Ř',
+  'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'Ř',
   'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'Ǧ', 'Ɛ', 'Ɣ'
 ];
 
@@ -99,7 +100,7 @@ function normalize(s) {
   // Internet-spelling (zelfde tabel als _ai/index.md §13): cijfer/digraaf -> Tarifit-letter,
   // vóór de diakriet-afplatting hieronder, zodat "ia3jeb" en "iaɛjeb" hetzelfde platslaan.
   s = s.toLowerCase().replace(/gh/g, 'ɣ').replace(/3/g, 'ɛ').replace(/7/g, 'ḥ').replace(/9/g, 'q');
-  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ḏ/g, 'd').replace(/ḍ/g, 'd').replace(/ṯ/g, 't').replace(/ṭ/g, 't').replace(/ḥ/g, 'h').replace(/ɣ/g, 'g').replace(/ɛ/g, 'a').replace(/ř/g, 'r').replace(/ṛ/g, 'r').replace(/ẓ/g, 'z').replace(/ǧ/g, 'j').replace(/ṣ/g, 's').replace(/ǧ/g, 'g').replace(/ḇ/g, 'b').replace(/ḵ/g, 'k').replace(/ḷ/g, 'l');
+  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ḏ/g, 'd').replace(/ḍ/g, 'd').replace(/ṯ/g, 't').replace(/ṭ/g, 't').replace(/ḥ/g, 'h').replace(/ɣ/g, 'g').replace(/ɛ/g, 'a').replace(/ř/g, 'r').replace(/ṛ/g, 'r').replace(/ẓ/g, 'z').replace(/ǧ/g, 'j').replace(/č/g, 'c').replace(/š/g, 'c').replace(/ž/g, 'j').replace(/ṣ/g, 's').replace(/ḇ/g, 'b').replace(/ḵ/g, 'k').replace(/ḷ/g, 'l').replace(/ṃ/g, 'm').replace(/ṗ/g, 'p').replace(/ŋ/g, 'n').replace(/ʷ/g, 'w');
 }
 
 function escapeHtml(s) {

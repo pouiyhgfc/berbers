@@ -71,4 +71,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `nl/oefeningen.html`, `en/exercises.html` en `assets/oefeningen/*.json` verplaatst naar `_project/archief/oefeningen/` (niets gewist).
 - Cursuspagina's opnieuw gebouwd, gecontroleerd (0 dode links) en tabel `Stand` bijgewerkt: fase 1 staat op `klaar`.
 
+## Revamp fase 2 (2026-12-19)
+- `_project/scripts/zet_woordenlijst.py` gebouwd en gedraaid: `assets/woordenlijst/woordenlijst.csv` bevat nu 1985 woorden uit `bron/nieuw/woorden.csv` + 31 `alleen_oude_site`-rijen (2016 totaal) met kolommen `andere_versies`, `meervoud`, `vrouwelijk` en `id`.
+- Engelse vertalingen (zonder Tarifit) verzameld in `bron/nieuw/woorden-en.csv` (1399 hergebruikt uit de oude lijst, 617 aangevuld; 0 lege cellen).
+- `_project/scripts/check_woordenlijst_migratie.py` toegevoegd: 0 onverwacht ontbrekende oude woorden.
+- `nl/woordenlijst.html`, `en/wordlist.html` en `assets/js/tarifit-search.js` bijgewerkt: subregels voor andere versies/meervoud/vrouwelijk, zoeken op alle vormen, nieuwe `J`-rubriek, bijgewerkte filters en werkende niveau-knoppen.
+- `check_bronnen.py`, `_bron_data.py` en `gen_woordenlijst_md.py` aangepast op de 11-koloms CSV; tabel `Stand` bijgewerkt naar `klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

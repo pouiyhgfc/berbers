@@ -86,6 +86,14 @@
     }.wl-meaning {
       color: var(--text);
       margin-left: 4px;
+    }.wl-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.45;
+    }.wl-sub-tar {
+      font-family: var(--font-serif);
+      color: var(--text-soft);
     }.wl-empty {
       text-align: center;
       padding: 48px;
@@ -246,7 +254,8 @@
 <div class="wl-info">
 <p><strong>Notation:</strong> the list follows the learntarifit alphabet. One character per sound: <em class="tar">c</em> = sh, <em class="tar">ǧ</em> = j (as in "judge"), <em class="tar">tc</em> = ch. Emphatic consonants (dot below: <em class="tar">ḍ ṣ ṭ ẓ ṛ</em>) colour the whole word. Spirants (line below: <em class="tar">ṯ ḏ ḇ ḵ</em>) have a breathy quality. <em class="tar">ř</em> was historically an <em>l</em>.</p>
 <p><strong>Variants:</strong> words separated by a slash (e.g. <em class="tar">ssiɣ / ccel</em>) are equivalent alternatives — both forms are correct.</p>
-<p><strong>Search &amp; filter:</strong> diacritics are ignored, so <code>tmazight</code> finds both <em class="tar">ṯmazixt</em> and <em class="tar">ṯmazixṯ</em>. Filter by CEFR level (A1–C2) or by part of speech to study selectively.</p>
+<p><strong>Other forms:</strong> where known, alternative versions (<em class="tar">also</em>), plural (<em class="tar">pl</em>), and feminine form (<em class="tar">f</em>) appear in small text beneath the word. You can search across all of them.</p>
+<p><strong>Search &amp; filter:</strong> diacritics are ignored, so <code>tmazight</code> finds both <em class="tar">ṯmazixt</em> and <em class="tar">ṯmazixṯ</em>. Filter by CEFR level (A1–B2) or by part of speech to study selectively.</p>
 <p><strong>Anki export:</strong> the export button generates a tab-separated file with hierarchical tags (<code>tarifit::cefr::A1</code>, <code>tarifit::woordsoort::znw_m_ev</code>). Import into Anki via <em>File → Import</em>; the filters (level, part of speech, search term) determine which words are included.</p>
 <p><strong>Word missing?</strong> Propose an addition via <a href="suggest-word.html">suggest a word</a>.</p>
 </div>
@@ -261,27 +270,17 @@
 <button class="wl-filter-btn" data-niveau="A2">A2</button>
 <button class="wl-filter-btn" data-niveau="B1">B1</button>
 <button class="wl-filter-btn" data-niveau="B2">B2</button>
-<button class="wl-filter-btn" data-niveau="C1">C1</button>
-<button class="wl-filter-btn" data-niveau="C2">C2</button>
 </div>
 <div class="wl-filter-group" id="soortFilter">
 <span class="wl-filter-label">Part of speech:</span>
 <select class="wl-filter-btn" id="soortSelect" style="font-family: var(--font-display); padding: 4px 9px;">
 <option value="">all</option>
-<option value="ww">verb</option>
-<option value="znw_m_ev">noun (m, sg)</option>
-<option value="znw_m_mv">noun (m, pl)</option>
-<option value="znw_v_ev">noun (f, sg)</option>
-<option value="znw_v_mv">noun (f, pl)</option>
-<option value="znw">noun (other)</option>
-<option value="vnw_pers">personal pron.</option>
-<option value="vnw_bez">possessive pron.</option>
-<option value="vnw_aanw">demonstrative pron.</option>
-<option value="vraagw">question word</option>
-<option value="vz">preposition</option>
-<option value="voegw">conjunction</option>
-<option value="telw">numeral</option>
-<option value="ontk">negation</option>
+<option value="naamwoord">noun</option>
+<option value="werkwoord">verb</option>
+<option value="bijv. naamwoord">adjective</option>
+<option value="klein woord">function word</option>
+<option value="telwoord">numeral</option>
+<option value="uitdrukking">expression</option>
 </select>
 </div>
 <button class="wl-export-btn" id="exportBtn" title="Export as tab-separated file for Anki (File → Import)">
@@ -315,20 +314,26 @@
     let FILTER_QUERY = '';
 
     const SOORT_LABELS = {
-      ww: 'ww',
-      znw_m_ev: 'znw m·ev',
-      znw_m_mv: 'znw m·mv',
-      znw_v_ev: 'znw v·ev',
-      znw_v_mv: 'znw v·mv',
-      znw: 'znw',
-      vnw_pers: 'vnw·pers',
-      vnw_bez: 'vnw·bez',
-      vnw_aanw: 'vnw·aanw',
-      vraagw: 'vraagw',
-      vz: 'vz',
-      voegw: 'voegw',
-      telw: 'telw',
-      ontk: 'ontk',
+      'naamwoord': 'noun',
+      'werkwoord': 'verb',
+      'bijv. naamwoord': 'adj',
+      'klein woord': 'func',
+      'telwoord': 'num',
+      'uitdrukking': 'expr',
+      ww: 'verb',
+      znw_m_ev: 'noun m·sg',
+      znw_m_mv: 'noun m·pl',
+      znw_v_ev: 'noun f·sg',
+      znw_v_mv: 'noun f·pl',
+      znw: 'noun',
+      vnw_pers: 'pers. pron.',
+      vnw_bez: 'poss. pron.',
+      vnw_aanw: 'dem. pron.',
+      vraagw: 'question',
+      vz: 'prep',
+      voegw: 'conj',
+      telw: 'num',
+      ontk: 'neg',
     };
 
     function renderEntry(e) {
@@ -336,11 +341,19 @@
       // hint. Niveau zit wel in de data (filterbaar) en gaat mee in de
       // Anki-export.
       const soortLabel = SOORT_LABELS[e.soort] || e.soort || '';
-      const soortTag = soortLabel? `<span class="wl-tags"><span class="wl-tag">${soortLabel}</span></span>`: '';
+      const soortTag = soortLabel? `<span class="wl-tags"><span class="wl-tag">${escapeHtml(soortLabel)}</span></span>`: '';
+      const oldTag = e.isOldSite? `<span class="wl-tags"><span class="wl-tag">old site</span></span>`: '';
+      const subParts = [];
+      if (e.andereVersies) subParts.push(`also: <span class="wl-sub-tar">${escapeHtml(e.andereVersies)}</span>`);
+      if (e.meervoud) subParts.push(`pl: <span class="wl-sub-tar">${escapeHtml(e.meervoud)}</span>`);
+      if (e.vrouwelijk) subParts.push(`f: <span class="wl-sub-tar">${escapeHtml(e.vrouwelijk)}</span>`);
+      const subHtml = subParts.length? `<div class="wl-sub">${subParts.join(' · ')}</div>`: '';
       return `<div class="wl-entry">`
         + `<span class="wl-word">${escapeHtml(e.word)}</span>`
         + `<span class="wl-meaning">— ${escapeHtml(e.meaning)}</span>`
         + soortTag
+        + oldTag
+        + subHtml
         + `</div>`;
     }
 
@@ -424,8 +437,15 @@
     }
 
     function updateStats(entries) {
-      document.getElementById('stats').textContent =
-        `${entries.length} of ${ENTRIES.length} woorden`;
+      const el = document.getElementById('stats');
+      const noFilter = !FILTER_NIVEAU && !FILTER_SOORT && !FILTER_QUERY.trim();
+      const oudCount = entries.filter(e => e.isOldSite).length;
+      if (noFilter && oudCount > 0) {
+        const nieuwCount = entries.length - oudCount;
+        el.textContent = `${entries.length} words (${nieuwCount} new + ${oudCount} old site)`;
+      } else {
+        el.textContent = `${entries.length} of ${ENTRIES.length} words`;
+      }
     }
 
     function applyFilters() {
@@ -449,7 +469,7 @@
 
     function setNiveauFilter(niveau) {
       FILTER_NIVEAU = niveau;
-      document.querySelectorAll('#niveauFilter.wl-filter-btn').forEach(b => {
+      document.querySelectorAll('#niveauFilter .wl-filter-btn').forEach(b => {
         b.classList.toggle('is-active', b.dataset.niveau === niveau);
       });
       applyFilters();
@@ -525,17 +545,38 @@
     // ==============================================================
     fetchTarifitCSV('/assets/woordenlijst/woordenlijst.csv', {
       onSuccess: rows => {
+        const header = (rows[0] || []).map(h => h.trim().toLowerCase());
+        const col = name => header.indexOf(name);
+        const iTar = col('tarifit');
+        const iNl = col('nl');
+        const iEn = col('en');
+        const iCefr = col('cefr');
+        const iSoort = col('woordsoort');
+        const iTags = col('tags');
+        const iAv = col('andere_versies');
+        const iMv = col('meervoud');
+        const iVr = col('vrouwelijk');
+        const get = (r, i) => (i >= 0 && i < r.length ? (r[i] || '').trim() : '');
+        const splitVariants = s => s.split(/\s*[/;~]\s*/).map(v => v.trim()).filter(Boolean);
+
         const dataRows = rows.slice(1);
-        ENTRIES = dataRows.filter(r => r.length >= 2 && r[0].trim() && r[1].trim()).map(r => {
-            const word = r[0].trim();
-            const meaning = r[2].trim();
-            const niveau = (r[3] || '').trim();
-            const soort = (r[4] || '').trim();
-            const ankiTag = (r[5] || '').trim();
-            const variants = word.split('/').map(s => s.trim()).filter(Boolean);
-            const searchText = variants.map(normalize).join(' ');
+        ENTRIES = dataRows.filter(r => get(r, iTar) && (get(r, iEn) || get(r, iNl))).map(r => {
+            const word = get(r, iTar);
+            const meaning = get(r, iEn) || get(r, iNl);
+            const niveau = get(r, iCefr);
+            const soort = get(r, iSoort);
+            const ankiTag = get(r, iTags);
+            const andereVersies = get(r, iAv);
+            const meervoud = get(r, iMv);
+            const vrouwelijk = get(r, iVr);
+            const isOldSite = ankiTag.split(/\s+/).includes('alleen_oude_site');
+            const allForms = [word, andereVersies, meervoud, vrouwelijk]
+              .filter(Boolean)
+              .flatMap(splitVariants);
+            const searchText = allForms.map(normalize).join(' ');
             return {
               word, meaning, niveau, soort, ankiTag,
+              andereVersies, meervoud, vrouwelijk, isOldSite,
               letter: getLetter(word),
               searchText: searchText,
               meaningLower: meaning.toLowerCase(),
@@ -548,7 +589,7 @@
         document.getElementById('searchBox').addEventListener('input', e => {
           setSearchQuery(e.target.value);
         });
-        document.querySelectorAll('#niveauFilter.wl-filter-btn').forEach(b => {
+        document.querySelectorAll('#niveauFilter .wl-filter-btn').forEach(b => {
           b.addEventListener('click', () => setNiveauFilter(b.dataset.niveau));
         });
         document.getElementById('soortSelect').addEventListener('change', e => {
@@ -557,9 +598,9 @@
         document.getElementById('exportBtn').addEventListener('click', exportAnki);
       },
       onFileProtocol: () => {
-        showError('<strong>De woordenlijst kan niet rechtstreeks ofaf je harde schijf geladen worden.</strong>' +
+        showError('<strong>The wordlist cannot be loaded directly from your hard drive.</strong>' +
           '<p>Browsers block <code>fetch()</code> on <code>file://</code> addresses for security reasons. Start the local server:</p>' +
-          '<p><code>.\\serve.ps1</code> in PowerShell, and then open <code>http://127.0.0.1:8080/woordenlijst.html</code>.</p>');
+          '<p><code>.\\serve.ps1</code> in PowerShell, and then open <code>http://127.0.0.1:8080/en/wordlist.html</code>.</p>');
       },
       onOtherError: err => {
         showError('<strong>The wordlist could not be loaded.</strong>' +
