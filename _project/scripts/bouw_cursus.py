@@ -73,6 +73,7 @@ LABELS = {
         "naslagwerk": "Naslagwerk",
         "lezen": "Lezen",
         "woordenlijst": "Woordenlijst",
+        "woordenlijst_bestand": "woordenlijst.html",
         "kernwoorden_kop": "Kernwoorden",
         "meer_kernwoorden": "Meer kernwoorden",
         "vorige_les": "← Vorige les",
@@ -95,6 +96,7 @@ LABELS = {
         "naslagwerk": "Reference work",
         "lezen": "Reading",
         "woordenlijst": "Wordlist",
+        "woordenlijst_bestand": "wordlist.html",
         "kernwoorden_kop": "Key words",
         "meer_kernwoorden": "More key words",
         "vorige_les": "← Previous lesson",
@@ -477,7 +479,7 @@ def render_sidebar(lessen_per_blok: dict[str, list[Manifest]], kaarten: list[Man
     delen.append('<div class="sidebar-section">')
     delen.append(f'<div class="sidebar-section-label">{labels["naslagwerk"]}</div>')
     delen.append(f'<a href="lezen.html"><span class="num">📖</span> {labels["lezen"]}</a>')
-    delen.append(f'<a href="woordenlijst.html"><span class="num">📖</span> {labels["woordenlijst"]}</a>')
+    delen.append(f'<a href="{labels["woordenlijst_bestand"]}"><span class="num">📖</span> {labels["woordenlijst"]}</a>')
     delen.append("</div>")
     return "\n".join(delen)
 
@@ -571,7 +573,7 @@ def render_overzicht(
     delen.append(f'<h2>{labels["naslagwerk"]}</h2>')
     delen.append('<ul class="overzicht-lessen">')
     delen.append(f'<li><a href="lezen.html"><span class="num">📖</span> {labels["lezen"]}</a></li>')
-    delen.append(f'<li><a href="woordenlijst.html"><span class="num">📖</span> {labels["woordenlijst"]}</a></li>')
+    delen.append(f'<li><a href="{labels["woordenlijst_bestand"]}"><span class="num">📖</span> {labels["woordenlijst"]}</a></li>')
     delen.append("</ul>")
     delen.append("</section>")
 

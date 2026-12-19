@@ -4,10 +4,16 @@ Statische, tweetalige (NL/EN) taalcursus-website. Geen buildstap voor de site ze
 AI-context wordt met Python-generatoren gemaakt. Dit bestand stuurt elke Claude Code-sessie. Houd
 het kort.
 
+## Huidig plan
+Het huidige plan is `plan/REVAMP-ANTIGRAVITY.md`. Oudere plannen in `plan/` gelden niet meer.
+
 ## Hardste regel
-Verzin of wijzig **NOOIT** een Tarifit-woord of -vorm. Gebruik alleen bestaande vormen uit de
-canonieke bronnen. Ontbreekt een vorm, **vraag het** — gok niet. Generatoren die een verwachte
-Tarifit-token niet terugvinden, falen met een foutmelding (ze vullen niets aan).
+1. **Typ nooit zelf Tarifit.** Elk Tarifit-woord komt letterlijk uit een bestand in `bron/nieuw/`
+   (vanaf nu de enige canonieke bron voor Tarifit). Nieuwe zinnen maak je alleen met een script
+   dat `bron/nieuw/zinpatronen.md` invult met vormen uit `bron/nieuw/`. Ontbreekt een vorm of
+   twijfel je, zet het in `plan/VRAGEN.md` — gok nooit.
+2. **Je mag wel:** HTML, CSS, JS en Python schrijven, Nederlandse uitleg schrijven en Nederlands
+   naar Engels vertalen.
 
 ## Bron-model (single source of truth)
 | Inhoud | Canonieke bron (bewerk hier) | Afgeleide (gegenereerd, niet met de hand) |
@@ -66,7 +72,7 @@ client-side — een `#hash` wordt nooit naar de server verstuurd, dus `vercel.js
 redirect niet uitdrukken. De oude `nl/cursus.html`/`en/course.html` staan gearchiveerd in
 `_project/archief/cursus-oud-{nl,en}.html`.
 
-Details en het volledige bouwplan: `plan/BOUWPLAN-CURSUS-UITVOERING.md`.
+Het huidige plan is `plan/REVAMP-ANTIGRAVITY.md`; oudere plannen in `plan/` gelden niet meer.
 
 ## Werkwijze
 1. Bewerk de canonieke bron.

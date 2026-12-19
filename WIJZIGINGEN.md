@@ -57,4 +57,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `CLAUDE.md` zorgt dat elke Claude Code-sessie deze regels automatisch meekrijgt.
 - De GitHub-workflow `check-generated.yml` draait dezelfde `make check` bij elke push/PR.
 
+## Revamp fase 0 (2026-12-19)
+- `CLAUDE.md` bijgewerkt met de regels uit `plan/REVAMP-ANTIGRAVITY.md` (`bron/nieuw/` is de enige canonieke Tarifit-bron).
+- Verwijzing naar het huidige plan (`plan/REVAMP-ANTIGRAVITY.md`) toegevoegd aan `CLAUDE.md`; oudere plannen gelden niet meer.
+- Dode link op de Engelse cursuspagina's (`woordenlijst.html` → `wordlist.html`) gefixt in `_project/scripts/bouw_cursus.py`.
+- `_project/scripts/check_links.py` herschreven met BeautifulSoup voor de huidige 8-blokkenstructuur en alle gepubliceerde HTML-pagina's.
+- Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt: fase 0 staat op `klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.

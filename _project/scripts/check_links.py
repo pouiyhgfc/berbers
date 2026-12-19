@@ -1,233 +1,227 @@
 """
-Valideert de interne link-structuur van de cursus (Fase 3 van de herstructurering).
+Valideert alle interne links en de lesstructuur van de gepubliceerde site.
 
-Controleert, voor zowel de Nederlandse als de Engelse site:
-  1. Elk intern anker (#...) in cursus/uitleg/oefeningen bestaat als id= ergens in het
-     doelbestand.
-  2. Elke les heeft precies één vorige- en één volgende-link (behalve les 1 / laatste les),
-     en die vormen samen een gesloten keten 01..N zonder gaten of duplicaten.
-  3. Elke les heeft een oefeningen-link die bestaat in oefeningen.html én een bijbehorende
-     key in exercises-*.json.
-  4. NL- en EN-lesnummering worden onderling vergeleken.
+Controleert:
+  1. Alle gepubliceerde HTML-pagina's (index.html, nl/*.html, en/*.html):
+     - Elke interne <a href>, <link href>, <script src> en <img src> verwijst naar een
+       bestaand bestand.
+     - Bij een #fragment in een link naar een .html-bestand bestaat dat id= in het doelbestand.
+       Uitzondering: client-side redirect-hashes cursus.html#les-NN en course.html#les-NN
+       (worden door het inline redirect-script doorgestuurd naar blok-N.html#les-NN).
+  2. Cursus- en lesstructuur (NL en EN: blok-1.html t/m blok-8.html):
+     - Elke lessectie (<section class="lesson">) heeft een <h2 id="les-NN">.
+     - NL en EN hebben elk een aaneengesloten keten 01..N zonder gaten of duplicaten,
+       en de lesnummers tussen NL en EN zijn identiek.
+     - De .lesson-nav-links binnen elk blok wijzen naar de directe vorige/volgende les
+       in datzelfde blok (eerste heeft geen vorige, laatste geen volgende).
 
-Geen wijzigingen aan site-bestanden. Print een rapport en geeft exit-code 1 als er
-problemen zijn gevonden, anders exit-code 0.
+Geen wijzigingen aan site-bestanden. Print een Nederlandse samenvatting en geeft
+exit-code 0 als er geen problemen zijn, anders exit-code 1.
 """
 
+from __future__ import annotations
+
 import re
-import json
-import os
 import sys
+from pathlib import Path
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from bs4 import BeautifulSoup
 
-PROBLEMS = []
+ROOT = Path(__file__).resolve().parents[2]
+
+PROBLEMS: list[str] = []
+EXTERNAL_PREFIXES = ("http://", "https://", "mailto:", "javascript:", "data:")
+REDIRECT_LES_HASH_RE = re.compile(r"^les-\d{2}$")
+REDIRECT_PAGES = {"cursus.html", "course.html"}
 
 
-def problem(msg):
+def problem(msg: str) -> None:
     PROBLEMS.append(msg)
 
 
-def read(path):
-    with open(path, encoding="utf-8") as f:
-        return f.read()
+def parse_html(path: Path) -> BeautifulSoup:
+    return BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
 
 
-def all_ids(html):
-    return set(re.findall(r'id="([^"]+)"', html))
+def collect_pages() -> list[Path]:
+    pages: list[Path] = []
+    root_index = ROOT / "index.html"
+    if root_index.exists():
+        pages.append(root_index)
+    for lang_dir in ("nl", "en"):
+        d = ROOT / lang_dir
+        if d.exists():
+            pages.extend(sorted(d.glob("*.html")))
+    return pages
 
 
-def lesson_sections(html):
-    """Return {lesnum(str): body} for <section id="les-NN">...</section> blocks."""
-    pat = re.compile(r'<section id="les-(\d+)">(.*?)(?=<section id="les-\d+">|</main)', re.DOTALL)
-    return {m.group(1): m.group(2) for m in pat.finditer(html)}
+def check_links(pages: list[Path]) -> None:
+    soups: dict[Path, BeautifulSoup] = {}
+    ids_cache: dict[Path, set[str]] = {}
+
+    for p in pages:
+        resolved = p.resolve()
+        soup = parse_html(p)
+        soups[resolved] = soup
+        ids_cache[resolved] = {str(el.get("id")) for el in soup.find_all(id=True)}
+
+    def get_ids(target: Path) -> set[str]:
+        if target not in ids_cache:
+            soup = parse_html(target)
+            ids_cache[target] = {str(el.get("id")) for el in soup.find_all(id=True)}
+        return ids_cache[target]
+
+    for p in pages:
+        rel_src = p.resolve().relative_to(ROOT.resolve())
+        soup = soups[p.resolve()]
+        for tag, attr in (("a", "href"), ("link", "href"), ("script", "src"), ("img", "src")):
+            for el in soup.find_all(tag):
+                url = el.get(attr)
+                if not url or not isinstance(url, str):
+                    continue
+                if url.startswith(EXTERNAL_PREFIXES) or url == "#":
+                    continue
+
+                path_part, _, frag = url.partition("#")
+                path_part = path_part.split("?", 1)[0]
+
+                if not path_part:
+                    target = p.resolve()
+                elif path_part.startswith("/"):
+                    target = (ROOT / path_part.lstrip("/")).resolve()
+                    if target.is_dir():
+                        target = target / "index.html"
+                else:
+                    target = (p.parent / path_part).resolve()
+
+                if not target.exists():
+                    problem(f"[LINK] {rel_src}: {tag}[{attr}]=\"{url}\" — doelbestand bestaat niet")
+                    continue
+
+                if frag and target.suffix == ".html":
+                    if target.name in REDIRECT_PAGES and REDIRECT_LES_HASH_RE.match(frag):
+                        continue
+                    if frag not in get_ids(target):
+                        rel_target = target.relative_to(ROOT.resolve())
+                        problem(
+                            f"[ANKER] {rel_src}: {tag}[{attr}]=\"{url}\" — "
+                            f"anker #{frag} bestaat niet in {rel_target}"
+                        )
 
 
-NAV_LINK_PAT = re.compile(r'<a\s+([^>]*?)>\s*<span class="label">(.*?)</span>', re.DOTALL)
-
-
-def find_nav_links(body):
-    """Vindt <a ...><span class="label">...</span> elementen die naar #les-NN linken.
-    Attribuutvolgorde (href/class) verschilt tussen NL en EN, dus we parsen de
-    attributen los in plaats van een vaste volgorde te veronderstellen. Retourneert
-    (prev_target_of, next_target_of) — elk None of een lesnummer-string "les-NN"."""
-    prev_target = None
-    next_target = None
-    prev_count = 0
-    next_count = 0
-    for attrs, _label in NAV_LINK_PAT.findall(body):
-        href_m = re.search(r'href="#(les-\d+)"', attrs)
-        if not href_m:
-            continue
-        is_next = 'class="next"' in attrs
-        if is_next:
-            next_count += 1
-            next_target = href_m.group(1)
-        else:
-            prev_count += 1
-            prev_target = href_m.group(1)
-    return prev_target, next_target, prev_count, next_count
-
-
-def check_site(label, cursus_path, uitleg_path, oef_path, exercises_json_path):
-    uitleg_basename = os.path.basename(uitleg_path)
-    oef_basename = os.path.basename(oef_path)
-    cursus = read(cursus_path)
-    uitleg = read(uitleg_path)
-    oef = read(oef_path)
-    with open(exercises_json_path, encoding="utf-8") as f:
-        exercises = json.load(f)
-
-    uitleg_ids = all_ids(uitleg)
-    oef_ids = all_ids(oef)
-
-    lessons = lesson_sections(cursus)
-    nums = sorted(lessons.keys(), key=int)
-    if not nums:
-        problem(f"[{label}] Geen enkele lessectie gevonden in {cursus_path}")
+def check_blokken(lang: str) -> set[str]:
+    label = lang.upper()
+    lang_dir = ROOT / lang
+    blok_files = sorted(
+        lang_dir.glob("blok-*.html"),
+        key=lambda p: int(p.stem.split("-")[1]),
+    )
+    if not blok_files:
+        problem(f"[{label}] Geen blok-*.html bestanden gevonden in {lang}/")
         return set()
 
-    n_max = int(nums[-1])
+    alle_nummers: list[str] = []
+    gezien: set[str] = set()
+
+    for blok_path in blok_files:
+        soup = parse_html(blok_path)
+        sections = soup.find_all("section", class_="lesson")
+        blok_nums: list[str] = []
+        section_by_num: dict[str, BeautifulSoup] = {}
+
+        for sec in sections:
+            h2 = sec.find("h2", id=re.compile(r"^les-\d+$"))
+            if not h2:
+                problem(f"[{label}] {blok_path.name}: <section class='lesson'> zonder <h2 id='les-NN'>")
+                continue
+            num = str(h2["id"]).removeprefix("les-")
+            if num in gezien:
+                problem(f"[{label}] {blok_path.name}: dubbel lesnummer les-{num}")
+            gezien.add(num)
+            alle_nummers.append(num)
+            blok_nums.append(num)
+            section_by_num[num] = sec
+
+        for idx, num in enumerate(blok_nums):
+            sec = section_by_num[num]
+            nav = sec.find("div", class_="lesson-nav")
+            expected_prev = f"#les-{blok_nums[idx - 1]}" if idx > 0 else None
+            expected_next = f"#les-{blok_nums[idx + 1]}" if idx + 1 < len(blok_nums) else None
+
+            prev_links: list[str] = []
+            next_links: list[str] = []
+            if nav:
+                for a in nav.find_all("a", href=True):
+                    href = str(a["href"])
+                    classes = a.get("class") or []
+                    if "next" in classes:
+                        next_links.append(href)
+                    else:
+                        prev_links.append(href)
+
+            if len(prev_links) > 1:
+                problem(f"[{label}] {blok_path.name} les-{num}: {len(prev_links)} vorige-links gevonden")
+            if len(next_links) > 1:
+                problem(f"[{label}] {blok_path.name} les-{num}: {len(next_links)} volgende-links gevonden")
+
+            actual_prev = prev_links[0] if prev_links else None
+            actual_next = next_links[0] if next_links else None
+
+            if actual_prev != expected_prev:
+                problem(
+                    f"[{label}] {blok_path.name} les-{num}: "
+                    f"vorige-link is {actual_prev!r}, verwacht {expected_prev!r}"
+                )
+            if actual_next != expected_next:
+                problem(
+                    f"[{label}] {blok_path.name} les-{num}: "
+                    f"volgende-link is {actual_next!r}, verwacht {expected_next!r}"
+                )
+
+    if not alle_nummers:
+        problem(f"[{label}] Geen enkele lessectie gevonden in {lang}/blok-*.html")
+        return set()
+
+    n_max = max(int(n) for n in alle_nummers)
     expected = {f"{i:02d}" for i in range(1, n_max + 1)}
-    actual = set(nums)
-    if expected != actual:
-        missing = expected - actual
-        extra = actual - expected
-        if missing:
-            problem(f"[{label}] Ontbrekende lesnummers in de keten: {sorted(missing)}")
-        if extra:
-            problem(f"[{label}] Onverwachte/dubbele lesnummers: {sorted(extra)}")
+    missing = expected - gezien
+    extra = gezien - expected
+    if missing:
+        problem(f"[{label}] Ontbrekende lesnummers in de keten: {sorted(missing)}")
+    if extra:
+        problem(f"[{label}] Onverwachte lesnummers in de keten: {sorted(extra)}")
 
-    uitleg_link_pat = re.compile(r'href="' + re.escape(uitleg_basename) + r'#([^"]+)"')
-    oef_link_pat = re.compile(r'href="' + re.escape(oef_basename) + r'#([^"]+)"')
-
-    for num in nums:
-        body = lessons[num]
-
-        u = uitleg_link_pat.findall(body)
-        if not u:
-            problem(f"[{label}] Les {num}: geen uitleg-link gevonden")
-        else:
-            for anchor in u:
-                if anchor not in uitleg_ids:
-                    problem(f"[{label}] Les {num}: uitleg-anchor #{anchor} bestaat niet in {os.path.basename(uitleg_path)}")
-
-        o = oef_link_pat.findall(body)
-        if not o:
-            problem(f"[{label}] Les {num}: geen oefeningen-link gevonden")
-        else:
-            for anchor in o:
-                if anchor not in oef_ids:
-                    problem(f"[{label}] Les {num}: oef-anchor #{anchor} bestaat niet in {os.path.basename(oef_path)}")
-                lesson_key = anchor.replace("oef-", "")
-                if lesson_key not in exercises:
-                    problem(f"[{label}] Les {num}: geen entry '{lesson_key}' in {os.path.basename(exercises_json_path)}")
-
-        prev_target, next_target, prev_count, next_count = find_nav_links(body)
-
-        expected_prev = f"les-{int(num) - 1:02d}" if int(num) > 1 else None
-        expected_next = f"les-{int(num) + 1:02d}" if int(num) < n_max else None
-
-        if prev_count > 1:
-            problem(f"[{label}] Les {num}: heeft {prev_count} vorige-links (verwacht: 0 of 1)")
-        if next_count > 1:
-            problem(f"[{label}] Les {num}: heeft {next_count} volgende-links (verwacht: 0 of 1)")
-
-        if expected_prev is None and prev_target is not None:
-            problem(f"[{label}] Les {num}: heeft een vorige-link maar zou de eerste les moeten zijn")
-        if expected_prev is not None and prev_target is None:
-            problem(f"[{label}] Les {num}: mist vorige-link")
-        if expected_prev is not None and prev_target is not None and prev_target != expected_prev:
-            problem(f"[{label}] Les {num}: vorige-link wijst naar {prev_target} i.p.v. {expected_prev}")
-
-        if expected_next is None and next_target is not None:
-            problem(f"[{label}] Les {num}: heeft een volgende-link maar zou de laatste les moeten zijn")
-        if expected_next is not None and next_target is None:
-            problem(f"[{label}] Les {num}: mist volgende-link")
-        if expected_next is not None and next_target is not None and next_target != expected_next:
-            problem(f"[{label}] Les {num}: volgende-link wijst naar {next_target} i.p.v. {expected_next}")
-
-    return actual
+    return gezien
 
 
-INLINE_REF_PAT_NL = re.compile(r'Les (\d+)')
-INLINE_REF_PAT_EN = re.compile(r'Lesson (\d+)')
+def main() -> None:
+    pages = collect_pages()
+    check_links(pages)
 
-
-def audit_inline_refs(label, cursus_path, pat, n_max):
-    """Losse tekstverwijzingen ("zie Les 09", "(Lesson 21)") worden NIET door de
-    renumber-scripts bijgewerkt (die raken alleen id=/href=). Dit is geen
-    pass/fail-check (de tool kan niet weten of het doelnummer semantisch nog
-    klopt) maar een auditrapport: elke vondst met bronles + huidige titel van de
-    doellesson, zodat een mens/Claude na een volgende hernummering snel kan
-    controleren of de vermelding nog correct is. Vermeldingen die buiten het
-    geldige bereik vallen (bv. "Les 99" of "Les 40" op een site met 38 lessen)
-    worden wél als harde PROBLEM gerapporteerd."""
-    html = read(cursus_path)
-    sections = lesson_sections(html)
-    h2_pat = re.compile(r'<h2>(.*?)</h2>', re.DOTALL)
-    h2_by_num = {}
-    for num, body in sections.items():
-        m = h2_pat.search(body)
-        h2_by_num[num] = re.sub(r'<[^>]+>', '', m.group(1)) if m else ''
-
-    print(f"\n--- [{label}] Inline lesverwijzingen (audit, geen fout tenzij anders vermeld) ---")
-    any_found = False
-    for num in sorted(sections.keys(), key=int):
-        body = sections[num]
-        # sluit de gestructureerde nav/sidebar-achtige stukken niet expliciet uit;
-        # in de lessectie zelf komt dat toch niet voor.
-        for m in pat.finditer(body):
-            target = m.group(1)
-            any_found = True
-            if target not in h2_by_num:
-                problem(f"[{label}] Les {num}: inline verwijzing naar 'Les {target}' bestaat niet (buiten bereik 01-{n_max})")
-                print(f"  Les {num} -> Les {target}  ONGELDIG (bestaat niet)")
-            else:
-                print(f"  Les {num} -> Les {target}  (huidige titel: {h2_by_num[target]})")
-    if not any_found:
-        print("  (geen gevonden)")
-
-
-def main():
-    nl_lessons = check_site(
-        "NL",
-        os.path.join(ROOT, "nl", "cursus.html"),
-        os.path.join(ROOT, "nl", "uitleg.html"),
-        os.path.join(ROOT, "nl", "oefeningen.html"),
-        os.path.join(ROOT, "assets", "oefeningen", "exercises-nl.json"),
-    )
-    en_lessons = check_site(
-        "EN",
-        os.path.join(ROOT, "en", "course.html"),
-        os.path.join(ROOT, "en", "grammar.html"),
-        os.path.join(ROOT, "en", "exercises.html"),
-        os.path.join(ROOT, "assets", "oefeningen", "exercises-en.json"),
-    )
+    nl_lessons = check_blokken("nl")
+    en_lessons = check_blokken("en")
 
     if nl_lessons and en_lessons and nl_lessons != en_lessons:
-        missing_in_en = nl_lessons - en_lessons
-        missing_in_nl = en_lessons - nl_lessons
-        if missing_in_en:
-            problem(f"[NL/EN] Lesnummers in NL maar niet in EN: {sorted(missing_in_en)}")
-        if missing_in_nl:
-            problem(f"[NL/EN] Lesnummers in EN maar niet in NL: {sorted(missing_in_nl)}")
+        only_nl = sorted(nl_lessons - en_lessons)
+        only_en = sorted(en_lessons - nl_lessons)
+        if only_nl:
+            problem(f"[NL/EN] Lessen alleen in NL: {only_nl}")
+        if only_en:
+            problem(f"[NL/EN] Lessen alleen in EN: {only_en}")
 
-    print(f"NL: {len(nl_lessons)} lessen gevonden. EN: {len(en_lessons)} lessen gevonden.")
-
-    if nl_lessons:
-        audit_inline_refs("NL", os.path.join(ROOT, "nl", "cursus.html"), INLINE_REF_PAT_NL, len(nl_lessons))
-    if en_lessons:
-        audit_inline_refs("EN", os.path.join(ROOT, "en", "course.html"), INLINE_REF_PAT_EN, len(en_lessons))
+    print(
+        f"Gecontroleerd: {len(pages)} pagina's · "
+        f"NL: {len(nl_lessons)} lessen · EN: {len(en_lessons)} lessen"
+    )
 
     if PROBLEMS:
         print(f"\n{len(PROBLEMS)} PROBLEEM/PROBLEMEN GEVONDEN:\n")
         for p in PROBLEMS:
             print(f"  - {p}")
         sys.exit(1)
-    else:
-        print("\nGeen problemen gevonden.")
-        sys.exit(0)
+
+    print("Geen problemen gevonden.")
+    sys.exit(0)
 
 
 if __name__ == "__main__":
