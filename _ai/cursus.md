@@ -2237,61 +2237,46 @@ Vaak zeg je het dubbel — eerst een kort woordje aan het werkwoord en daarna `i
 - `sennej` · boven · A2 · plaats & richting & geografie
 - `swadday` · beneden · A2 · plaats & richting & geografie
 
-## Les 25 — Hem, haar, aan mij + richting-ḏ
+## Les 25 — Mij, hem, aan jou en hierheen: korte woordjes bij het werkwoord
 
 *Blok 5 · Les 25 · af*
 
-Objectsuffixen en de richtingsclitic gebruiken.
+'Hem', 'haar', 'aan jou' en 'hierheen' (d) aan het werkwoord vastplakken in de juiste volgorde.
 
 ---
 
 boek p.64–66
 
-Uitleg: Hoofdstuk 6 (uitleg.html#h6)
+Uitleg: Hoofdstuk 13 (uitleg.html#h13)
 
-"Hem, haar, aan mij" zijn in Tarifit geen losse woorden maar achtervoegsels: ze plakken aan het werkwoord vast. Zodra je het patroon doorhebt, wordt de taal ineens een stuk compacter.
+"Mij", "hem", "aan jou" en "hierheen" plak je met een streepje aan het werkwoord vast.
 
-#### Lijdend voorwerp: "hem, het, hen"
+#### Wie of wat (hem, haar, hen)
 
-Vergelijk deze twee vormen van hetzelfde werkwoord:
+Vergelijk `yemjaa` ("hij heeft geoogst") met `yemjar-iṯ` ("hij heeft het geoogst"). Zo ook: `yecc-iṯ` ("hij heeft het gegeten"), `ssufɣex-ṯ` ("ik liet hem eruit") en `yessru-ṯen` ("hij deed hen huilen"). Let goed op het streepje: hem is zacht ( `ṯ` ), haar is hard ( t ).
 
-- `yemjaa` — "hij heeft geoogst"
-- `yemjar-it` — "hij heeft het geoogst"
+#### Aan wie (aan mij, aan jou, aan hem/haar)
 
-Het achtervoegsel `-it` (ook `-t` ) betekent "hem/het": `yecc-it` "hij heeft het gegeten", `ssufɣex-t` "ik heb hem naar buiten laten gaan". Voor meervoud: `-ten`, zoals in `yessru-ten` — "hij deed hen huilen".
-
-#### Meewerkend voorwerp: "aan hem, aan jou"
-
-Deze reeks begint met een a: `-ayi` "aan mij", `-ac` "aan jou (M)", `-am` "aan jou (V)", `-as` "aan hem/haar". Kijk hoe `-as` werkt in een drietal dat samen alles laat zien:
+Deze korte woordjes beginnen met een a: `-ayi`, `-ac`, `-am`, `-as`. Dubbel zeggen klinkt heel gewoon:
 
 | Tarifit | Betekenis |
 | --- | --- |
-| `wsiɣ pabu i Mimun` | ik heb een kalkoen aan Mimoun gegeven |
-| `wsiɣ-as pabu` | ik gaf hém een kalkoen |
-| `wsiɣ-as pabu i Mimun` | ik heb (aan hem) de kalkoen aan Mimoun gegeven |
+| `wciɣ ṗaḇu i Mimun` | ik heb een kalkoen aan Mimoun gegeven |
+| `wciɣ-as ṗaḇu` | ik gaf hem een kalkoen |
+| `wciɣ-as ṗaḇu i Mimun` | ik heb de kalkoen aan Mimoun gegeven |
 
-Die laatste laat zien wat je in les 24 al zag: het meewerkend voorwerp mag dubbel — één keer als achtervoegsel, één keer voluit.
+#### Hierheen ( `d` )
 
-#### De richtingsclitic `-d` "hierheen"
+Met `d` laat je zien dat de beweging naar de spreker toe gaat: `yeḏweř ɣaa Nnaḍua` ("hij ging terug naar Nador") tegenover `yeḏweř-d ɣaa Nnaḍua` ("hij kwam terug naar Nador").
 
-Eén letter die het perspectief van de spreker verraadt:
+#### Vaste volgorde
 
-- `yedwer ɣaa Nnadua` — "hij is teruggegaan naar Nador" (de spreker is er niet)
-- `yedwer-d ɣaa Nnadua` — "hij is terug gekomen naar Nador" (de spreker is er wél)
+Staan er meerdere achter elkaar, dan is de volgorde altijd aan wie + wie of wat + hierheen: `yeṣṣiwḍ-iṯ-id` ("hij bracht hem hierheen"), `yiwy-ac-ṯ-id` ("hij bracht hem hierheen naar jou").
 
-#### Alles combineren: de vaste volgorde
-
-Staan er meerdere achter elkaar, dan is de volgorde altijd meewerkend voorwerp — lijdend voorwerp — richting: `yessiwd-it-id` — "hij heeft hem hierheen gebracht"; `yessiwd-icent-id` — "hij heeft jullie hierheen gebracht".
-
-#### Vooruitblik: soms springen ze naar voren
-
-In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het voornaamwoord ineens vóór het werkwoord. Dat gebeurt na vraagwoorden en een paar andere partikels; les 26 legt precies uit wanneer.
-
-#### bound pronouns
+> **Vooruitblik** — Soms springen deze woordjes naar vóór het werkwoord, zoals in `wi ḏayi-yessufɣen?` ("wie heeft mij eruit gelaten?"). Wanneer dat gebeurt, leer je in les 26.
 
 | Tarifit | Nederlands |
 | --- | --- |
-| qa-ṯen ḏiha = qa-yen ḏiha | zij zijn daarginds |
 | yessufɣ-iṯ | hij heeft hem naar buiten laten gaan |
 | yemjaa | hij heeft geoogst |
 | yemjar-iṯ | hij heeft het geoogst |
@@ -2299,30 +2284,44 @@ In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het v
 | yessru-ṯen | hij deed hen huilen |
 | ssufɣex-ṯ | ik heb hem naar buiten laten gaan |
 | wi ḏayi-yessufɣen? | wie heeft mij naar buiten laten gaan? |
+| wciɣ-as ṗaḇu | ik gaf hem een kalkoen |
+| wciɣ-as ṗaḇu i Mimun | ik heb (aan hem) de kalkoen aan Mimoun gegeven |
+| yeḏweř-d ɣaa Nnaḍua | hij is teruggekomen naar Nador |
+| yeḏweř ɣaa Nnaḍua | hij is teruggegaan naar Nador |
+| yeṣṣiwḍ-iṯ-id | hij heeft hem (hierheen) gebracht |
+
+#### Extra voorbeeldzinnen gemaakt, niet uit het boek
+
+| Tarifit | Nederlands |
+| --- | --- |
+| awi-d aman! | breng me water! |
+| awi-d aṛṛuḍ! | breng me kleren! |
+| awi-d lkitaḇ! | breng me een boek! |
+
+#### Verdieping: Verdieping
+
+#### bound pronouns
+
+| Tarifit | Nederlands |
+| --- | --- |
+| qa-ṯen ḏiha = qa-yen ḏiha | zij zijn daarginds |
 
 #### indirect object pronouns
 
 | Tarifit | Nederlands |
 | --- | --- |
-| wciɣ-as ṗaḇu | ik gaf hem een kalkoen |
 | wi ḏas-yewcin ṗaḇu | wie gaf hem een kalkoen? |
 | wciɣ ṗaḇu i Mimun | ik heb een kalkoen aan Mimoun gegeven |
-| wciɣ-as ṗaḇu i Mimun | ik heb (aan hem) de kalkoen aan Mimoun gegeven |
 
 #### the deictic clitic d 'hither'
 
 | Tarifit | Nederlands |
 | --- | --- |
-| yeḏweř-d ɣaa Nnaḍua | hij is teruggekomen naar Nador |
-| yeḏweř ɣaa Nnaḍua | hij is teruggegaan naar Nador |
 | min d-yesɣa zzi ssuq? | wat heeft hij (hierheen) van de markt gekocht? |
 | ṯessqaaqeḇ-d ijjen ṯemɣaaṯ | een vrouw klopte (hierheen) op de deur |
-| yeṣṣiwḍ-iṯ-id | hij heeft hem (hierheen) gebracht |
 | yeṣṣiwḍ-icent-id | hij heeft jullie (vr. mv.) (hierheen) gebracht |
 | yeṣṣiwḍ-iṯent-id | hij heeft hen (vr. mv.) (hierheen) gebracht |
 | yus-ed | hij is gekomen |
-
-#### Verdieping: Verdieping
 
 #### combinations of verbal clitics
 
@@ -2339,22 +2338,23 @@ In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het v
 
 #### Kernwoorden
 
-- `ijjen` · één (m) · A1 · getallen & hoeveelheid
-- `mayen` · wat · ook: `min` · A1 · functiewoorden
-- `ssuq` · markt · mv: `řeswaq` · A1 · handel & geld
-- `wi` · wie · A1 · functiewoorden
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
-- `i` · aan, voor · A2 · functiewoorden
-- `ḏiha` · daar · A2 · functiewoorden
-- `Nnaḍua` · Nador · B1 · plaats & richting & geografie
-- `zzi` · melken · B1 · landbouw & veeteelt & visserij
+- `d` · hierheen · ook: `dd / id` · A2 · functiewoorden
+- `ssufeɣ` · naar buiten brengen, uitlaten · A2 · handelingen
+- `mjaa` · oogsten · B1 · landbouw & veeteelt & visserij
+- `cc` · eten · A1 · eten & drinken
+- `ssru` · laten huilen · B2 · handelingen
+- `wc` · geven · A1 · handelingen
+- `ḏweř` · terugkeren, worden · ook: `ɛqeḇ` · A1 · functiewoorden
+- `seɣ` · kopen · A1 · handel & geld
+- `ssiweḍ` · brengen, doen aankomen · A1 · handelingen
+- `as` · komen (met d hierheen: yus-d) · A1 · handelingen
 - `ṗaḇu` · kalkoen · mv: `iṗaḇuṯen` · B1 · dieren
 
-## Les 26 — Wanneer clitica naar voren springen
+## Les 26 — Wanneer korte woordjes naar voren springen
 
 *Blok 5 · Les 26 · af*
 
-Cliticasprong herkennen en toepassen.
+Herkennen wanneer 'hem', 'aan jou' en 'hierheen' (d) niet achter maar vóór het werkwoord staan.
 
 ---
 
@@ -2362,40 +2362,30 @@ boek p.73–76
 
 Uitleg: Hoofdstuk 13 (uitleg.html#h13)
 
-De achtervoegsels uit les 25 zitten normaal ná het werkwoord — maar bij bepaalde woorden springen ze er ineens vóór. Dat heet cliticasprong, en het is een van de meest kenmerkende trekjes van Tarifit.
+De korte woordjes uit les 25 staan normaal achter het werkwoord, maar bij bepaalde woorden springen ze er in één blok vóór.
 
-#### Het verschil in één paar
+#### Eén voorbeeld, twee plekken
 
-Dezelfde vier elementen, twee posities:
+- `yiwy-am-ṯ-id zzayes` ("hij bracht hem hierheen naar jou, ermee")
+- `a ḏam-ṯ-id zzayes yawi` ("hij zal hem hierheen naar jou brengen, ermee")
 
-- `yiwy-am-t-id zzayes` — "hij bracht het hierheen naar jou, ermee" (alles ná het werkwoord)
-- `a dam-t-id zzayes yawi` — "hij zal het hierheen naar jou brengen, ermee" (alles vóór het werkwoord)
+De onderlinge volgorde blijft precies hetzelfde; alleen de plek verhuist.
 
-Merk op dat de onderlinge volgorde niet verandert: meewerkend voorwerp, lijdend voorwerp, richting, voorzetsel. Alleen het blok als geheel verhuist.
+#### Vijf gevallen waarin ze vóór het werkwoord staan
 
-#### Wanneer springen ze?
+1. Na `aḏ` en `waa`: `a cem-awyeɣ` ("ik zal met je trouwen"), `waa cem-tiwyeɣ ca` ("ik zal niet met je trouwen").
+2. Na een vraagwoord: `wi d-yusin?` ("wie is hier gekomen?"), `mayemmi t ɣa ṯenɣeḏ?` ("waarom ga je haar doden?").
+3. In "die"- en "dat"-zinnen: `aayaz d-yusin` ("de man die hierheen gekomen is"), `aayaz i d-iwyeɣ` ("de man die ik meebracht").
+4. Na woorden als toen, wanneer, voordat, totdat: `umi d-yusa` ("toen hij hier kwam"), `ař d-ṯaseḏ` ("totdat jij komt"), `qḇeř d ɣa yas` ("voordat hij komt"), `xemmi d ɣa ṯas yemma-ṯneɣ` ("wanneer onze moeder zal komen").
+5. Bij nadruk ("het is X die…", les 31): `ḏ ḇaḇa i d-yiwḍen` ("het is mijn vader die hier is aangekomen"), `necc i ṯ ɣa yawyen` ("ik ben het die met hem gaat trouwen"), `ḏ necc i waa ṯ-yeẓṛin` ("ik ben het die hem niet zag").
 
-De sprong wordt uitgelokt door een woord dat vóór het werkwoord staat. Vier groepen die je nu al kent:
-
-1. Na de partikels `ad` en `waa` — `a cem-awyeɣ` "ik zal met je trouwen"; `waa cem-tiwyeɣ ca` "ik zal niet met je trouwen"
-2. Na vraagwoorden — `wi d-yusin?` "wie is hier gekomen?"; `mayemmi t ɣa tenɣed?` "waarom ga je haar doden?"
-3. In betrekkelijke bijzinnen — `aayaz d-yusin` "de man die hierheen gekomen is"; `aayaz i d-iwyeɣ` "de man die ik hierheen gebracht heb"
-4. Na voegwoorden — `umi d-yusa` "toen hij hier kwam"; `ar d-tased` "totdat jij komt"; `qbeř d ɣa yas` "voordat hij komt"; `xemmi d ɣa tas yemma-tneɣ` "wanneer onze moeder zal komen"
-
-#### Ook in cleft-zinnen
-
-Nadrukzinnen van het type "het is X die…" (les 31) lokken de sprong eveneens uit: `d baba i d-yiwden` — "het is mijn vader die hier is aangekomen"; `necc i t ɣa yawyen` — "ik ben het die met haar gaat trouwen"; `d necc i waa t-yezrin` — "ik ben het die hem niet zag".
-
-> **Soms mag het allebei** — `a t zzayes yawi` en `a t-yawi zzayes` betekenen hetzelfde: "hij zal hem ermee brengen". Het voorzetsel `zzayes` mag mee naar voren, maar hoeft niet.
-
-#### clitic fronting
+> **Soms mag het allebei** — `a ṯ zzayes yawi` en `a ṯ-yawi zzayes` betekenen hetzelfde ("hij zal hem ermee brengen"). Het voorzetsel `zzayes` mag mee naar voren, maar hoeft niet.
 
 | Tarifit | Nederlands |
 | --- | --- |
+| yiwy-am-ṯ-id zzayes | hij bracht hem (t) hierheen (d) naar jou (am) ermee (zzayes) (bv. met de auto) |
 | a ṯ zzayes yawi | hij zal hem ermee brengen |
 | a ṯ-yawi zzayes | hij zal hem ermee brengen |
-| a ssenni nekk | zullen we daarlangs gaan? |
-| a nekk ssenni | zullen we daarlangs gaan? |
 | a ḏam-ṯ-id zzayes yawi | hij zal hem (t) hierheen (d) naar jou (am) ermee (zzayes) brengen |
 | a cem-awyeɣ | ik zal met je trouwen |
 | waa cem-tiwyeɣ ca | ik zal niet met je trouwen |
@@ -2405,46 +2395,40 @@ Nadrukzinnen van het type "het is X die…" (les 31) lokken de sprong eveneens u
 | wi d-yusin? | wie is hier gekomen? |
 | umi d-yusa | toen hij hier kwam |
 | ař d-ṯaseḏ | totdat jij (hier) komt |
-| meɛlik d-yusa | als hij gekomen zou zijn |
 | qḇeř d ɣa yas | voordat hij komt |
+| mayemmi t ɣa ṯenɣeḏ? | waarom ga je haar doden? |
+| xemmi d ɣa ṯas yemma-ṯneɣ | wanneer onze moeder zal komen |
+
+#### Verdieping: Verdieping
+
+#### clitic fronting
+
+| Tarifit | Nederlands |
+| --- | --- |
+| a ssenni nekk | zullen we daarlangs gaan? |
+| a nekk ssenni | zullen we daarlangs gaan? |
+| meɛlik d-yusa | als hij gekomen zou zijn |
 | aṛṛuḍ-enni ɣa niaḍ | de kleren die we gaan dragen |
 | mamec ɣa negg? | wat gaan we doen? |
 | wenni d ɣa yasen | degene die hier zal komen |
 | necc i ṯ ɣa yawyen | ik ben het die met hem gaat trouwen |
-| mayemmi t ɣa ṯenɣeḏ? | waarom ga je haar doden? |
-| xemmi d ɣa ṯas yemma-ṯneɣ | wanneer onze moeder zal komen |
 | mayemmi waa d-ṯusiḏ? | waarom ben je niet gekomen? |
 | ḏ necc i waa ṯ-yeẓṛin | ik ben het die hem niet zag |
 
-#### moveable clitics
-
-| Tarifit | Nederlands |
-| --- | --- |
-| yiwy-am-ṯ-id zzayes | hij bracht hem (t) hierheen (d) naar jou (am) ermee (zzayes) (bv. met de auto) |
-
 #### Kernwoorden
 
-- `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
-- `aayaz` · man, echtgenoot · mv: `iayazen` · A1 · familie & mensen
-- `ca` · niet (na ww.); wat, enkele (+ n) · A1 · functiewoorden
-- `mamec` · hoe · ook: `mammec` · A1 · functiewoorden
-- `mayemmi` · waarom · A1 · functiewoorden
-- `necc` · ik · A1 · functiewoorden
-- `umi` · aan wie · A1 · functiewoorden
-- `waa` · niet (voor ww.) · ook: `war` · A1 · functiewoorden
-- `wenni` · dat, deze · ook: `ayenni` · A1 · functiewoorden
-- `wi` · wie · A1 · functiewoorden
-- `ḇaḇa` · vader · mv: `iḇaḇaṯen` · A1 · familie & mensen
-- `ḏ` · is, zijn (+ vrije vorm) · A1 · functiewoorden
-- `ař` · tot · A2 · functiewoorden
-- `d` · hierheen · ook: `dd / id` · A2 · functiewoorden
-- `i` · aan, voor · A2 · functiewoorden
-
-- `qḇeř` · accepteren · A2 · gevoel & denken
+- `awi` · meenemen, trouwen met · A1 · handelingen
+- `aweḍ` · aankomen, bereiken · A2 · vervoer & reizen
+- `neɣ` · doden · A2 · samenleving & volken
+- `ẓaa` · zien, bekijken · ook: `wařa` · A1 · lichaam
+- `iaḍ` · zich aankleden · A2 · kleding & sieraad
+- `aṛṛuḍ` · kleren · A1 · kleding & sieraad
+- `mi` · toen, wanneer · ook: `umi / řami` · B1 · functiewoorden
+- `qḇeř` · voor (tijd) · ook: `qiḇař` · A1 · functiewoorden
 - `xemmi` · wanneer, als · ook: `xemminni / xmi / xminni` · A2 · functiewoorden
+- `ař` · tot · A2 · functiewoorden
 - `meɛlik` · als (onwerkelijk) · B1 · functiewoorden
 - `senni` · daarvandaan · ook: `ssenni` · B1 · functiewoorden
-- `ɣa` · zullen (vorm van aḏ) · B1 · functiewoorden
 
 ## Les 27 — En, of, maar
 

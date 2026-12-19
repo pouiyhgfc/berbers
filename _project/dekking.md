@@ -28,8 +28,8 @@
 | 22 | ontkenning | 15 | 10 | 0 | af | — |
 | 23 | voorzetsels-1 | 15 | 11 | 0 | af | — |
 | 24 | voorzetsels-2 | 15 | 13 | 0 | af | — |
-| 25 | object-suffixen | 20 | 10 | 0 | af | — |
-| 26 | fronting | 24 | 20 | 0 | af | — |
+| 25 | object-suffixen | 15 | 11 | 0 | af | — |
+| 26 | fronting | 15 | 12 | 0 | af | — |
 | 27 | en-of-maar | 14 | 34 | 0 | af | — |
 | 28 | als-wanneer | 28 | 43 | 0 | af | — |
 | 29 | willen-kunnen | 14 | 14 | 0 | af | — |
@@ -49,9 +49,7 @@
 |---|---|
 | assimilations-with-t-and-t | 35 |
 | back-consonants | 34 |
-| bound-pronouns | 25 |
 | cleft-constructions | 31 |
-| clitic-fronting | 26 |
 | combined-derivations | 33 |
 | coordination | 27 |
 | d-'and' | 27 |
@@ -63,13 +61,11 @@
 | geminated-consonants | 35 |
 | hypothetical-and-counterfactual | 28 |
 | indefinite-relatives | 30 |
-| indirect-object-pronouns | 25 |
 | indirect-object-relatives | 30 |
 | l-and-r | 04 |
 | labialized-consonants | 34 |
 | lack-of-spirantization-after-alveolar-nasals | 34 |
 | lack-of-spirantization-in-word-final-consonant-clusters | 34 |
-| moveable-clitics | 26 |
 | numerals | 17 |
 | operator-verbs-and-complementizers | 29 |
 | other-consonant-assimilations | 35 |
@@ -83,7 +79,6 @@
 | subject-relatives | 30 |
 | temporal-subordination | 28 |
 | the-causative-prefix-ss- | 32 |
-| the-deictic-clitic-d-'hither' | 25 |
 | the-middle-prefix-mm- | 33 |
 | the-passive-prefix-twa- | 33 |
 | transitivity-and-valency | 32 |

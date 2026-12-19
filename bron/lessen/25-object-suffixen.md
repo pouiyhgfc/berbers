@@ -2,57 +2,50 @@
 id: 25
 slug: object-suffixen
 blok: 5
-titel: "Hem, haar, aan mij + richting-ḏ"
-doel: "Objectsuffixen en de richtingsclitic gebruiken."
-grammatica: [s5-2]
+titel: "Mij, hem, aan jou en hierheen: korte woordjes bij het werkwoord"
+titel_en: "Me, him, to you, and hither: short pronouns on the verb"
+doel: "'Hem', 'haar', 'aan jou' en 'hierheen' (d) aan het werkwoord vastplakken in de juiste volgorde."
+doel_en: "Attach 'him', 'her', 'to you', and 'hither' (d) to the verb in the right order."
+grammatica: [h13]
 zinnen:
+  - ids: [p64-02, p64-03, p64-04, p64-05, p64-06, p64-07, p64-08, p65-01, p65-04, p65-05, p65-06, p66-02]
+  - gemaakt: [w0149:2, w0261:2, w0886:2]
+verdieping_zinnen:
   - context: "bound-pronouns"
   - context: "indirect-object-pronouns"
   - context: "the-deictic-clitic-d-'hither'"
-verdieping_zinnen:
   - context: "combinations-of-verbal-clitics"
   - context: "combination-of-preverbal-clitics"
-kernwoorden: auto
+kernwoorden: [d, ssufeɣ, mjaa, cc, ssru, wc, ḏweř, seɣ, ssiweḍ, as, ṗaḇu]
 status: af
 ---
-"Hem, haar, aan mij" zijn in Tarifit geen losse woorden maar achtervoegsels: ze plakken aan het werkwoord vast. Zodra je het patroon doorhebt, wordt de taal ineens een stuk compacter.
+"Mij", "hem", "aan jou" en "hierheen" plak je met een streepje aan het werkwoord vast.
 
-### Lijdend voorwerp: "hem, het, hen"
+### Wie of wat (hem, haar, hen)
 
-Vergelijk deze twee vormen van hetzelfde werkwoord:
+Vergelijk `yemjaa` ("hij heeft geoogst") met `yemjar-iṯ` ("hij heeft het geoogst"). Zo ook: `yecc-iṯ` ("hij heeft het gegeten"), `ssufɣex-ṯ` ("ik liet hem eruit") en `yessru-ṯen` ("hij deed hen huilen"). Let goed op het streepje: **hem** is zacht (`ṯ`), **haar** is hard (*t*).
 
-- `yemjaa` — "hij heeft geoogst"
-- `yemjar-it` — "hij heeft **het** geoogst"
+### Aan wie (aan mij, aan jou, aan hem/haar)
 
-Het achtervoegsel `-it` (ook `-t`) betekent "hem/het": `yecc-it` "hij heeft het gegeten", `ssufɣex-t` "ik heb hem naar buiten laten gaan". Voor meervoud: `-ten`, zoals in `yessru-ten` — "hij deed hen huilen".
-
-### Meewerkend voorwerp: "aan hem, aan jou"
-
-Deze reeks begint met een *a*: `-ayi` "aan mij", `-ac` "aan jou (M)", `-am` "aan jou (V)", `-as` "aan hem/haar". Kijk hoe `-as` werkt in een drietal dat samen alles laat zien:
+Deze korte woordjes beginnen met een *a*: `-ayi`, `-ac`, `-am`, `-as`. Dubbel zeggen klinkt heel gewoon:
 
 | Tarifit | Betekenis |
 | --- | --- |
-| `wsiɣ pabu i Mimun` | ik heb een kalkoen aan Mimoun gegeven |
-| `wsiɣ-as pabu` | ik gaf hém een kalkoen |
-| `wsiɣ-as pabu i Mimun` | ik heb (aan hem) de kalkoen aan Mimoun gegeven |
+| `wciɣ ṗaḇu i Mimun` | ik heb een kalkoen aan Mimoun gegeven |
+| `wciɣ-as ṗaḇu` | ik gaf hem een kalkoen |
+| `wciɣ-as ṗaḇu i Mimun` | ik heb de kalkoen aan Mimoun gegeven |
 
-Die laatste laat zien wat je in les 24 al zag: het meewerkend voorwerp mag dubbel — één keer als achtervoegsel, één keer voluit.
+### Hierheen (`d`)
 
-### De richtingsclitic `-d` "hierheen"
+Met `d` laat je zien dat de beweging naar de spreker toe gaat: `yeḏweř ɣaa Nnaḍua` ("hij ging terug naar Nador") tegenover `yeḏweř-d ɣaa Nnaḍua` ("hij kwam terug naar Nador").
 
-Eén letter die het perspectief van de spreker verraadt:
+### Vaste volgorde
 
-- `yedwer ɣaa Nnadua` — "hij is teruggegaan naar Nador" (de spreker is er niet)
-- `yedwer-d ɣaa Nnadua` — "hij is terug**gekomen** naar Nador" (de spreker is er wél)
+Staan er meerdere achter elkaar, dan is de volgorde altijd **aan wie + wie of wat + hierheen**: `yeṣṣiwḍ-iṯ-id` ("hij bracht hem hierheen"), `yiwy-ac-ṯ-id` ("hij bracht hem hierheen naar jou").
 
-### Alles combineren: de vaste volgorde
-
-Staan er meerdere achter elkaar, dan is de volgorde altijd **meewerkend voorwerp — lijdend voorwerp — richting**: `yessiwd-it-id` — "hij heeft hem hierheen gebracht"; `yessiwd-icent-id` — "hij heeft jullie hierheen gebracht".
-
-### Vooruitblik: soms springen ze naar voren
-
-In `wi dayi-yessufɣen?` — "wie heeft mij naar buiten laten gaan?" staat het voornaamwoord ineens **vóór** het werkwoord. Dat gebeurt na vraagwoorden en een paar andere partikels; les 26 legt precies uit wanneer.
+> **Vooruitblik** — Soms springen deze woordjes naar vóór het werkwoord, zoals in `wi ḏayi-yessufɣen?` ("wie heeft mij eruit gelaten?"). Wanneer dat gebeurt, leer je in les 26.
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

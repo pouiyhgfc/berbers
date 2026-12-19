@@ -49,3 +49,12 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
    - `ṯxeḏmecṯ` (`p83-06`) tegenover `ṯaxeḏmecṯ` (`w1577`).
    - `nhaṛ-a` (`p118-12`, `p119-07`) tegenover `nhaa` (`w1050`).
    - In de uitleg en kernwoorden volgen we `woorden.csv`; in de boekzinnen blijft de boekvorm staan.
+
+## Fase 5, blok 5 (lessen 25–26)
+
+1. **Kleine typefouten in vertalingen in `assets/zinnen/zinnen.csv`:**
+   - `p65-03`: Engelse vertaling heeft `"I has given"` in plaats van `"I gave / I have given"`.
+   - `p66-06` en `p66-07`: in de uitleg staat `(as)` bij `-ac` / `ḏac` ("naar jou").
+
+2. **Plaatsing van `p73-05`:**
+   `waa gguan ca` ("zij zullen niet lopen") staat onder context `combination-of-preverbal-clitics` in de verdieping van les 25, maar gaat inhoudelijk vooral over ontkenning (les 22). Laten staan in de verdieping van les 25?
