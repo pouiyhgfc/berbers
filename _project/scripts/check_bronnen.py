@@ -164,6 +164,9 @@ def woordenlijst_lemma_set(rows: list[dict]) -> set[str]:
                 v = variant.strip().lower()
                 if v:
                     lemmas.add(v)
+        wid = (r.get("id") or "").strip().lower()
+        if wid:
+            lemmas.add(wid)
     # Overgang fase 2 -> fase 5: oude lesbestanden gebruiken soms nog spelling uit `oude_spelling`.
     if NIEUW_WOORDEN_CSV.exists():
         with NIEUW_WOORDEN_CSV.open(encoding="utf-8-sig", newline="") as f:

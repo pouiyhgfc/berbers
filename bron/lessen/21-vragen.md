@@ -3,45 +3,53 @@ id: 21
 slug: vragen
 blok: 4
 titel: "Vragen stellen"
-doel: "Ja/nee-vragen en vraagwoordvragen maken."
-grammatica: [s12-1]
+titel_en: "Asking questions"
+doel: "Ja/nee-vragen stellen met ma en open vragen maken met wie, wat, waar, wanneer, hoe en waarom."
+doel_en: "Ask yes/no questions with ma and open questions with who, what, where, when, how, and why."
+grammatica: [h16]
 zinnen:
+  - ids: [p98-02, p98-03, p98-04, p98-06, p98-07, p99-01, p99-02, p99-05, p99-08, p99-10, p99-11, p100-02]
+  - gemaakt: [w0130:2, w0268:1, w1143:1]
+verdieping_zinnen:
   - context: "yes-no-questions"
   - context: "content-questions"
   - context: "interrogation-on-nouns"
   - context: "question-words-as-subordinators"
   - context: "question-word-questions"
-kernwoorden: auto
+kernwoorden: [ma, wi, mayen, mani, manis, meřmi, mecḥař, mayemmi, mamec, man]
 status: af
 ---
-Wie, wat, waar, wanneer, hoe, waarom — met deze woorden stel je elke vraag.
+Een ja/nee-vraag maak je met `ma` vooraan; voor een open vraag zet je het vraagwoord vooraan.
+
+### Ja of nee
+
+Zet `ma` vooraan: `ma ḏ cekk?` ("ben jij het?"), `ma iwḍen-d` ("zijn zij aangekomen?"). Je mag `ma` ook weglaten en het met je stem laten horen: `ḏ wa?` ("is het deze?"), `mliḥ ca?` ("gaat het goed met je?").
 
 ### De vraagwoorden
 
 | Tarifit | Betekenis | Voorbeeld |
 | --- | --- | --- |
-| `wi` | wie | `wi yewta uḥenjia-nni?` "wie heeft de jongen geslagen?" |
-| `min` ~ `mayen` | wat | `min taazzud?` "wat zoek je?" |
-| `mani` | waar | `mani ttirid?` "waar woon je?" |
-| `manis` | waarlangs, vanwaar | `manis ɣa tadfed?` "langs welke weg ga je binnen?" |
-| `meřmi` | wanneer | `meřmi ttettsed?` "wanneer slaap je?" |
-| `mecḥař` | hoeveel | `mecḥař iwezzen?` "hoeveel weegt het?" |
-| `mayemmi` | waarom | `mayemmi tetrud?` "waarom huil je?" |
-| `mamec` | hoe | `mamec yegga manay-a?` "hoe heeft hij dat gedaan?" |
-| `man` ~ `mana` | welke | `man aayaz?` "welke man?" |
+| `wi` | wie | `wi yewṯa uḥenjia-nni?` ("wie heeft de jongen geslagen?") |
+| `min` / `mayen` | wat | `min ṯaazzuḏ?` ("wat zoek je?") |
+| `mani` | waar | `mani ttiřiḏ?` ("waar woon je?") |
+| `manis` | waarvandaan / waarlangs | `manis ɣa ṯaḏfeḏ?` ("langs welke weg ga je binnen?") |
+| `meřmi` | wanneer | `meřmi tteṭṭseḏ?` ("wanneer slaap je?") |
+| `mecḥař` | hoeveel | `mecḥař iwezzen?` ("hoeveel weegt het?") |
+| `mayemmi` | waarom | `mayemmi ṯetruḏ?` ("waarom huil je?") |
+| `mamec` | hoe | `mamec yegga manay-a?` ("hoe heeft hij dat gedaan?") |
+| `man` / `mana` | welke | `man aayaz?` ("welke man?") |
 
-### Ja/nee-vragen
+### Na een vraagwoord
 
-Twee manieren. Mét het partikel `ma` vooraan: `ma d cekk?` — "ben jij het?"; `ma iwden-d` — "zijn zij aangekomen?". Of gewoon met stijgende intonatie, zoals in het Nederlands: `d wa?` — "is het deze?"; `mliḥ ca?` — "gaat het goed met je?".
+- **`aḏ` wordt `ɣa`:** `manis ɣa ṯaḏfeḏ?`
+- **Korte woordjes springen naar voren:** `min ḏas-ṯenniḏ i Mimun?` ("wat heb je tegen Mimoun gezegd?").
+- **Een voorzetsel komt achter het vraagwoord:** `wi keḏ d-ṯusiḏ?` ("met wie ben je gekomen?"), `mi xef ɣa ṯeqqimeḏ?` ("waarop ga je zitten?").
 
-### Vraagwoord plus voorzetsel
+### In een bijzin
 
-Het voorzetsel blijft bij het vraagwoord vooraan staan: `min zi tuḥḥred?` — "waarvan ben je moe geworden?"; `mi xef ɣa teqqimed?` — "waarop ga je zitten?"; `wi ked d-tusid?` — "met wie ben je gekomen?".
-
-### Vragen in een bijzin
-
-Dezelfde woorden dienen als voegwoord in een indirecte vraag: `ad xzaaɣ ma a d-yas` — "ik zal zien óf hij komt"; `mani ɣa naf a nessens` — "waar we een plek vinden, zullen we overnachten".
+Dezelfde woorden gebruik je ook in een bijzin: `aḏ xzaaɣ ma a d-yas` ("ik zal zien of hij komt").
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

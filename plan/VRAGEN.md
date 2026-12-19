@@ -39,3 +39,13 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
 2. **Patroonfoutjes uit fase 3 in `assets/zinnen/zinnen.csv` (bewust overgeslagen in blok 3):**
    - `w1064`: `ẓṛiɣ nnec` ("ik zag een jouw") en `ɣari nnec` ("ik heb een jouw").
    - `w0796:2`: `ṯaddaaṯ-a t jjḏiḏ` gebruikt `t` in plaats van `ḏ` vóór `jjḏiḏ` (de regel `ḏ` + `ṯ` → `t t` geldt alleen als het volgende woord met `ṯ` begint).
+
+## Fase 5, blok 4 (lessen 19–24)
+
+1. **Voorzetsel `s` ("met") in `woorden.csv`:**
+   `s` staat wel in `bron/morfemen.csv` en `bron/nieuw/grammatica.md` (hoofdstuk 14), maar heeft geen eigen rij in `bron/nieuw/woorden.csv`. Zo laten of later toevoegen?
+
+2. **Spellingverschillen tussen boekzinnen en `woorden.csv`:**
+   - `ṯxeḏmecṯ` (`p83-06`) tegenover `ṯaxeḏmecṯ` (`w1577`).
+   - `nhaṛ-a` (`p118-12`, `p119-07`) tegenover `nhaa` (`w1050`).
+   - In de uitleg en kernwoorden volgen we `woorden.csv`; in de boekzinnen blijft de boekvorm staan.

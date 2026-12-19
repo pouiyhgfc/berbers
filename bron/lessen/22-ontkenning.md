@@ -2,43 +2,50 @@
 id: 22
 slug: ontkenning
 blok: 4
-titel: "Ontkenning"
-doel: "Zinnen ontkennen met war … ca en verwanten."
-grammatica: [s13-5]
+titel: "Niet en geen: ontkennen"
+titel_en: "Not and no: negation"
+doel: "Zinnen ontkennen met waa … ca, waa … ḇu, waaǧi en woorden als walu, ḥedd en ɛemmaas."
+doel_en: "Negate sentences with waa … ca, waa … ḇu, waaǧi, and words like walu, ḥedd, and ɛemmaas."
+grammatica: [h11]
 zinnen:
+  - ids: [p113-01, p113-02, p113-03, p113-06, p113-07, p114-02, p114-07, p114-08, p115-01, p115-02, p115-04, p116-01, p116-03, p116-04, p117-04]
+verdieping_zinnen:
   - context: "the-preverbal-negative-particles"
   - context: "the-negative-stem-forms-of-the-verb-and-negation-of-non-verbal-sentences"
   - context: "the-postverbal-negative-element-bu"
   - context: "other-postverbal-negative-elements"
   - context: "negative-constructions-with-ma"
-kernwoorden: auto
+kernwoorden: [waa, ca, ḇu, waaǧi, wiř, walu, w0675, ɛemmaas, qaɛ, ssen]
 status: af
 ---
-Ontkennen doet Tarifit meestal met **twee** woorden, net als het Franse *ne … pas*: `waa` vóór het werkwoord, en `ca` of `bu` erachter.
+Ontkennen doe je meestal met twee woorden om het werkwoord heen: `waa` ervoor en `ca` erachter (net als het Franse *ne … pas*).
 
-### De basis: *waa … ca*
+### De basis: `waa` … `ca`
 
-`waa ssineɣ ca` — "ik weet het niet"; `waa t-yufi ca dinni` — "hij vond haar daar niet". Het werkwoord zit ingeklemd tussen de twee delen.
-
-### *waa … bu*
-
-Naast `ca` bestaat `bu`, dat je vooral tegenkomt bij bezit en niet-werkwoordelijke zinnen: `waa ɣaas bu temɣaat` — "hij heeft geen vrouw"; `waa das-teggen bu wexxam` — "zij zullen geen huis voor hem maken".
+`waa ssineɣ ca` ("ik weet het niet"), `waa t-yufi ca ḏinni` ("hij vond haar daar niet").
 
 ### De werkwoordsvorm verandert mee
 
-Bij ontkenning schakelt het werkwoord naar een eigen **negatieve stam** — vaak wordt een *a* een *i*. Zie het in `waa issiwir ca` — "hij spreekt niet": de stam is niet *ssawar* maar *issiwir*. De ontkende gebiedende wijs houdt de gewone stam: `waa ssawar` — "spreek niet!".
+- Na `waa` krijgt het werkwoord vaak een extra *i*: `waa issiwiř ca` ("hij praat niet").
+- Bij de toekomst valt `aḏ` helemaal weg: `necc waa t-tiwyeɣ ca` ("ik ga niet met haar trouwen").
+- Bij een verbod gebruik je `waa` of `wiř` met de gewone nu-stam: `wiř ssawař` / `waa ssawař` ("praat niet!").
 
-### "Is niet": `waaǧi`
+### Geen: `ḇu`
 
-Voor het ontkennen van een zin zonder werkwoord (les 03) gebruik je `waaǧi`: `cem waaǧi bu d yemma` — "jij bent mijn moeder niet"; `waaǧi bu amenni` — "het is niet zo"; `aqzin-enni waaǧi bu d aqzin` — "die hond was geen echte hond".
+Voor "geen" zet je `ḇu` vóór het naamwoord (in de verbonden vorm), en `ca` valt weg: `waa ɣaas ḇu ṯemɣaaṯ` ("hij heeft geen vrouw"), `waa ḏas-teggen ḇu wexxam` ("zij zullen geen huis voor hem maken").
+
+### Is niet: `waaǧi`
+
+In zinnen zonder werkwoord gebruik je `waaǧi`: `cem waaǧi ḇu ḏ yemma` ("jij bent mijn moeder niet"), `waaǧi ḇu amenni` ("zo is het niet").
 
 ### Niets, niemand, nooit
 
-- `waa dayes walu` — "er zat niets in"
-- `ḥedd` — niemand
-- `ɛemmaas` — nooit
-- `qaɛ` versterkt de ontkenning: `waa dinni bu řfaaq qaɛ` — "daar zit helemaal geen verschil in"
+- `walu` — niets: `waa ḏayes walu` ("er zat niets in")
+- `ḥedd` — niemand: `waa ṯ-yeẓṛi ḥedd` ("niemand zag hem")
+- `ɛemmaas` — nooit: `ɛemmaas waa d-yusi` ("hij is nooit gekomen")
+- `qaɛ` — helemaal (niet): `waa ḏinni ḇu řfaaq qaɛ` ("daar zit helemaal geen verschil in")
 
 {{zinnen}}
+
 {{kernwoorden}}
 {{oefeningen}}

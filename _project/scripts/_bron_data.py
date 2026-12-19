@@ -84,6 +84,10 @@ def woordenlijst_lemma_index(rows: list[dict]) -> dict[str, dict]:
             key = variant.strip().lower()
             if key:
                 index.setdefault(key, r)
+    for r in rows:
+        wid = (r.get("id") or "").strip().lower()
+        if wid:
+            index.setdefault(wid, r)
     return index
 
 

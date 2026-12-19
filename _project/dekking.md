@@ -22,12 +22,12 @@
 | 16 | adjectieven | 15 | 10 | 0 | af | — |
 | 17 | telwoorden | 15 | 12 | 0 | af | — |
 | 18 | hoeveelheden | 15 | 11 | 0 | af | — |
-| 19 | vso | 15 | 20 | 0 | af | — |
-| 20 | topicalisatie | 23 | 26 | 0 | af | — |
-| 21 | vragen | 30 | 31 | 0 | af | — |
-| 22 | ontkenning | 39 | 35 | 0 | af | — |
-| 23 | voorzetsels-1 | 28 | 26 | 0 | af | — |
-| 24 | voorzetsels-2 | 37 | 32 | 0 | af | — |
+| 19 | vso | 15 | 10 | 0 | af | — |
+| 20 | topicalisatie | 15 | 10 | 0 | af | — |
+| 21 | vragen | 15 | 10 | 0 | af | — |
+| 22 | ontkenning | 15 | 10 | 0 | af | — |
+| 23 | voorzetsels-1 | 15 | 11 | 0 | af | — |
+| 24 | voorzetsels-2 | 15 | 13 | 0 | af | — |
 | 25 | object-suffixen | 20 | 10 | 0 | af | — |
 | 26 | fronting | 24 | 20 | 0 | af | — |
 | 27 | en-of-maar | 14 | 34 | 0 | af | — |
@@ -47,56 +47,36 @@
 
 | contextstring | geclaimd door |
 |---|---|
-| adu-~-sadu-'under' | 24 |
-| aked-~-ak-'with-(comitative)' | 24 |
-| am-'like'-and-amecnaw-'like' | 24 |
-| ar-'until' | 24 |
 | assimilations-with-t-and-t | 35 |
 | back-consonants | 34 |
 | bound-pronouns | 25 |
-| bra-~-mbra-'without' | 24 |
 | cleft-constructions | 31 |
 | clitic-fronting | 26 |
 | combined-derivations | 33 |
-| compound-prepositions | 24 |
-| content-questions | 21 |
 | coordination | 27 |
 | d-'and' | 27 |
-| di-'in' | 23 |
 | dialogues | 36 |
 | direct-object-relatives | 30 |
 | emphasizers | 15 |
 | focalization:-cleft-sentences | 31 |
 | free-pronouns | 03 |
 | geminated-consonants | 35 |
-| general-outline-of-sentence-structure | 19 |
-| ghaa-'towards,-at' | 23 |
 | hypothetical-and-counterfactual | 28 |
-| i-'to'-(dative) | 24 |
 | indefinite-relatives | 30 |
 | indirect-object-pronouns | 25 |
 | indirect-object-relatives | 30 |
-| interrogation-on-nouns | 21 |
-| jaa-'between' | 24 |
 | l-and-r | 04 |
 | labialized-consonants | 34 |
 | lack-of-spirantization-after-alveolar-nasals | 34 |
 | lack-of-spirantization-in-word-final-consonant-clusters | 34 |
 | moveable-clitics | 26 |
-| negative-constructions-with-ma | 22 |
 | numerals | 17 |
 | operator-verbs-and-complementizers | 29 |
 | other-consonant-assimilations | 35 |
-| other-postverbal-negative-elements | 22 |
 | other-subordinations-and-coordinations | 28 |
 | pharyngealization | 34 |
-| post-topic | 20 |
 | prepositional-relatives | 30 |
-| prepositions | 23 |
-| question-word-questions | 21 |
-| question-words-as-subordinators | 21 |
 | r-and-rr | 04 |
-| s-'with-(instrumental)' | 23 |
 | songs-(izran) | 38 |
 | state | 13 |
 | stops-and-spirantized-consonants | 34 |
@@ -105,16 +85,9 @@
 | the-causative-prefix-ss- | 32 |
 | the-deictic-clitic-d-'hither' | 25 |
 | the-middle-prefix-mm- | 33 |
-| the-negative-stem-forms-of-the-verb-and-negation-of-non-verbal-sentences | 22 |
 | the-passive-prefix-twa- | 33 |
-| the-postverbal-negative-element-bu | 22 |
-| the-preverbal-negative-particles | 22 |
-| topicalization | 20 |
 | transitivity-and-valency | 32 |
 | vowels | 02 |
-| x-'on' | 23 |
-| yes-no-questions | 21 |
-| zi-'from' | 23 |
 
 ## Gedeelde claims
 

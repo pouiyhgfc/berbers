@@ -113,4 +113,11 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - `plan/VRAGEN.md` aangevuld met punten uit blok 3 (`aṭṭas`/`aṭṭaṣ`, `ṯasṗanyut`/`ṯaṣṗanyut`, en patroonfoutjes `w1064` en `w0796:2`).
 - Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 3/8 klaar`.
 
+## Revamp fase 5, blok 4 (2026-12-19)
+- `_bron_data.py` en `check_bronnen.py` uitgebreid met woord-id-opzoeking in `kernwoorden` zodat homografen (`w0675` `ḥedd`, `w0634` `ɣaa`, `w0294` `awaan i`, `w1734` `ṭṭaaf i`) precies juist getoond worden.
+- Lessen 19–24 (`bron/lessen/19-vso.md` t/m `24-voorzetsels-2.md`) herschreven in gewone taal (hoofdstuk 3, 11, 12, 14 en 16 van `bron/nieuw/grammatica.md`) met nieuwe spelling, 10–13 kernwoorden en 15 hoofdzinnen per les (overige boekzinnen ontdubbeld in **Verdieping**).
+- Engelse versies aangemaakt in `bron/lessen/en/19.md` t/m `24.md` met Engelse titels/doelen en identieke Tarifit-tokens voor strikte pariteit.
+- `plan/VRAGEN.md` aangevuld met punten uit blok 4 (voorzetsel `s` in `woorden.csv`, `ṯxeḏmecṯ`/`ṯaxeḏmecṯ` en `nhaṛ-a`/`nhaa`).
+- Tabel `Stand` in `plan/REVAMP-ANTIGRAVITY.md` bijgewerkt naar `blok 4/8 klaar`.
+
 > Werk je met een oude kopie? `git pull` eerst. De waarheid staat in de canonieke bronnen hierboven.
