@@ -416,7 +416,7 @@ Met les 3 maak je zo hele zinnen: `netta ḏ jeddi` ("hij is mijn opa"), `netta 
 
 | Tarifit | Nederlands |
 | --- | --- |
-| mani yeǧa ḇaḇa? | waar is de vader? |
+| mani yeǧa ḇaḇa? | waar is mijn vader? |
 | mani yeǧa uma? | waar is de broer? |
 | ẓṛiɣ učma | ik zag een zus |
 | ẓṛiɣ mmi | ik zag een zoon |

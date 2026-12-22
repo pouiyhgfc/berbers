@@ -111,11 +111,36 @@ def zin_is_geldig(tarifit: str, vocab: set[str]) -> bool:
     return True
 
 
-def assimileer_na_t(vorm: str) -> str:
-    """Boekregel: na losse copula `t` wordt begin-`ṯ` geschreven als `t`."""
+def koppel(vorm: str) -> str:
+    """Boekregel (grammatica.md): `ḏ` + `ṯ` wordt `t t`; voor andere letters blijft het `ḏ`."""
     if vorm.startswith("ṯ"):
-        return "t" + vorm[1:]
-    return vorm
+        return "t t" + vorm[1:]
+    return "ḏ " + vorm
+
+
+MEERVOUD_LICHAAM = "billen|hersenen|hersens"
+HET_EXTRA = {"lichaam"}
+DEEL = "op|mee|uit|binnen|aan|toe|terug|voorbij|door|langs|om|neer|af|in|weg|vast|tegen"
+
+
+def poets(tar: str, nl: str, en: str) -> tuple[str, str]:
+    """Herstelt vaste taalfouten in de NL/EN-vertaling van een sjabloonzin."""
+    nl = re.sub(r"\been (mijn|jouw) ", r"\1 ", nl)
+    en = re.sub(r"\ban? (my|your) ", r"\1 ", en)
+    nl = re.sub(rf"\been (grote )?({MEERVOUD_LICHAAM})\b", r"\1\2", nl)
+    en = re.sub(r"\ban? (big )?(buttocks|brains)\b", r"\1\2", en)
+    nl = re.sub(rf"^dit is mijn ({MEERVOUD_LICHAAM})$", r"dit zijn mijn \1", nl)
+    en = re.sub(r"^this is my (buttocks|brains)$", r"these are my \1", en)
+    m = re.match(r"^(.*)een grote (\w+)$", nl)
+    if m and (m[2] in HET_WOORDEN or m[2] in HET_EXTRA):
+        nl = f"{m[1]}een groot {m[2]}"
+    nl = nl.replace("een groot haar", "groot haar")  # massawoord
+    en = re.sub(r"\ba big hair\b", "big hair", en)
+    nl = re.sub(rf"^ik (\w+) ({DEEL}) elke dag$", r"ik \1 elke dag \2", nl)
+    if "ḇaḇa" in re.split(r"[\s?!.]+", tar):
+        nl = re.sub(r"\b(de|een) vader\b", "mijn vader", nl)
+        en = re.sub(r"\b(the|a) father\b", "my father", en)
+    return nl, en
 
 
 # ---------------------------------------------------------------------------
@@ -305,6 +330,7 @@ def en_obj(en_noun: str) -> str:
 
 # Fix voor 31 Engelse werkwoordsglossen die in de oude lijst als -ing (gerund) stonden
 EN_INF_FIX: dict[str, str] = {
+    "drinks": "drink",
     "tanning": "tan",
     "mooring": "moor",
     "shivering": "shiver",
@@ -1181,6 +1207,7 @@ def main() -> int:
         en = " ".join(en.strip().split())
         if not tar or not nl:
             return False
+        nl, en = poets(tar, nl, en)
         key = tar.lower()
         if key in gezien:
             verworpen_dup += 1
@@ -1222,6 +1249,8 @@ def main() -> int:
 
     for r in naamwoorden_lijst:
         wid = r["id"]
+        if wid == "w1064":  # nnec = "jouw", geen zelfstandig naamwoord
+            continue
         tar = r["tarifit"].strip()
         if " " in tar or "(" in tar or not tar:
             continue
@@ -1284,7 +1313,7 @@ def main() -> int:
                     kandidaten.append((f"netta ḏ {tar}", f"hij is {nl_o}", f"he is {en_o}"))
                     kandidaten.append((f"mani yeǧa {tar}?", f"waar is {nl_de_het(nl_clean)}?", f"where is {en_the(en_clean)}?"))
                 elif geslacht == "v":
-                    kandidaten.append((f"nettaṯ t {assimileer_na_t(tar)}", f"zij is {nl_o}", f"she is {en_o}"))
+                    kandidaten.append((f"nettaṯ {koppel(tar)}", f"zij is {nl_o}", f"she is {en_o}"))
             kandidaten.append((f"ẓṛiɣ {tar}", f"ik zag {nl_o}", f"I saw {en_o}"))
             if not is_mijn:
                 kandidaten.append((f"ɣari {tar}", f"ik heb {nl_o}", f"I have {en_o}"))
@@ -1417,7 +1446,7 @@ def main() -> int:
             [wid],
         )
         try_add(
-            f"{xv}-a t {assimileer_na_t(v_form)}",
+            f"{xv}-a {koppel(v_form)}",
             f"{nl_deze_dit(xv_nl)} is {nl_b}",
             f"this {xv_en} is {en_b}",
             [wid],

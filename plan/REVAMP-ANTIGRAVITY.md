@@ -13,7 +13,7 @@ Doel: de cursus gebruikt overal de nieuwe, gecontroleerde woorden, vormen, zinne
 | 4 | Nieuwe grammatica-pagina | 1–2 | klaar |
 | 5 | Lessen herschrijven, per blok | 8 | klaar |
 | 6 | Code opruimen | 2 | klaar |
-| 7 | Eindcontrole | 1 | open |
+| 7 | Eindcontrole | 1 | klaar |
 
 Werk de kolom Status bij aan het eind van elke sessie.
 

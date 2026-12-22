@@ -9,7 +9,7 @@
 > Staat een zin er niet, dan bestaat hij niet — zeg dat, en oefen met wat er wél is.
 
 Gegroepeerd op grammatica-hoofdstuk (§ verwijst naar `grammatica.md`).
-Totaal: 4312 zinnen.
+Totaal: 4310 zinnen.
 
 ## §2.2  (10)
 
@@ -196,11 +196,11 @@ Totaal: 4312 zinnen.
 | `wweṯ` | slaan | to hit | — | §4.2 | boek p. 54 |
 | `mřewṯa` | elkaar slaan | to hit each other | — | §4.2 | boek p. 54 |
 | `ḍfes` | vouwen | to fold | — | §4.2 | boek p. 54 |
-| `nneḍfes` | gevouwen worden | to be fold | — | §4.2 | boek p. 54 |
+| `nneḍfes` | gevouwen worden | to be folded | — | §4.2 | boek p. 54 |
 | `aaẓem` | openen, open zijn | to open, to be open | — | §4.2 | boek p. 54 |
 | `nnuaẓem` | geopend worden | to be opened | — | §4.2 | boek p. 54 |
 | `ffaa` | verstoppen (iets/zichzelf) | to hide (something/oneself) | — | §4.2 | boek p. 54 |
-| `nnuffaa` | verstopt worden | to be hid | — | §4.2 | boek p. 54 |
+| `nnuffaa` | verstopt worden | to be hidden | — | §4.2 | boek p. 54 |
 | `qřeḇ` | (iets) omdraaien | to turn (sth.) around | — | §4.2 | boek p. 54 |
 | `nneqřeḇ` | zichzelf omdraaien | to turn (oneself) around | — | §4.2 | boek p. 54 |
 | `ẓẓu` | planten | to plant | — | §4.2 | boek p. 54 |
@@ -266,7 +266,7 @@ Totaal: 4312 zinnen.
 | `wi ḏayi-yessufɣen?` | wie heeft mij naar buiten laten gaan? | who has made me go out? | — | §5.2 | boek p. 64 |
 | `wciɣ-as ṗaḇu` | ik gaf hem een kalkoen | I gave him a turkey | — | §5.2 | boek p. 65 |
 | `wi ḏas-yewcin ṗaḇu` | wie gaf hem een kalkoen? | who gave him a turkey? | — | §5.2 | boek p. 65 |
-| `wciɣ ṗaḇu i Mimun` | ik heb een kalkoen aan Mimoun gegeven | I has given a turkey to Mimoun | — | §5.2 | boek p. 65 |
+| `wciɣ ṗaḇu i Mimun` | ik heb een kalkoen aan Mimoun gegeven | I have given a turkey to Mimoun | — | §5.2 | boek p. 65 |
 | `wciɣ-as ṗaḇu i Mimun` | ik heb (aan hem) de kalkoen aan Mimoun gegeven | I have given (to him) the turkey to Mimoun | — | §5.2 | boek p. 65 |
 
 ## §5.3  (3)
@@ -857,7 +857,7 @@ Totaal: 4312 zinnen.
 | `teggen řfaxaa ḥuma aḏ sseŋwen lmakla` | zij legden houtskool neer om het eten te koken | they put on charcoal in order to cook the food | — | §17.2 | boek p. 133 |
 | `ṯennuffaa ḥuma waa t-id-yetwiři` | zij verstopte zich zodat hij haar niet zou zien | she hid so that he would not see her | — | §17.2 | boek p. 133 |
 
-## Zonder hoofdstuk  (3681)
+## Zonder hoofdstuk  (3679)
 
 | Tarifit | Nederlands | Engels | Gloss | § | Bron |
 |---------|------------|--------|-------|---|------|
@@ -2137,15 +2137,15 @@ Totaal: 4312 zinnen.
 | `awi-d aḇriḏ!` | breng me een weg! | bring me a road! | — | — | gemaakt (patroon) |
 | `sɣiɣ ttmenyaṯ` | ik heb geld gekocht | I bought money | — | — | gemaakt (patroon) |
 | `awi-d ttmenyaṯ!` | breng me geld! | bring me money! | — | — | gemaakt (patroon) |
-| `nettaṯ t řxeḏmeṯ` | zij is werk | she is work | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ řxeḏmeṯ` | zij is werk | she is work | — | — | gemaakt (patroon) |
 | `ṛuḥeɣ ɣaa wemcan` | ik ging naar plaats | I went to place | — | — | gemaakt (patroon) |
 | `ẓṛiɣ amcan` | ik zag een plaats | I saw a place | — | — | gemaakt (patroon) |
 | `ẓṛiɣ mmi` | ik zag een zoon | I saw a son | — | — | gemaakt (patroon) |
-| `nettaṯ t iǧi` | zij is een dochter | she is a daughter | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ iǧi` | zij is een dochter | she is a daughter | — | — | gemaakt (patroon) |
 | `netta ḏ bnaḏem` | hij is een mens | he is a man | — | — | gemaakt (patroon) |
-| `netta ḏ ḇaḇa` | hij is een vader | he is a father | — | — | gemaakt (patroon) |
-| `mani yeǧa ḇaḇa?` | waar is de vader? | where is the father? | — | — | gemaakt (patroon) |
-| `ẓṛiɣ yemma` | ik zag een mijn moeder | I saw a my mother | — | — | gemaakt (patroon) |
+| `netta ḏ ḇaḇa` | hij is mijn vader | he is my father | — | — | gemaakt (patroon) |
+| `mani yeǧa ḇaḇa?` | waar is mijn vader? | where is my father? | — | — | gemaakt (patroon) |
+| `ẓṛiɣ yemma` | ik zag mijn moeder | I saw my mother | — | — | gemaakt (patroon) |
 | `ẓṛiɣ lwalidin` | ik zag een ouders | I saw parents | — | — | gemaakt (patroon) |
 | `ɣari lwalidin` | ik heb een ouders | I have parents | — | — | gemaakt (patroon) |
 | `ẓṛiɣ yeǧi` | ik zag een dochter | I saw a daughter | — | — | gemaakt (patroon) |
@@ -2155,14 +2155,14 @@ Totaal: 4312 zinnen.
 | `ẓṛiɣ řejḏuḏ` | ik zag voorouders | I saw ancestors | — | — | gemaakt (patroon) |
 | `ɣari řejḏuḏ` | ik heb voorouders | I have ancestors | — | — | gemaakt (patroon) |
 | `netta ḏ xaři` | hij is een oom | he is an uncle | — | — | gemaakt (patroon) |
-| `nettaṯ t xači` | zij is een tante | she is an aunt | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ xači` | zij is een tante | she is an aunt | — | — | gemaakt (patroon) |
 | `netta ḏ jeddi` | hij is een opa | he is a grandfather | — | — | gemaakt (patroon) |
-| `nettaṯ t ḥenna` | zij is een oma | she is a grandmother | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ ḥenna` | zij is een oma | she is a grandmother | — | — | gemaakt (patroon) |
 | `netta ḏ ɛzizi` | hij is een oom | he is an uncle | — | — | gemaakt (patroon) |
 | `ẓṛiɣ familiya` | ik zag een familie | I saw a family | — | — | gemaakt (patroon) |
 | `mani yeǧa uma?` | waar is de broer? | where is the brother? | — | — | gemaakt (patroon) |
 | `ẓṛiɣ uma` | ik zag een broer | I saw a brother | — | — | gemaakt (patroon) |
-| `nettaṯ t učma` | zij is een zus | she is a sister | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ učma` | zij is een zus | she is a sister | — | — | gemaakt (patroon) |
 | `ẓṛiɣ učma` | ik zag een zus | I saw a sister | — | — | gemaakt (patroon) |
 | `netta ḏ ayyaw` | hij is een neef | he is a nephew | — | — | gemaakt (patroon) |
 | `mani yeǧa ayyaw?` | waar is de neef? | where is the nephew? | — | — | gemaakt (patroon) |
@@ -2187,19 +2187,19 @@ Totaal: 4312 zinnen.
 | `nettaṯ t tṣuneṭṭ` | zij is een inwikkeldoek | she is a swaddling cloth | — | — | gemaakt (patroon) |
 | `ẓṛiɣ ṯṣuneṭṭ` | ik zag een inwikkeldoek | I saw a swaddling cloth | — | — | gemaakt (patroon) |
 | `netta ḏ aḍeggʷař` | hij is een schoonvader | he is a father-in-law | — | — | gemaakt (patroon) |
-| `ẓṛiɣ wřaḏi` | ik zag een mijn kinderen | I saw a my children | — | — | gemaakt (patroon) |
+| `ẓṛiɣ wřaḏi` | ik zag mijn kinderen | I saw my children | — | — | gemaakt (patroon) |
 | `nettaṯ t taɛzaact` | zij is een jonge vrouw | she is a young woman | — | — | gemaakt (patroon) |
 | `netta ḏ acniw` | hij is tweeling | he is twins | — | — | gemaakt (patroon) |
 | `ẓṛiɣ řemřac` | ik zag een huwelijk | I saw wedding | — | — | gemaakt (patroon) |
 | `ɣari řemřac` | ik heb een huwelijk | I have wedding | — | — | gemaakt (patroon) |
 | `netta ḏ ɛemmi` | hij is een oom | he is an uncle | — | — | gemaakt (patroon) |
-| `nettaṯ t ɛenti` | zij is een tante | she is an aunt | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ ɛenti` | zij is een tante | she is an aunt | — | — | gemaakt (patroon) |
 | `ẓṛiɣ ɛenti` | ik zag een tante | I saw an aunt | — | — | gemaakt (patroon) |
 | `netta ḏ aɛezri` | hij is een jonge man | he is a young man | — | — | gemaakt (patroon) |
-| `nettaṯ t ḍḍiṣeṯ` | zij is zwangerschap | she is a pregnancy | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ ḍḍiṣeṯ` | zij is zwangerschap | she is a pregnancy | — | — | gemaakt (patroon) |
 | `ẓṛiɣ ḍḍiṣeṯ` | ik zag zwangerschap | I saw a pregnancy | — | — | gemaakt (patroon) |
 | `aqqa uř inu` | dit is mijn hart | this is my heart | — | — | gemaakt (patroon) |
-| `ɣaas uř ḏ ameqqṛan` | hij heeft een grote hart | he has a big heart | — | — | gemaakt (patroon) |
+| `ɣaas uř ḏ ameqqṛan` | hij heeft een groot hart | he has a big heart | — | — | gemaakt (patroon) |
 | `aqqa fus inu` | dit is mijn hand | this is my hand | — | — | gemaakt (patroon) |
 | `ẓṛiɣ fus` | ik zag een hand | I saw a hand | — | — | gemaakt (patroon) |
 | `aqqa ṯfust inu` | dit is mijn handje | this is my little hand | — | — | gemaakt (patroon) |
@@ -2209,9 +2209,9 @@ Totaal: 4312 zinnen.
 | `ẓṛiɣ ḍaḍ` | ik zag een vinger | I saw a finger | — | — | gemaakt (patroon) |
 | `aqqa aqemmum inu` | dit is mijn mond | this is my mouth | — | — | gemaakt (patroon) |
 | `ɣaas aqemmum ḏ ameqqṛan` | hij heeft een grote mond | he has a big mouth | — | — | gemaakt (patroon) |
-| `aqqa acewwaf inu` | dit is mijn haar | this is my her | — | — | gemaakt (patroon) |
+| `aqqa acewwaf inu` | dit is mijn haar | this is my hair | — | — | gemaakt (patroon) |
 | `aqqa ddat inu` | dit is mijn lichaam | this is my body | — | — | gemaakt (patroon) |
-| `ɣaas ddat t tameqqṛant` | hij heeft een grote lichaam | he has a big body | — | — | gemaakt (patroon) |
+| `ɣaas ddat t tameqqṛant` | hij heeft een groot lichaam | he has a big body | — | — | gemaakt (patroon) |
 | `aqqa ḍaa inu` | dit is mijn been | this is my leg | — | — | gemaakt (patroon) |
 | `aqqa ṯinzaa inu` | dit is mijn neus | this is my nose | — | — | gemaakt (patroon) |
 | `ẓṛiɣ ṯinzaa` | ik zag een neus | I saw a nose | — | — | gemaakt (patroon) |
@@ -2228,14 +2228,14 @@ Totaal: 4312 zinnen.
 | `aqqa ameṭṭa inu` | dit is mijn traan | this is my tear | — | — | gemaakt (patroon) |
 | `ɣaas ameṭṭa ḏ ameqqṛan` | hij heeft een grote traan | he has a big tear | — | — | gemaakt (patroon) |
 | `aqqa iřes inu` | dit is mijn tong | this is my tongue | — | — | gemaakt (patroon) |
-| `aqqa aceɛɛua inu` | dit is mijn haar | this is my her | — | — | gemaakt (patroon) |
-| `ɣaas aceɛɛua ḏ ameqqṛan` | hij heeft een grote haar | he has a big her | — | — | gemaakt (patroon) |
+| `aqqa aceɛɛua inu` | dit is mijn haar | this is my hair | — | — | gemaakt (patroon) |
+| `ɣaas aceɛɛua ḏ ameqqṛan` | hij heeft groot haar | he has big hair | — | — | gemaakt (patroon) |
 | `aqqa amejjun inu` | dit is mijn oor | this is my ear | — | — | gemaakt (patroon) |
-| `ẓṛiɣ juffiḏ` | ik zag een billen | I saw buttocks | — | — | gemaakt (patroon) |
+| `ẓṛiɣ juffiḏ` | ik zag billen | I saw buttocks | — | — | gemaakt (patroon) |
 | `ɣaas ṯacɛeft t tameqqṛant` | hij heeft een grote enkel | he has a big ankle | — | — | gemaakt (patroon) |
 | `aqqa ṯifḏent inu` | dit is mijn teen | this is my toe | — | — | gemaakt (patroon) |
-| `aqqa ameřɣiɣ inu` | dit is mijn hersenen | this is my brain | — | — | gemaakt (patroon) |
-| `ɣaas ameřɣiɣ ḏ ameqqṛan` | hij heeft een grote hersenen | he has a big brain | — | — | gemaakt (patroon) |
+| `aqqa ameřɣiɣ inu` | dit zijn mijn hersenen | this is my brain | — | — | gemaakt (patroon) |
+| `ɣaas ameřɣiɣ ḏ ameqqṛan` | hij heeft grote hersenen | he has a big brain | — | — | gemaakt (patroon) |
 | `ɣaas ṯiřmect t tameqqṛant` | hij heeft een grote huid | he has a big skin | — | — | gemaakt (patroon) |
 | `ẓṛiɣ stumaɣu` | ik zag een maag | I saw a stomach | — | — | gemaakt (patroon) |
 | `aqqa imez inu` | dit is mijn duim | this is my thumb | — | — | gemaakt (patroon) |
@@ -2248,7 +2248,7 @@ Totaal: 4312 zinnen.
 | `ẓṛiɣ jjuf` | ik zag een borst | I saw a chest | — | — | gemaakt (patroon) |
 | `ɣaas ṯmijja t tameqqṛant` | hij heeft een grote keel | he has a big throat | — | — | gemaakt (patroon) |
 | `aqqa iɣess inu` | dit is mijn bot | this is my bone | — | — | gemaakt (patroon) |
-| `ɣaas iɣess ḏ ameqqṛan` | hij heeft een grote bot | he has a big bone | — | — | gemaakt (patroon) |
+| `ɣaas iɣess ḏ ameqqṛan` | hij heeft een groot bot | he has a big bone | — | — | gemaakt (patroon) |
 | `ɣaas ṯaɣrutt t tameqqṛant` | hij heeft een grote schouder | he has a big shoulder | — | — | gemaakt (patroon) |
 | `ɣari lḥubb` | ik heb liefde | I have love | — | — | gemaakt (patroon) |
 | `ɣari lfikra` | ik heb een idee | I have an idea | — | — | gemaakt (patroon) |
@@ -2672,8 +2672,6 @@ Totaal: 4312 zinnen.
 | `mani yeǧa izi?` | waar is de vlieg? | where is the fly? | — | — | gemaakt (patroon) |
 | `mani yeǧa aḇaakiw?` | waar is de gans? | where is the goose? | — | — | gemaakt (patroon) |
 | `mani yeǧa aḏiř?` | waar is de duif? | where is the pigeon? | — | — | gemaakt (patroon) |
-| `ẓṛiɣ nnec` | ik zag een jouw | I saw a your | — | — | gemaakt (patroon) |
-| `ɣari nnec` | ik heb een jouw | I have a your | — | — | gemaakt (patroon) |
 | `ẓṛiɣ ṃaṃi` | ik zag een liefje | I saw a sweetheart | — | — | gemaakt (patroon) |
 | `ɣari ṃaṃi` | ik heb een liefje | I have a sweetheart | — | — | gemaakt (patroon) |
 | `sɣiɣ řalla` | ik heb een mevrouw gekocht | I bought a madam | — | — | gemaakt (patroon) |
@@ -2739,7 +2737,7 @@ Totaal: 4312 zinnen.
 | `ẓṛiɣ mekaniko` | ik zag een monteur | I saw a mechanic | — | — | gemaakt (patroon) |
 | `mani yeǧa aḥeﬀaf?` | waar is de kapper? | where is the hairdresser? | — | — | gemaakt (patroon) |
 | `mani yeǧa anejjaa?` | waar is de timmerman? | where is the carpenter? | — | — | gemaakt (patroon) |
-| `nettaṯ t řmuneṯ` | zij is een loon | she is a wage | — | — | gemaakt (patroon) |
+| `nettaṯ ḏ řmuneṯ` | zij is een loon | she is a wage | — | — | gemaakt (patroon) |
 | `ẓṛiɣ řmuneṯ` | ik zag een loon | I saw a wage | — | — | gemaakt (patroon) |
 | `ẓṛiɣ ṣaḥafi` | ik zag een journalist | I saw a journalist | — | — | gemaakt (patroon) |
 | `mani yeǧa aḇeḥri?` | waar is de visser? | where is the fisherman? | — | — | gemaakt (patroon) |
@@ -2925,10 +2923,10 @@ Totaal: 4312 zinnen.
 | `tetteɣ kuř nhaa` | ik eet elke dag | I eat every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ cceɣ` | ik wil eten | I want to eat | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ cceɣ` | morgen ga ik eten | tomorrow I will eat | — | — | gemaakt (patroon) |
-| `mayemmi ṯeswiḏ?` | waarom heb je gedronken? | why did you drinks? | — | — | gemaakt (patroon) |
-| `sesseɣ kuř nhaa` | ik drink elke dag | I drinks every day | — | — | gemaakt (patroon) |
-| `xseɣ aḏ sweɣ` | ik wil drinken | I want to drinks | — | — | gemaakt (patroon) |
-| `ṯiwecca aḏ sweɣ` | morgen ga ik drinken | tomorrow I will drinks | — | — | gemaakt (patroon) |
+| `mayemmi ṯeswiḏ?` | waarom heb je gedronken? | why did you drink? | — | — | gemaakt (patroon) |
+| `sesseɣ kuř nhaa` | ik drink elke dag | I drink every day | — | — | gemaakt (patroon) |
+| `xseɣ aḏ sweɣ` | ik wil drinken | I want to drink | — | — | gemaakt (patroon) |
+| `ṯiwecca aḏ sweɣ` | morgen ga ik drinken | tomorrow I will drink | — | — | gemaakt (patroon) |
 | `mayemmi ṯeggiḏ?` | waarom heb je gedaan? | why did you do? | — | — | gemaakt (patroon) |
 | `teggeɣ kuř nhaa` | ik doe elke dag | I do every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ggeɣ` | ik wil doen | I want to do | — | — | gemaakt (patroon) |
@@ -2958,7 +2956,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ wceɣ` | ik wil geven | I want to give | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ wceɣ` | morgen ga ik geven | tomorrow I will give | — | — | gemaakt (patroon) |
 | `mayemmi ṯiwyeḏ?` | waarom heb je meegenomen? | why did you take along? | — | — | gemaakt (patroon) |
-| `tawyeɣ kuř nhaa` | ik neem mee elke dag | I take along every day | — | — | gemaakt (patroon) |
+| `tawyeɣ kuř nhaa` | ik neem elke dag mee | I take along every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ awyeɣ` | ik wil meenemen | I want to take along | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ awyeɣ` | morgen ga ik meenemen | tomorrow I will take along | — | — | gemaakt (patroon) |
 | `mayemmi ṯeqqimeḏ?` | waarom heb je gezeten? | why did you sit? | — | — | gemaakt (patroon) |
@@ -2970,7 +2968,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ uyuaɣ` | ik wil lopen | I want to walk | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ uyuaɣ` | morgen ga ik lopen | tomorrow I will walk | — | — | gemaakt (patroon) |
 | `mayemmi ṯekkaaḏ?` | waarom ben je opgestaan? | why did you get up? | — | — | gemaakt (patroon) |
-| `tekkaaɣ kuř nhaa` | ik sta op elke dag | I get up every day | — | — | gemaakt (patroon) |
+| `tekkaaɣ kuř nhaa` | ik sta elke dag op | I get up every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ kkaaɣ` | ik wil opstaan | I want to get up | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ kkaaɣ` | morgen ga ik opstaan | tomorrow I will get up | — | — | gemaakt (patroon) |
 | `mayemmi ṯeṭṭṣeḏ?` | waarom heb je geslapen? | why did you sleep? | — | — | gemaakt (patroon) |
@@ -3015,7 +3013,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ḇḏiɣ` | ik wil beginnen | I want to begin | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ḇḏiɣ` | morgen ga ik beginnen | tomorrow I will begin | — | — | gemaakt (patroon) |
 | `mayemmi ṯeḵsiḏ?` | waarom heb je opgetild? | why did you lift? | — | — | gemaakt (patroon) |
-| `kessiɣ kuř nhaa` | ik til op elke dag | I lift every day | — | — | gemaakt (patroon) |
+| `kessiɣ kuř nhaa` | ik til elke dag op | I lift every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ḵsiɣ` | ik wil optillen | I want to lift | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ḵsiɣ` | morgen ga ik optillen | tomorrow I will lift | — | — | gemaakt (patroon) |
 | `xseɣ aḏ xeřqeɣ` | ik wil geboren worden | I want to be born | — | — | gemaakt (patroon) |
@@ -3237,7 +3235,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ sseŋweɣ` | ik wil koken | I want to cook | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ sseŋweɣ` | morgen ga ik koken | tomorrow I will cook | — | — | gemaakt (patroon) |
 | `mayemmi ṯuḏfeḏ?` | waarom ben je binnengegaan? | why did you enter? | — | — | gemaakt (patroon) |
-| `taḏfeɣ kuř nhaa` | ik ga binnen elke dag | I enter every day | — | — | gemaakt (patroon) |
+| `taḏfeɣ kuř nhaa` | ik ga elke dag binnen | I enter every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ aḏfeɣ` | ik wil binnengaan | I want to enter | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ aḏfeɣ` | morgen ga ik binnengaan | tomorrow I will enter | — | — | gemaakt (patroon) |
 | `mayemmi ṯewṯiḏ?` | waarom heb je geslagen? | why did you hit? | — | — | gemaakt (patroon) |
@@ -3245,7 +3243,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ wwṯeɣ` | ik wil slaan | I want to hit | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ wwṯeɣ` | morgen ga ik slaan | tomorrow I will hit | — | — | gemaakt (patroon) |
 | `mayemmi ṯeffɣeḏ?` | waarom ben je uitgegaan? | why did you go out? | — | — | gemaakt (patroon) |
-| `teffɣeɣ kuř nhaa` | ik ga uit elke dag | I go out every day | — | — | gemaakt (patroon) |
+| `teffɣeɣ kuř nhaa` | ik ga elke dag uit | I go out every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ffɣeɣ` | ik wil uitgaan | I want to go out | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ffɣeɣ` | morgen ga ik uitgaan | tomorrow I will go out | — | — | gemaakt (patroon) |
 | `mayemmi ṯeggwiḏ?` | waarom heb je gebakken? | why did you bake? | — | — | gemaakt (patroon) |
@@ -3290,7 +3288,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ařyeɣ` | ik wil omhoog gaan | I want to go up | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ařyeɣ` | morgen ga ik omhoog gaan | tomorrow I will go up | — | — | gemaakt (patroon) |
 | `mayemmi ṯeřqiḏ?` | waarom ben je tegengekomen? | why did you run into? | — | — | gemaakt (patroon) |
-| `řeqqiɣ kuř nhaa` | ik kom tegen elke dag | I run into every day | — | — | gemaakt (patroon) |
+| `řeqqiɣ kuř nhaa` | ik kom elke dag tegen | I run into every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ řqiɣ` | ik wil tegenkomen | I want to run into | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ řqiɣ` | morgen ga ik tegenkomen | tomorrow I will run into | — | — | gemaakt (patroon) |
 | `mayemmi ṯjemɛeḏ?` | waarom heb je verzameld? | why did you gather? | — | — | gemaakt (patroon) |
@@ -3318,7 +3316,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ faaḏeɣ` | ik wil vegen | I want to wipe | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ faaḏeɣ` | morgen ga ik vegen | tomorrow I will wipe | — | — | gemaakt (patroon) |
 | `mayemmi ṯennqeřḇeḏ?` | waarom heb je omgedraaid? | why did you turn around? | — | — | gemaakt (patroon) |
-| `tneqřaḇeɣ kuř nhaa` | ik draai om elke dag | I turn around every day | — | — | gemaakt (patroon) |
+| `tneqřaḇeɣ kuř nhaa` | ik draai elke dag om | I turn around every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ nnqeřḇeɣ` | ik wil omdraaien | I want to turn around | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ nnqeřḇeɣ` | morgen ga ik omdraaien | tomorrow I will turn around | — | — | gemaakt (patroon) |
 | `mayemmi ṯṣewwaaḏ?` | waarom heb je gefotografeerd? | why did you photograph? | — | — | gemaakt (patroon) |
@@ -3326,7 +3324,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ṣewwaaɣ` | ik wil fotograferen | I want to photograph | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ṣewwaaɣ` | morgen ga ik fotograferen | tomorrow I will photograph | — | — | gemaakt (patroon) |
 | `mayemmi ṯkemmřeḏ?` | waarom heb je afgemaakt? | why did you finish? | — | — | gemaakt (patroon) |
-| `tkemmařeɣ kuř nhaa` | ik maak af elke dag | I finish every day | — | — | gemaakt (patroon) |
+| `tkemmařeɣ kuř nhaa` | ik maak elke dag af | I finish every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ kemmřeɣ` | ik wil afmaken | I want to finish | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ kemmřeɣ` | morgen ga ik afmaken | tomorrow I will finish | — | — | gemaakt (patroon) |
 | `mayemmi ṯenḍaaḏ?` | waarom heb je gegooid? | why did you throw? | — | — | gemaakt (patroon) |
@@ -3350,23 +3348,23 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ nedheɣ` | ik wil rijden | I want to drive | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ nedheɣ` | morgen ga ik rijden | tomorrow I will drive | — | — | gemaakt (patroon) |
 | `mayemmi ṯɛeqḇeḏ?` | waarom ben je teruggekeerd? | why did you return? | — | — | gemaakt (patroon) |
-| `tɛeqqaḇeɣ kuř nhaa` | ik keer terug elke dag | I return every day | — | — | gemaakt (patroon) |
+| `tɛeqqaḇeɣ kuř nhaa` | ik keer elke dag terug | I return every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ɛeqḇeɣ` | ik wil terugkeren | I want to return | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ɛeqḇeɣ` | morgen ga ik terugkeren | tomorrow I will return | — | — | gemaakt (patroon) |
 | `mayemmi ṯeɛḏuḏ?` | waarom ben je voorbijgegaan? | why did you pass by? | — | — | gemaakt (patroon) |
-| `ɛedduɣ kuř nhaa` | ik ga voorbij elke dag | I pass by every day | — | — | gemaakt (patroon) |
+| `ɛedduɣ kuř nhaa` | ik ga elke dag voorbij | I pass by every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ɛḏuɣ` | ik wil voorbijgaan | I want to pass by | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ɛḏuɣ` | morgen ga ik voorbijgaan | tomorrow I will pass by | — | — | gemaakt (patroon) |
 | `mayemmi ṯsiɣiḏ?` | waarom ben je doorgegaan? | why did you continue? | — | — | gemaakt (patroon) |
-| `tsiɣiɣ kuř nhaa` | ik ga door elke dag | I continue every day | — | — | gemaakt (patroon) |
+| `tsiɣiɣ kuř nhaa` | ik ga elke dag door | I continue every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ siɣiɣ` | ik wil doorgaan | I want to continue | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ siɣiɣ` | morgen ga ik doorgaan | tomorrow I will continue | — | — | gemaakt (patroon) |
 | `mayemmi ṯaaniḏ?` | waarom heb je toegevoegd? | why did you add? | — | — | gemaakt (patroon) |
-| `aanniɣ kuř nhaa` | ik voeg toe elke dag | I add every day | — | — | gemaakt (patroon) |
+| `aanniɣ kuř nhaa` | ik voeg elke dag toe | I add every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ aaniɣ` | ik wil toevoegen | I want to add | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ aaniɣ` | morgen ga ik toevoegen | tomorrow I will add | — | — | gemaakt (patroon) |
 | `mayemmi ṯekkiḏ?` | waarom ben je langsgegaan? | why did you pass by? | — | — | gemaakt (patroon) |
-| `tekkeɣ kuř nhaa` | ik ga langs elke dag | I pass by every day | — | — | gemaakt (patroon) |
+| `tekkeɣ kuř nhaa` | ik ga elke dag langs | I pass by every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ kkeɣ` | ik wil langsgaan | I want to pass by | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ kkeɣ` | morgen ga ik langsgaan | tomorrow I will pass by | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ɛettaaɣ` | ik wil te laat zijn | I want to be late | — | — | gemaakt (patroon) |
@@ -3403,7 +3401,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ffaaɣ` | ik wil verstoppen | I want to hide | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ffaaɣ` | morgen ga ik verstoppen | tomorrow I will hide | — | — | gemaakt (patroon) |
 | `mayemmi ṯqeřḇeḏ?` | waarom heb je omgedraaid? | why did you turn over? | — | — | gemaakt (patroon) |
-| `qeǧḇeɣ kuř nhaa` | ik draai om elke dag | I turn over every day | — | — | gemaakt (patroon) |
+| `qeǧḇeɣ kuř nhaa` | ik draai elke dag om | I turn over every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ qeřḇeɣ` | ik wil omdraaien | I want to turn over | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ qeřḇeɣ` | morgen ga ik omdraaien | tomorrow I will turn over | — | — | gemaakt (patroon) |
 | `xseɣ aḏ iggʷjeɣ` | ik wil ver zijn | I want to be far | — | — | gemaakt (patroon) |
@@ -3421,7 +3419,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ safṛeɣ` | ik wil reizen | I want to travel | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ safṛeɣ` | morgen ga ik reizen | tomorrow I will travel | — | — | gemaakt (patroon) |
 | `mayemmi ṯenyiḏ?` | waarom ben je opgestapt? | why did you get on? | — | — | gemaakt (patroon) |
-| `nnayeɣ kuř nhaa` | ik stap op elke dag | I get on every day | — | — | gemaakt (patroon) |
+| `nnayeɣ kuř nhaa` | ik stap elke dag op | I get on every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ nyeɣ` | ik wil opstappen | I want to get on | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ nyeɣ` | morgen ga ik opstappen | tomorrow I will get on | — | — | gemaakt (patroon) |
 | `mayemmi ṯweqɛeḏ?` | waarom ben je gebeurd? | why did you happen? | — | — | gemaakt (patroon) |
@@ -3433,7 +3431,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ nseɣ` | ik wil overnachten | I want to spend the night | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ nseɣ` | morgen ga ik overnachten | tomorrow I will spend the night | — | — | gemaakt (patroon) |
 | `mayemmi ṯiwḍeḏ?` | waarom ben je aangekomen? | why did you arrive? | — | — | gemaakt (patroon) |
-| `takkʷaḍeɣ kuř nhaa` | ik kom aan elke dag | I arrive every day | — | — | gemaakt (patroon) |
+| `takkʷaḍeɣ kuř nhaa` | ik kom elke dag aan | I arrive every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ awḍeɣ` | ik wil aankomen | I want to arrive | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ awḍeɣ` | morgen ga ik aankomen | tomorrow I will arrive | — | — | gemaakt (patroon) |
 | `xseɣ aḏ aaseɣ` | ik wil landen | I want to land | — | — | gemaakt (patroon) |
@@ -3521,7 +3519,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ayřeɣ` | ik wil ophangen | I want to hang | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ayřeɣ` | morgen ga ik ophangen | tomorrow I will hang | — | — | gemaakt (patroon) |
 | `mayemmi ṯḏewřeḏ?` | waarom ben je teruggekeerd? | why did you return? | — | — | gemaakt (patroon) |
-| `ddakkʷařeɣ kuř nhaa` | ik keer terug elke dag | I return every day | — | — | gemaakt (patroon) |
+| `ddakkʷařeɣ kuř nhaa` | ik keer elke dag terug | I return every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ḏewřeɣ` | ik wil terugkeren | I want to return | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ḏewřeɣ` | morgen ga ik terugkeren | tomorrow I will return | — | — | gemaakt (patroon) |
 | `mayemmi ṯɣuttiseḏ?` | waarom heb je gedoken? | why did you dive? | — | — | gemaakt (patroon) |
@@ -3533,7 +3531,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ḇḍiɣ` | ik wil delen | I want to divide | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ḇḍiɣ` | morgen ga ik delen | tomorrow I will divide | — | — | gemaakt (patroon) |
 | `mayemmi ṯsejjleḏ?` | waarom heb je opgenomen? | why did you record? | — | — | gemaakt (patroon) |
-| `tsejjaleɣ kuř nhaa` | ik neem op elke dag | I record every day | — | — | gemaakt (patroon) |
+| `tsejjaleɣ kuř nhaa` | ik neem elke dag op | I record every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ sejjleɣ` | ik wil opnemen | I want to record | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ sejjleɣ` | morgen ga ik opnemen | tomorrow I will record | — | — | gemaakt (patroon) |
 | `mayemmi ṯkebbeḏ?` | waarom heb je gegoten? | why did you pour? | — | — | gemaakt (patroon) |
@@ -3543,7 +3541,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ zeɛfeɣ` | ik wil bijten | I want to bite | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ zeɛfeɣ` | morgen ga ik bijten | tomorrow I will bite | — | — | gemaakt (patroon) |
 | `mayemmi ṯarriḏ?` | waarom heb je teruggegeven? | why did you return? | — | — | gemaakt (patroon) |
-| `tarriɣ kuř nhaa` | ik geef terug elke dag | I return every day | — | — | gemaakt (patroon) |
+| `tarriɣ kuř nhaa` | ik geef elke dag terug | I return every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ arreɣ` | ik wil teruggeven | I want to return | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ arreɣ` | morgen ga ik teruggeven | tomorrow I will return | — | — | gemaakt (patroon) |
 | `mayemmi ṯřaɣiḏ?` | waarom heb je geroepen? | why did you shout? | — | — | gemaakt (patroon) |
@@ -3567,7 +3565,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ agiɣ` | ik wil weigeren | I want to refuse | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ agiɣ` | morgen ga ik weigeren | tomorrow I will refuse | — | — | gemaakt (patroon) |
 | `mayemmi ṯessfehmeḏ?` | waarom heb je uitgelegd? | why did you explain? | — | — | gemaakt (patroon) |
-| `ssefhameɣ kuř nhaa` | ik leg uit elke dag | I explain every day | — | — | gemaakt (patroon) |
+| `ssefhameɣ kuř nhaa` | ik leg elke dag uit | I explain every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ssfehmeɣ` | ik wil uitleggen | I want to explain | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ssfehmeɣ` | morgen ga ik uitleggen | tomorrow I will explain | — | — | gemaakt (patroon) |
 | `mayemmi ṯseqsiḏ?` | waarom heb je gevraagd? | why did you ask? | — | — | gemaakt (patroon) |
@@ -3640,7 +3638,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ sseqnunniɣ` | ik wil rollen | I want to roll | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ sseqnunniɣ` | morgen ga ik rollen | tomorrow I will roll | — | — | gemaakt (patroon) |
 | `mayemmi ṯɛaaḍeḏ?` | waarom heb je uitgenodigd? | why did you invite? | — | — | gemaakt (patroon) |
-| `ɛaṛṛḍeɣ kuř nhaa` | ik nodig uit elke dag | I invite every day | — | — | gemaakt (patroon) |
+| `ɛaṛṛḍeɣ kuř nhaa` | ik nodig elke dag uit | I invite every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ɛaaḍeɣ` | ik wil uitnodigen | I want to invite | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ɛaaḍeɣ` | morgen ga ik uitnodigen | tomorrow I will invite | — | — | gemaakt (patroon) |
 | `mayemmi ṯucaaḏ?` | waarom heb je gestolen? | why did you steal? | — | — | gemaakt (patroon) |
@@ -3648,7 +3646,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ acaaɣ` | ik wil stelen | I want to steal | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ acaaɣ` | morgen ga ik stelen | tomorrow I will steal | — | — | gemaakt (patroon) |
 | `mayemmi ṯsellmeḏ?` | waarom heb je toegestaan? | why did you allow? | — | — | gemaakt (patroon) |
-| `tsellameɣ kuř nhaa` | ik sta toe elke dag | I allow every day | — | — | gemaakt (patroon) |
+| `tsellameɣ kuř nhaa` | ik sta elke dag toe | I allow every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ sellmeɣ` | ik wil toestaan | I want to allow | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ sellmeɣ` | morgen ga ik toestaan | tomorrow I will allow | — | — | gemaakt (patroon) |
 | `mayemmi ṯfeḏḥeḏ?` | waarom heb je gedreven? | why did you conduct? | — | — | gemaakt (patroon) |
@@ -3689,7 +3687,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ffuṛṛjeɣ` | ik wil kijken | I want to watch | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ffuṛṛjeɣ` | morgen ga ik kijken | tomorrow I will watch | — | — | gemaakt (patroon) |
 | `mayemmi ṯaafɛeḏ?` | waarom heb je opgetild? | why did you lift? | — | — | gemaakt (patroon) |
-| `aaffɛeɣ kuř nhaa` | ik til op elke dag | I lift every day | — | — | gemaakt (patroon) |
+| `aaffɛeɣ kuř nhaa` | ik til elke dag op | I lift every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ aafɛeɣ` | ik wil optillen | I want to lift | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ aafɛeɣ` | morgen ga ik optillen | tomorrow I will lift | — | — | gemaakt (patroon) |
 | `mayemmi ṯseffaaḏ?` | waarom heb je gefloten? | why did you flutes? | — | — | gemaakt (patroon) |
@@ -3730,7 +3728,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ccaaɣ` | ik wil vullen | I want to fill | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ccaaɣ` | morgen ga ik vullen | tomorrow I will fill | — | — | gemaakt (patroon) |
 | `mayemmi ṯesseymeḏ?` | waarom heb je opgevoed? | why did you raise? | — | — | gemaakt (patroon) |
-| `ssyameɣ kuř nhaa` | ik voed op elke dag | I raise every day | — | — | gemaakt (patroon) |
+| `ssyameɣ kuř nhaa` | ik voed elke dag op | I raise every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ sseymeɣ` | ik wil opvoeden | I want to raise | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ sseymeɣ` | morgen ga ik opvoeden | tomorrow I will raise | — | — | gemaakt (patroon) |
 | `mayemmi ṯzeyyḏeḏ?` | waarom ben je bevallen? | why did you give birth? | — | — | gemaakt (patroon) |
@@ -3854,7 +3852,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ aymeɣ` | ik wil water halen | I want to fetch water | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ aymeɣ` | morgen ga ik water halen | tomorrow I will fetch water | — | — | gemaakt (patroon) |
 | `mayemmi ṯessiaḍeḏ?` | waarom heb je aangekleed? | why did you dress? | — | — | gemaakt (patroon) |
-| `siaṛṛḍeɣ kuř nhaa` | ik kleed aan elke dag | I dress every day | — | — | gemaakt (patroon) |
+| `siaṛṛḍeɣ kuř nhaa` | ik kleed elke dag aan | I dress every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ssiaḍeɣ` | ik wil aankleden | I want to dress | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ssiaḍeɣ` | morgen ga ik aankleden | tomorrow I will dress | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ffuɣ` | ik wil 's ochtends zijn | I want to be/become in the morning | — | — | gemaakt (patroon) |
@@ -3870,13 +3868,13 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ḥeddeɣ` | ik wil beperken | I want to limit | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ḥeddeɣ` | morgen ga ik beperken | tomorrow I will limit | — | — | gemaakt (patroon) |
 | `mayemmi ṯřeḥḥgeḏ?` | waarom ben je aangekomen? | why did you arrive? | — | — | gemaakt (patroon) |
-| `třeḥḥageɣ kuř nhaa` | ik kom aan elke dag | I arrive every day | — | — | gemaakt (patroon) |
+| `třeḥḥageɣ kuř nhaa` | ik kom elke dag aan | I arrive every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ řeḥḥgeɣ` | ik wil aankomen | I want to arrive | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ řeḥḥgeɣ` | morgen ga ik aankomen | tomorrow I will arrive | — | — | gemaakt (patroon) |
 | `xseɣ aḏ qaddfeɣ` | ik wil roeien | I want to row | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ qaddfeɣ` | morgen ga ik roeien | tomorrow I will row | — | — | gemaakt (patroon) |
 | `mayemmi ṯeḍḍaaḏ?` | waarom ben je uitgestapt? | why did you get off? | — | — | gemaakt (patroon) |
-| `tḍaṛiɣ kuř nhaa` | ik stap uit elke dag | I get off every day | — | — | gemaakt (patroon) |
+| `tḍaṛiɣ kuř nhaa` | ik stap elke dag uit | I get off every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ḍḍaaɣ` | ik wil uitstappen | I want to get off | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ḍḍaaɣ` | morgen ga ik uitstappen | tomorrow I will get off | — | — | gemaakt (patroon) |
 | `xseɣ aḏ arrimiɣ` | ik wil aanmeren | I want to moor | — | — | gemaakt (patroon) |
@@ -3966,7 +3964,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ jaaḥeɣ` | ik wil verwonden | I want to injure | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ jaaḥeɣ` | morgen ga ik verwonden | tomorrow I will injure | — | — | gemaakt (patroon) |
 | `mayemmi ṯɣaaqeḏ?` | waarom heb je vastgezeten? | why did you get stuck? | — | — | gemaakt (patroon) |
-| `ɣaṛṛqeɣ kuř nhaa` | ik zit vast elke dag | I get stuck every day | — | — | gemaakt (patroon) |
+| `ɣaṛṛqeɣ kuř nhaa` | ik zit elke dag vast | I get stuck every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ɣaaqeɣ` | ik wil vastzitten | I want to get stuck | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ɣaaqeɣ` | morgen ga ik vastzitten | tomorrow I will get stuck | — | — | gemaakt (patroon) |
 | `xseɣ aḏ zeḥḥfeɣ` | ik wil mank lopen | I want to walk with a limp | — | — | gemaakt (patroon) |
@@ -4052,7 +4050,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ smuneɣ` | ik wil verzamelen | I want to gather | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ smuneɣ` | morgen ga ik verzamelen | tomorrow I will gather | — | — | gemaakt (patroon) |
 | `mayemmi ṯesseḥmiḏ?` | waarom heb je opgewarmd? | why did you warm up? | — | — | gemaakt (patroon) |
-| `ssiḥmiɣ kuř nhaa` | ik warm op elke dag | I warm up every day | — | — | gemaakt (patroon) |
+| `ssiḥmiɣ kuř nhaa` | ik warm elke dag op | I warm up every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ sseḥmiɣ` | ik wil opwarmen | I want to warm up | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ sseḥmiɣ` | morgen ga ik opwarmen | tomorrow I will warm up | — | — | gemaakt (patroon) |
 | `mayemmi ṯizzaaḏ?` | waarom ben je voorgegaan? | why did you go ahead? | — | — | gemaakt (patroon) |
@@ -4060,7 +4058,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ izzaaɣ` | ik wil voorgaan | I want to go ahead | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ izzaaɣ` | morgen ga ik voorgaan | tomorrow I will go ahead | — | — | gemaakt (patroon) |
 | `mayemmi ṯessiḏfeḏ?` | waarom heb je binnengelaten? | why did you let in? | — | — | gemaakt (patroon) |
-| `ssaḏafeɣ kuř nhaa` | ik laat binnen elke dag | I let in every day | — | — | gemaakt (patroon) |
+| `ssaḏafeɣ kuř nhaa` | ik laat elke dag binnen | I let in every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ssiḏfeɣ` | ik wil binnenlaten | I want to let in | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ssiḏfeɣ` | morgen ga ik binnenlaten | tomorrow I will let in | — | — | gemaakt (patroon) |
 | `mayemmi ṯessexsiḏ?` | waarom heb je gedoofd? | why did you put out? | — | — | gemaakt (patroon) |
@@ -4092,13 +4090,13 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ hwiɣ` | ik wil naar beneden gaan | I want to go down | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ hwiɣ` | morgen ga ik naar beneden gaan | tomorrow I will go down | — | — | gemaakt (patroon) |
 | `mayemmi ṯessḇeɛɛḏeḏ?` | waarom heb je weggehaald? | why did you remove? | — | — | gemaakt (patroon) |
-| `ssḇeɛɛaḏeɣ kuř nhaa` | ik haal weg elke dag | I remove every day | — | — | gemaakt (patroon) |
+| `ssḇeɛɛaḏeɣ kuř nhaa` | ik haal elke dag weg | I remove every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ssḇeɛɛḏeɣ` | ik wil weghalen | I want to remove | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ssḇeɛɛḏeɣ` | morgen ga ik weghalen | tomorrow I will remove | — | — | gemaakt (patroon) |
 | `xseɣ aḏ qḍiɣ` | ik wil op zijn | I want to run out | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ qḍiɣ` | morgen ga ik op zijn | tomorrow I will run out | — | — | gemaakt (patroon) |
 | `mayemmi ṯessaaseḏ?` | waarom heb je neergezet? | why did you put down? | — | — | gemaakt (patroon) |
-| `ssrusiɣ kuř nhaa` | ik zet neer elke dag | I put down every day | — | — | gemaakt (patroon) |
+| `ssrusiɣ kuř nhaa` | ik zet elke dag neer | I put down every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ssaaseɣ` | ik wil neerzetten | I want to put down | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ssaaseɣ` | morgen ga ik neerzetten | tomorrow I will put down | — | — | gemaakt (patroon) |
 | `mayemmi ṯcaafeḏ?` | waarom heb je gebonden? | why did you tie? | — | — | gemaakt (patroon) |
@@ -4110,7 +4108,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ seyyḥeɣ` | ik wil morsen | I want to spill | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ seyyḥeɣ` | morgen ga ik morsen | tomorrow I will spill | — | — | gemaakt (patroon) |
 | `mayemmi ṯesseḥnunnḍeḏ?` | waarom heb je ingewikkeld? | why did you wrap up? | — | — | gemaakt (patroon) |
-| `sseḥnunnuḍeɣ kuř nhaa` | ik wikkel in elke dag | I wrap up every day | — | — | gemaakt (patroon) |
+| `sseḥnunnuḍeɣ kuř nhaa` | ik wikkel elke dag in | I wrap up every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ sseḥnunnḍeɣ` | ik wil inwikkelen | I want to wrap up | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ sseḥnunnḍeɣ` | morgen ga ik inwikkelen | tomorrow I will wrap up | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ẓẓřeɣ` | ik wil gaan liggen | I want to lie down | — | — | gemaakt (patroon) |
@@ -4154,7 +4152,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ssyiwneɣ` | ik wil verzadigen | I want to satiate | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ssyiwneɣ` | morgen ga ik verzadigen | tomorrow I will satiate | — | — | gemaakt (patroon) |
 | `mayemmi ṯeccɛeḏ?` | waarom heb je aangestoken? | why did you light? | — | — | gemaakt (patroon) |
-| `tecɛeɣ kuř nhaa` | ik steek aan elke dag | I light every day | — | — | gemaakt (patroon) |
+| `tecɛeɣ kuř nhaa` | ik steek elke dag aan | I light every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ccɛeɣ` | ik wil aansteken | I want to light | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ccɛeɣ` | morgen ga ik aansteken | tomorrow I will light | — | — | gemaakt (patroon) |
 | `mayemmi ṯaaẓiḏ?` | waarom heb je gebroken? | why did you break? | — | — | gemaakt (patroon) |
@@ -4170,7 +4168,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ ḏarreɣ` | ik wil beschadigen | I want to damage | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ ḏarreɣ` | morgen ga ik beschadigen | tomorrow I will damage | — | — | gemaakt (patroon) |
 | `mayemmi ṯcemseḏ?` | waarom heb je ingepakt? | why did you pack? | — | — | gemaakt (patroon) |
-| `cemmseɣ kuř nhaa` | ik pak in elke dag | I pack every day | — | — | gemaakt (patroon) |
+| `cemmseɣ kuř nhaa` | ik pak elke dag in | I pack every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ cemseɣ` | ik wil inpakken | I want to pack | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ cemseɣ` | morgen ga ik inpakken | tomorrow I will pack | — | — | gemaakt (patroon) |
 | `xseɣ aḏ ḏarrɛeɣ` | ik wil omhelzen | I want to embrace | — | — | gemaakt (patroon) |
@@ -4194,7 +4192,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ mmenḍaaɣ` | ik wil weggegooid worden | I want to be thrown away | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ mmenḍaaɣ` | morgen ga ik weggegooid worden | tomorrow I will be thrown away | — | — | gemaakt (patroon) |
 | `mayemmi ṯemmaaniḏ?` | waarom ben je toegenomen? | why did you increase? | — | — | gemaakt (patroon) |
-| `tmaaniɣ kuř nhaa` | ik neem toe elke dag | I increase every day | — | — | gemaakt (patroon) |
+| `tmaaniɣ kuř nhaa` | ik neem elke dag toe | I increase every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ mmaaniɣ` | ik wil toenemen | I want to increase | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ mmaaniɣ` | morgen ga ik toenemen | tomorrow I will increase | — | — | gemaakt (patroon) |
 | `xseɣ aḏ xřiɣ` | ik wil een plek verlaten | I want to leave a place | — | — | gemaakt (patroon) |
@@ -4206,7 +4204,7 @@ Totaal: 4312 zinnen.
 | `xseɣ aḏ twasizzřeɣ` | ik wil aan het rennen gezet worden | I want to be made to run | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ twasizzřeɣ` | morgen ga ik aan het rennen gezet worden | tomorrow I will be made to run | — | — | gemaakt (patroon) |
 | `mayemmi ṯaabbiḏ?` | waarom heb je opgetild? | why did you lift? | — | — | gemaakt (patroon) |
-| `taabbiɣ kuř nhaa` | ik til op elke dag | I lift every day | — | — | gemaakt (patroon) |
+| `taabbiɣ kuř nhaa` | ik til elke dag op | I lift every day | — | — | gemaakt (patroon) |
 | `xseɣ aḏ aabbiɣ` | ik wil optillen | I want to lift | — | — | gemaakt (patroon) |
 | `ṯiwecca aḏ aabbiɣ` | morgen ga ik optillen | tomorrow I will lift | — | — | gemaakt (patroon) |
 | `mayemmi ṯmuḏeḏ?` | waarom heb je gevlochten? | why did you braid? | — | — | gemaakt (patroon) |
@@ -4304,7 +4302,7 @@ Totaal: 4312 zinnen.
 | `aayaz-a ḏ aɛeffan` | deze man is lelijk | this husband is ugly | — | — | gemaakt (patroon) |
 | `ṯameṭṭuṯ-a t taɛeffant` | deze vrouw is lelijk | this woman is ugly | — | — | gemaakt (patroon) |
 | `aḇriḏ-a ḏ jjḏiḏ` | deze weg is nieuw | this road is new | — | — | gemaakt (patroon) |
-| `ṯaddaaṯ-a t jjḏiḏ` | dit huis is nieuw | this house is new | — | — | gemaakt (patroon) |
+| `ṯaddaaṯ-a ḏ jjḏiḏ` | dit huis is nieuw | this house is new | — | — | gemaakt (patroon) |
 | `aḇriḏ-a ḏ aqḏim` | deze weg is oud | this road is old | — | — | gemaakt (patroon) |
 | `ṯaddaaṯ-a t taqḏint` | dit huis is oud | this house is old | — | — | gemaakt (patroon) |
 | `aḥenjia-a ḏ aṣemmaḍ` | deze jongen is koud | this boy is cold | — | — | gemaakt (patroon) |
@@ -4354,7 +4352,7 @@ Totaal: 4312 zinnen.
 | `ṯaḥrant-a t taqeccaaṯ` | dit meisje is kaal | this girl is bald | — | — | gemaakt (patroon) |
 | `ṯaḥrant-a t taqezzast` | dit meisje is gierig | this girl is stingy | — | — | gemaakt (patroon) |
 | `aayaz-a ḏ meskin` | deze man is arm | this husband is poor | — | — | gemaakt (patroon) |
-| `ṯameṭṭuṯ-a t meskina` | deze vrouw is arm | this woman is poor | — | — | gemaakt (patroon) |
+| `ṯameṭṭuṯ-a ḏ meskina` | deze vrouw is arm | this woman is poor | — | — | gemaakt (patroon) |
 | `ṯnayen n yaḇiḇen` | twee stiefzonen | two stepsons | — | — | gemaakt (patroon) |
 | `xemsa n yaḇiḇen` | vijf stiefzonen | five stepsons | — | — | gemaakt (patroon) |
 | `ṯřaṯa n yaayazen` | drie mannen | three men | — | — | gemaakt (patroon) |

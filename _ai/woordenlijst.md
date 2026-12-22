@@ -28,7 +28,7 @@
 | aḇuhaři | gek | crazy | bijv. naamwoord | vr: ṯaḇuhařect |
 | aca | voelen | to feel | werkwoord | — |
 | acemřař | wit | white | bijv. naamwoord | vr: ṯacemřač |
-| acewwaf | haar | her | naamwoord | — |
+| acewwaf | haar | hair | naamwoord | — |
 | aḏ | zullen, niet-gerealiseerd (voor ww.) | will, shall (irrealis, before verb) | klein woord | — |
 | aḏaa | laag | low | bijv. naamwoord | vr: ṯaḏaaṯ |
 | aḍḇiḇ | dokter | doctor | naamwoord | mv: iḍḇiḇen |
@@ -627,7 +627,7 @@
 | acarriḏ | lijn | line | naamwoord | mv: icarriḏen |
 | aceddi | knoop | knot | naamwoord | — |
 | aceffar | dief | thief | naamwoord | mv: iceffaren |
-| aceɛɛua | haar | her | naamwoord | mv: iceɛɛuan |
+| aceɛɛua | haar | hair | naamwoord | mv: iceɛɛuan |
 | acniw | tweeling | twins | naamwoord | mv: acniwen |
 | acuﬀuṛ | chauffeur | driver | naamwoord | mv: icuffuṛen |
 | aḏaaɣař | blind | blind | bijv. naamwoord | vr: ṯaḏaaɣač |

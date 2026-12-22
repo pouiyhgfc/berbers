@@ -122,3 +122,9 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - Nieuw `_project/scripts/menu.py`: één bron voor menu en voettekst op alle 36 pagina's, met de juiste actieve knop en NL/EN-wissel per pagina. Draait mee in `make bouw`, `make grammatica` en `make menu`. Sjablonen bevatten nu alleen een lege kop/voet.
 - Zichtbaar verschil: op de startpagina licht "Cursus" niet meer ten onrechte op; woordenlijst, zinnen en boek hebben de gewone voettekst i.p.v. een ontwikkelaarsnotitie. Voor/na-schermafbeeldingen van 10 pagina's (desktop + telefoon) verder gelijk.
 - `CLAUDE.md` en dit bestand herschreven naar de huidige werkwijze. Bestanden buiten het archief: 198 → 198 (één script erbij, één gearchiveerd). `make check` en `check_links.py` slagen.
+
+## Fase 7 — Eindcontrole
+- `make check` en `check_links.py` zonder fouten; alle 34.272 Tarifit-woorden vergeleken met `bron/nieuw/` (uitzonderingen staan in `plan/VRAGEN.md`).
+- Vaste fouten in `maak_zinnen.py` hersteld (koppelwoord `ḏ`/`t t`, Nederlandse en Engelse vertalingen) en `haar` in `woorden-en.csv`.
+- Zinnenpagina past nu op een telefoon (360 px); alle 37 pagina's nagekeken.
+- Open: onzinnige sjabloonzinnen, wacht op keuze van Idries.
