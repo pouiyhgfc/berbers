@@ -100,3 +100,7 @@ De rest hieronder is niet dringend. De spellingverschillen mogen zo blijven: boe
 
 2. **Omvang en status van les 37 (`37-sprookje.md`):**
    - Les 37 is op `status: af` gezet (nu zijn alle 38 lessen `af`). De les toont pagina 134–141 (96 regels via `bron/besluiten/les-37-sprookje.txt`); de overige 294 regels blijven op `nl/lezen.html` en `en/lezen.html`. Wil je die verdeling zo houden?
+
+## Ontleding boekzinnen
+Vormen uit boekzinnen die in geen lijst staan (bovenaan de vaakst voorkomende):
+`_project/zinlab/onbekend.csv`. Er is niets bij verzonnen.

@@ -20,7 +20,7 @@ en een zinspatroon mag alleen woorden met het juiste kenmerk gebruiken.
 
 1. **Labels per woord.** Persoon, dier, eten, drinken, plek, ding dat je koopt, ding dat je
    kunt dragen. Bij werkwoorden: wat kan erachter komen. AI vult dit in het Nederlands in, jij
-   bladert erdoor. Bestand: `bron/nieuw/woordlabels.csv`.
+   bladert erdoor. Bestand: `_project/zinlab/woordlabels.csv`.
 2. **Alleen patronen uit een echte boekzin.** We nemen de boekzin en wisselen één woord voor een
    woord met hetzelfde label. Voorbeeld uit het boek: `xseɣ aḏ cceɣ iseřman` ("ik wil vis eten").
    Daar mag alleen ander eten in.
@@ -31,6 +31,16 @@ en een zinspatroon mag alleen woorden met het juiste kenmerk gebruiken.
    mens dit zeggen?"), daarna jij, daarna een spreker voor het Tarifit.
 
 Vaste regel blijft: niemand typt zelf Tarifit, een script haalt elke vorm uit `bron/nieuw/`.
+
+## Stand: labelen en ontleden gedaan
+
+Cijfers in `_project/zinlab/rapport.md`. Labels in `_project/zinlab/woordlabels.csv` (door AI, niet
+nagekeken). Belangrijk gevolg: van de 1208 boekzinnen hebben er 1067 een eigen patroon. Hele
+zinspatronen leren kan dus niet. We leren kleine stukjes: welk soort woord het boek na een
+werkwoord (voorwerp of onderwerp) en na een voorzetsel zet (`_project/zinlab/geleerd.csv`).
+
+Volgende stap: 200 boekzinnen verstoppen, van de rest leren, en meten hoeveel van die stukjes het
+systeem goed voorspelt.
 
 ## De test (eerst klein)
 

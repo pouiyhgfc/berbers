@@ -1,0 +1,131 @@
+soort,woord,betekenis,rol,label_erachter,aantal
+VZ,kis,met (iemand),na voorzetsel,dier,1
+VZ,kis,met (iemand),na voorzetsel,gevoel,1
+VZ,s,met (iets),na voorzetsel,lichaam,9
+VZ,s,met (iets),na voorzetsel,gevoel,5
+VZ,s,met (iets),na voorzetsel,ding,3
+VZ,s,met (iets),na voorzetsel,tijd,3
+VZ,s,met (iets),na voorzetsel,abstract,3
+VZ,s,met (iets),na voorzetsel,drinken,1
+VZ,s,met (iets),na voorzetsel,persoon,1
+VZ,s,met (iets),na voorzetsel,voertuig,1
+VZ,xas,"op, over",na voorzetsel,verhaal_woord,1
+VZ,xas,"op, over",na voorzetsel,abstract,1
+VZ,ɣaas,"naar, bij",na voorzetsel,persoon,1
+VZ,ḏayes,in,na voorzetsel,abstract,2
+VZ,ḏayes,in,na voorzetsel,kleding,1
+VZ,ḏayes,in,na voorzetsel,ding,1
+VZ,ḏayes,in,na voorzetsel,natuur,1
+WW,aaggʷeḥ,naar huis gaan,onderwerp,persoon,1
+WW,aaggʷeḥ,naar huis gaan,voorwerp,tijd,1
+WW,aas,"landen, gaan liggen",onderwerp,natuur,1
+WW,aazu,zoeken,voorwerp,persoon,1
+WW,aaḥem,"vergeven, genadig zijn (God)",voorwerp,persoon,1
+WW,acaa,stelen,voorwerp,eten,1
+WW,af,vinden,voorwerp,persoon,2
+WW,af,vinden,voorwerp,ding,1
+WW,af,vinden,voorwerp,plek,1
+WW,arr,"teruggeven, antwoorden, planten",voorwerp,eten,1
+WW,as,komen (met d hierheen: yus-d),onderwerp,dier,1
+WW,as,komen (met d hierheen: yus-d),voorwerp,persoon,1
+WW,awi,"meenemen, trouwen met",onderwerp,lichaam,3
+WW,awi,"meenemen, trouwen met",voorwerp,persoon,9
+WW,awi,"meenemen, trouwen met",voorwerp,ding,3
+WW,awi,"meenemen, trouwen met",voorwerp,dier,1
+WW,awi,"meenemen, trouwen met",voorwerp,drinken,1
+WW,azzeř,rennen,onderwerp,dier,1
+WW,aḥeř,"moe zijn, moe worden",onderwerp,dier,1
+WW,aṛu,"bevallen, baren",voorwerp,persoon,1
+WW,caaf,"binden, vastbinden",voorwerp,lichaam,1
+WW,caaz,"ploegen, land bewerken",onderwerp,ding,1
+WW,caaz,"ploegen, land bewerken",onderwerp,plek,1
+WW,cc,eten,voorwerp,persoon,5
+WW,cc,eten,voorwerp,dier,1
+WW,ddez,"stampen, fijnstampen",voorwerp,natuur,1
+WW,fewwaa,stomen,voorwerp,eten,1
+WW,ffeɣ,"uitgaan, naar buiten gaan",onderwerp,persoon,1
+WW,gg,"doen, maken, lijken op",onduidelijk,lichaam,1
+WW,gg,"doen, maken, lijken op",voorwerp,verhaal_woord,3
+WW,gg,"doen, maken, lijken op",voorwerp,lichaam,2
+WW,gg,"doen, maken, lijken op",voorwerp,natuur,2
+WW,gg,"doen, maken, lijken op",voorwerp,kleding,2
+WW,gg,"doen, maken, lijken op",voorwerp,eten,2
+WW,gg,"doen, maken, lijken op",voorwerp,abstract,2
+WW,gg,"doen, maken, lijken op",voorwerp,persoon,1
+WW,gg,"doen, maken, lijken op",voorwerp,ding,1
+WW,ini,zeggen,onderwerp,persoon,2
+WW,ini,zeggen,onderwerp,dier,1
+WW,ini,zeggen,voorwerp,persoon,2
+WW,ini,zeggen,voorwerp,plek,1
+WW,ini,zeggen,voorwerp,abstract,1
+WW,iraa,spelen,voorwerp,ding,2
+WW,iři,zijn,onderwerp,persoon,2
+WW,iři,zijn,voorwerp,vast_deel,1
+WW,iři,zijn,voorwerp,persoon,1
+WW,iři,zijn,voorwerp,verhaal_woord,1
+WW,jj,"laten, achterlaten",onduidelijk,persoon,1
+WW,jj,"laten, achterlaten",voorwerp,persoon,5
+WW,jj,"laten, achterlaten",voorwerp,abstract,1
+WW,jmeɛ,verzamelen,voorwerp,eten,1
+WW,kkaa,opstaan,onduidelijk,persoon,1
+WW,kkes,"verwijderen, weghalen",voorwerp,kleding,1
+WW,kkes,"verwijderen, weghalen",voorwerp,ding,1
+WW,mmenz,verkocht worden,voorwerp,voertuig,2
+WW,ndeh,"rijden, leiden",voorwerp,dier,1
+WW,neɣ,doden,voorwerp,dier,1
+WW,ns,overnachten,voorwerp,persoon,1
+WW,nḍaa,gooien,voorwerp,persoon,1
+WW,qess,snijden,voorwerp,lichaam,2
+WW,qess,snijden,voorwerp,eten,1
+WW,qqim,"zitten, blijven",onderwerp,persoon,1
+WW,ru,huilen,onderwerp,lichaam,1
+WW,sara,"wandelen, bezoeken",voorwerp,plek,1
+WW,siɣi,doorgaan,voorwerp,persoon,1
+WW,smun,"verzamelen, samenbrengen",voorwerp,lichaam,1
+WW,ssaas,neerzetten,voorwerp,gerei,1
+WW,ssefhem,uitleggen,voorwerp,persoon,1
+WW,ssekk,sturen,voorwerp,persoon,1
+WW,ssen,"weten, kennen",onderwerp,ding,1
+WW,ssen,"weten, kennen",voorwerp,persoon,1
+WW,ssewjeḏ,voorbereiden,voorwerp,eten,1
+WW,ssexsi,"doven, uitdoen",voorwerp,ding,1
+WW,sseŋw,koken,voorwerp,eten,2
+WW,ssiweř,"praten, spreken",voorwerp,persoon,2
+WW,ssru,laten huilen,voorwerp,persoon,1
+WW,ssḇeɛɛeḏ,"weghalen, verwijderen",voorwerp,gevoel,1
+WW,su,drinken,voorwerp,drinken,1
+WW,sḥaaq,verbranden,voorwerp,voertuig,1
+WW,ttaa,"vragen om, smeken",voorwerp,abstract,1
+WW,twacaaz,geploegd worden,onderwerp,plek,1
+WW,uyua,lopen,onderwerp,persoon,1
+WW,wc,geven,voorwerp,persoon,4
+WW,wc,geven,voorwerp,ding,4
+WW,wc,geven,voorwerp,dier,3
+WW,wc,geven,voorwerp,abstract,1
+WW,wc,geven,voorwerp,gerei,1
+WW,wweṯ,"slaan, raken",onderwerp,persoon,1
+WW,wweṯ,"slaan, raken",voorwerp,ding,1
+WW,wweṯ,"slaan, raken",voorwerp,natuur,1
+WW,wḍa,vallen,voorwerp,lichaam,1
+WW,xemmeř,"bewaren, sparen",onduidelijk,stof_eten,1
+WW,xeǧeṣ,betalen,voorwerp,drinken,1
+WW,xs,"willen, houden van",onderwerp,lichaam,4
+WW,xs,"willen, houden van",voorwerp,persoon,1
+WW,xḏem,werken,onderwerp,dier,1
+WW,zzenz,verkopen,voorwerp,verhaal_woord,1
+WW,řeḥḥeg,aankomen,voorwerp,persoon,1
+WW,ɛaweḏ,vertellen,voorwerp,verhaal_woord,1
+WW,ɛemmaa,vullen,onderwerp,ding,3
+WW,ɛemmaa,vullen,voorwerp,ding,3
+WW,ɛjeḇ,"bevallen, leuk vinden (+ meewerkend vnw.)",voorwerp,eten,1
+WW,ɣaa,"lezen, studeren",voorwerp,persoon,1
+WW,ḇḏa,beginnen,onderwerp,dier,1
+WW,ḥkem,heersen,voorwerp,persoon,1
+WW,ḥseḇ,tellen,voorwerp,ding,1
+WW,ḵsi,"optillen, pakken",onderwerp,persoon,1
+WW,ḵsi,"optillen, pakken",voorwerp,persoon,1
+WW,ṛaḥ,gaan,onderwerp,tijd,2
+WW,ṛaḥ,gaan,voorwerp,plek,2
+WW,ṭṭef,"pakken, vangen, krijgen",voorwerp,dier,2
+WW,ẓaa,"zien, bekijken",onderwerp,persoon,1
+WW,ẓaa,"zien, bekijken",voorwerp,abstract,1
