@@ -1,0 +1,49 @@
+# Plan: oefenzinnen opnieuw, nu logisch
+
+Stand: alle gemaakte zinnen zijn van de site. Er staan alleen nog de 1208 zinnen uit het boek.
+De oude 3102 staan bewaard in `_project/archief/zinnen-gemaakt.csv`.
+
+## Waarom ging het mis
+
+| Oorzaak | Voorbeeld | Omvang (van 3102) |
+|---|---|---|
+| Elk werkwoord kreeg dezelfde 4 zinnetjes | "waarom ben je gebeurd?" | ± 1390 |
+| Zelfstandige naamwoorden gekozen op thema, niet op betekenis | "breng me YouTube", "ik wil een glaasje eten" | ± 930 |
+| Vertaling geplakt uit losse woorden | "zij is een loon", "een mijn moeder" | door alles heen |
+| Niemand las de zinnen; de controle keek alleen of elk woord bestaat | | alles |
+| Het doel was "meer zinnen", niet "goede zinnen" | | alles |
+
+## Hoe het beter kan
+
+Zo doen taalonderzoekers het ook (BLiMP, arxiv.org/abs/1912.00582): elk woord krijgt kenmerken,
+en een zinspatroon mag alleen woorden met het juiste kenmerk gebruiken.
+
+1. **Labels per woord.** Persoon, dier, eten, drinken, plek, ding dat je koopt, ding dat je
+   kunt dragen. Bij werkwoorden: wat kan erachter komen. AI vult dit in het Nederlands in, jij
+   bladert erdoor. Bestand: `bron/nieuw/woordlabels.csv`.
+2. **Alleen patronen uit een echte boekzin.** We nemen de boekzin en wisselen één woord voor een
+   woord met hetzelfde label. Voorbeeld uit het boek: `xseɣ aḏ cceɣ iseřman` ("ik wil vis eten").
+   Daar mag alleen ander eten in.
+3. **Weinig en nuttig.** Hooguit 2 zinnen per woord, eerst de makkelijke woorden (A1), en in een
+   les alleen woorden die al behandeld zijn.
+4. **Nederlands per patroon goed schrijven**, met de juiste de/het en enkelvoud/meervoud.
+5. **Drie keer lezen voor iets online komt:** een tweede AI leest alleen het Nederlands ("zou een
+   mens dit zeggen?"), daarna jij, daarna een spreker voor het Tarifit.
+
+Vaste regel blijft: niemand typt zelf Tarifit, een script haalt elke vorm uit `bron/nieuw/`.
+
+## De test (eerst klein)
+
+1. 10 patronen, 4 zinnen per patroon = **40 zinnen**, in een lijstje met twee vakjes:
+   "Nederlands logisch?" en "Tarifit goed?".
+2. Jij vult het eerste vakje in, een spreker het tweede.
+3. **Geslaagd** bij minstens 36 van de 40 goed op allebei. Dan breiden we uit.
+4. Niet geslaagd: het foute patroon aanpassen of schrappen, en opnieuw testen.
+
+Niets komt op de site voordat de test geslaagd is.
+
+## Nog te beslissen
+
+- Kan een spreker 40 zinnen nakijken?
+- In de grammatica staan nog een paar voorbeelden met *(regel)*, en in je Anki-deck zitten ook
+  gemaakte voorbeeldzinnen. Ook weghalen, of na de test vervangen?

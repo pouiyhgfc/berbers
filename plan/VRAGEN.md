@@ -4,7 +4,7 @@ Hier staan punten die tijdens het herschrijven van de lessen opvielen en die jij
 
 ## Eindcontrole (fase 7) — dit is het belangrijkste
 
-1. **Onzinnige oefenzinnen.** Het script vult elk woord in vaste sjablonen. De vormen komen uit de bron, maar de betekenis slaat soms nergens op: "zij is een loon", "ik heb honger gekocht", "breng me YouTube", "waarom ben je gebeurd?". Voorstel: alleen logische combinaties houden (eten/drinken alleen bij eten, "hij/zij is" alleen bij personen, kopen en brengen alleen bij dingen). De lijst wordt dan kleiner.
+1. **Gemaakte zinnen:** allemaal weggehaald (bewaard in `_project/archief/zinnen-gemaakt.csv`). Hoe we ze beter terugbrengen staat in `plan/ZINNEN-PLAN.md`.
 2. **Vijf woorden niet letterlijk in de bron:** `tmazixt`, `ṯmazixṯ` (naam van de taal), `iqeṛɛiyen` (stamnaam), `ccel` en `tc` (uitleg van de schrijfwijze). Zo laten, tenzij jij een andere vorm wilt.
 
 **Al opgelost in fase 7** (hoef je niets mee): `t` werd `ḏ` vóór woorden die niet met `ṯ` beginnen; "I drinks"; "een mijn moeder"; "ik sta op elke dag"; "een grote hart"; `ḇaḇa` = "mijn vader"; "ik zag een jouw"; "haar" stond in het Engels als "her"; de Engelse typfouten in p54-06, p54-10 en p65-03.

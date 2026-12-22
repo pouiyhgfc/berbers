@@ -128,3 +128,7 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - Vaste fouten in `maak_zinnen.py` hersteld (koppelwoord `ḏ`/`t t`, Nederlandse en Engelse vertalingen) en `haar` in `woorden-en.csv`.
 - Zinnenpagina past nu op een telefoon (360 px); alle 37 pagina's nagekeken.
 - Open: onzinnige sjabloonzinnen, wacht op keuze van Idries.
+
+## Gemaakte zinnen verwijderd
+- Alle 3102 gemaakte zinnen weg van de site en uit de lessen; kopie in `_project/archief/zinnen-gemaakt.csv`.
+- `maak_zinnen.py` naar het archief; woordcontrole leest nu ook de vormtabellen in `bron/nieuw/`.
