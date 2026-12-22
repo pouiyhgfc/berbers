@@ -9,7 +9,6 @@ doel_en: "Put adjectives after a noun and know when to add ḏ or n in between."
 grammatica: [h7]
 zinnen:
   - ids: [p96-08, p96-10, p97-01, p97-02, p97-03, p97-04, p97-05, p97-06, p97-07, p97-08, p97-12]
-  - gemaakt: [w0166:1, w0166:2, w0178:2, w0796:1]
 verdieping_zinnen:
   - context: "adjectives"
 kernwoorden: [ameqqṛan, ameẓẓyan, acemřař, asemmam, amezwaru, aneggaa, jjḏiḏ, nneḍni, qama, quči]

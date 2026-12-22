@@ -10,7 +10,6 @@ grammatica: [h6]
 zinnen:
   - context: "emphasizers"
   - ids: [p35-01, p35-03, p36-04, p63-03, p96-01, p97-02]
-  - gemaakt: [w0166:1, w0166:2, w0178:1, w0059:1]
 kernwoorden: [a, wenni, ḏa, ḏin, nniṯ, simant, aayaz, ṯaddaaṯ, ṯammuaṯ, aɣi]
 status: af
 ---

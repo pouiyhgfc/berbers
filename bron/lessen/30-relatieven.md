@@ -13,7 +13,6 @@ zinnen:
   - context: "direct-object-relatives"
   - context: "indirect-object-relatives"
   - context: "prepositional-relatives"
-  - gemaakt: [w0985:1, w1231:1]
 kernwoorden: [wenni, ttajaa, řmeskin, xeǧeṣ, missa, řkas, řeḇḏa, ttmenyaṯ, aysum, ṯaddaaṯ]
 status: af
 ---
@@ -33,7 +32,7 @@ Het werkwoord krijgt een vaste vorm met *y-* (of *i-*) vooraan en `-en` erachter
 
 ### "Die/dat je ziet, geeft" of "waarop"
 
-Zet `i` ertussen: `xeǧṣeɣ s ttmenyaṯ i ḏayi-yewca ḇaḇa` ("ik betaalde met het geld dat mijn vader mij gaf"), `missa i x ssaaseɣ řkas-nni t tameqqṛant` ("de tafel waarop ik dit glas zette is groot"). Voor "aan wie" gebruik je `umi`: `aayaz umi t-wciɣ ḏ ameddukeř inu`.
+Zet `i` ertussen: `xeǧṣeɣ s ttmenyaṯ i ḏayi-yewca ḇaḇa` ("ik betaalde met het geld dat mijn vader mij gaf"), `missa i x ssaaseɣ řkas-nni t tameqqṛant` ("de tafel waarop ik dit glas zette is groot"). Voor "aan wie" gebruik je `umi`.
 
 > **Tip** — Soms mag `i` weg: `aayaz i ḏas-yewcin ttmenyaṯ` = `aayaz ḏas-yewcin ttmenyaṯ`. Korte woordjes zoals `ḏayi-yewca` en `ḏas-yewcin` springen hier altijd naar voren (les 26).
 

@@ -9,7 +9,6 @@ doel_en: "Ask yes/no questions with ma and open questions with who, what, where,
 grammatica: [h16]
 zinnen:
   - ids: [p98-02, p98-03, p98-04, p98-06, p98-07, p99-01, p99-02, p99-05, p99-08, p99-10, p99-11, p100-02]
-  - gemaakt: [w0130:2, w0268:1, w1143:1]
 verdieping_zinnen:
   - context: "yes-no-questions"
   - context: "content-questions"

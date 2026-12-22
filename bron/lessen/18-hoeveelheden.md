@@ -9,7 +9,6 @@ doel_en: "Express quantities with aṭṭaṣ, ḏrus, cwayt, maṛṛa, qaɛ, a
 grammatica: [h15]
 zinnen:
   - ids: [p89-02, p89-03, p89-04, p89-09, p89-10, p92-04, p92-08, p92-11, p92-12, p93-01, p93-07, p94-03, p94-06]
-  - gemaakt: [w0261:1, w0327:1]
 verdieping_zinnen:
   - context: "universal-quantifiers"
   - context: "non-universal-quantifiers-and-indefinites"

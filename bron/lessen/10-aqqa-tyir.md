@@ -9,7 +9,6 @@ doel_en: "Point something out (aqqa), say what you thought (tɣiř), and hand so
 grammatica: [h12]
 zinnen:
   - ids: [p78-01, p78-02, p78-04, p78-05, p78-06, p78-07, p78-08, p78-09, p78-10, p79-01, p79-03, p79-04]
-  - gemaakt: [w0608:1, w0334:1, w0495:1]
 verdieping_zinnen:
   - context: "aqqa-'presentative'"
   - context: "tyir-'it-seems'"
@@ -21,7 +20,7 @@ Drie korte aanwijs- en gevoelswoordjes. Je vervoegt ze niet als gewone werkwoord
 
 ### `aqqa`: kijk, hier is…
 
-Om iets aan te wijzen: `aqqa ṯxaḏent` ("hier is de ring"), `aqqa fus inu` ("dit is mijn hand"). Met een persoon erachter wordt het iets korter: `aqq-et` ("hier is het"), `aqq-awem-t` ("hier is het voor jou"), `necc, ha aqq-ayi` ("kijk, hier ben ik!").
+Om iets aan te wijzen: `aqqa ṯxaḏent` ("hier is de ring"). Met een persoon erachter wordt het iets korter: `aqq-et` ("hier is het"), `aqq-awem-t` ("hier is het voor jou"), `necc, ha aqq-ayi` ("kijk, hier ben ik!").
 
 ### `tɣiř`: ik dacht, het leek mij
 

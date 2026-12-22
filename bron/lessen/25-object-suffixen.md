@@ -9,7 +9,6 @@ doel_en: "Attach 'him', 'her', 'to you', and 'hither' (d) to the verb in the rig
 grammatica: [h13]
 zinnen:
   - ids: [p64-02, p64-03, p64-04, p64-05, p64-06, p64-07, p64-08, p65-01, p65-04, p65-05, p65-06, p66-02]
-  - gemaakt: [w0149:2, w0261:2, w0886:2]
 verdieping_zinnen:
   - context: "bound-pronouns"
   - context: "indirect-object-pronouns"

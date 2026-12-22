@@ -51,6 +51,14 @@ WOORDENLIJST_HEADER = [
     "andere_versies", "meervoud", "vrouwelijk", "id",
 ]
 NIEUW_WOORDEN_CSV = REPO_ROOT / "bron" / "nieuw" / "woorden.csv"
+VORM_KOLOMMEN = {
+    "vervoegingen.csv": ["Basis", "ik", "jij", "hij", "zij (ev)", "wij", "jullie (m)", "jullie (v)", "zij (m)", "zij (v)"],
+    "werkwoorden.csv": ["Basis", "Verleden", "Verleden na waa (niet)", "Nu / steeds", "Nu na waa (niet)",
+                        "Zelfstandig naamwoord", "Tweede vorm in het boek"],
+    "naamwoorden.csv": ["Enkelvoud", "Meervoud", "Na voorzetsel (ev)", "Na voorzetsel (mv)"],
+    "bijvoeglijk.csv": ["Mannelijk (ev)", "Vrouwelijk (ev)", "Mannelijk (mv)", "Vrouwelijk (mv)",
+                        "Na voorzetsel (m ev)", "Na voorzetsel (v ev)", "Na voorzetsel (v mv)"],
+}
 CEFR_DOMEIN = {"A1", "A2", "B1", "B2"}
 THEMA_DOMEIN = {
     "dieren", "eigenschappen & kleuren", "eten & drinken", "familie & mensen",
@@ -160,6 +168,14 @@ def woordenlijst_lemma_set(rows: list[dict]) -> set[str]:
                     v = variant.strip().lower()
                     if v:
                         lemmas.add(v)
+    # Alle vormen uit de tabellen in bron/nieuw/ zijn geldig Tarifit (werkwoordsvormen, meervouden …).
+    for naam, kolommen in VORM_KOLOMMEN.items():
+        with (REPO_ROOT / "bron" / "nieuw" / naam).open(encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                for k in kolommen:
+                    for v in re.split(r"[\s/;~(),?!.]+", r.get(k) or ""):
+                        if v.strip("-"):
+                            lemmas.add(v.strip("-").lower())
     return lemmas
 
 

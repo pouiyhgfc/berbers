@@ -42,13 +42,6 @@ Je hoort ook korte vragen als `la-bas?`, `bi-xir?`, `ṣṣeḥḥeṯ mliḥ?` 
 | maṛṛa mliḥ, l-ḥamdu li-lah, barek llahu fik | het gaat goed met hen allemaal, geprezen zij de Heer, dank je. |
 | waxxa, ḏ wenni netta, b-eslama | goed, dat is prima, doei. |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| netta ḏ ameddukeř | hij is een vriend |
-| mani yeǧa ameddukeř? | waar is de vriend? |
-
 #### Handige korte woorden
 
 - `waxxa` — oké, goed (om ergens mee akkoord te gaan)
@@ -131,15 +124,6 @@ Soms werkt een w of y als medeklinker, zoals in `yewzen` ("hij woog") en `yuḏe
 | yessefhem ayyaw inu > yessfehm ayyaw inu | hij deed mijn kleinzoon begrijpen |
 | yexs | hij wil |
 | cemseṯ | wikkel! (meervoud) |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| xseɣ aḏ sweɣ aman | ik wil water drinken |
-| ẓṛiɣ mucc | ik zag een kat |
-| aqqa iřes inu | dit is mijn tong |
-| aqqa uř inu | dit is mijn hart |
 
 #### Verdieping: Verdieping
 
@@ -226,14 +210,6 @@ Wil je zeggen waar iemand is, gebruik dan `qa`, geen `ḏ`: `uma-s qa-ṯ ḏi �
 | iři ḏ aayaz | wees een man! |
 | cem t tameẓẓyant | jij bent jong |
 | uma-s qa-ṯ ḏi ṯaddaaṯ | zijn broer is thuis |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| nettaṯ t tamɣaaṯ | zij is een vrouw |
-| netta ḏ aḥenjia | hij is een jongen |
-| netta ḏ awessaa | hij is een oude man |
 
 #### Verdieping: Verdieping
 
@@ -336,17 +312,6 @@ Staat er geen klinker direct achter een r, dan valt de r vaak weg en hoor je een
 | yeqřa | hij bakte |
 | iqeǧa | hij bakt altijd |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ẓṛiɣ aẓṛu | ik zag een steen |
-| ẓṛiɣ aɣyuř | ik zag een ezel |
-| aɣṛum-a ḏ acemřař | dit brood is wit |
-| ṯaddaaṯ-a t tacemřač | dit huis is wit |
-| mayemmi ṯruḏ? | waarom heb je gehuild? |
-| xseɣ aḏ ruɣ | ik wil huilen |
-
 #### Kernwoorden
 
 - `uř` · hart · mv: `uřawen` · A1 · lichaam
@@ -399,7 +364,7 @@ Ook "de vader van het meisje" zeg je zo — letterlijk "haar vader van het meisj
 
 #### Meteen combineren
 
-Met les 3 maak je zo hele zinnen: `netta ḏ jeddi` ("hij is mijn opa"), `netta ḏ ɛzizi` ("hij is mijn oom") of `ḇaḇa qa yeggua-d` ("mijn vader komt eraan").
+Met les 3 maak je zo hele zinnen, zoals `ḇaḇa qa yeggua-d` ("mijn vader komt eraan").
 
 | Tarifit | Nederlands |
 | --- | --- |
@@ -411,18 +376,6 @@ Met les 3 maak je zo hele zinnen: `netta ḏ jeddi` ("hij is mijn opa"), `netta 
 | yeǧi-s n ṯemɣaaṯ-enni | de dochter van die vrouw |
 | ḇaḇa-s n ṯḥenjiaṯ | de vader (lett. haar vader) van het meisje |
 | ḇaḇa qa yeggua-d | mijn vader komt eraan |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| mani yeǧa ḇaḇa? | waar is mijn vader? |
-| mani yeǧa uma? | waar is de broer? |
-| ẓṛiɣ učma | ik zag een zus |
-| ẓṛiɣ mmi | ik zag een zoon |
-| ɣari yeǧi | ik heb een dochter |
-| netta ḏ jeddi | hij is een opa |
-| netta ḏ ɛzizi | hij is een oom |
 
 #### Kernwoorden
 
@@ -490,15 +443,6 @@ Ezelsbruggetje: `ɣ` = ik, y- = hij, `n` vooraan = wij, `n` achteraan = zij (mee
 | ṯeqqiment | jullie (vrouwen) zitten |
 | qqimen | zij (mannen) zitten |
 | qqiment | zij (vrouwen) zitten |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| mayemmi ṯxeḏmeḏ? | waarom heb je gewerkt? |
-| xeddmeɣ kuř nhaa | ik werk elke dag |
-| mayemmi ṯecciḏ? | waarom heb je gegeten? |
-| tetteɣ kuř nhaa | ik eet elke dag |
 
 #### Verdieping: Verdieping
 
@@ -580,15 +524,6 @@ De nu-stam gebruik je voor gewoontes en voor wat bezig is: `ijjen yetkeyyaf ssba
 | iɛemmaa uɣaṛṛaf s waman | de kruik is vol water |
 | mařa ṯeggiḏ-ṯen a ḏac-wceɣ yeǧi | als je ze uitvoert (P) (nl. bepaalde opdrachten), zal ik je mijn dochter geven (ad + A) |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| mayemmi ṯeqqimeḏ? | waarom heb je gezeten? |
-| tɣimiɣ kuř nhaa | ik zit elke dag |
-| mayemmi ṯeggiḏ? | waarom heb je gedaan? |
-| teggeɣ kuř nhaa | ik doe elke dag |
-
 #### Verdieping: Verdieping
 
 #### the imperfective
@@ -649,7 +584,7 @@ Voor de toekomst gebruik je `aḏ` vóór de basisstam: `aḏ yaaggʷeḥ` ("hij
 `aḏ` gebruik je ook voor dingen die nog niet gebeurd zijn:
 
 - Verwachting of mogelijkheid: `a d-yas ɛaḏ` ("hij zal wel komen")
-- Na "willen": `xseɣ aḏ cceɣ seḵsu` ("ik wil couscous eten")
+- Na "willen": `xseɣ aḏ cceɣ iseřman` ("ik wil vis eten")
 - Doel ("zodat"): `ṯewc-asen aḏ arren iḇawen` ("zij gaf ze zodat zij bonen zouden planten")
 
 #### Zeker weten: `xa` / `xaḏ`
@@ -669,15 +604,6 @@ Ben je heel zeker dat iets gaat gebeuren, dan gebruik je `xa` (ook `xaḏ` ): `x
 | uḍaabbi a d-yas | hij zal waarschijnlijk komen |
 | ṯewc-asen aḏ arren iḇawen | zij gaf ze zodat zij bonen zouden planten (ad + A) (d.w.z. zij gaf hun bonen die zij moesten planten) |
 | a naaḥet | laten we gaan |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ṯiwecca aḏ aaggʷḥeɣ | morgen ga ik naar huis gaan |
-| ṯiwecca aḏ aseɣ | morgen ga ik komen |
-| ṯiwecca aḏ ṛaḥeɣ | morgen ga ik gaan |
-| xseɣ aḏ cceɣ seḵsu | ik wil couscous eten |
 
 #### Verdieping: Verdieping
 
@@ -762,15 +688,6 @@ Zeg je dat iets niet zo was, dan verandert het einde van het woord in -i: `waa c
 | tuɣa-ayi ḏi ṯaddaaṯ | ik was thuis |
 | tuɣa waa yessin | hij wist het niet |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| mani yeǧa ameddukeř? | waar is de vriend? |
-| sɣiɣ ṯaddaaṯ | ik heb een huis gekocht |
-| sɣiɣ seḵsu | ik heb couscous gekocht |
-| ṯiwecca aḏ aseɣ | morgen ga ik komen |
-
 #### Verdieping: Verdieping
 
 #### qa 'present relevance'
@@ -831,7 +748,7 @@ Drie korte aanwijs- en gevoelswoordjes. Je vervoegt ze niet als gewone werkwoord
 
 #### `aqqa`: kijk, hier is…
 
-Om iets aan te wijzen: `aqqa ṯxaḏent` ("hier is de ring"), `aqqa fus inu` ("dit is mijn hand"). Met een persoon erachter wordt het iets korter: `aqq-et` ("hier is het"), `aqq-awem-t` ("hier is het voor jou"), `necc, ha aqq-ayi` ("kijk, hier ben ik!").
+Om iets aan te wijzen: `aqqa ṯxaḏent` ("hier is de ring"). Met een persoon erachter wordt het iets korter: `aqq-et` ("hier is het"), `aqq-awem-t` ("hier is het voor jou"), `necc, ha aqq-ayi` ("kijk, hier ben ik!").
 
 #### `tɣiř`: ik dacht, het leek mij
 
@@ -855,14 +772,6 @@ Dit gebruik je als je iemand iets overhandigt: `aɣ-am` ("hier heb je het!").
 | tɣiřeɣ ḏ ṣṣeḥḥ | ik dacht dat het waar was |
 | aɣ-am | hier ben je! |
 | aɣ-am | hier heb je het! |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| aqqa fus inu | dit is mijn hand |
-| aqqa azeǧif inu | dit is mijn hoofd |
-| aqqa ḍaḍ inu | dit is mijn vinger |
 
 #### Verdieping: Verdieping
 
@@ -935,17 +844,6 @@ Sommige paren zijn twee heel andere woorden: `aayaz` ("man") naast `ṯamɣaaṯ
 | yessi-s-enni n ṯemẓa | deze dochters van de menseneetster (lett. deze haar dochters van) |
 | wečma-ṯsent-enni ṯameqqṛant | deze oudere zus van hen |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| mani yeǧa afunas? | waar is de stier? |
-| ẓṛiɣ ṯafunast | ik zag een koe |
-| ẓṛiɣ ayyaw | ik zag een kleinzoon |
-| nettaṯ t tayyawt | zij is een kleindochter |
-| netta ḏ aḥenjia | hij is een jongen |
-| nettaṯ t tamɣaaṯ | zij is een vrouw |
-
 #### Verdieping: Verdieping
 
 #### the structure of the noun phrase
@@ -1012,17 +910,6 @@ In de zinnen zie je meervouden binnen een hele woordgroep, zoals `yessi-s-enni n
 | paṭṛun nsen ameqqṛan | hun grote baas |
 | paṭṛun ameqqṛan nsen | hun grote baas |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ṯřaṯa n yaayazen | drie mannen |
-| ṯnayen n ṯemɣaṛin | twee vrouwen |
-| ṯřaṯa n yeɣyař | drie ezels |
-| ṯnayen n ṯuḏrin | twee huizen |
-| xemsa n ṯḥenjirin | vijf meisjes |
-| setta n yeḍḇiḇen | zes dokters |
-
 #### Verdieping: Verdieping
 
 #### the structure of the noun phrase
@@ -1078,7 +965,7 @@ De verbonden vorm krijg je ook na een voorzetsel en na `n` ("van"): `ḇaḇa-s 
 #### Wanneer blijft het de gewone vorm?
 
 - Los of vooraan in de zin: `aayaz-a ḏ ayyaw nnes` ("deze man is zijn kleinzoon").
-- Als lijdend voorwerp: `yessawař ṯasṗanyut` ("hij spreekt Spaans"), `xseɣ aḏ sweɣ aman` ("ik wil water drinken").
+- Als lijdend voorwerp: `yessawař ṯasṗanyut` ("hij spreekt Spaans").
 - Na `ař` ("tot") en `ḇřa` ("zonder"): `ṯus-ed ḇřa aayaz nnes` ("zij kwam zonder haar man").
 
 > **Uitzonderingen** — Leenwoorden zoals `ṣṣaḇun` en familiewoorden zoals `ḇaḇa` veranderen nooit. Een bijvoeglijk naamwoord houdt ook altijd de gewone vorm: `n waayaz ameqqṛan` ("van de grote man").
@@ -1098,14 +985,6 @@ De verbonden vorm krijg je ook na een voorzetsel en na `n` ("van"): `ḇaḇa-s 
 | ḏ asemmam, uɣi-ya | het is zuur, deze melk (AS) |
 | s uɣi asemmam | met de karnemelk (lett. zure melk) |
 | n waayaz ameqqṛan | van de grote (FS) man (AS) |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| xseɣ aḏ sweɣ aman | ik wil water drinken |
-| xseɣ aḏ sweɣ aɣi | ik wil melk drinken |
-| ẓṛiɣ aqiḍun | ik zag een tent |
 
 #### Verdieping: Verdieping
 
@@ -1169,15 +1048,6 @@ De losse bezitswoorden zet je achter het naamwoord: `inu` ("van mij"), `nnec` ("
 | ṯaddaaṯ n ṯemɣaaṯ-enni | het huis van die vrouw |
 | yeǧi-s n ṯemɣaaṯ-enni | de dochter van die vrouw |
 | aaḇɛa n ṯfunasin | vier koeien |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| sɣiɣ ṯaddaaṯ | ik heb een huis gekocht |
-| mani yeǧa ajeǧiḏ? | waar is de koning? |
-| ẓṛiɣ řeḇḥaa | ik zag een zee |
-| sɣiɣ aysum | ik heb vlees gekocht |
 
 #### Verdieping: Verdieping
 
@@ -1250,15 +1120,6 @@ Wil je zeggen "ik zelf" of "zij zelf", dan gebruik je `nniṯ` of `simant`: `a t
 | yis-a n Yusef | dit paard van Yousef |
 | ṯammuaṯ-a ṯameqqṛant | dit grote land |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| aḇriḏ-a ḏ ameqqṛan | deze weg is groot |
-| ṯaddaaṯ-a t tameqqṛant | dit huis is groot |
-| aḇriḏ-a ḏ ameẓẓyan | deze weg is klein |
-| aɣṛum-a ḏ acemřař | dit brood is wit |
-
 #### Kernwoorden
 
 - `a` · deze, dit (achter znw.) · ook: `wa / waḏ` · A1 · functiewoorden
@@ -1314,15 +1175,6 @@ Sommige eigenschappen zijn in het Tarifit een werkwoord, zoals "duur zijn": `qu�
 | w-enneɣni | de andere (ev, mnl) |
 | quči-nni yeɣřan | de dure auto (lett. de auto die duur is) |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| aḇriḏ-a ḏ ameqqṛan | deze weg is groot |
-| ṯaddaaṯ-a t tameqqṛant | dit huis is groot |
-| ṯaddaaṯ-a t tameẓẓyant | dit huis is klein |
-| aḇriḏ-a ḏ jjḏiḏ | deze weg is nieuw |
-
 #### Verdieping: Verdieping
 
 #### adjectives
@@ -1374,7 +1226,7 @@ De getallen 1–10 lijken op het Arabisch, behalve `ijjen` / `ict` ("één"), da
 #### Eén (geen `n` ) en vanaf twee (met `n` )
 
 - Eén / een: `ijjen` (kort: `ijj` ) + verbonden vorm, zonder `n`: `ijjen waayaz` ("een man"), `ijj ujeǧiḏ` ("een koning"). Vrouwelijk mag `ijjen ṯemɣaaṯ` of `ict temɣaaṯ` ("een vrouw").
-- Twee en meer: zet `n` ertussen en gebruik het meervoud in de verbonden vorm: `ṯřaṯa n yeɣyař` ("drie ezels"), `ṯnayen n ṯuḏrin` ("twee huizen").
+- Twee en meer: zet `n` ertussen en gebruik het meervoud in de verbonden vorm: `aaḇɛa n ṯfunasin` ("vier koeien").
 
 #### Rangtelwoorden
 
@@ -1396,17 +1248,6 @@ Voor "vierde" zet je `wiss` vóór het getal: `ṯamɣaaṯ nnes wiss aaḇɛa` 
 | --- | --- |
 | ijj ujeǧiḏ | een koning |
 | ijjen řeḇḥaa > ijjen neḇḥaa | een zee |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ṯnayen n ṯuḏrin | twee huizen |
-| ṯřaṯa n yeɣyař | drie ezels |
-| aaḇɛa n yejḍaḍ | vier vogels |
-| xemsa n ṯḥenjirin | vijf meisjes |
-| setta n yeḍḇiḇen | zes dokters |
-| ṯmenya n yeɣyař | acht ezels |
 
 #### Verdieping: Verdieping
 
@@ -1495,13 +1336,6 @@ Met een persoon erachter: `aṭṭaṣ iṯsen` ("veel van hen"), `ḏrus iṯse
 | ḍeḥcent maṛṛa | zij lachten allemaal |
 | aneggaru qaɛ | de allerlaatste |
 | kuř aɛecci | elke avond |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| sɣiɣ aṛṛuḍ | ik heb kleren gekocht |
-| xseɣ aḏ cceɣ aysum | ik wil vlees eten |
 
 #### Verdieping: Verdieping
 
@@ -1622,14 +1456,6 @@ Die ken je al uit les 3: `ḏ uma` ("het is mijn broer"), `necc ammu` ("ik ben z
 | yeɛḇaa xaneɣ nhaṛ-a yinsi | Egel heeft ons vandaag (nhar-a) voor de gek gehouden |
 | yiwi-d aṛṛebbi nhaṛ-a ṯyaẓiṭṭ | de Heer heeft ons vandaag een kip gebracht |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ẓṛiɣ ṯyaẓiṭṭ | ik zag een kip |
-| sɣiɣ lkitaḇ | ik heb een boek gekocht |
-| sɣiɣ ṭṭumuḇin | ik heb een auto gekocht |
-
 #### Verdieping: Verdieping
 
 #### general outline of sentence structure
@@ -1697,13 +1523,6 @@ Soms zet je iets juist helemaal achteraan, als nagedachte. Een naamwoord krijgt 
 | ḏ asemmam, uɣi-ya | het is zuur, deze melk (verbonden staat van ayi) |
 | qa ḏ aḥenjia, win | het is een jongen, die daarginds |
 | ḏ wenni netta | zo is het nu eenmaal; oké |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| awi-d lkitaḇ! | breng me een boek! |
-| nettaṯ t tamɣaaṯ | zij is een vrouw |
 
 #### Verdieping: Verdieping
 
@@ -1796,14 +1615,6 @@ Dezelfde woorden gebruik je ook in een bijzin: `aḏ xzaaɣ ma a d-yas` ("ik zal
 | mayemmi ṯetruḏ? | waarom huil je? |
 | mamec yegga manay-a? | hoe heeft hij dat gedaan? |
 | wi keḏ d-ṯusiḏ? | met wie ben je hierheen gekomen? |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| mani yeǧa ajeǧiḏ? | waar is de koning? |
-| mayemmi ṯusiḏ? | waarom ben je gekomen? |
-| mayemmi ṯṛuḥeḏ? | waarom ben je gegaan? |
 
 #### Verdieping: Verdieping
 
@@ -2000,7 +1811,7 @@ Na deze vijf voorzetsels komt altijd de verbonden vorm (les 13), bijvoorbeeld `y
 | `ḏi` | in, op | `ḏi ssuq` ("op de markt") |
 | `x` | op, over | `yewḍa x weɣyuř` ("hij viel van de ezel") |
 | `zi` | uit, van | `yessijj-ed zi ṯbuajet` ("hij gluurde uit het raam") |
-| `ɣaa` | naar, bij | `xeddmen ɣaa ṯamẓa` ("zij werken bij de menseneetster"), `ṛuḥeɣ ɣaa uAliman` ("ik ging naar Duitsland") |
+| `ɣaa` | naar, bij | `xeddmen ɣaa ṯamẓa` ("zij werken bij de menseneetster") |
 | `s` | met (iets) | `iqess aysum-enni s ṯxeḏmecṯ` ("hij sneed dat vlees met een mes") |
 
 #### Met een persoon, en samensmelten
@@ -2031,13 +1842,6 @@ Tarifit heeft geen werkwoord "hebben"; je zegt "bij hem/haar is": `nettaṯ ɣaa
 | nettaṯ ɣaas ijj uma-s | zij heeft een broer |
 | iqess aysum-enni s ṯxeḏmecṯ | hij sneed dat vlees met een mes |
 | s ṯmazixt | in het Berber |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ṛuḥeɣ ɣaa uAliman | ik ging naar Duitsland |
-| ẓṛiɣ yis | ik zag een paard |
 
 #### Verdieping: Verdieping
 
@@ -2154,12 +1958,6 @@ Vaak zeg je het dubbel — eerst een kort woordje aan het werkwoord en daarna `i
 | zzaṯ i ṯaddaaṯ | voor, heel dicht bij het huis |
 | awaan i ṯaddaaṯ | achter het huis |
 | ṭṭaaf i ṯaddaaṯ | naast het huis |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| sɣiɣ ṭṭumuḇin | ik heb een auto gekocht |
 
 #### Verdieping: Verdieping
 
@@ -2289,14 +2087,6 @@ Staan er meerdere achter elkaar, dan is de volgorde altijd aan wie + wie of wat 
 | yeḏweř-d ɣaa Nnaḍua | hij is teruggekomen naar Nador |
 | yeḏweř ɣaa Nnaḍua | hij is teruggegaan naar Nador |
 | yeṣṣiwḍ-iṯ-id | hij heeft hem (hierheen) gebracht |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| awi-d aman! | breng me water! |
-| awi-d aṛṛuḍ! | breng me kleren! |
-| awi-d lkitaḇ! | breng me een boek! |
 
 #### Verdieping: Verdieping
 
@@ -2476,13 +2266,6 @@ Het werkt ook als waarschuwing ( `ḍebbaa xasent niɣ aḏ uyuaɣ necc`, "ruim 
 | neccin netɣiř a ṯ-id-yawi yemmuṯ, seɛɛa yiwi-t-id yeddaa | wij dachten dat hij hem dood zou brengen, maar hij bracht hem levend! |
 | waa ɣaawem řa yemma-ṯwem řa ɛenti-ṯwem | jij hebt noch een moeder noch een tante (vaderskant) |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| aḇriḏ-a ḏ azeggʷaɣ | deze weg is rood |
-| aɣṛum-a ḏ acemřař | dit brood is wit |
-
 #### Verdieping: Verdieping
 
 #### coordination
@@ -2652,14 +2435,6 @@ Hetzelfde woord als "terugkeren" betekent ook "worden": `qa yeḏweř ḏ aḍ�
 | waa ssineɣ ma yus-d | ik weet niet of hij gekomen is |
 | waa-ssi a d-yas niɣ lla | ik weet niet of hij zal komen of niet |
 
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| xseɣ aḏ cceɣ aɣṛum | ik wil brood eten |
-| xseɣ aḏ xemmmeɣ | ik wil denken |
-| xseɣ aḏ ḏewřeɣ | ik wil terugkeren |
-
 #### Verdieping: Verdieping
 
 #### operator verbs and complementizers
@@ -2712,7 +2487,7 @@ Het werkwoord krijgt een vaste vorm met y- (of i- ) vooraan en `-en` erachter:
 
 #### "Die/dat je ziet, geeft" of "waarop"
 
-Zet `i` ertussen: `xeǧṣeɣ s ttmenyaṯ i ḏayi-yewca ḇaḇa` ("ik betaalde met het geld dat mijn vader mij gaf"), `missa i x ssaaseɣ řkas-nni t tameqqṛant` ("de tafel waarop ik dit glas zette is groot"). Voor "aan wie" gebruik je `umi`: `aayaz umi t-wciɣ ḏ ameddukeř inu`.
+Zet `i` ertussen: `xeǧṣeɣ s ttmenyaṯ i ḏayi-yewca ḇaḇa` ("ik betaalde met het geld dat mijn vader mij gaf"), `missa i x ssaaseɣ řkas-nni t tameqqṛant` ("de tafel waarop ik dit glas zette is groot"). Voor "aan wie" gebruik je `umi`.
 
 > **Tip** — Soms mag `i` weg: `aayaz i ḏas-yewcin ttmenyaṯ` = `aayaz ḏas-yewcin ttmenyaṯ`. Korte woordjes zoals `ḏayi-yewca` en `ḏas-yewcin` springen hier altijd naar voren (les 26).
 
@@ -2753,13 +2528,6 @@ Zet `i` ertussen: `xeǧṣeɣ s ttmenyaṯ i ḏayi-yewca ḇaḇa` ("ik betaald
 | --- | --- |
 | missa [i x ssaaseɣ řkas-nni] t tameqqṛant | de tafel waarop ik dit glas zette is groot |
 | ṯaḥenjiaṯ [i ɣaa ǧa umeddukeř] | een meisje dat een vriend heeft |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| awi-d missa! | breng me een tafel! |
-| ẓṛiɣ řkas | ik zag een glas |
 
 #### Kernwoorden
 
@@ -2826,14 +2594,6 @@ In een vraag met een vraagwoord laat je `ḏ` en `i` weg: `(ḏ) netta i d-yusin
 | --- | --- |
 | (ḏ) netta i d-yusin nhaṛ-a | hij is degene die vandaag gekomen is |
 | (ḏ) Mimun i ẓṛiɣ | het is Mimoun die ik zag |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| ẓṛiɣ řqaḍi | ik zag een rechter |
-| ẓṛiɣ lmalik | ik zag koning |
-| mayemmi ṯjemɛeḏ? | waarom heb je verzameld? |
 
 #### Kernwoorden
 
@@ -2909,14 +2669,6 @@ Zelfde werkwoordsvorm, maar door de verbonden vorm wordt de kruik het onderwerp 
 | ssiaḍ | aankleden (iemand) |
 | ffeɣ | naar buiten gaan |
 | ssufeɣ | naar buiten laten gaan |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| xseɣ aḏ ssecceɣ | ik wil voeden |
-| mayemmi ṯessiḏfeḏ? | waarom heb je binnengelaten? |
-| xseɣ aḏ ssufɣeɣ | ik wil naar buiten brengen |
 
 #### Verdieping: Verdieping
 
@@ -3172,12 +2924,6 @@ Die w -klank ontstaat soms ook doordat twee woorden samensmelten, zoals `ŋwaman
 | a kisen ṯecc | zij zou met hen eten |
 | ijjen ṯmeṭṭuṯ > ijjen tmeṭṭuṯ | een vrouw |
 | ḇaḇa-s n ṯḥenjiaṯ > ḇaḇa-s n tḥenjiaṯ | de vader van het meisje |
-
-#### Extra voorbeeldzinnen gemaakt, niet uit het boek
-
-| Tarifit | Nederlands |
-| --- | --- |
-| xseɣ aḏ gewwḏeɣ | ik wil leiden |
 
 #### Kernwoorden
 

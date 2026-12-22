@@ -9,7 +9,6 @@ doel_en: "Build 'make someone do' verbs with the prefix ss-."
 grammatica: [h9]
 zinnen:
   - ids: [p52-06, p52-07, p52-08, p52-09, p52-10, p52-11, p52-12, p52-13, p53-01, p53-02, p52-04, p52-05]
-  - gemaakt: [w1367:3, w1410:1, w1425:1]
 verdieping_zinnen:
   - context: "the-causative-prefix-ss-"
   - context: "transitivity-and-valency"

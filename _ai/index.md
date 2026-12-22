@@ -26,7 +26,7 @@ modi (§10) starten alleen als hij ze bij naam noemt.
 | `woordenlijst.md` | lexicon, 2016 woorden | woorden en stammen |
 | `grammatica.md` | 18 hoofdstukken regels + paradigma's | regels en afleidingen; verwijs met § + nummer (bv. §4.1) |
 | `cursus.md` | 38 lessen uitleg | lesvolgorde en didactische uitleg |
-| `zinnen.md` | 4310 geattesteerde zinnen | geattesteerde voorbeeldzinnen |
+| `zinnen.md` | 1208 geattesteerde zinnen | geattesteerde voorbeeldzinnen |
 
 Staat een **woord, vorm of regel** niet in deze vier bestanden, dan bestaat het voor dit gesprek
 niet. (Zinnen mag je wél zelf bouwen — onder de strikte voorwaarden van §6.)
@@ -273,6 +273,6 @@ Schrijfwijze: Latijns-Berber alfabet (learntarifit-conventie).
 - 2016 woorden → [woordenlijst.md](woordenlijst.md)
 - 38 lessen → [cursus.md](cursus.md)
 - 18 grammaticahoofdstukken → [grammatica.md](grammatica.md)
-- 4310 geattesteerde zinnen → [zinnen.md](zinnen.md)
+- 1208 geattesteerde zinnen → [zinnen.md](zinnen.md)
 
 **Begin nu in LESMODUS (§9).**

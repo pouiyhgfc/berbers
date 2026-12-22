@@ -9,7 +9,6 @@ doel_en: "Show that something matters right now (qa) and talk about the past (tu
 grammatica: [h10, h12]
 zinnen:
   - ids: [p77-01, p106-06, p106-08, p107-01, p107-03, p77-02, p77-03, p77-04, p108-04, p108-09]
-  - gemaakt: [w0157:2, w1462:1, w1313:2, w0268:4]
 verdieping_zinnen:
   - context: "qa-'present-relevance'"
   - context: "tugha-'past'"

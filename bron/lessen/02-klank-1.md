@@ -9,7 +9,6 @@ doel_en: "Recognise the main Tarifit sounds and see how the helper e shifts insi
 grammatica: [h2]
 zinnen:
   - context: "vowels"
-  - gemaakt: [w0149:1, w1014:1, w0758:1, w1809:1]
 verdieping_zinnen:
   - context: "semivowels-and-high-vowels"
 kernwoorden: [aman, ifri, uř, iřes, mucc, seḵsu, axxam, ṭṭumuḇin, fhem, aḏef]

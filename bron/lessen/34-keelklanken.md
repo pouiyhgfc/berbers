@@ -14,7 +14,6 @@ zinnen:
   - context: "stops-and-spirantized-consonants"
   - context: "lack-of-spirantization-in-word-final-consonant-clusters"
   - context: "lack-of-spirantization-after-alveolar-nasals"
-  - gemaakt: [w0617:3]
 kernwoorden: [gewweḏ, uyua, ddaa, nḍu, ḏweř, ɣennej, ṯameṭṭuṯ, ṯaḥenjiaṯ, zum, sseŋw, aman]
 status: af
 ---

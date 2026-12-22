@@ -10,7 +10,6 @@ grammatica: [h15]
 zinnen:
   - context: "numerals"
   - ids: [p31-04, p31-14]
-  - gemaakt: [w1705+w1462, w1714+w0115, w0008+w0128, w1872+w1488, w1323+w0073, w1703+w0115]
 verdieping_zinnen:
   - context: "irregular-variations-of-n-'of'-and-ijjen-'one'"
 kernwoorden: [ijjen, ict, ṯnayen, ṯřaṯa, aaḇɛa, xemsa, setta, seḇɛa, ṯmenya, tesɛa, ɛecṛa, wiss]
@@ -31,7 +30,7 @@ De getallen 1–10 lijken op het Arabisch, behalve `ijjen` / `ict` ("één"), da
 ### Eén (geen `n`) en vanaf twee (met `n`)
 
 - **Eén / een:** `ijjen` (kort: `ijj`) + verbonden vorm, zonder `n`: `ijjen waayaz` ("een man"), `ijj ujeǧiḏ` ("een koning"). Vrouwelijk mag `ijjen ṯemɣaaṯ` of `ict temɣaaṯ` ("een vrouw").
-- **Twee en meer:** zet `n` ertussen en gebruik het meervoud in de verbonden vorm: `ṯřaṯa n yeɣyař` ("drie ezels"), `ṯnayen n ṯuḏrin` ("twee huizen").
+- **Twee en meer:** zet `n` ertussen en gebruik het meervoud in de verbonden vorm: `aaḇɛa n ṯfunasin` ("vier koeien").
 
 ### Rangtelwoorden
 

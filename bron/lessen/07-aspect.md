@@ -9,7 +9,6 @@ doel_en: "Use the right verb stem to say whether something happened, is ongoing,
 grammatica: [h10]
 zinnen:
   - ids: [p103-03, p103-08, p104-02, p104-03, p104-04, p104-06, p105-01, p105-02, p105-03, p105-04]
-  - gemaakt: [w1133:1, w1133:2, w0619:1, w0619:2]
 verdieping_zinnen:
   - context: "the-imperfective"
   - context: "the-perfective"

@@ -9,7 +9,6 @@ doel_en: "Add emphasis by moving a part of the sentence to the front or the very
 grammatica: [h3]
 zinnen:
   - ids: [p119-04, p119-05, p119-06, p119-07, p119-08, p120-03, p120-04, p120-05, p120-08, p121-01, p121-02, p121-03, p121-05]
-  - gemaakt: [w0886:2, w1525:1]
 verdieping_zinnen:
   - context: "topicalization"
   - context: "post-topic"

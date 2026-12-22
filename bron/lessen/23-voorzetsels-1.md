@@ -9,7 +9,6 @@ doel_en: "Use the five core prepositions (in, on, from, to/at, with) and say 'ha
 grammatica: [h12, h14]
 zinnen:
   - ids: [p81-01, p81-02, p81-04, p81-07, p82-04, p82-05, p82-07, p82-08, p83-01, p83-03, p83-04, p83-06, p83-09]
-  - gemaakt: [w0145:1, w1899:1]
 verdieping_zinnen:
   - context: "prepositions"
   - context: "di-'in'"
@@ -29,7 +28,7 @@ Na deze vijf voorzetsels komt altijd de **verbonden vorm** (les 13), bijvoorbeel
 | `ḏi` | in, op | `ḏi ssuq` ("op de markt") |
 | `x` | op, over | `yewḍa x weɣyuř` ("hij viel van de ezel") |
 | `zi` | uit, van | `yessijj-ed zi ṯbuajet` ("hij gluurde uit het raam") |
-| `ɣaa` | naar, bij | `xeddmen ɣaa ṯamẓa` ("zij werken bij de menseneetster"), `ṛuḥeɣ ɣaa uAliman` ("ik ging naar Duitsland") |
+| `ɣaa` | naar, bij | `xeddmen ɣaa ṯamẓa` ("zij werken bij de menseneetster") |
 | `s` | met (iets) | `iqess aysum-enni s ṯxeḏmecṯ` ("hij sneed dat vlees met een mes") |
 
 ### Met een persoon, en samensmelten

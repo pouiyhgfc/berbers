@@ -10,7 +10,6 @@ grammatica: [h8, h12]
 zinnen:
   - context: "free-pronouns"
   - ids: [p109-01, p109-04, p109-05, p109-06, p110-01, p111-01, p111-03]
-  - gemaakt: [w1525:1, w0120:1, w0299:1]
 verdieping_zinnen:
   - context: "'be'-constructions"
 kernwoorden: [necc, cek, cem, netta, nettaṯ, neccin, kenniw, kennint, niṯni, niṯenti, iři, qa, aayaz, ṯamɣaaṯ, aḍḇiḇ]

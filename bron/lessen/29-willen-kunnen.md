@@ -9,7 +9,6 @@ doel_en: "Combine two verbs (like 'I want to marry') and form clauses with illa 
 grammatica: [h17]
 zinnen:
   - ids: [p126-01, p126-02, p126-03, p126-04, p126-05, p126-06, p126-07, p127-01, p127-04, p127-05, p127-06, p127-07]
-  - gemaakt: [w0111:1, w1868:3, w0554:3]
 verdieping_zinnen:
   - context: "operator-verbs-and-complementizers"
 kernwoorden: [xs, zemmaa, ḇḏa, qqim, af, ḏweř, illa, belli, ma, mřec, xemmem, aḍḇiḇ]

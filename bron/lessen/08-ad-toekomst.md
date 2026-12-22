@@ -9,7 +9,6 @@ doel_en: "Say what is going to happen, what you want to do, and how certain it i
 grammatica: [h10]
 zinnen:
   - ids: [p101-01, p101-03, p101-04, p102-01, p102-04, p102-05, p102-07, p72-01, p72-02, p72-05, p73-01]
-  - gemaakt: [w0015:2, w0268:4, w1143:4, w1313:1]
 verdieping_zinnen:
   - context: "the-aorist"
   - context: "modal-preverbal-clitics"
@@ -31,7 +30,7 @@ Voor de toekomst gebruik je `aḏ` vóór de basisstam: `aḏ yaaggʷeḥ` ("hij
 `aḏ` gebruik je ook voor dingen die nog niet gebeurd zijn:
 
 - **Verwachting of mogelijkheid:** `a d-yas ɛaḏ` ("hij zal wel komen")
-- **Na "willen":** `xseɣ aḏ cceɣ seḵsu` ("ik wil couscous eten")
+- **Na "willen":** `xseɣ aḏ cceɣ iseřman` ("ik wil vis eten")
 - **Doel ("zodat"):** `ṯewc-asen aḏ arren iḇawen` ("zij gaf ze zodat zij bonen zouden planten")
 
 ### Zeker weten: `xa` / `xaḏ`

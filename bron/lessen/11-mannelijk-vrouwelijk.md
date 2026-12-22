@@ -9,7 +9,6 @@ doel_en: "Recognise noun gender and turn a masculine noun into a feminine one."
 grammatica: [h4]
 zinnen:
   - ids: [p95-05, p95-06, p95-07, p95-08, p96-01, p96-02, p96-03, p96-05]
-  - gemaakt: [w0094:1, w1476:1, w0329:1, w1589:1, w0120:1, w1525:1]
 verdieping_zinnen:
   - context: "the-structure-of-the-noun-phrase"
 kernwoorden: [afunas, ṯafunast, ayyaw, ṯayyawt, aqḇuc, ṯaqḇuct, akeccuḍ, ṯakeccuṭṭ, tteffaḥ, ṯateffaḥt, ṯmazixt, ṯaṣṗanyut]

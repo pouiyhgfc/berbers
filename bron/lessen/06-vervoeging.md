@@ -9,7 +9,6 @@ doel_en: "Conjugate a verb for every person, from I to they."
 grammatica: [h9]
 zinnen:
   - ids: [p48-01, p48-02, p48-03, p48-04, p48-05, p48-06, p48-07, p48-08, p48-09, p48-10]
-  - gemaakt: [w1865:1, w1865:2, w0433:1, w0433:2]
 verdieping_zinnen:
   - context: "conjugation"
 kernwoorden: [qqim, xḏem, cc, su, ari, ru, aḏef, cnef, aaweř, ḵsi]

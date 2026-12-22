@@ -10,7 +10,6 @@ grammatica: [h2, h4]
 zinnen:
   - context: "r-and-rr"
   - context: "l-and-r"
-  - gemaakt: [w0343:1, w0115:1, w0059:1, w0059:2, w1269:1, w1269:3]
 kernwoorden: [uř, ṯiři, aɣyuř, ṯaɣyuč, acemřař, aẓṛu, awessaa, ru, kkaa, qřa]
 status: af
 ---

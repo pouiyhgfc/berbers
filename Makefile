@@ -8,7 +8,6 @@
 #   make bouw          bouwt nl/en blok-1..8.html, lezen.html, kaarten.html en overzicht (bouw_cursus.py)
 #   make grammatica    bouwt nl/uitleg.html en en/grammar.html uit bron/nieuw/grammatica.md (bouw_grammatica.py)
 #   make woordenlijst  bouwt assets/woordenlijst/woordenlijst.csv uit bron/nieuw/woorden.csv (zet_woordenlijst.py)
-#   make zinnen-maken  vult gemaakte zinnen aan in assets/zinnen/zinnen.csv (maak_zinnen.py)
 #   make cursus        draait ankers en bouw
 #   make check-cursus  draait cursus, check_bronnen.py, check_register.py en check_dekking.py
 #   make links         controleert alle interne links op de site (check_links.py)
@@ -18,7 +17,7 @@
 PYTHON ?= python3
 SCRIPTS := _project/scripts
 
-.PHONY: menu build check parity zinnen ankers bouw grammatica woordenlijst zinnen-maken cursus check-cursus links
+.PHONY: menu build check parity zinnen ankers bouw grammatica woordenlijst cursus check-cursus links
 
 build: bouw
 	$(PYTHON) $(SCRIPTS)/gen_woordenlijst_md.py
@@ -50,8 +49,6 @@ grammatica:
 woordenlijst:
 	$(PYTHON) $(SCRIPTS)/zet_woordenlijst.py
 
-zinnen-maken:
-	$(PYTHON) $(SCRIPTS)/maak_zinnen.py
 
 cursus: ankers bouw
 

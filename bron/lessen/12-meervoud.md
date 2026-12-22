@@ -9,7 +9,6 @@ doel_en: "Recognise the main plural patterns and see why it helps to learn each 
 grammatica: [h4]
 zinnen:
   - ids: [p95-02, p95-03, p95-04, p96-03, p96-04, p96-06, p96-07]
-  - gemaakt: [w1714+w0031, w1705+w1525, w1714+w0115, w1705+w1462, w1872+w1488, w1323+w0073]
 verdieping_zinnen:
   - context: "the-structure-of-the-noun-phrase"
 kernwoorden: [afeǧaḥ, asřem, fus, ṯiṭṭ, anewji, aɣyuř, aẓṛu, aḏraa, ṯammuaṯ, aman, imendi]

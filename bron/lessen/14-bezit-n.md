@@ -9,7 +9,6 @@ doel_en: "Say 'the house of…' with n and recognise how n sometimes merges with
 grammatica: [h6, h14]
 zinnen:
   - ids: [p85-09, p86-01, p86-02, p31-01, p31-02, p31-05, p31-06, p31-08, p31-10, p31-11, p31-13]
-  - gemaakt: [w1462:1, w0130:2, w1160:1, w0327:2]
 verdieping_zinnen:
   - context: "n-'of'"
   - context: "irregular-variations-of-n-'of'-and-ijjen-'one'"

@@ -10,7 +10,6 @@ grammatica: [h17]
 zinnen:
   - context: "focalization:-cleft-sentences"
   - context: "cleft-constructions"
-  - gemaakt: [w1257:1, w0905:1, w0804:1]
 kernwoorden: [řqaḍi, lmalik, jmeɛ, ɛḏeř, ammu, imendi, neɣ, ẓaa, aṛṛuḍ, waaǧi]
 status: af
 ---

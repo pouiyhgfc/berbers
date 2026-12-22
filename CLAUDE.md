@@ -5,8 +5,8 @@ de pagina's en CSV's, Vercel publiceert `main` direct. Huidig plan: `plan/REVAMP
 Open vragen voor Idries: `plan/VRAGEN.md`.
 
 ## Hardste regel
-1. **Typ nooit zelf Tarifit.** Elk Tarifit-woord komt letterlijk uit `bron/nieuw/`. Nieuwe zinnen
-   alleen via `maak_zinnen.py` (vult `bron/nieuw/zinpatronen.md` in). Ontbreekt een vorm of
+1. **Typ nooit zelf Tarifit.** Elk Tarifit-woord komt letterlijk uit `bron/nieuw/`. Op de site staan nu alleen
+   boekzinnen; nieuwe zinnen pas na de proef uit `plan/ZINNEN-PLAN.md`. Ontbreekt een vorm of
    twijfel je: zet het in `plan/VRAGEN.md`, gok nooit.
 2. **Wel toegestaan:** HTML, CSS, JS, Python, Nederlandse uitleg, vertalen NL → EN.
 3. Andere versies van een woord (`andere_versies`, gescheiden door ` / `) mogen nooit wegvallen.
@@ -16,7 +16,7 @@ Open vragen voor Idries: `plan/VRAGEN.md`.
 |---|---|---|---|
 | Woorden | `bron/nieuw/woorden.csv`, `woorden-en.csv`, `oude-site-woorden.csv` | `zet_woordenlijst.py` | `assets/woordenlijst/woordenlijst.csv` |
 | Vormen | `bron/nieuw/vervoegingen.csv`, `werkwoorden.csv`, `naamwoorden.csv`, `bijvoeglijk.csv` | — | gebruikt door de scripts |
-| Zinnen | `bron/nieuw/zinnen.csv` (boek + gemaakt) + `zinpatronen.md` | `maak_zinnen.py` | `assets/zinnen/zinnen.csv` |
+| Zinnen | alleen boekzinnen; `bron/nieuw/zinnen.csv` is de kopie van de bron | — | `assets/zinnen/zinnen.csv` |
 | Grammatica | `bron/nieuw/grammatica.md`, `grammatica-en.md` | `bouw_grammatica.py` | `nl/uitleg.html`, `en/grammar.html` |
 | Lessen (38) | `bron/lessen/*.md`, `bron/lessen/en/*.md`, `bron/kaarten/`, `bron/selecties/` | `bouw_cursus.py` | `nl|en/blok-*.html`, `cursus/course.html`, `lezen.html`, `kaarten.html` |
 | Menu + voettekst | `_project/scripts/menu.py` | `menu.py` | kop en voet van alle pagina's in `nl/` en `en/` |
@@ -25,13 +25,12 @@ Open vragen voor Idries: `plan/VRAGEN.md`.
 
 Met de hand gemaakte pagina's (alleen de inhoud, niet kop/voet): `index.html` (taalkeuze),
 `nl|en/index.html`, `woordenlijst`/`wordlist`, `zinnen`, `boek`/`book`, `woord-inzenden`/`suggest-word`.
-Gemaakte zinnen hebben `bron` = `gemaakt (patroon)` en tag `gemaakt`; de site toont dat label.
+De eerder gemaakte zinnen staan bewaard in `_project/archief/zinnen-gemaakt.csv`.
 
 ## Commando's
 | Commando | Wat |
 |---|---|
 | `make woordenlijst` | woordenlijst-CSV opnieuw maken |
-| `make zinnen-maken` | zinnen-CSV opnieuw maken |
 | `make grammatica` | grammatica-pagina's opnieuw maken (+ menu) |
 | `make cursus` | ankers + lespagina's + menu opnieuw maken |
 | `make menu` | alleen menu en voettekst op alle pagina's |

@@ -9,7 +9,6 @@ doel_en: "Know when the start of a noun changes (like aayaz → waayaz) and why 
 grammatica: [h5]
 zinnen:
   - context: "state"
-  - gemaakt: [w0149:1, w0108:1, w0225:1]
 verdieping_zinnen:
   - context: "pre-nominal-elements"
 kernwoorden: [aayaz, ṯamɣaaṯ, afunas, ṯafunast, aɣyuř, aman, aɣi, aqiḍun, ḇaṛṛa, ař, ḇřa, ṣṣaḇun]
@@ -29,7 +28,7 @@ De verbonden vorm krijg je ook na een voorzetsel en na `n` ("van"): `ḇaḇa-s 
 ### Wanneer blijft het de gewone vorm?
 
 - Los of vooraan in de zin: `aayaz-a ḏ ayyaw nnes` ("deze man is zijn kleinzoon").
-- Als lijdend voorwerp: `yessawař ṯasṗanyut` ("hij spreekt Spaans"), `xseɣ aḏ sweɣ aman` ("ik wil water drinken").
+- Als lijdend voorwerp: `yessawař ṯasṗanyut` ("hij spreekt Spaans").
 - Na `ař` ("tot") en `ḇřa` ("zonder"): `ṯus-ed ḇřa aayaz nnes` ("zij kwam zonder haar man").
 
 > **Uitzonderingen** — Leenwoorden zoals `ṣṣaḇun` en familiewoorden zoals `ḇaḇa` veranderen nooit. Een bijvoeglijk naamwoord houdt ook altijd de gewone vorm: `n waayaz ameqqṛan` ("van de grote man").

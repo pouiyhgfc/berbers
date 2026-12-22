@@ -9,7 +9,6 @@ doel_en: "Name family members and say whose family member or thing someone is."
 grammatica: [h6]
 zinnen:
   - ids: [p31-02, p36-02, p46-01, p83-04, p84-03, p86-01, p95-06, p106-06]
-  - gemaakt: [w0369:2, w1806:1, w1799:2, w0997:1, w1896:2, w0788:1, w1984:1]
 kernwoorden: [ḇaḇa, yemma, uma, učma, mmi, yeǧi, jeddi, ḥenna, ɛzizi, ɛenti]
 status: af
 ---
@@ -40,7 +39,7 @@ Ook "de vader van het meisje" zeg je zo — letterlijk "haar vader van het meisj
 
 ### Meteen combineren
 
-Met les 3 maak je zo hele zinnen: `netta ḏ jeddi` ("hij is mijn opa"), `netta ḏ ɛzizi` ("hij is mijn oom") of `ḇaḇa qa yeggua-d` ("mijn vader komt eraan").
+Met les 3 maak je zo hele zinnen, zoals `ḇaḇa qa yeggua-d` ("mijn vader komt eraan").
 
 {{zinnen}}
 

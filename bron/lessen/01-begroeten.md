@@ -10,7 +10,6 @@ grammatica: [h2]
 zinnen:
   - selectie: "bron/selecties/les-01-begroetingen.txt"
   - ids: [p169-05, p169-06, p169-10]
-  - gemaakt: [w0157:1, w0157:2]
 kernwoorden: [mamec, mliḥ, la-bas, bi-xir, ṣṣeḥḥeṯ, waxxa, ɛafak, řexxu, ameddukeř]
 status: af
 ---

@@ -9,7 +9,6 @@ doel_en: "Connect words and sentences with ḏ, niɣ, maca, seɛɛa, and řa …
 grammatica: [h17]
 zinnen:
   - ids: [p87-03, p87-04, p128-01, p128-02, p128-04, p128-05, p128-06, p129-01, p129-02, p129-03, p129-04, p129-05, p129-06]
-  - gemaakt: [w0333:1, w0059:1]
 verdieping_zinnen:
   - context: "coordination"
   - context: "d-'and'"

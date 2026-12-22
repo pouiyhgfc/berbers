@@ -9,7 +9,6 @@ doel_en: "Use the remaining prepositions (like akeḏ, i, ař, mbřa) and place 
 grammatica: [h14]
 zinnen:
   - ids: [p84-02, p84-03, p84-05, p84-06, p84-07, p85-05, p85-07, p86-03, p86-05, p86-08, p87-02, p87-05, p87-07, p87-09]
-  - gemaakt: [w1765:1]
 verdieping_zinnen:
   - context: "aked-~-ak-'with-(comitative)'"
   - context: "jaa-'between'"

@@ -9,7 +9,6 @@ doel_en: "Build a basic Tarifit sentence with the verb first, followed by the su
 grammatica: [h3]
 zinnen:
   - ids: [p118-01, p118-02, p118-04, p118-05, p118-06, p118-07, p118-08, p118-09, p118-10, p118-11, p118-12, p119-01]
-  - gemaakt: [w1786:1, w0886:1, w1765:1]
 verdieping_zinnen:
   - context: "general-outline-of-sentence-structure"
 kernwoorden: [wc, as, qqim, ḇaḇa, ttmenyaṯ, nhaa, ammu, ameḥḍaa, ṯyaẓiṭṭ, lkitaḇ]
