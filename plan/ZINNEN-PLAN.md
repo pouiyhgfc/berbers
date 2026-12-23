@@ -39,8 +39,14 @@ nagekeken). Belangrijk gevolg: van de 1208 boekzinnen hebben er 1067 een eigen p
 zinspatronen leren kan dus niet. We leren kleine stukjes: welk soort woord het boek na een
 werkwoord (voorwerp of onderwerp) en na een voorzetsel zet (`_project/zinlab/geleerd.csv`).
 
-Volgende stap: 200 boekzinnen verstoppen, van de rest leren, en meten hoeveel van die stukjes het
-systeem goed voorspelt.
+## Stand: verstoptest gedaan
+
+Uitslag in `_project/zinlab/test.md`. Met 1208 zinnen leert het systeem te weinig: het keurt maar
+ongeveer de helft van de echte woordcombinaties goed en 39% van de echte woordvolgordes. Met
+grovere merktekens keurt het 89% van de echte zinnen goed, maar ook 76 tot 80% van de kapotte.
+
+Besluit: het systeem verzint geen zinsbouw. Een nieuwe zin is altijd een echte boekzin waarin
+precies één woord is vervangen door een woord met hetzelfde label en dezelfde vorm.
 
 ## De test (eerst klein)
 

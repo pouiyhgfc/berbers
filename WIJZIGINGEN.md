@@ -8,6 +8,7 @@ Hieronder het logboek: per klus een paar regels over wat er veranderd is.
 
 ## Woorden gelabeld en boekzinnen ontleed
 - `label_woorden.py` en `ontleed_zinnen.py`; uitvoer in `_project/zinlab/`. De site is niet veranderd.
+- `test_zinnen.py`: verstoptest op de boekzinnen (uitslag in `_project/zinlab/test.md`).
 
 ## Spellingharmonisatie zinnenbank (2026-07-19)
 `assets/zinnen/zinnen.csv` kwam uit boek-OCR en week op 205 tokens (376 zinnen) af van de

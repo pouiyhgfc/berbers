@@ -223,6 +223,7 @@ def main() -> None:
                 "zin": nr, "plek": i + 1, "token": token, "soort": a["soort"], "lemma": a["lemma"],
                 "betekenis": a["nl"], "vorm": a["vorm"], "label": a["label"],
                 "voornaamwoordjes": " ".join(extra), "zeker": int(zeker),
+                "staat": "" if a["soort"] != "ZN" else {(True,): "verbonden", (False,): "vrij"}.get(tuple(a["staat"]), "gelijk"),
             })
 
         fout = sum(a["soort"] == "?" for a in analyses)
