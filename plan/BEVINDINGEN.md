@@ -16,6 +16,8 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B6 | 2026-12-23 | "Spelen met iemand" met `akeḏ` staat niet in het boek. Niet gebruiken. | `bron/nieuw/zinnen.csv` |
 | B7 | 2026-12-23 | `yeqqim` = bleef / ging zitten, niet "zat". `yeqqim itiraa` = begon te spelen. | `bron/nieuw/zinnen.csv` |
 | B8 | 2026-12-23 | Idries wil de 17 "Zo in het boek"-zinnen niet op de site. Op de site blijven alleen boekzinnen. | gesprek |
+| B9 | 2026-12-24 | Na `waa` hebben sommige werkwoorden een andere stam (`ṭṭeṣ` → `ṭṭiṣ`, `ssen` → `ssin`, `ẓṛa` → `ẓṛi`). Altijd de kolom "Verleden na waa (niet)" nakijken. | `bron/nieuw/werkwoorden.csv` |
+| B10 | 2026-12-24 | Ronde 2: 40 zinnen, elk een boekzin met precies één woord gewisseld. Controle: `python3 _project/scripts/check_proefzinnen.py` (0 fouten). | `_project/zinlab/proefzinnen-2.csv` |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.

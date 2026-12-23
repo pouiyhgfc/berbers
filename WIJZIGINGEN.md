@@ -12,6 +12,7 @@ Hieronder het logboek: per klus een paar regels over wat er veranderd is.
 - 40 proefzinnen voor een spreker in `_project/zinlab/proefzinnen.csv` (met de hand samengesteld uit de lijsten, niet op de site).
 - Proefzinnen zelf nagelopen tegen boek en grammatica (nr. 18 en 22 aangepast); niet door een spreker.
 - `plan/BEVINDINGEN.md` toegevoegd: vast logboek van bevindingen, gelezen en aangevuld bij elke stap.
+- Ronde 2: 40 proefzinnen (één woord gewisseld in een boekzin) met controlescript; niet op de site.
 
 ## Spellingharmonisatie zinnenbank (2026-07-19)
 `assets/zinnen/zinnen.csv` kwam uit boek-OCR en week op 205 tokens (376 zinnen) af van de
