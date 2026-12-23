@@ -18,6 +18,8 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B8 | 2026-12-23 | Idries wil de 17 "Zo in het boek"-zinnen niet op de site. Op de site blijven alleen boekzinnen. | gesprek |
 | B9 | 2026-12-24 | Na `waa` hebben sommige werkwoorden een andere stam (`ṭṭeṣ` → `ṭṭiṣ`, `ssen` → `ssin`, `ẓṛa` → `ẓṛi`). Altijd de kolom "Verleden na waa (niet)" nakijken. | `bron/nieuw/werkwoorden.csv` |
 | B10 | 2026-12-24 | Ronde 2: 40 zinnen, elk een boekzin met precies één woord gewisseld. Controle: `python3 _project/scripts/check_proefzinnen.py` (0 fouten). | `_project/zinlab/proefzinnen-2.csv` |
+| B11 | 2026-12-24 | Alle 80 zinnen (ronde 1 en 2) nagekeken op de vorm na een voorzetsel en op man/vrouw bij het werkwoord: geen fouten. | controlescript + nalezen |
+| B12 | 2026-12-24 | Ronde 3: 20 zinnen van nieuwe soorten (vragen, "als", "de … die", opdracht, "niet"): 0 fouten in de controle. Meer zinnen van een al geteste soort voegt weinig toe. | `_project/zinlab/proefzinnen-3.csv` |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.
