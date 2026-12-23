@@ -1,0 +1,25 @@
+# Bevindingen
+
+Lees dit vóór je iets aan de zinnen doet, zodat niets dubbel wordt uitgezocht.
+
+**Zo houd je het bij:** na elke stap onderaan één regel toevoegen. Oude regels niet herschrijven.
+Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen wat nog geldt telt.
+
+## Log
+| Nr | Datum | Bevinding of besluit | Bewijs |
+|---|---|---|---|
+| B1 | 2026-12-22 | Zinnen uit sjablonen waren onlogisch en zijn van de site gehaald. Niet opnieuw zo maken. | `plan/ZINNEN-PLAN.md` |
+| B2 | 2026-12-23 | Een statistisch systeem leert uit 1208 boekzinnen geen zinsbouw. Niet opnieuw proberen met alleen deze zinnen. | `_project/zinlab/test.md` |
+| B3 | 2026-12-23 | Idries keurde goed: Claude stelt zelf proefzinnen samen, minder maar nauwkeuriger. Niet op de site zonder zijn ja. Vervangt voor proefzinnen "alleen met een script". | gesprek |
+| B4 | 2026-12-23 | Er is geen spreker beschikbaar. Claude controleert zelf; dat zegt niets over hoe natuurlijk het klinkt. | gesprek |
+| B5 | 2026-12-23 | 40 proefzinnen nagelopen: 17 "Zo in het boek", 23 "Volgens de regels". | `_project/zinlab/proefzinnen.csv` |
+| B6 | 2026-12-23 | "Spelen met iemand" met `akeḏ` staat niet in het boek. Niet gebruiken. | `bron/nieuw/zinnen.csv` |
+| B7 | 2026-12-23 | `yeqqim` = bleef / ging zitten, niet "zat". `yeqqim itiraa` = begon te spelen. | `bron/nieuw/zinnen.csv` |
+
+## Werkwijze voor nieuwe zinnen
+1. Begin bij een boekzin en wijk zo min mogelijk af.
+2. Elk woord moet in `bron/nieuw/` staan en de zin mag nog niet in het boek staan.
+3. Nalopen op logica en vorm, daarna markeren: "Zo in het boek" of "Volgens de regels".
+
+## Open
+- Mogen de 17 "Zo in het boek"-zinnen op de site, met "niet door een spreker gecontroleerd"?

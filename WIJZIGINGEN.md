@@ -11,6 +11,7 @@ Hieronder het logboek: per klus een paar regels over wat er veranderd is.
 - `test_zinnen.py`: verstoptest op de boekzinnen (uitslag in `_project/zinlab/test.md`).
 - 40 proefzinnen voor een spreker in `_project/zinlab/proefzinnen.csv` (met de hand samengesteld uit de lijsten, niet op de site).
 - Proefzinnen zelf nagelopen tegen boek en grammatica (nr. 18 en 22 aangepast); niet door een spreker.
+- `plan/BEVINDINGEN.md` toegevoegd: vast logboek van bevindingen, gelezen en aangevuld bij elke stap.
 
 ## Spellingharmonisatie zinnenbank (2026-07-19)
 `assets/zinnen/zinnen.csv` kwam uit boek-OCR en week op 205 tokens (376 zinnen) af van de

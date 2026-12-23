@@ -3,11 +3,14 @@
 Statische, tweetalige (NL/EN) taalcursus. Geen buildstap voor de site zelf: Python-scripts maken
 de pagina's en CSV's, Vercel publiceert `main` direct. Huidig plan: `plan/REVAMP-ANTIGRAVITY.md`.
 Open vragen voor Idries: `plan/VRAGEN.md`.
+**Lees eerst `plan/BEVINDINGEN.md`** en voeg na elke stap daar een regel toe.
 
 ## Hardste regel
 1. **Typ nooit zelf Tarifit.** Elk Tarifit-woord komt letterlijk uit `bron/nieuw/`. Op de site staan nu alleen
    boekzinnen; nieuwe zinnen pas na de proef uit `plan/ZINNEN-PLAN.md`. Ontbreekt een vorm of
    twijfel je: zet het in `plan/VRAGEN.md`, gok nooit.
+   Uitzondering (goedgekeurd door Idries): Claude mag in `_project/zinlab/` proefzinnen samenstellen
+   uit vormen in `bron/nieuw/`.
 2. **Wel toegestaan:** HTML, CSS, JS, Python, Nederlandse uitleg, vertalen NL → EN.
 3. Andere versies van een woord (`andere_versies`, gescheiden door ` / `) mogen nooit wegvallen.
 

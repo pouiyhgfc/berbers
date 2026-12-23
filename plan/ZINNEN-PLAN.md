@@ -30,7 +30,7 @@ en een zinspatroon mag alleen woorden met het juiste kenmerk gebruiken.
 5. **Drie keer lezen voor iets online komt:** een tweede AI leest alleen het Nederlands ("zou een
    mens dit zeggen?"), daarna jij, daarna een spreker voor het Tarifit.
 
-Vaste regel blijft: niemand typt zelf Tarifit, een script haalt elke vorm uit `bron/nieuw/`.
+Voor proefzinnen vervangen door B3 in `plan/BEVINDINGEN.md`.
 
 ## Stand: labelen en ontleden gedaan
 
