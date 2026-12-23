@@ -15,6 +15,7 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B5 | 2026-12-23 | 40 proefzinnen nagelopen: 17 "Zo in het boek", 23 "Volgens de regels". | `_project/zinlab/proefzinnen.csv` |
 | B6 | 2026-12-23 | "Spelen met iemand" met `akeḏ` staat niet in het boek. Niet gebruiken. | `bron/nieuw/zinnen.csv` |
 | B7 | 2026-12-23 | `yeqqim` = bleef / ging zitten, niet "zat". `yeqqim itiraa` = begon te spelen. | `bron/nieuw/zinnen.csv` |
+| B8 | 2026-12-23 | Idries wil de 17 "Zo in het boek"-zinnen niet op de site. Op de site blijven alleen boekzinnen. | gesprek |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.
@@ -22,4 +23,4 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 3. Nalopen op logica en vorm, daarna markeren: "Zo in het boek" of "Volgens de regels".
 
 ## Open
-- Mogen de 17 "Zo in het boek"-zinnen op de site, met "niet door een spreker gecontroleerd"?
+- Geen.
