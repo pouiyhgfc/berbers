@@ -20,6 +20,7 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B10 | 2026-12-24 | Ronde 2: 40 zinnen, elk een boekzin met precies één woord gewisseld. Controle: `python3 _project/scripts/check_proefzinnen.py` (0 fouten). | `_project/zinlab/proefzinnen-2.csv` |
 | B11 | 2026-12-24 | Alle 80 zinnen (ronde 1 en 2) nagekeken op de vorm na een voorzetsel en op man/vrouw bij het werkwoord: geen fouten. | controlescript + nalezen |
 | B12 | 2026-12-24 | Ronde 3: 20 zinnen van nieuwe soorten (vragen, "als", "de … die", opdracht, "niet"): 0 fouten in de controle. Meer zinnen van een al geteste soort voegt weinig toe. | `_project/zinlab/proefzinnen-3.csv` |
+| B13 | 2026-12-29 | u.tarifiyt.com (pagina van een vriend) bevat de onderwerpen van de betaalde uTalk-cursus Tarifit: woorden niet overnemen, ook niet in bron/. | cursusnamen vergeleken met https://utalk.com/store/berber |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.
