@@ -4,7 +4,7 @@
 
 | les | slug | zinnen | kernwoorden | oefeningen | status | gedeeld met |
 |---|---|---|---|---|---|---|
-| 01 | begroeten | 13 | 9 | 0 | af | — |
+| 01 | begroeten | 13 | 7 | 0 | af | — |
 | 02 | klank-1 | 10 | 10 | 0 | af | — |
 | 03 | wie-ben-ik | 12 | 15 | 0 | af | — |
 | 04 | klank-2 | 6 | 10 | 0 | af | — |
@@ -39,7 +39,7 @@
 | 33 | mm-twa | 15 | 12 | 0 | af | — |
 | 34 | keelklanken | 14 | 11 | 0 | af | — |
 | 35 | geminatie | 15 | 11 | 0 | af | — |
-| 36 | dialogen | 70 | 13 | 0 | af | — |
+| 36 | dialogen | 70 | 12 | 0 | af | — |
 | 37 | sprookje | 96 | 13 | 0 | af | — |
 | 38 | izran | 42 | 13 | 0 | af | — |
 
