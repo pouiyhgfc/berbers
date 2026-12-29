@@ -21,6 +21,7 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B11 | 2026-12-24 | Alle 80 zinnen (ronde 1 en 2) nagekeken op de vorm na een voorzetsel en op man/vrouw bij het werkwoord: geen fouten. | controlescript + nalezen |
 | B12 | 2026-12-24 | Ronde 3: 20 zinnen van nieuwe soorten (vragen, "als", "de … die", opdracht, "niet"): 0 fouten in de controle. Meer zinnen van een al geteste soort voegt weinig toe. | `_project/zinlab/proefzinnen-3.csv` |
 | B13 | 2026-12-29 | u.tarifiyt.com (pagina van een vriend) bevat de onderwerpen van de betaalde uTalk-cursus Tarifit: woorden niet overnemen, ook niet in bron/. | cursusnamen vergeleken met https://utalk.com/store/berber |
+| B14 | 2026-12-30 | Export van u.tarifiyt.com (B13) alleen vergeleken met de woordenlijst; niets overgenomen. Na te kijken in eigen lijst: w0083 "duif" is waarschijnlijk "druif", w0067 en w0118 hebben het ligatuurteken voor ff, en de 31 rijen `alleen_oude_site` hebben vaak een verkeerde woordsoort. | `bron/nieuw/woorden.csv`, `assets/woordenlijst/woordenlijst.csv` |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.
