@@ -10,7 +10,7 @@ grammatica: [h2]
 zinnen:
   - selectie: "bron/selecties/les-01-begroetingen.txt"
   - ids: [p169-05, p169-06, p169-10]
-kernwoorden: [mamec, mliḥ, la-bas, bi-xir, ṣṣeḥḥeṯ, waxxa, ɛafak, řexxu, ameddukeř]
+kernwoorden: [mamec, mliḥ, ṣṣeḥḥeṯ, waxxa, ɛafak, řexxu, ameddukeř]
 status: af
 ---
 Zo begroet je iemand, vraag je hoe het gaat en neem je afscheid. De eerste zinnen komen rechtstreeks uit de gesprekken in het boek.

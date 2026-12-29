@@ -3,7 +3,7 @@
 
 # Tarifit Woordenlijst
 > **REGEL:** Gebruik ALLEEN woorden die letterlijk in deze lijst staan.
-> Totaal: 2017 woorden.
+> Totaal: 1980 woorden.
 
 **Afkortingen woordsoort:** naamwoord · werkwoord · bijv. naamwoord · klein woord · telwoord · uitdrukking (en oude codes bij `alleen_oude_site`-rijen: ww, znw_m_ev, enz.)
 
@@ -115,7 +115,6 @@
 | aɛřa | hoog, ondiep | high, shallow | bijv. naamwoord | — |
 | ḇaḇa | vader | father | naamwoord | mv: iḇaḇaṯen |
 | backlit | fiets | bicycle | naamwoord | mv: backlitaṯ |
-| barek llahu fik | dank je (lett. God zegene je) | thank you (lit. God bless you) | uitdrukking | — |
 | ḇaṛṛa | buiten | outside | klein woord | — |
 | ḇaṭaṭa | aardappel (soort) | potato (kind) | naamwoord | mv: ṯiḇaṭaṭin |
 | baṭaṭa friṯ | friet | fries | naamwoord | — |
@@ -124,18 +123,14 @@
 | beddeř | veranderen, ruilen | change, exchange | werkwoord | — |
 | ḇeddu | begin | beginning | naamwoord | — |
 | ḇelleɛ | sluiten, dicht zijn | close, be closed | werkwoord | — |
-| b-eslama | tot ziens, doei | goodbye, bye | uitdrukking | — |
 | Ḇiljik | België | Belgium | naamwoord | ook: Ḇiljika |
 | billa | dicht | closed | bijv. naamwoord | — |
 | ḇinu | wijn | wine | naamwoord | — |
 | ḇirra | bier | beer | naamwoord | — |
-| b-ism-illah | in de naam van God (voor het eten) | in the name of God (before eating) | uitdrukking | — |
 | bitelma | toilet (WC) | toilet (WC) | naamwoord | mv: bitelmaṯ |
-| bi-xir | goed (gaat het goed?) | good (are you well?) | uitdrukking | — |
 | biyaṯi | kaartje (ticket) | ticket (ticket) | naamwoord | mv: biyaṯiṯ |
 | bnaḏem | mens | man | naamwoord | mv: iwḏan |
 | ḇřa | zonder | without | klein woord | — |
-| bṣṣaḥa | eet smakelijk | enjoy your meal | klein woord | — |
 | ca | niet (na ww.); wat, enkele (+ n) | not (after verb); some, a few (+ n) | klein woord | — |
 | ca n maṛṛaṯ | soms | sometimes | klein woord | — |
 | cappu | hoed | hat | naamwoord | mv: icuppa |
@@ -238,7 +233,6 @@
 | ijḏi | zand | sand | naamwoord | ook: ccař |
 | ijjen | één (m) | one (m) | telwoord | — |
 | ikemmer | klaar | finished | naamwoord | ook: wje |
-| in-caɛ-eḷḷah | als God het wil | God willing | uitdrukking | — |
 | ini | zeggen | say | werkwoord | — |
 | iraa | spelen | to play | werkwoord | — |
 | iřef | wild zwijn | wild boar | naamwoord | mv: iřfan |
@@ -268,7 +262,6 @@
 | kulur | kleur | color | naamwoord | mv: kuluraṯ |
 | kuřci | alles | everything | klein woord | ook: kucci |
 | kuř | elke | each | klein woord | ook: mkuř |
-| la-bas | gaat het goed? | are you well? | uitdrukking | — |
 | landris | adres | address | naamwoord | mv: landrisaṯ |
 | lanṯirneṯ | internet | internet | naamwoord | — |
 | lbaliza | koffer | suitcase | naamwoord | mv: lbalizaṯ |
@@ -278,7 +271,6 @@
 | lfikra | idee | idea | naamwoord | mv: lfikraṯ |
 | lfil | olifant | elephant | naamwoord | mv: lafyal |
 | lfilem | film | film | naamwoord | ook: pirikula · mv: lfilmawaṯ ~ l'aflam |
-| l-ḥamdu li-lah | God zij geprezen | praise be to God | uitdrukking | — |
 | lḥayawan | dier | animal | naamwoord | mv: lḥayawanaṯ |
 | lḥayawan n ṯaḏḏart | huisdier | pet | naamwoord | mv: lḥayawanaṯ n ṯaddaaṯ |
 | lḥubb | liefde | love | naamwoord | — |
@@ -288,7 +280,6 @@
 | lkanisa | kerk | church | naamwoord | mv: lkanisaṯ |
 | lkitaḇ | boek | book | naamwoord | mv: lkutuḇ |
 | lla | nee | no | klein woord | — |
-| ḷḷah iɛawen | tot ziens (lett. God helpe) | goodbye (lit. may God help) | uitdrukking | — |
 | llimun | citroen | lemon | naamwoord | — |
 | lmakṯaba | bibliotheek | library | naamwoord | mv: lmakṯabaṯ |
 | lmalik | koning | king | naamwoord | mv: lmuluk |
@@ -301,7 +292,6 @@
 | lɛalam | wereld | world | naamwoord | ook: ddenya · mv: lɛalamin |
 | lɛaṣir | sap | juice | naamwoord | ook: aseřɣaɣ |
 | lɛutla | vakantie | holiday | naamwoord | ook: fakans |
-| mabruk | gefeliciteerd | congratulations | klein woord | — |
 | maca | maar | but | klein woord | ook: walakin |
 | macca | eten | food | naamwoord | — |
 | macina | trein | train | naamwoord | mv: macinaṯ |
@@ -310,7 +300,6 @@
 | mani | waar | where | klein woord | — |
 | mani mma | overal | everywhere | klein woord | — |
 | man | welke | which | klein woord | ook: mana |
-| marḥḇa | welkom | welcome | klein woord | — |
 | maṛṛa | allemaal | all | klein woord | ook: mmaṛṛa |
 | maṯalan | bijvoorbeeld | for example | klein woord | — |
 | mayemmi | waarom | why | klein woord | — |
@@ -407,7 +396,6 @@
 | safeṛ | reizen | to travel | werkwoord | — |
 | ṣafi | genoeg, klaar | enough, done | klein woord | — |
 | saṛs | leggen | lay | werkwoord | — |
-| ṣbaḥ lxir | goedemorgen | good morning | klein woord | — |
 | sḇeɛṭac | zeventien | seventeen | telwoord | ook: sḇeɛṭacaa |
 | seḇɛa | zeven | seven | telwoord | ook: sḇeɛ |
 | seḇɛin | zeventig | seventy | telwoord | — |
@@ -424,8 +412,6 @@
 | siyaq | schoonmaken | cleaning | naamwoord | — |
 | ṣpiṭaa | ziekenhuis | hospital | naamwoord | mv: ṣpiṭaṛaṯ |
 | ṣṣaḇun | zeep | soap | naamwoord | mv: ṯiṣaḇunin |
-| ssalam | hallo, de vrede | hello, peace | klein woord | — |
-| s-salamu ɛlikum | hallo (vrede zij met jullie) | hello (peace be upon you) | uitdrukking | — |
 | ṣṣaɛeṯ | klok, uur | clock, hour | naamwoord | mv: ṣṣaɛaṯ |
 | ssḇeḥ | ochtend | morning | naamwoord | — |
 | sseft | zaterdag | Saturday | naamwoord | — |
@@ -529,7 +515,6 @@
 | walayenni | maar | but | klein woord | — |
 | walu | niets | nothing | klein woord | — |
 | warda | roze | pink | bijv. naamwoord | — |
-| wa ɛlikum s-salam | hallo (antwoord op s-salamu ɛlikum) | hello (reply to s-salamu ɛlikum) | uitdrukking | — |
 | wc | geven | give | werkwoord | — |
 | wḍa | vallen | to fall | werkwoord | — |
 | wenni | dat, deze | that, these | klein woord | ook: ayenni |
@@ -569,8 +554,7 @@
 | ziru | nul | zero | telwoord | — |
 | zi | van, uit, vanaf | from | klein woord | ook: zzi / zeg / zegg / zeggʷ / zzay- |
 | ɛadi | gewoon | just | bijv. naamwoord | — |
-| ɛafak | alstublieft | please | klein woord | — |
-| ɛafak | bedankt | thank you | klein woord | ook: cukran |
+| ɛafak | alstublieft, bedankt | please, thank you | klein woord | ook: cukran |
 | ɛam | jaar | year | naamwoord | ook: aseggwas · mv: snin |
 | ɛaweḏ | opnieuw | again | klein woord | — |
 | ɛawen | helpen | to help | werkwoord | — |
@@ -676,7 +660,6 @@
 | amesřem | moslim | Muslim | naamwoord | mv: imseřmen |
 | ameṭṭa | traan | tear | naamwoord | mv: imeṭṭawen |
 | ami | toen, wanneer | when | klein woord | — |
-| amin | amen | amen | klein woord | — |
 | ammu | zo, op deze manier | like this, in this way | klein woord | — |
 | amẓiw | reus, monster | giant, monster | naamwoord | mv: amẓiwen |
 | anawar | activiteit | activity | naamwoord | mv: inawaren |
@@ -696,7 +679,6 @@
 | aři | omhoog gaan, stijgen | go up, rise | werkwoord | ook: geɛɛeḏ |
 | aṛiḥṯ | geur | smell | naamwoord | — |
 | arrayes | president | president | naamwoord | — |
-| aṛṛebbi | God, de Heer | God the Lord | naamwoord | — |
 | arrez | gebroken | broken | werkwoord | — |
 | aṛṛiḍa | liefde | love | naamwoord | — |
 | arrif | het Rif | the Rif | naamwoord | — |
@@ -890,14 +872,11 @@
 | lgaṛaj | garage | garage | naamwoord | mv: lgaṛajaṯ |
 | lintixaḇ | verkiezing | election | naamwoord | mv: lintixaḇaṯ |
 | lisans | benzine | petrol | naamwoord | — |
-| l'islam | islam | Islam | naamwoord | — |
 | lisṯiɛmaṛ | gebruik | usage | naamwoord | — |
 | liṯru | liter | litre | naamwoord | mv: liṯrawaṯ |
 | ljarima | misdaad | crime | naamwoord | mv: ljara'im |
 | llaḇaḇu | gootsteen, aanrecht | sink, countertop | naamwoord | mv: llaḇaḇawaṯ |
 | llaḥa | bezig | busy | naamwoord | — |
-| ḷḷah yehdi-k | alsjeblieft (lett. God leide je) | please (lit. may God guide you) | uitdrukking | — |
-| ḷḷa | God | God | naamwoord | ook: ḷḷah / aḷḷah |
 | lleccin | sinaasappel (soort) | orange (kind) | naamwoord | mv: ṯileccinin |
 | llewwel | eerst | first | klein woord | — |
 | llisṯa | lijst | list | naamwoord | mv: llisṯaṯ |
@@ -1086,7 +1065,6 @@
 | ssxarreq | liegen | lie | werkwoord | — |
 | s ṯnayn | beide | both | klein woord | — |
 | stumaɣu | maag | stomach | naamwoord | — |
-| suḇḥanḷḷah | verbazingwekkend! (uitroep) | amazing! (exclamation) | uitdrukking | — |
 | ṣuḍ | blazen | blow | werkwoord | — |
 | suddem | zoenen | to kiss | werkwoord | — |
 | ṣuṛif | stap | step | naamwoord | mv: iṣuṛaf |
@@ -1184,7 +1162,6 @@
 | ṯqiccit | bovenkant | top | naamwoord | mv: ṯiqicca |
 | ṯrankir | kalm | calm | bijv. naamwoord | ook: aas |
 | ṯřaṯa (n) imuan | driemaal | three times | klein woord | — |
-| ṯriq salama | goede reis | have a nice trip | klein woord | — |
 | trisinti | elektriciteit | electricity | naamwoord | — |
 | ṯṣuneṭṭ | inwikkeldoek (baby) | swaddling cloth (baby) | naamwoord | mv: ṯiṣunaḍ |
 | ṯṯayriba | ervaring | experience | naamwoord | — |
@@ -1370,7 +1347,6 @@
 | ḇaḇ | eigenaar | owner | naamwoord | mv: aṯ-ḇaḇ |
 | ḇac | zodat, om te | so that, in order to | klein woord | — |
 | ḇaɣeř | kraai | crow | naamwoord | — |
-| barakah | zegenen | to bless | naamwoord | — |
 | bared | afkoelen | cool down | werkwoord | — |
 | ḇarreḥ | aankondigen | announce | werkwoord | — |
 | barrem | boren | to drill | werkwoord | — |
@@ -1493,7 +1469,6 @@
 | llif | liefje | sweetheart, dear | naamwoord | — |
 | lmal | bezit | property, possession | naamwoord | ook: agṛa |
 | lmuhimm | hoe dan ook | anyway, however | klein woord | — |
-| lmunkaṛ | zonde | sin | naamwoord | mv: lmanakiṛ |
 | lpitrul | petroleum | petroleum | naamwoord | — |
 | lxutḇa | toespraak | speech | naamwoord | mv: lxutḇaṯ |
 | manawy- | welke (+ vnw.) | which (+ pron.) | klein woord | ook: manay- |
@@ -1714,7 +1689,6 @@
 | uzzař | schild, ijzer | shield, iron | naamwoord | mv: uzzařen |
 | waaǧi | is niet (geen ww.) | is not (non-verbal) | klein woord | — |
 | waa ... uřa ... | noch ... noch | neither ... nor | klein woord | — |
-| weḷḷah | bij God! | by God! | klein woord | — |
 | wseɛ | met velen zijn | be many | werkwoord | — |
 | wṣṣa | adviseren, opdragen | advise, instruct | werkwoord | — |
 | xḇec | krabben | to scratch | werkwoord | — |
@@ -1853,21 +1827,14 @@
 | iwzan | grof gemalen tarwe | coarsely ground wheat | naamwoord | — |
 | iyaǧen | schouderblad | shoulder blade | naamwoord | — |
 | izaggwen | schaamhaar | pubic hair | naamwoord | — |
-| jaheḏ | jihad voeren | wage jihad | werkwoord | — |
 | jij | speld, pin | pin | naamwoord | mv: ijajjen |
 | jjaaf | grote rots | the cliff or abyss | naamwoord | mv: řejṛuf |
 | kalacnikuf | kalasjnikov | Kalashnikov | naamwoord | mv: kalacnikufaṯ |
 | lalla | tante (vrouw van oom), mevrouw | aunt (uncle's wife), madam | naamwoord | — |
 | lasnam | afgod | idol | naamwoord | — |
 | lbuqaḏyu | broodje | bread roll | naamwoord | mv: lbuqaḏyawaṯ |
-| lfawaḥic | ontucht | fornication | naamwoord | — |
-| lfujjaa | immorele daden | immoral acts | naamwoord | — |
-| lfuyyaa | immorele daden | immoral acts | naamwoord | — |
-| lḥadiṯ | hadith | hadith | naamwoord | mv: l'aḥadiṯ |
 | ljara’im | misdaden | crimes | naamwoord | — |
-| ljihad | heilige oorlog | holy war | naamwoord | — |
 | llin | tederheid, zachtheid | tenderness, gentleness | naamwoord | — |
-| l’umma | (islamitische) gemeenschap | (Islamic) community | naamwoord | — |
 | lweḥc | gemis | lack | naamwoord | — |
 | lwelda | baarmoeder | uterus | naamwoord | mv: lweldaṯ |
 | lɛalama | voorteken | omen | naamwoord | mv: lɛalamaṯ |
@@ -1875,7 +1842,6 @@
 | lɛud | luit | lute | naamwoord | — |
 | ma | vraagwoord voor ja/nee-vraag | question marker (yes/no) | klein woord | — |
 | maamiṭa | metalen pan | metal pan | naamwoord | mv: maamayeṭ |
-| maydanu-ljihad | slagveld van de jihad | battlefield of jihad | naamwoord | — |
 | meskin | arm, zielig (v: meskina) | poor, pitiful (f: meskina) | bijv. naamwoord | vr: meskina |
 | mewjud | er is genoeg van | there is enough of | naamwoord | — |
 | mmaani | toenemen | increase | werkwoord | — |
@@ -1915,7 +1881,6 @@
 | řḇedjuḏ | eikel (van een eik) | acorn | naamwoord | — |
 | řḇuameṯ | couscouspan (stomen) | couscous pot (steamer) | naamwoord | mv: řḇuamaṯ |
 | řefjaa | dageraad | dawn | naamwoord | — |
-| řeḥṛam | iets wat verboden is (religie) | something forbidden (religion) | naamwoord | — |
 | řemmez | hebzuchtig | greedy | bijv. naamwoord | — |
 | řeqřeɛ | mast | mast | naamwoord | — |
 | řes | schapen scheren | shear sheep | werkwoord | — |
@@ -2008,7 +1973,6 @@
 | ṯřima | beitel | chisel | naamwoord | — |
 | ṯřima | slijpsteen | grindstone | naamwoord | — |
 | ṯrist | schapenvacht | sheepskin | naamwoord | — |
-| ṭṭif-ḷḷah | gastvrijheid (als gast van God) | hospitality (as a guest of God) | naamwoord | — |
 | ṯuaṯuṯ | kleine vijgenboom | small fig tree | naamwoord | mv: ṯuaṯaṯin |
 | tuḇ | berouw hebben | to repent | werkwoord | — |
 | ṯuccent | vrouwtjesjakhals | female jackal | naamwoord | mv: ṯuccanin |
@@ -2031,7 +1995,6 @@
 | xḍeḇ | om de hand vragen | ask for your hand | werkwoord | — |
 | xřa | een plek verlaten, dwalen | leave a place, wander | werkwoord | — |
 | ya | wat een (+ verbonden vorm) | what a (+ annexed state) | klein woord | — |
-| yawm-lqiyyama | Oordeelsdag | Judgment Day | naamwoord | ook: yum-lqiyama |
 | zeggʷami | sinds, vanaf dat | since | klein woord | ook: zegga |
 | zeḥḥef | mank lopen | walk with a limp | werkwoord | — |
 | zeɛma | alsof, zogenaamd | as if, supposedly | klein woord | — |

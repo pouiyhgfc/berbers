@@ -9,7 +9,7 @@ doel_en: "Follow and practice real everyday conversations in Tarifit."
 grammatica: [h18]
 zinnen:
   - context: "dialogues"
-kernwoorden: [iwa, waxxa, wah, mliḥ, řexxu, ccɣeř, ṯmazixt, ssiweř, w0632, ljamiɛa, b-eslama, w1928, mẓaa]
+kernwoorden: [iwa, waxxa, wah, mliḥ, řexxu, ccɣeř, ṯmazixt, ssiweř, w0632, ljamiɛa, ɛafak, mẓaa]
 status: af
 ---
 Alles wat je geleerd hebt, komt hier samen in echte gesprekken. Deze dialogen komen uit hoofdstuk 18 van het boek — zo praten mensen werkelijk met elkaar.

@@ -107,6 +107,6 @@ Vormen uit boekzinnen die in geen lijst staan (bovenaan de vaakst voorkomende):
 
 ## Woordenlijst nalezen (30 december 2026)
 1. `ṯaɛraḇin` (`w1608`): p. 212 drukt het meervoud met een punt onder de r, het enkelvoud en `aɛraḇen` zonder. Niet aangepast.
-2. `ɛafak` (`w1928`) staat ook als "bedankt"; het boek kent het niet zo. Navragen.
+2. `ɛafak`: opgelost, het boek gebruikt het op p. 172 als "dank je". Samengevoegd tot één regel (`w1927`).
 3. `rented` (`w1810`) staat als andere versie van `uřa`; komt uit het oude deck, nergens anders gevonden. Navragen.
 4. De 31 woorden `alleen_oude_site`: de meeste zijn een andere spelling van een woord dat al in de lijst staat. Alleen de woordsoort is verbeterd.

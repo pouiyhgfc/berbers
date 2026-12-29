@@ -1,0 +1,45 @@
+# Deze woorden blijven in bron/nieuw/woorden.csv, maar komen niet in de woordenlijst van de site.
+# Besluit Idries, 30 december 2026. Regel weghalen = woord komt terug. Daarna: make build.
+
+# Arabische of algemene groeten en wensen
+w0376  # barek llahu fik = dank je (lett. God zegene je)
+w0396  # b-eslama = tot ziens, doei
+w0401  # b-ism-illah = in de naam van God (voor het eten)
+w0403  # bi-xir = goed (gaat het goed?)
+w0408  # bṣṣaḥa = eet smakelijk
+w0749  # in-caɛ-eḷḷah = als God het wil
+w0837  # la-bas = gaat het goed?
+w0867  # l-ḥamdu li-lah = God zij geprezen
+w0891  # ḷḷah iɛawen = tot ziens (lett. God helpe)
+w0892  # ḷḷah yehdi-k = alsjeblieft (lett. God leide je)
+w0939  # mabruk = gefeliciteerd
+w0958  # marḥḇa = welkom
+w1297  # ṣbaḥ lxir = goedemorgen
+w1357  # ssalam = hallo, de vrede
+w1358  # s-salamu ɛlikum = hallo (vrede zij met jullie)
+w1720  # ṯriq salama = goede reis
+w1752  # ṭṭif-ḷḷah = gastvrijheid (als gast van God)
+w1831  # wa ɛlikum s-salam = hallo (antwoord op s-salamu ɛlikum)
+
+# Islamitische termen en uitroepen
+w0181  # amin = amen
+w0374  # barakah = zegenen
+w0786  # jaheḏ = jihad voeren
+w0856  # lfawaḥic = ontucht
+w0862  # lfujjaa = immorele daden
+w0863  # lfuyyaa = immorele daden
+w0866  # lḥadiṯ = hadith
+w0876  # l'islam = islam
+w0884  # ljihad = heilige oorlog
+w0912  # lmunkaṛ = zonde
+w0920  # l’umma = (islamitische) gemeenschap
+w0963  # maydanu-ljihad = slagveld van de jihad
+w1176  # řeḥṛam = iets wat verboden is (religie)
+w1435  # suḇḥanḷḷah = verbazingwekkend! (uitroep)
+w1838  # weḷḷah = bij God!
+w1892  # yawm-lqiyyama = Oordeelsdag
+
+# Dubbel met een ander woord
+w0250  # aṛṛebbi = God, de Heer
+w0894  # ḷḷa = God
+w1928  # ɛafak = bedankt

@@ -55,11 +55,9 @@ Je hoort ook korte vragen als `la-bas?`, `bi-xir?`, `ṣṣeḥḥeṯ mliḥ?` 
 
 - `mamec` · hoe · ook: `mammec` · A1 · functiewoorden
 - `mliḥ` · goed · ook: `aṣebḥan / cen` · A1 · eigenschappen & kleuren
-- `la-bas` · gaat het goed? · A1 · taal & school & communicatie
-- `bi-xir` · goed (gaat het goed?) · A1 · taal & school & communicatie
 - `ṣṣeḥḥeṯ` · gezondheid · A1 · gezondheid
 - `waxxa` · ook al; oké · A2 · functiewoorden
-- `ɛafak` · alstublieft · A1 · taal & school & communicatie
+- `ɛafak` · alstublieft, bedankt · ook: `cukran` · A1 · taal & school & communicatie
 - `řexxu` · nu · A1 · tijd
 - `ameddukeř` · vriend · mv: `imeddukař` · A1 · familie & mensen
 
@@ -3223,8 +3221,7 @@ Lees eerst alleen het Tarifit en kijk hoe ver je komt. Dek daarna het Tarifit af
 - `ssiweř` · praten, spreken · A1 · taal & school & communicatie
 - `ɣaa` · lezen, studeren, leren · A1 · taal & school & communicatie
 - `ljamiɛa` · universiteit · mv: `ljamiɛaṯ` · A1 · taal & school & communicatie
-- `b-eslama` · tot ziens, doei · A1 · taal & school & communicatie
-- `ɛafak` · bedankt · ook: `cukran` · A1 · taal & school & communicatie
+- `ɛafak` · alstublieft, bedankt · ook: `cukran` · A1 · taal & school & communicatie
 - `mẓaa` · elkaar zien, afspreken · B1 · samenleving & volken
 
 ## Les 37 — Het sprookje

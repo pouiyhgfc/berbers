@@ -23,6 +23,7 @@ NIEUW_CSV = BRON_NIEUW_DIR / "woorden.csv"
 OUDE_EXTRA_CSV = BRON_NIEUW_DIR / "oude-site-woorden.csv"
 EN_CSV = BRON_NIEUW_DIR / "woorden-en.csv"
 OUT_CSV = WOORDENLIJST_CSV
+WEGLATEN = REPO_ROOT / "bron" / "besluiten" / "woorden-weglaten.txt"
 
 OUT_HEADER = [
     "tarifit",
@@ -56,6 +57,14 @@ def load_en_map() -> dict[str, str]:
     return out
 
 
+def laad_weglaten() -> set[str]:
+    """Id's die niet op de site komen (besluit staat in het bestand zelf)."""
+    if not WEGLATEN.exists():
+        return set()
+    regels = WEGLATEN.read_text(encoding="utf-8").splitlines()
+    return {r.split("#")[0].strip() for r in regels} - {""}
+
+
 def main() -> int:
     for pad in (NIEUW_CSV, OUDE_EXTRA_CSV, EN_CSV):
         if not pad.exists():
@@ -65,9 +74,13 @@ def main() -> int:
     out_rows: list[list[str]] = []
     missing_en: list[str] = []
 
+    weglaten = laad_weglaten()
     n_nieuw = 0
     for row in lees_csv(NIEUW_CSV):
         wid = row["id"]
+        if wid in weglaten:
+            weglaten.discard(wid)
+            continue
         en = en_map.get(wid, "").strip()
         if not en:
             missing_en.append(f"{wid} ({row['nl']})")
@@ -93,6 +106,9 @@ def main() -> int:
             wid,
         ])
         n_nieuw += 1
+
+    if weglaten:
+        sys.exit(f"FOUT: onbekende id in {WEGLATEN.name}: {sorted(weglaten)}")
 
     n_extra = 0
     n_skipped = 0

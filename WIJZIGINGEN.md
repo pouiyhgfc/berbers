@@ -147,3 +147,6 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 - Verkeerde Engelse vertalingen verbeterd; dubbelzinnige Nederlandse betekenissen verduidelijkt.
 - "duif" is "druif" geworden (`w0083`); duif zelf toegevoegd (`w1985`, bron WOLD).
 - Vervoeging van "laten huilen", meervouden, ff-teken en woordsoorten van de oude site hersteld.
+
+## Groeten en islamitische termen uit de woordenlijst
+- 37 woorden weggelaten via `bron/besluiten/woorden-weglaten.txt`; twee regels `ɛafak` samengevoegd.

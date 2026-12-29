@@ -26,6 +26,7 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B16 | 2026-12-30 | Open woordenlijst van Kossmann (WOLD, vocabulary 6, Tarifiyt): bevestigt dat w0083 druif is en niet duif, geeft een ander woord voor duif, en is bruikbaar als controlebron. Nog niets overgenomen. | https://wold.clld.org/vocabulary/6 ; data: github lexibank/wold |
 | B17 | 2026-12-30 | Alle 29 pagina's van de woordenlijst (p. 190-218) opnieuw regel voor regel nagelezen: de Tarifit-vormen kloppen. Niet nog eens doen. Fouten zaten in de vertalingen (Engels automatisch uit het Nederlands) en in woorden die niet in het boek staan. | tak `woordenlijst-controle` |
 | B18 | 2026-12-30 | De woordenlijst in het boek heeft zelf drukfouten; de grammatica gaat voor. Voorbeeld: p. 212 `ṯiřefṯ`, maar p. 40 en 45 `ṯiřeft` met de regel erbij. | scans p. 40, 45, 46, 59 |
+| B19 | 2026-12-30 | Idries wil geen islamitische termen, geen dubbele groeten en geen algemene (Arabische) groeten in de woordenlijst. Ze blijven wel in de boekdialogen en de lestekst staan. Niet opnieuw toevoegen. | `bron/besluiten/woorden-weglaten.txt` |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.
