@@ -23,6 +23,7 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B13 | 2026-12-29 | u.tarifiyt.com (pagina van een vriend) bevat de onderwerpen van de betaalde uTalk-cursus Tarifit: woorden niet overnemen, ook niet in bron/. | cursusnamen vergeleken met https://utalk.com/store/berber |
 | B14 | 2026-12-30 | Export van u.tarifiyt.com (B13) alleen vergeleken met de woordenlijst; niets overgenomen. Na te kijken in eigen lijst: w0083 "duif" is waarschijnlijk "druif", w0067 en w0118 hebben het ligatuurteken voor ff, en de 31 rijen `alleen_oude_site` hebben vaak een verkeerde woordsoort. | `bron/nieuw/woorden.csv`, `assets/woordenlijst/woordenlijst.csv` |
 | B15 | 2026-12-30 | Idries doet niets met de export van u.tarifiyt.com. Niet opnieuw vergelijken of voorstellen. De mogelijke fouten in de eigen lijst uit B14 staan nog open. | besluit Idries |
+| B16 | 2026-12-30 | Open woordenlijst van Kossmann (WOLD, vocabulary 6, Tarifiyt): bevestigt dat w0083 druif is en niet duif, geeft een ander woord voor duif, en is bruikbaar als controlebron. Nog niets overgenomen. | https://wold.clld.org/vocabulary/6 ; data: github lexibank/wold |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.
