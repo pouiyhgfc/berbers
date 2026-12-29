@@ -253,7 +253,7 @@ Wil je zeggen waar iemand is, gebruik dan `qa`, geen `ḏ`: `uma-s qa-ṯ ḏi �
 - `netta` · hij · A1 · functiewoorden
 - `nettaṯ` · zij (ev) · A1 · functiewoorden
 - `neccin` · wij · A1 · functiewoorden
-- `kenniw` · jullie (m) · ook: `kennint` · A1 · functiewoorden
+- `kenniw` · jullie (m) · A1 · functiewoorden
 - `kennint` · jullie (v) · A1 · functiewoorden
 - `niṯni` · zij (mv, m) · ook: `nihni` · A1 · functiewoorden
 - `niṯenti` · zij (mv, v) · ook: `nihenti` · A1 · functiewoorden
@@ -3221,7 +3221,7 @@ Lees eerst alleen het Tarifit en kijk hoe ver je komt. Dek daarna het Tarifit af
 - `ccɣeř` · bezigheid · B1 · overig
 - `ṯmazixt` · Berberse vrouw, Berbers (taal) · mv: `ṯimaziɣin` · A2 · samenleving & volken
 - `ssiweř` · praten, spreken · A1 · taal & school & communicatie
-- `ɣaa` · lezen, studeren · A1 · taal & school & communicatie
+- `ɣaa` · lezen, studeren, leren · A1 · taal & school & communicatie
 - `ljamiɛa` · universiteit · mv: `ljamiɛaṯ` · A1 · taal & school & communicatie
 - `b-eslama` · tot ziens, doei · A1 · taal & school & communicatie
 - `ɛafak` · bedankt · ook: `cukran` · A1 · taal & school & communicatie

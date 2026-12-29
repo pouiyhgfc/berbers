@@ -29,8 +29,8 @@ w0026,vluchten,flee
 w0027,lijken op (+ ḏi),resemble (+ ḏi)
 w0028,goedkoop zijn,be cheap
 w0029,losmaken,loosen
-w0030,"verlichten, oplichten","illuminate, illuminate"
-w0031,"man, echtgenoot","husband, husband"
+w0030,"verlichten, oplichten",illuminate
+w0031,"man, echtgenoot","man, husband"
 w0032,ontbijt,breakfast
 w0033,breken,break
 w0034,openen,open
@@ -65,7 +65,7 @@ w0062,haar,hair
 w0063,haar,hair
 w0064,jeuk,itch
 w0065,tweeling,twins
-w0066,looien,tanning
+w0066,looien,to tan (leather)
 w0067,chauffeur,driver
 w0068,"zullen, niet-gerealiseerd (voor ww.)","will, shall (irrealis, before verb)"
 w0069,laag,low
@@ -82,7 +82,7 @@ w0079,"doof, dove","deaf, deaf person"
 w0080,dichtbij zijn,be near
 w0081,dorp,village
 w0082,sneeuw,snow
-w0083,duif,pigeon
+w0083,druif,grape
 w0084,diep,deep
 w0085,berg,mountain
 w0086,onder,under
@@ -103,7 +103,7 @@ w0100,"hier heb je, alsjeblieft (+ meewerkend vnw.)","here you go, please (+ ind
 w0101,muis of rat,mouse or rat
 w0102,boot,boat
 w0103,waterkan,water jug
-w0104,bedrog,deception
+w0104,bedrog,deceit
 w0105,pollepel,ladle
 w0106,kaak,jaw
 w0107,"zijkant, rib","side, rib"
@@ -113,14 +113,14 @@ w0110,"daarheen, daar","over there, there"
 w0111,brood,bread
 w0112,paddenstoel,mushroom
 w0113,boomstam,tree trunk
-w0114,noot,note
+w0114,noot,nut
 w0115,ezel,donkey
 w0116,griesmeel met melk,semolina with milk
 w0117,hagedis,lizard
 w0118,kapper,hairdresser
 w0119,vlam,flame
 w0120,jongen,boy
-w0121,"moe zijn, moe worden","be tired, get tired"
+w0121,"moe zijn, moe worden, genoeg krijgen van, tevergeefs proberen","be tired, get fed up with, try in vain"
 w0122,scheren,shave
 w0123,bij (eed),by (oath)
 w0124,menigte,crowd
@@ -131,7 +131,7 @@ w0128,vogel,bird
 w0129,"gewaad, djellaba","robe, djellaba"
 w0130,koning,king
 w0131,overkant,other side
-w0132,"hemel, lucht",the air
+w0132,"hemel, lucht",sky
 w0133,schelp,shell
 w0134,onweer,storm
 w0135,weduwnaar,widower
@@ -149,9 +149,9 @@ w0146,"als, zoals","like, as"
 w0147,"bevelen, opdragen","order, command"
 w0148,bitter,bitter
 w0149,water (mv.),water (pl.)
-w0150,brak,broke
+w0150,brak,brackish
 w0151,advocaat,lawyer
-w0152,"plaats, plek","place, place"
+w0152,"plaats, plek","place, spot"
 w0153,"stout persoon, slecht persoon","naughty person, bad person"
 w0154,abrikoos,apricot
 w0155,zoals,"like, as"
@@ -162,7 +162,7 @@ w0159,"leerling, student","pupil, student"
 w0160,oor,ear
 w0161,geloven,to believe
 w0162,terwijl,while
-w0163,ruzie,row
+w0163,ruzie,quarrel
 w0164,"zo, op die manier","so, in that way"
 w0165,avondeten,"dinner, evening meal"
 w0166,groot,big
@@ -172,8 +172,8 @@ w0169,moslim,Muslim
 w0170,bescherming,protection
 w0171,bedelaar,beggar
 w0172,traan,tear
-w0173,dode,dead person
-w0174,schoon,beautiful
+w0173,"dode, lijk","dead person, corpse"
+w0174,schoon,clean
 w0175,eerste,first
 w0176,klein,small
 w0177,oor,ear
@@ -204,7 +204,7 @@ w0201,staart,tail
 w0202,bezoek,visit
 w0203,aardbeving,earthquake
 w0204,herder,shepherd
-w0205,bel,call
+w0205,bel,bell
 w0206,waterput,water well
 w0207,stal,stable
 w0208,regen,rain
@@ -238,7 +238,7 @@ w0235,kameel,camel
 w0236,schrijven,to write
 w0237,"omhoog gaan, stijgen","go up, rise"
 w0238,espartogras,esparto grass
-w0239,Riffijn,Riffin
+w0239,Riffijn,Riffian
 w0240,cadeau,gift
 w0241,geur,smell
 w0242,"schoffel, het anker","hoe, the anchor"
@@ -248,7 +248,7 @@ w0245,radio,radio
 w0246,wil,will
 w0247,president,president
 w0248,overwinning,victory
-w0249,lente,grass
+w0249,lente,spring (season)
 w0250,"God, de Heer",God the Lord
 w0251,"genade, goedheid","mercy, goodness"
 w0252,gebroken,broken
@@ -266,7 +266,7 @@ w0263,rijst,rice
 w0264,"fortuin, rijkdom","fortune, wealth"
 w0265,"bevallen, baren",give birth
 w0266,Christen,Christian
-w0267,bibberen,shivering
+w0267,bibberen,shiver
 w0268,komen (met d hierheen: yus-d),come (with d hither: yus-d)
 w0269,muildier,mule
 w0270,schaamte,shame
@@ -341,14 +341,14 @@ w0338,Zeghanghane (plaats),Zeghanghane (town)
 w0339,geweer,gun
 w0340,rauw,raw
 w0341,"groen, blauw","green, blue"
-w0342,stom,stupid
+w0342,stom (kan niet praten),mute (unable to speak)
 w0343,steen,stone
 w0344,villen,to skin
 w0345,hoi,hi
 w0346,"wortel (plant), spier","root (plant), muscle"
 w0347,mand,basket
 w0348,"helft, half",half
-w0349,middaguur,noon
+w0349,middaguur,"noon, midday"
 w0350,naakt,naked
 w0351,weegschaal,scale
 w0352,namiddag,afternoon
@@ -465,10 +465,10 @@ w0462,duivel,devil
 w0463,kaars (soort),candle (kind)
 w0464,gefermenteerde drank,fermented drink
 w0465,chocola,chocolate
-w0466,snurken,snoring
+w0466,snurken,snore
 w0467,lichaamshaar,body hair
 w0468,lucifers,matches
-w0469,dansen,dancing
+w0469,dansen,dance
 w0470,vasthouden,to cling
 w0471,sluiten,"close, shut"
 w0472,twee maanden,two months
@@ -481,7 +481,7 @@ w0478,maand (één maand),month (one month)
 w0479,kauwgom,chewing gum
 w0480,inpakken,pack
 w0481,krabben,to scratch
-w0482,"roosteren, grillen","roasting, grilling"
+w0482,"roosteren, grillen","roast, grill"
 w0483,trots,proud
 w0484,kunnen schelen (+ meewerkend vnw.),"care, matter (+ indirect pron.)"
 w0485,huren,rent
@@ -490,7 +490,7 @@ w0487,vlo,flea
 w0488,langzaam,slowly
 w0489,een beetje,a little
 w0490,voorzichtig,careful
-w0491,snurken,snoring
+w0491,snurken,snore
 w0492,"is, zijn (+ vrije vorm)","is, are (+ free state)"
 w0493,"en, met (+ verbonden vorm)","and, with (+ annexed state)"
 w0494,"been, voet","leg, foot"
@@ -510,7 +510,7 @@ w0507,les,lesson
 w0508,lichaam,body
 w0509,dorp,village
 w0510,hierheen,"hither, here"
-w0511,knuppel,bat
+w0511,knuppel,"club, cudgel"
 w0512,raar ding,weird thing
 w0513,watermeloen (soort),watermelon (kind)
 w0514,savanne,savannah
@@ -534,7 +534,7 @@ w0531,medicijnen,medicines
 w0532,"regelen, heersen","arrange, rule"
 w0533,achter,behind
 w0534,snel,"fast, quickly"
-w0535,"aanstampen, pletten","tamping, crushing"
+w0535,"aanstampen, pletten","tamp, crush"
 w0536,bedekken,cover
 w0537,trom,drum
 w0538,volgen,follow
@@ -550,11 +550,11 @@ w0547,loslaten,let go
 w0548,trap,stairs
 w0549,weinig,little
 w0550,vliegen,to fly
-w0551,rondlopen,walking around
+w0551,rondlopen,walk around
 w0552,halve dirham,half a dirham
 w0553,badkamer,bathroom
 w0554,"terugkeren, worden","return, become"
-w0555,proeven,samples
+w0555,proeven,taste
 w0556,"smeken, vervloeken, dagvaarden","beg, curse, summon"
 w0557,zwak,weak
 w0558,poetsen,to polish
@@ -576,11 +576,11 @@ w0573,zachte tarwe,soft wheat
 w0574,apotheek,pharmacy
 w0575,"gieten, schenken",pour
 w0576,ontbijten,have breakfast
-w0577,drijven,to conduct
+w0577,drijven,float
 w0578,beter zijn,be better
 w0579,splijten,split
 w0580,"redden, oplossen","save, solve"
-w0581,stomen,steaming
+w0581,stomen,steam
 w0582,verstoppen,hide
 w0583,dorst hebben,be thirsty
 w0584,"uitgaan, naar buiten gaan","go out, exit"
@@ -597,7 +597,7 @@ w0594,visum,visa
 w0595,nergens voor deugen,be good for nothing
 w0596,die-en-die (m),so-and-so (M)
 w0597,die-en-die (v),so-and-so (f)
-w0598,remmen,brakes
+w0598,remmen,to brake
 w0599,rem,brake
 w0600,zwemmen,to swim
 w0601,rollen (couscous),roll (couscous)
@@ -609,7 +609,7 @@ w0606,vork,fork
 w0607,kans,chance
 w0608,hand,hand
 w0609,in,in
-w0610,opscheppen,to boast
+w0610,opscheppen (stoer doen),to boast
 w0611,oorlog,war
 w0612,sigaret,cigarette
 w0613,honger hebben,be hungry
@@ -625,13 +625,13 @@ w0622,stinken,stink
 w0623,"bang zijn, vrezen","be afraid, fear"
 w0624,genezen,"heal, recover"
 w0625,beschuldigen,accuse
-w0626,smeden,forging
+w0626,smeden,to forge
 w0627,bijna,almost
-w0628,bakken,baking
+w0628,bakken,"bake, knead"
 w0629,omhoog,upwards
 w0630,nacht,night
 w0631,zullen (vorm van aḏ),"will, shall (form of aḏ)"
-w0632,"lezen, studeren","read, study"
+w0632,"lezen, studeren, leren","read, study, learn"
 w0633,"alleen, slechts",only
 w0634,"naar, bij","to, at"
 w0635,zeven of ziften,to sieve or to sift
@@ -641,7 +641,7 @@ w0638,meeuw,seagull
 w0639,bamboe,bamboo
 w0640,jaloezie,jealousy
 w0641,koek,cake
-w0642,verraden,betrayed
+w0642,verraden,betray
 w0643,laten vallen,drop
 w0644,zinken,to sink
 w0645,zingen,to sing
@@ -649,7 +649,7 @@ w0646,graven,to dig
 w0647,jaloers zijn,be jealous
 w0648,bundel gekaarde wol,bundle of carded wool
 w0649,arm,arm
-w0650,knipperen,flashing
+w0650,knipperen,blink
 w0651,fout,wrong
 w0652,duiken,to dive
 w0653,"kijk, hier is","look, here is"
@@ -662,7 +662,7 @@ w0659,snoep,sweets
 w0660,"zodat, om te","so that, in order to"
 w0661,aanval,attack
 w0662,waaieren,to fan
-w0663,roeren of mengen,stirring or mixing
+w0663,roeren of mengen,"stir, mix"
 w0664,praten,"talk, speak"
 w0665,"verwijten, straffen","blame, punish"
 w0666,voorzichtig zijn,to be careful
@@ -686,7 +686,7 @@ w0683,heersen,"rule, govern"
 w0684,warm,warm
 w0685,"rustig zijn, in vrede zijn","be calm, be at peace"
 w0686,verdienen,earn
-w0687,aanbranden,burning
+w0687,aanbranden,"burn, scorch"
 w0688,ziek zijn,be sick
 w0689,"slurpen, soep eten","slurp, eat soup"
 w0690,glijden,slide
@@ -696,7 +696,7 @@ w0693,beter,better
 w0694,bedreigen,to threaten
 w0695,Nederland,The Netherlands
 w0696,"naar beneden gaan, afdalen","to go down, to descend"
-w0697,makkelijk,comfortable
+w0697,makkelijk,easy
 w0698,ruw (gedrag),rough (behavior)
 w0699,verdriet,sadness
 w0700,"aan, voor","to, for"
@@ -712,7 +712,7 @@ w0709,hoorn,horn
 w0710,vingernagel,fingernail
 w0711,nagel,nail
 w0712,geroosterd,roasted
-w0713,laat,leave
+w0713,laat,late
 w0714,schildpad,turtle
 w0715,één (v),one (f)
 w0716,vos,fox
@@ -763,18 +763,18 @@ w0760,"nek, hals","neck, throat"
 w0761,kraag,collar
 w0762,behulpzaam,helpful
 w0763,grappig,funny
-w0764,naam,name
+w0764,"naam, naamgevingsfeest","name, naming feast"
 w0765,naald,needle
 w0766,ster,star
 w0767,eng,scary
 w0768,"nou, goed","well, okay"
 w0769,woorden,words
 w0770,mensen,people
-w0771,neet,nee
+w0771,neet (eitje van een luis),nit (louse egg)
 w0772,regenen,rain
 w0773,grof gemalen tarwe,coarsely ground wheat
 w0774,leugen,lie
-w0775,kiezen,to elect
+w0775,kiezen,choose
 w0776,zelf,self
 w0777,kapot,broken
 w0778,schouderblad,shoulder blade
@@ -805,7 +805,7 @@ w0802,borst,chest
 w0803,bevriezen,freeze
 w0804,verzamelen,"gather, collect"
 w0805,billen,buttocks
-w0806,raden,councils
+w0806,raden (gokken),guess
 w0807,kalasjnikov,Kalashnikov
 w0808,camera,camera
 w0809,kangoeroe,kangaroo
@@ -817,14 +817,14 @@ w0814,"gieten, inschenken",to pour
 w0815,"afmaken, voltooien","finish, complete"
 w0816,jullie (v),"you (f, pl)"
 w0817,jullie (m),"you (m, pl)"
-w0818,roken,smoking
+w0818,roken,to smoke
 w0819,met jou,with you
 w0820,met mij,with me
 w0821,kaas,cheese
 w0822,"langsgaan, passeren",pass by
 w0823,opstaan,to get up
 w0824,"verwijderen, weghalen","remove, take away"
-w0825,"beledigen, uitschelden","insult, insult"
+w0825,"beledigen, uitschelden","insult, scold"
 w0826,"heel, geheel","whole, entire"
 w0827,kruis,cross
 w0828,"optillen, pakken","lift, pick up"
@@ -888,7 +888,7 @@ w0885,kerk,church
 w0886,boek,book
 w0887,kofferbak,trunk
 w0888,nee,no
-w0889,aanrecht,countertop
+w0889,"gootsteen, aanrecht","sink, countertop"
 w0890,bezig,busy
 w0891,tot ziens (lett. God helpe),goodbye (lit. may God help)
 w0892,alsjeblieft (lett. God leide je),please (lit. may God guide you)
@@ -901,9 +901,9 @@ w0898,citroen,lemon
 w0899,"tederheid, zachtheid","tenderness, gentleness"
 w0900,lijst,list
 w0901,kalender,calendar
-w0902,eten,to eat
+w0902,eten,food
 w0903,bibliotheek,library
-w0904,bezit,possess
+w0904,bezit,"property, possession"
 w0905,koning,king
 w0906,droom,dream
 w0907,afstand,distance
@@ -912,7 +912,7 @@ w0909,directeur,director
 w0910,ingenieur,engineer
 w0911,hoe dan ook,"anyway, however"
 w0912,zonde,sin
-w0913,hulp,staff
+w0913,hulp,help
 w0914,brommer,moped
 w0915,burger,citizen
 w0916,leraar,teacher
@@ -940,10 +940,10 @@ w0937,metalen pan,metal pan
 w0938,twee keer,twice
 w0939,gefeliciteerd,congratulations
 w0940,maar,but
-w0941,eten,to eat
+w0941,eten,food
 w0942,machine,machine
 w0943,trein,train
-w0944,als,as
+w0944,als,if
 w0945,waarom,why
 w0946,vliegveld,airport
 w0947,make-up,makeup
@@ -968,7 +968,7 @@ w0965,wat,what
 w0966,Berber,Berber
 w0967,"later, daarna","later, afterwards"
 w0968,zonder,without
-w0969,kammen,combs
+w0969,kammen,to comb
 w0970,hoeveel,how many
 w0971,drankje,drink
 w0972,monteur,mechanic
@@ -1002,9 +1002,9 @@ w0999,"vlecht, weven of vlechten","braid, to weave or to braid"
 w1000,"vechten, (elkaar) doden","fight, kill (each other)"
 w1001,"weerhouden, vangen","hold back, catch"
 w1002,elkaar naderen,approach each other
-w1003,elkaar roepen,calling each other
+w1003,elkaar roepen,call each other
 w1004,trouwen,to marry
-w1005,elkaar slaan,hitting each other
+w1005,elkaar slaan,hit each other
 w1006,als (onwerkelijk),if (counterfactual)
 w1007,Melilla,Melilla
 w1008,gebeuren,to happen
@@ -1037,7 +1037,7 @@ w1034,gooien,to throw
 w1035,"rijden, leiden","drive, lead"
 w1036,spijt hebben,be sorry
 w1037,"verklaren, beginnen te spreken","explain, begin to speak"
-w1038,begraven,buried
+w1038,begraven,bury
 w1039,vangen in een val,catch in a trap
 w1040,springen,jump
 w1041,ik,I
@@ -1091,7 +1091,7 @@ w1088,toegeven,to give in
 w1089,vervloeken,curse
 w1090,kalkoen,turkey
 w1091,brood (babytaal),bread (baby talk)
-w1092,parkeren,parking
+w1092,parkeren,to park
 w1093,plein,square
 w1094,paspoort,passport
 w1095,pil,pill
@@ -1110,7 +1110,7 @@ w1107,politie,police
 w1108,omdat,because
 w1109,"(nu van belang), namelijk","(now relevant), namely"
 w1110,kaarden (wol),card (wool)
-w1111,roeien,rowing
+w1111,roeien,to row
 w1112,bed,bed
 w1113,grendel,latch
 w1114,"naderen, dichterbij komen","to approach, to come closer"
@@ -1129,7 +1129,7 @@ w1126,heilig,holy
 w1127,haasten,rush
 w1128,mank lopen,walk with a limp
 w1129,minder,fewer
-w1130,snijden,cutting
+w1130,snijden,to cut
 w1131,"sluiten, vastbinden","close, tie up"
 w1132,omhakken,cut down
 w1133,"zitten, blijven","sit, stay"
@@ -1153,7 +1153,7 @@ w1150,zeil,sail
 w1151,vijg (soort),fig (kind)
 w1152,bank (geld),bank (money)
 w1153,"gedachten, aandacht","thoughts, attention"
-w1154,eikel,jerk
+w1154,eikel (van een eik),acorn
 w1155,kamer,room
 w1156,couscouspan (stomen),couscous pot (steamer)
 w1157,bom,bomb
@@ -1176,7 +1176,7 @@ w1173,oordeel,judgment
 w1174,hitte,heat
 w1175,"rust, kalmte","peace, tranquility"
 w1176,iets wat verboden is (religie),something forbidden (religion)
-w1177,zijde,"side, silk"
+w1177,zijde,silk
 w1178,pijn,pain
 w1179,"kruiden, specerijen","herbs, spices"
 w1180,rekening,"bill, account"
@@ -1215,7 +1215,7 @@ w1212,etter,pus
 w1213,bos,forest
 w1214,bedoeling,intention
 w1215,oogst,harvest
-w1216,bezig zijn,are busy
+w1216,bezig zijn,be busy
 w1217,gepraat,"chatter, talk"
 w1218,ding,thing
 w1219,"situatie, toestand","situation, condition"
@@ -1269,7 +1269,7 @@ w1266,verhaal,story
 w1267,nummer,number
 w1268,gordijn,curtain
 w1269,huilen,to cry
-w1270,spatten,splashing
+w1270,spatten,to splash
 w1271,hooi,hay
 w1272,griep,flu
 w1273,minister,minister
@@ -1294,7 +1294,7 @@ w1291,"wandelen, bezoeken","stroll, visit"
 w1292,redden,to rescue
 w1293,uitrekken,stretch
 w1294,leggen,lay
-w1295,onderhandelen (prijs),negotiate (price)
+w1295,onderhandelen (prijs),"haggle, negotiate (price)"
 w1296,geduldig zijn,be patient
 w1297,goedemorgen,good morning
 w1298,"stoppen, laten staan","stop, leave alone"
@@ -1307,7 +1307,7 @@ w1304,geduld geven (God),grant patience (God)
 w1305,zeven,seven
 w1306,zeventig,seventy
 w1307,storen,disturb
-w1308,fluiten,flutes
+w1308,fluiten,whistle
 w1309,"groeten, hand geven","greet, shake hands"
 w1310,kopen,buy
 w1311,gezond,healthy
@@ -1320,7 +1320,7 @@ w1317,boven,"above, on top"
 w1318,vormen,to form
 w1319,daarvandaan,from there
 w1320,vragen,to ask
-w1321,horen,to belong
+w1321,horen,to hear
 w1322,zestien,sixteen
 w1323,zes,six
 w1324,zestig,sixty
@@ -1348,12 +1348,12 @@ w1345,stil zijn,be quiet
 w1346,dichterbij brengen,bring closer
 w1347,kakkerlak,cockroach
 w1348,"verzoenen, goedmaken","reconcile, make up"
-w1349,kwijlen,drool
+w1349,kwijlen,"dribble, drool"
 w1350,hiervandaan,from here
-w1351,"kalmeren, beschermen","calm down, protect"
+w1351,"kalmeren, beschermen","calm, shield"
 w1352,munt (geld),coin (money)
 w1353,neerzetten,"put down, place"
-w1354,dorsen,threshing
+w1354,dorsen,thresh
 w1355,zeep,soap
 w1356,"boek, register","book, register"
 w1357,"hallo, de vrede","hello, peace"
@@ -1363,7 +1363,7 @@ w1360,"klok, uur","clock, hour"
 w1361,ochtend,morning
 w1362,geduld,patience
 w1363,"weghalen, verwijderen","remove, take away"
-w1364,"tonen, laten zien","show, show"
+w1364,"tonen, laten zien",show
 w1365,lawaai,noise
 w1366,hasjpijp,hashish pipe
 w1367,"voeden, te eten geven",feed
@@ -1373,7 +1373,7 @@ w1370,uitleggen,explain
 w1371,"smelten, uitpakken","melt, unpack"
 w1372,zaterdag,Saturday
 w1373,ladder,ladder
-w1374,verbouwen,renovate
+w1374,verbouwen (gewas),"grow, cultivate (crops)"
 w1375,slikken,swallow
 w1376,hitte,heat
 w1377,waarheid,truth
@@ -1381,7 +1381,7 @@ w1378,gezondheid,health
 w1379,opwarmen,"warm up, heat"
 w1380,inwikkelen,wrap up
 w1381,boom (collectief),tree (collective)
-w1382,sturen,to steer
+w1382,sturen,send
 w1383,"wakker maken, laten opstaan","wake up, raise"
 w1384,school,school
 w1385,gif,poison
@@ -1400,7 +1400,7 @@ w1397,voorbereiden,to prepare
 w1398,"bederven, verpesten","spoil, ruin"
 w1399,"doven, uitdoen","put out, turn off"
 w1400,"meneer, heilige","Mr, saint"
-w1401,geluk,happiness
+w1401,geluk,luck
 w1402,buigen,bend
 w1403,gillen,scream
 w1404,schreeuwen,shout
@@ -1410,7 +1410,7 @@ w1407,wassen,wash
 w1408,aankleden (iemand),dress (someone)
 w1409,"reden, oorzaak","reason, cause"
 w1410,binnenlaten,let in
-w1411,zeven,seven
+w1411,"zeven (meel, met een zeef)",to sieve
 w1412,bang maken,"scare, frighten"
 w1413,moe maken,make you tired
 w1414,gluren,"peek, spy"
@@ -1426,14 +1426,14 @@ w1423,uitspreiden,spread out
 w1424,laten slapen,put to sleep
 w1425,"naar buiten brengen, uitlaten","take outside, let out"
 w1426,markt,market
-w1427,"eisen, vragen","demands, questions"
+w1427,"eisen, vragen","demand, ask"
 w1428,liegen,lie
 w1429,opvoeden,"raise, bring up"
 w1430,"verzadigen, vol maken","satiate, fill up"
 w1431,pen,pen
 w1432,beide,both
 w1433,maag,stomach
-w1434,drinken,drinks
+w1434,drinken,to drink
 w1435,verbazingwekkend! (uitroep),amazing! (exclamation)
 w1436,blazen,blow
 w1437,zoenen,to kiss
@@ -1445,7 +1445,7 @@ w1442,worst,sausage
 w1443,kosten,cost
 w1444,hieronder,below
 w1445,beneden,"below, down"
-w1446,flauwvallen,fainting
+w1446,flauwvallen,faint
 w1447,(de spullen) afwassen,wash (the things).
 w1448,stiefdochter,stepdaughter
 w1449,blaar,blister
@@ -1484,7 +1484,7 @@ w1481,hoek,corner
 w1482,elleboog,elbow
 w1483,bijenkorf,beehive
 w1484,schouder,shoulder
-w1485,ezelin,donkey
+w1485,ezelin,female donkey
 w1486,waaier,fan
 w1487,"korrel, puistje","grain, pimple"
 w1488,meisje,girl
@@ -1556,7 +1556,7 @@ w1553,"Riffijnse vrouw, Tarifit","Riffian woman, Tarifit"
 w1554,kuit,calf
 w1555,long,lung
 w1556,vrouwelijk muildier,female mule
-w1557,kraan,crane
+w1557,kraan,"tap, faucet"
 w1558,traditionele hoofddoek,traditional headscarf
 w1559,heks,witch
 w1560,boom (één),tree (one)
@@ -1574,7 +1574,7 @@ w1571,oude vrouw,old woman
 w1572,vrouwelijk,female
 w1573,ingang,entrance
 w1574,deur,door
-w1575,val,fall
+w1575,val (om iets te vangen),trap
 w1576,verpleegster,nurse
 w1577,slagersmes,butcher knife
 w1578,nederlaag,defeat
@@ -1611,7 +1611,7 @@ w1608,"Arabische, Arabisch (taal)","Arab woman, Arabic (language)"
 w1609,jonge vrouw,young woman
 w1610,vijg (één),fig (one)
 w1611,kraai,crow
-w1612,lijken,corpses
+w1612,lijken,seem
 w1613,banaan (één),banana (one)
 w1614,aardappel (één),potato (one)
 w1615,volgen,follow
@@ -1633,7 +1633,7 @@ w1630,slang,snake
 w1631,gevorkte tak,forked branch
 w1632,zon,sun
 w1633,"handje, ronde (dans)","little hand, round (dance)"
-w1634,schorpioen,scorpio
+w1634,schorpioen,scorpion
 w1635,offer,sacrifice
 w1636,geit,goat
 w1637,"denken, menen (onveranderlijk, + meewerkend vnw.)","think, believe (invariable, + indirect pron.)"
@@ -1687,13 +1687,13 @@ w1684,schaap (ooi),sheep (ewe)
 w1685,parel,pearl
 w1686,boomstronk,tree stump
 w1687,palmboom,palm tree
-w1688,doorgang; eigenbelang,passage; self-interest
+w1688,"doorgang, dal; eigenbelang","passage, valley; self-interest"
 w1689,knut of mug,midge or mosquito
 w1690,nier,kidney
 w1691,eed,oath
 w1692,kleine glas,small glass
 w1693,glaasje,small glass
-w1694,kop,head
+w1694,kop (om uit te drinken),cup
 w1695,baksteen (één),brick (one)
 w1696,kleine kookpan,small saucepan
 w1697,baard,beard
@@ -1731,10 +1731,10 @@ w1728,horloge,watch
 w1729,negentien,nineteen
 w1730,schoen,shoe
 w1731,inwikkeldoek (baby),swaddling cloth (baby)
-w1732,kussen,kissing
+w1732,kussen (om op te slapen),"pillow, cushion"
 w1733,"vragen om, smeken","ask for, beg"
 w1734,naast,next to
-w1735,schuldig zijn,be guilty
+w1735,schuldig zijn,"owe, be guilty"
 w1736,tabak,tobacco
 w1737,blauwe plek,bruise
 w1738,litteken,scar
@@ -1745,10 +1745,10 @@ w1742,geschiedenis,history
 w1743,ervaring,experience
 w1744,verrast of verbaasd,surprised or amazed
 w1745,verslaafd zijn,be addicted
-w1746,bord,board
+w1746,bord,plate
 w1747,"pakken, vangen, krijgen","grab, catch, get"
 w1748,appel (soort),apple (kind)
-w1749,controle,control
+w1749,controle,"check, checking"
 w1750,slapen,to sleep
 w1751,"ruiken, geurig","to smell, fragrant"
 w1752,gastvrijheid (als gast van God),hospitality (as a guest of God)
@@ -1788,10 +1788,10 @@ w1785,"vrouwen van (stam, mv.)","women of (tribe, pl.)"
 w1786,kip,chicken
 w1787,wijnstok,vine
 w1788,gebed,prayer
-w1789,blozen,blushing
+w1789,blozen,blush
 w1790,leren,learn
 w1791,goud,gold
-w1792,dromen,dreams
+w1792,dromen,to dream
 w1793,vijgenboom,fig tree
 w1794,"toen, dan","then, when"
 w1795,windhond,greyhound
@@ -1801,7 +1801,7 @@ w1798,jongere zus,younger sister
 w1799,zus,sister
 w1800,Jood,Jew
 w1801,waarschijnlijk,probably
-w1802,gezicht,sight
+w1802,gezicht,face
 w1803,druppelen,drip
 w1804,nat,wet
 w1805,zeker,sure
@@ -1883,7 +1883,7 @@ w1880,geboren worden,be born
 w1881,pannenkoek,pancake
 w1882,"willen, houden van","to want, to love"
 w1883,"verliezen, beschadigen","lose, damage"
-w1884,falen,failure
+w1884,falen,fail
 w1885,leeg,empty
 w1886,op,on
 w1887,"aha, goed","aha, good"
@@ -1899,14 +1899,14 @@ w1896,dochter,daughter
 w1897,misschien,maybe
 w1898,mijn moeder,my mother
 w1899,"paard, hengst","horse, stallion"
-w1900,jagen,hunting
+w1900,jagen,to hunt
 w1901,dag (bij tellen),day (when counting)
 w1902,twee dagen,two days
 w1903,YouTube,YouTube
 w1904,"zien, bekijken","see, look at"
-w1905,scheten laten,farting
+w1905,scheten laten,to fart
 w1906,wonen,living
-w1907,hakken,heels
+w1907,hakken (hout),chop (wood)
 w1908,"sinds, vanaf dat",since
 w1909,mank lopen,walk with a limp
 w1910,"uitknijpen, persen","squeeze, press"
@@ -1918,8 +1918,8 @@ w1915,ga door!,go on!
 w1916,nul,zero
 w1917,"van, uit, vanaf",from
 w1918,iets draaien,turn something
-w1919,blaffen,bark
-w1920,vasten,fasting
+w1919,blaffen,to bark
+w1920,vasten,to fast
 w1921,oversteken,cross over
 w1922,uitnodigen,to invite
 w1923,duwen,push
@@ -1941,7 +1941,7 @@ w1938,wachten op,wait for
 w1939,"meten, voor de gek houden","to measure, to fool"
 w1940,aanbidden,worship
 w1941,"maken, repareren","make, repair"
-w1942,niezen,sneezing
+w1942,niezen,sneeze
 w1943,voorbijgaan,pass by
 w1944,persen,press
 w1945,tien,ten
@@ -1965,7 +1965,7 @@ w1962,nabootsen,imitate
 w1963,trappen op,step on
 w1964,vergeven,forgive
 w1965,lui,lazy
-w1966,melken,milking
+w1966,melken,to milk
 w1967,leven,to live
 w1968,twintig,twenty
 w1969,"demon, het spook","demon, the ghost"
@@ -1979,21 +1979,21 @@ w1976,omdat,because
 w1977,"vroeger, verleden","formerly, the past"
 w1978,terugkeren,return
 w1979,"zich herinneren, herkennen","remember, recognize"
-w1980,planten,plants
+w1980,planten,to plant
 w1981,rusten,rest
 w1982,bijten,bite
 w1983,durven,to dare
 w1984,oom (vaderskant),uncle (paternal)
 oud:01,Overkant,Other side
 oud:02,tegenoverliggende kant,opposite side
-oud:03,"hemel, lucht",the air
+oud:03,"hemel, lucht",sky
 oud:04,de schoenmaker,the shoemaker
 oud:05,jongen,boy
 oud:06,achter,behind
 oud:07,houden van,love
 oud:08,familie,family
 oud:09,ver,far
-oud:10,Bang (ww),Afraid (ww)
+oud:10,Bang (ww),be afraid
 oud:11,ver zijn,be far
 oud:12,de kraag,the collar
 oud:13,rivier,river
@@ -2008,10 +2008,11 @@ oud:21,samenvoegen,to combine
 oud:22,spugen,spit
 oud:23,naast,next to
 oud:24,tarwe,wheat
-oud:25,"dan, toen, vervolgens","then, then, then"
+oud:25,"dan, toen, vervolgens","then, after that"
 oud:26,de kuit,the calf
 oud:27,de elleboog,the elbow
 oud:28,de oorlel,the earlobe
 oud:29,de handpalm,the palm
 oud:30,driemaal,three times
 oud:31,Liggen,Lie
+w1985,duif,"pigeon, dove"

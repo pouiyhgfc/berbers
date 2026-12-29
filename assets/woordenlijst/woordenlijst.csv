@@ -29,8 +29,8 @@ aaweř,vluchten,flee,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordso
 aawes,lijken op (+ ḏi),resemble (+ ḏi),B1,werkwoord,eigenschappen & kleuren,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,caba,,,w0027
 aaxeṣ,goedkoop zijn,be cheap,A1,werkwoord,handel & geld,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handel_geld,,,,w0028
 aaxu,losmaken,loosen,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0029
-aay,"verlichten, oplichten","illuminate, illuminate",B1,werkwoord,overig,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::overig,,,,w0030
-aayaz,"man, echtgenoot","husband, husband",A1,naamwoord,familie & mensen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,iayazen,,w0031
+aay,"verlichten, oplichten",illuminate,B1,werkwoord,overig,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::overig,,,,w0030
+aayaz,"man, echtgenoot","man, husband",A1,naamwoord,familie & mensen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,iayazen,,w0031
 aayyeq,ontbijt,breakfast,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,ṛefḏuṛ,,,w0032
 aaẓ,breken,break,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0033
 aaẓem,openen,open,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0034
@@ -65,8 +65,8 @@ acewwaf,haar,hair,A1,naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::na
 aceɛɛua,haar,hair,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,iceɛɛuan,,w0063
 acmaz,jeuk,itch,B1,naamwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,,,w0064
 acniw,tweeling,twins,A2,naamwoord,familie & mensen,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,acniwen,,w0065
-acrag,looien,tanning,B2,werkwoord,werk & beroep & ambacht,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::werk_beroep_ambacht,,,,w0066
-acuﬀuṛ,chauffeur,driver,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,,icuffuṛen,,w0067
+acrag,looien,to tan (leather),B2,werkwoord,werk & beroep & ambacht,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::werk_beroep_ambacht,,,,w0066
+acuffuṛ,chauffeur,driver,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,,icuffuṛen,,w0067
 aḏ,"zullen, niet-gerealiseerd (voor ww.)","will, shall (irrealis, before verb)",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0068
 aḏaa,laag,low,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯaḏaaṯ,w0069
 aḏaaɣař,blind,blind,A2,bijv. naamwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::gezondheid,,,ṯaḏaaɣač,w0070
@@ -82,7 +82,7 @@ aḍehcua,"doof, dove","deaf, deaf person",A2,naamwoord,gezondheid,tarifit::cefr
 aḏes,dichtbij zijn,be near,A1,werkwoord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::plaats_richting_geografie,,,,w0080
 aḍewwaa,dorp,village,A2,naamwoord,plaats & richting & geografie,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,,iḍewwaan,,w0081
 aḏfeř,sneeuw,snow,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0082
-aḏiř,duif,pigeon,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,zzḇiḇ,,,w0083
+aḍiř,druif,grape,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,zzḇiḇ,,,w0083
 adjey,diep,deep,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0084
 aḏraa,berg,mountain,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,iḏuraa,,w0085
 adu,onder,under,A1,klein woord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,sadu,,,w0086
@@ -103,7 +103,7 @@ aɣ-,"hier heb je, alsjeblieft (+ meewerkend vnw.)","here you go, please (+ indi
 aɣaaḏa,muis of rat,mouse or rat,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,iɣaaḏayen,,w0101
 aɣaṛṛaḇu,boot,boat,A1,naamwoord,vervoer & reizen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::vervoer_reizen,fluka,iɣaṛṛuḇa,,w0102
 aɣaṛṛaf,waterkan,water jug,B1,naamwoord,huis & huishouden,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,iɣaṛṛafen,,w0103
-aɣarri,bedrog,deception,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w0104
+aɣarri,bedrog,deceit,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w0104
 aɣenja,pollepel,ladle,B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,iɣenjayen,,w0105
 aɣesmia,kaak,jaw,B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,iɣesmian,,w0106
 aɣezḏis,"zijkant, rib","side, rib",A2,naamwoord,plaats & richting & geografie,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,,iɣezḏisen,,w0107
@@ -113,14 +113,14 @@ aɣirin,"daarheen, daar","over there, there",A2,klein woord,plaats & richting & 
 aɣṛum,brood,bread,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0111
 aɣrum n tḇaɣřa,paddenstoel,mushroom,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0112
 aɣrus,boomstam,tree trunk,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,iɣrusen,,w0113
-aɣyay,noot,note,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0114
+aɣyay,noot,nut,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0114
 aɣyuř,ezel,donkey,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,iɣyař,,w0115
 aḥaaḇiḏ,griesmeel met melk,semolina with milk,B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0116
 aḥaamcaa,hagedis,lizard,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,iḥaamcaan,,w0117
-aḥeﬀaf,kapper,hairdresser,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,,iḥeffafen,,w0118
+aḥeffaf,kapper,hairdresser,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,,iḥeffafen,,w0118
 aḥeddiq,vlam,flame,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,iḥeddiqen,,w0119
 aḥenjia,jongen,boy,A1,naamwoord,familie & mensen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,aniyḇu,iḥenjian,,w0120
-aḥeř,"moe zijn, moe worden","be tired, get tired",A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0121
+aḥeř,"moe zijn, moe worden, genoeg krijgen van, tevergeefs proberen","be tired, get fed up with, try in vain",A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0121
 aḥessen,scheren,shave,A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0122
 aḥḥq,bij (eed),by (oath),B1,klein woord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::religie_leven-dood,,,,w0123
 ahimuř,menigte,crowd,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,ihimuřen,,w0124
@@ -131,7 +131,7 @@ ajḍiḍ,vogel,bird,A1,naamwoord,dieren,tarifit::cefr::A1 tarifit::woordsoort::
 ajeǧaḇ,"gewaad, djellaba","robe, djellaba",A2,naamwoord,kleding & sieraad,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,ijeǧaḇen,,w0129
 ajeǧiḏ,koning,king,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,ijeǧiḏen,,w0130
 ajemmaḍ,overkant,other side,B1,klein woord,plaats & richting & geografie,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,,,,w0131
-ajenna,"hemel, lucht",the air,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,ijenwan,,w0132
+ajenna,"hemel, lucht",sky,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,ijenwan,,w0132
 ajɣuř,schelp,shell,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0133
 ajjaj,onweer,storm,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0134
 ajjař,weduwnaar,widower,B1,naamwoord,familie & mensen,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,ijjařen,,w0135
@@ -149,9 +149,9 @@ am,"als, zoals","like, as",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarif
 amaa,"bevelen, opdragen","order, command",B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w0147
 amaazag,bitter,bitter,A2,bijv. naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eten_drinken,,,ṯamaazagt,w0148
 aman,water (mv.),water (pl.),A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0149
-aman iḇaawen,brak,broke,B2,bijv. naamwoord,natuur & weer,tarifit::cefr::B2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::natuur_weer,,,,w0150
+aman iḇaawen,brak,brackish,B2,bijv. naamwoord,natuur & weer,tarifit::cefr::B2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::natuur_weer,,,,w0150
 amastan,advocaat,lawyer,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,abugadu,imastanen,,w0151
-amcan,"plaats, plek","place, place",A1,naamwoord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,,imucan,,w0152
+amcan,"plaats, plek","place, spot",A1,naamwoord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,,imucan,,w0152
 amcum,"stout persoon, slecht persoon","naughty person, bad person",B2,naamwoord,samenleving & volken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,imcumen,,w0153
 amešmaš,abrikoos,apricot,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0154
 amecnaw,zoals,"like, as",A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0155
@@ -162,7 +162,7 @@ ameḥḍaa,"leerling, student","pupil, student",A1,naamwoord,taal & school & co
 amejjun,oor,ear,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,imejjan,,w0160
 amen,geloven,to believe,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0161
 amen,terwijl,while,B1,klein woord,functiewoorden,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0162
-amenɣi,ruzie,row,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w0163
+amenɣi,ruzie,quarrel,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w0163
 amenni,"zo, op die manier","so, in that way",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0164
 amensi,avondeten,"dinner, evening meal",B1,naamwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,imensiyen,,w0165
 ameqqṛan,groot,big,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯameqqṛant,w0166
@@ -172,8 +172,8 @@ amesřem,moslim,Muslim,A2,naamwoord,religie & leven-dood,tarifit::cefr::A2 tarif
 amesṯen,bescherming,protection,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w0170
 amesɛi,bedelaar,beggar,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,imesɛan,,w0171
 ameṭṭa,traan,tear,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,imeṭṭawen,,w0172
-amettin,dode,dead person,B1,naamwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,imettinen,,w0173
-amezḏag,schoon,beautiful,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯamezḏagt,w0174
+amettin,"dode, lijk","dead person, corpse",B1,naamwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,imettinen,,w0173
+amezḏag,schoon,clean,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯamezḏagt,w0174
 amezwaru,eerste,first,A1,bijv. naamwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::getallen_hoeveelheid,,,ṯamezwarut,w0175
 ameɛnan,klein,small,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,amezyan,,ṯameɛnant,w0176
 amezzuɣ,oor,ear,A1,naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,imezzuɣen,,w0177
@@ -204,7 +204,7 @@ anewwaa,staart,tail,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::n
 anewyew,bezoek,visit,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,inewyewen,,w0202
 anhezzi n ṯmurt,aardbeving,earthquake,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,zzinzal,,,w0203
 "aniči, ařinti",herder,shepherd,B1,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w0204
-aniyna,bel,call,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,,,w0205
+aniyna,bel,bell,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,,,w0205
 anu,waterput,water well,B1,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,anuṯen,,w0206
 anwař,stal,stable,B1,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,inwařen,,w0207
 anẓaa,regen,rain,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0208
@@ -231,14 +231,14 @@ aquḏḏaḏ,kort,short,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cef
 aqzin,hond,dog,A1,naamwoord,dieren,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,iqzinen,,w0229
 ař,tot,until,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0230
 ařami,totdat,until,B1,klein woord,functiewoorden,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0231
-ařef,duizend,thousand,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,,,,w0232
+ařef,duizend,thousand,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,,řuřuf,,w0232
 aremmas,aannemer,contractor,B2,naamwoord,werk & beroep & ambacht,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,,iremmasen,,w0233
 ařeqqaɣ,glad,smooth,A2,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯařeqqaxt,w0234
 ařɣem,kameel,camel,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,iřeɣman,,w0235
 ari,schrijven,to write,A1,werkwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w0236
 aři,"omhoog gaan, stijgen","go up, rise",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,geɛɛeḏ,,,w0237
 ari,espartogras,esparto grass,B2,naamwoord,natuur & weer,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0238
-arifi,Riffijn,Riffin,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,irifiyen,,w0239
+arifi,Riffijn,Riffian,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,irifiyen,,w0239
 aṛigalo,cadeau,gift,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::overig,,arriɣaluṯ,,w0240
 aṛiḥṯ,geur,smell,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w0241
 ařiyzim,"schoffel, het anker","hoe, the anchor",B2,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,iřiyzimen,,w0242
@@ -248,7 +248,7 @@ arraḏyu,radio,radio,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort:
 aṛṛay,wil,will,B1,naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w0246
 arrayes,president,president,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w0247
 arrḇeḥ,overwinning,victory,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w0248
-arrḇiɛ,lente,grass,A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w0249
+arrḇiɛ,lente,spring (season),A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w0249
 aṛṛebbi,"God, de Heer",God the Lord,A2,naamwoord,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,,,w0250
 aṛṛeḥmeṯ,"genade, goedheid","mercy, goodness",B1,naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w0251
 arrez,gebroken,broken,A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,,,,w0252
@@ -266,7 +266,7 @@ arruz,rijst,rice,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoo
 aṛṛẓeq,"fortuin, rijkdom","fortune, wealth",B1,naamwoord,handel & geld,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,,,,w0264
 aṛu,"bevallen, baren",give birth,B2,werkwoord,familie & mensen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::familie_mensen,,,,w0265
 aṛumi,Christen,Christian,A2,naamwoord,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,iṛumiyen,,w0266
-aryiyi,bibberen,shivering,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0267
+aryiyi,bibberen,shiver,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0267
 as,komen (met d hierheen: yus-d),come (with d hither: yus-d),A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0268
 asaaḏun,muildier,mule,B2,naamwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,isaaḏan,,w0269
 aseḏḥi,schaamte,shame,B1,naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,ḥecma,,,w0270
@@ -341,14 +341,14 @@ Azɣenɣan,Zeghanghane (plaats),Zeghanghane (town),B2,naamwoord,plaats & richtin
 aziḏan,geweer,gun,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,rqabus,,,w0339
 aziyza,rauw,raw,A2,bijv. naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eten_drinken,,,,w0340
 aziza,"groen, blauw","green, blue",A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯazizawt,w0341
-azizun,stom,stupid,A2,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯazizunt,w0342
+azizun,stom (kan niet praten),mute (unable to speak),A2,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,ṯazizunt,w0342
 aẓṛu,steen,stone,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,iẓṛa,,w0343
 azu,villen,to skin,B2,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w0344
 azul,hoi,hi,A1,klein woord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::taal_school_communicatie,,,,w0345
 aẓwaa,"wortel (plant), spier","root (plant), muscle",B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,iẓewṛan,,w0346
 azyaw,mand,basket,B1,naamwoord,gereedschap & materiaal,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,izyawen,,w0347
-azyen,"helft, half",half,A1,klein woord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::getallen_hoeveelheid,,,,w0348
-azyen n nnhaa,middaguur,noon,B1,naamwoord,tijd,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w0349
+azyen,"helft, half",half,A1,klein woord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::getallen_hoeveelheid,,izeynan,,w0348
+azyen n nnhaa,middaguur,"noon, midday",B1,naamwoord,tijd,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w0349
 aɛaayan,naakt,naked,A2,bijv. naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::lichaam,,,ṯaɛaayant,w0350
 aɛḇan,weegschaal,scale,B1,naamwoord,handel & geld,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,,iɛḇanen,,w0351
 aɛecci,namiddag,afternoon,A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w0352
@@ -465,10 +465,10 @@ cciṭan,duivel,devil,B1,naamwoord,religie & leven-dood,tarifit::cefr::B1 tarifi
 ccmeɛ,kaars (soort),candle (kind),A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯicumɛaṯin,,w0463
 ccraḇ,gefermenteerde drank,fermented drink,B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0464
 ccuklaṯ,chocola,chocolate,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0465
-ccuxřeṯ,snurken,snoring,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0466
+ccuxřeṯ,snurken,snore,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0466
 ccɛaa,lichaamshaar,body hair,B2,naamwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w0467
 ccɛeř,lucifers,matches,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,zalamit,,,w0468
-cḍeḥ,dansen,dancing,A1,werkwoord,muziek & kunst,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::muziek_kunst,,,,w0469
+cḍeḥ,dansen,dance,A1,werkwoord,muziek & kunst,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::muziek_kunst,,,,w0469
 cebbaa,vasthouden,to cling,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0470
 cedd,sluiten,"close, shut",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0471
 cehṛayen,twee maanden,two months,B1,klein woord,tijd,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::tijd,,,,w0472
@@ -481,7 +481,7 @@ chaa,maand (één maand),month (one month),A2,naamwoord,tijd,tarifit::cefr::A2 t
 cikli,kauwgom,chewing gum,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0479
 cmes,inpakken,pack,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0480
 cmez,krabben,to scratch,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0481
-cnef,"roosteren, grillen","roasting, grilling",B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,ccwa,,,w0482
+cnef,"roosteren, grillen","roast, grill",B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,ccwa,,,w0482
 cneɛ,trots,proud,A2,bijv. naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::gevoel_denken,,,,w0483
 cqa,kunnen schelen (+ meewerkend vnw.),"care, matter (+ indirect pron.)",B1,werkwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0484
 cra,huren,rent,A2,werkwoord,handel & geld,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handel_geld,,,,w0485
@@ -490,7 +490,7 @@ cuaḏu,vlo,flea,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naam
 cway cway,langzaam,slowly,A1,klein woord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::eigenschappen_kleuren,,,,w0488
 cway,een beetje,a little,A1,klein woord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::getallen_hoeveelheid,cwayt,,,w0489
 cway cwayṯ,voorzichtig,careful,A1,klein woord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::eigenschappen_kleuren,,,,w0490
-cxaa,snurken,snoring,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0491
+cxaa,snurken,snore,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0491
 ḏ,"is, zijn (+ vrije vorm)","is, are (+ free state)",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0492
 ḏ,"en, met (+ verbonden vorm)","and, with (+ annexed state)",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0493
 ḍaa,"been, voet","leg, foot",A1,naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,iḍaan,,w0494
@@ -510,7 +510,7 @@ ddariḇa,belasting,tax,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tari
 ddat,lichaam,body,A1,naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w0508
 ddcaa,dorp,village,A1,naamwoord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,,ddcuṛaṯ,,w0509
 d,hierheen,"hither, here",A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,dd / id,,,w0510
-ddebbuz,knuppel,bat,B2,naamwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,ddbabez,,w0511
+ddebbuz,knuppel,"club, cudgel",B2,naamwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,ddbabez,,w0511
 ddegg,raar ding,weird thing,B2,naamwoord,overig,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w0512
 ddelliɛ,watermeloen (soort),watermelon (kind),A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯidelliɛin,,w0513
 ddemneṯ,savanne,savannah,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0514
@@ -534,7 +534,7 @@ ddwa,medicijnen,medicines,A2,naamwoord,gezondheid,tarifit::cefr::A2 tarifit::woo
 ḍebbaa,"regelen, heersen","arrange, rule",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,ḥkem,,,w0532
 deffaṛ,achter,behind,A1,klein woord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,awaṛn (i),,,w0533
 ḏeɣya,snel,"fast, quickly",A1,klein woord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::eigenschappen_kleuren,,,,w0534
-dekk,"aanstampen, pletten","tamping, crushing",B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0535
+dekk,"aanstampen, pletten","tamp, crush",B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0535
 ḏeř,bedekken,cover,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0536
 deřbuga,trom,drum,B1,naamwoord,muziek & kunst,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::muziek_kunst,,deřbugaṯ,,w0537
 ḍfaa,volgen,follow,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0538
@@ -550,11 +550,11 @@ djesseq,lijm,glue,A2,naamwoord,gereedschap & materiaal,tarifit::cefr::A2 tarifit
 ḏṛuj,trap,stairs,A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,,,w0548
 ḏrus,weinig,little,A1,klein woord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::getallen_hoeveelheid,,,,w0549
 ḍu,vliegen,to fly,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,faafaa,,,w0550
-ḍua,rondlopen,walking around,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0551
+ḍua,rondlopen,walk around,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0551
 ḍuṛu,halve dirham,half a dirham,A1,naamwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::getallen_hoeveelheid,,iḍuṛuṯen,,w0552
 duṯca,badkamer,bathroom,A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,hamam,duṯcaṯ,,w0553
 ḏweř,"terugkeren, worden","return, become",A1,werkwoord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::functiewoorden,ɛqeḇ,,,w0554
-ḏyes ttiḇeṯ,proeven,samples,A2,uitdrukking,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::uitdrukking tarifit::thema::eten_drinken,,,,w0555
+ḏyes ttiḇeṯ,proeven,taste,A2,uitdrukking,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::uitdrukking tarifit::thema::eten_drinken,,,,w0555
 dɛa,"smeken, vervloeken, dagvaarden","beg, curse, summon",B1,werkwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w0556
 ḏɛef,zwak,weak,A2,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,yaxu,,,w0557
 emsaḥ,poetsen,to polish,A2,werkwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::huis_huishouden,,,,w0558
@@ -576,11 +576,11 @@ farina,zachte tarwe,soft wheat,B2,naamwoord,landbouw & veeteelt & visserij,tarif
 farmaɛia,apotheek,pharmacy,A2,naamwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,farmaɛiaṯ,,w0574
 faṛṛeɣ,"gieten, schenken",pour,A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,,,,w0575
 fḏaṛ,ontbijten,have breakfast,A2,werkwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0576
-fḏeḥ,drijven,to conduct,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0577
+fḏeḥ,drijven,float,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0577
 fḍeř,beter zijn,be better,A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,,,,w0578
 feǧeq,splijten,split,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0579
 fekk,"redden, oplossen","save, solve",B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,ḏřeq,,,w0580
-fewwaa,stomen,steaming,B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0581
+fewwaa,stomen,steam,B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0581
 ffaa,verstoppen,hide,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0582
 ffaḏ,dorst hebben,be thirsty,A2,werkwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0583
 ffeɣ,"uitgaan, naar buiten gaan","go out, exit",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0584
@@ -597,7 +597,7 @@ fiza,visum,visa,A2,naamwoord,vervoer & reizen,tarifit::cefr::A2 tarifit::woordso
 fles,nergens voor deugen,be good for nothing,B2,werkwoord,eigenschappen & kleuren,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,,,,w0595
 fřan,die-en-die (m),so-and-so (M),B2,klein woord,functiewoorden,tarifit::cefr::B2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0596
 fřana,die-en-die (v),so-and-so (f),B2,klein woord,functiewoorden,tarifit::cefr::B2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0597
-fřina,remmen,brakes,A2,werkwoord,vervoer & reizen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::vervoer_reizen,,,,w0598
+fřina,remmen,to brake,A2,werkwoord,vervoer & reizen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::vervoer_reizen,,,,w0598
 fřinu,rem,brake,B1,naamwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,fřinawaṯ,,w0599
 fṯeḥ,zwemmen,to swim,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,ɛum,,,w0600
 fṯeř,rollen (couscous),roll (couscous),B2,werkwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0601
@@ -609,7 +609,7 @@ fuřciṭa,vork,fork,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woor
 furṣa,kans,chance,A2,naamwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::overig,,furaṣ,,w0607
 fus,hand,hand,A1,naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ifassen,,w0608
 g,in,in,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0609
-gaanez,opscheppen,to boast,B1,werkwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0610
+gaanez,opscheppen (stoer doen),to boast,B1,werkwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0610
 garra,oorlog,war,A1,naamwoord,samenleving & volken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,garraṯ,,w0611
 garru,sigaret,cigarette,A2,naamwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,igarruṯen,,w0612
 ǧaẓ,honger hebben,be hungry,A1,werkwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0613
@@ -625,13 +625,13 @@ gg arriḥṯ,stinken,stink,A2,uitdrukking,lichaam,tarifit::cefr::A2 tarifit::wo
 ggʷeḏ,"bang zijn, vrezen","be afraid, fear",A1,werkwoord,gevoel & denken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0623
 ggenfa,genezen,"heal, recover",B1,werkwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w0624
 gg imi ḏi,beschuldigen,accuse,B1,uitdrukking,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::uitdrukking tarifit::thema::samenleving_volken,,,,w0625
-gg řqařeḇ,smeden,forging,B2,uitdrukking,werk & beroep & ambacht,tarifit::cefr::B2 tarifit::woordsoort::uitdrukking tarifit::thema::werk_beroep_ambacht,,,,w0626
+gg řqařeḇ,smeden,to forge,B2,uitdrukking,werk & beroep & ambacht,tarifit::cefr::B2 tarifit::woordsoort::uitdrukking tarifit::thema::werk_beroep_ambacht,,,,w0626
 ggua,bijna,almost,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,ɛṛahaṛ,,,w0627
-ggw,bakken,baking,A1,werkwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0628
+ggw,bakken,"bake, knead",A1,werkwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0628
 ggw jenna,omhoog,upwards,A1,klein woord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,,,,w0629
 ǧiřeṯ,nacht,night,A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,ǧyaři,,w0630
 ɣa,zullen (vorm van aḏ),"will, shall (form of aḏ)",B1,klein woord,functiewoorden,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0631
-ɣaa,"lezen, studeren","read, study",A1,werkwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w0632
+ɣaa,"lezen, studeren, leren","read, study, learn",A1,werkwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w0632
 ɣaa,"alleen, slechts",only,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0633
 ɣaa,"naar, bij","to, at",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,i,,,w0634
 ɣaaḇeř,zeven of ziften,to sieve or to sift,B2,werkwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0635
@@ -641,7 +641,7 @@ ggw jenna,omhoog,upwards,A1,klein woord,plaats & richting & geografie,tarifit::c
 ɣanim,bamboe,bamboo,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w0639
 ɣarr,jaloezie,jealousy,B1,naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w0640
 ɣayṯa,koek,cake,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ɣayṯaṯ,,w0641
-ɣḏaa,verraden,betrayed,B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w0642
+ɣḏaa,verraden,betray,B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w0642
 ɣḏeř,laten vallen,drop,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0643
 ɣḏes,zinken,to sink,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0644
 ɣennej,zingen,to sing,A1,werkwoord,muziek & kunst,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::muziek_kunst,,,,w0645
@@ -649,7 +649,7 @@ ggw jenna,omhoog,upwards,A1,klein woord,plaats & richting & geografie,tarifit::c
 ɣia,jaloers zijn,be jealous,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0647
 ɣiḏu,bundel gekaarde wol,bundle of carded wool,B2,naamwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,iɣiḏwen,,w0648
 ɣiř,arm,arm,A1,bijv. naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::lichaam,,,,w0649
-ɣmez,knipperen,flashing,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0650
+ɣmez,knipperen,blink,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0650
 ɣřeḏ,fout,wrong,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::overig,falta / ɣlet / ḇuqqaa,,,w0651
 ɣuttis,duiken,to dive,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0652
 ha,"kijk, hier is","look, here is",A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0653
@@ -662,7 +662,7 @@ ha,"kijk, hier is","look, here is",A2,klein woord,functiewoorden,tarifit::cefr::
 ḥama,"zodat, om te","so that, in order to",A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,ḥuma / ḥima,,,w0660
 ḥarek,aanval,attack,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,hjem,,,w0661
 ḥarreḇ,waaieren,to fan,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0662
-ḥarrec,roeren of mengen,stirring or mixing,B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0663
+ḥarrec,roeren of mengen,"stir, mix",B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0663
 harred,praten,"talk, speak",B1,werkwoord,taal & school & communicatie,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w0664
 ḥaseḇ,"verwijten, straffen","blame, punish",B2,werkwoord,taal & school & communicatie,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w0665
 ḥaweṛ,voorzichtig zijn,to be careful,A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,,,,w0666
@@ -686,7 +686,7 @@ hḏa,"leiden (religie), weiden","lead (religion), graze",B1,werkwoord,handeling
 ḥma,warm,warm,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0684
 hna,"rustig zijn, in vrede zijn","be calm, be at peace",B1,werkwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0685
 ḥra,verdienen,earn,A2,werkwoord,handel & geld,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handel_geld,,,,w0686
-ḥraq,aanbranden,burning,B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,cmeḏ,,,w0687
+ḥraq,aanbranden,"burn, scorch",B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,cmeḏ,,,w0687
 hřec,ziek zijn,be sick,A1,werkwoord,gezondheid,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w0688
 ḥřu,"slurpen, soep eten","slurp, eat soup",B2,werkwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w0689
 ḥřuttef,glijden,slide,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0690
@@ -696,7 +696,7 @@ hřec,ziek zijn,be sick,A1,werkwoord,gezondheid,tarifit::cefr::A1 tarifit::woord
 hudd,bedreigen,to threaten,B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w0694
 Hulanḍa,Nederland,The Netherlands,A1,naamwoord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,,,,w0695
 hwa,"naar beneden gaan, afdalen","to go down, to descend",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0696
-hwen,makkelijk,comfortable,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0697
+hwen,makkelijk,easy,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0697
 hweř,ruw (gedrag),rough (behavior),B1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::B1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0698
 ḥzen,verdriet,sadness,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w0699
 i,"aan, voor","to, for",A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0700
@@ -712,7 +712,7 @@ icc,hoorn,horn,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naamwo
 iccaa,vingernagel,fingernail,B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,accaan,,w0710
 iccaṛ,nagel,nail,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,accaṛen,,w0711
 icennaf,geroosterd,roasted,B1,naamwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0712
-iceṯṯar,laat,leave,A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w0713
+iceṯṯar,laat,late,A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w0713
 icfaa,schildpad,turtle,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,,,w0714
 ict,één (v),one (f),A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,icten,,,w0715
 icɛeḇ,vos,fox,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,,,w0716
@@ -746,7 +746,7 @@ imenɣi,gevecht,fight,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifi
 imexṯan,besnijdenis,circumcision,B2,naamwoord,religie & leven-dood,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,,,w0744
 imez,duim,thumb,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w0745
 imqeddef,peddel,paddle,B2,naamwoord,vervoer & reizen,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::vervoer_reizen,,,,w0746
-inaafeḍ,milt,spleen,B2,naamwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,inaafḍawen,,w0747
+inaafeḍ,milt,spleen,B2,naamwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,inaafḍawen ~ inaafaḍ,,w0747
 inaḏan,goede daden,good deeds,B2,naamwoord,religie & leven-dood,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,,,w0748
 in-caɛ-eḷḷah,als God het wil,God willing,A1,uitdrukking,religie & leven-dood,tarifit::cefr::A1 tarifit::woordsoort::uitdrukking tarifit::thema::religie_leven-dood,,,,w0749
 infaa,luis,louse,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,,,w0750
@@ -763,18 +763,18 @@ iri,"nek, hals","neck, throat",A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::w
 iri (n) umaayuř,kraag,collar,B1,naamwoord,kleding & sieraad,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,irawen n umaayuř,,w0761
 isawen,behulpzaam,helpful,A2,naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0762
 isḏeḥḥac,grappig,funny,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0763
-isem,naam,name,A1,naamwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,ismawen,,w0764
+isem,"naam, naamgevingsfeest","name, naming feast",A1,naamwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,ismawen,,w0764
 isiyni,naald,needle,A2,naamwoord,kleding & sieraad,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,isiynan,,w0765
 iṯri,ster,star,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,iṯran,,w0766
 itsegweḏ,eng,scary,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w0767
 iwa,"nou, goed","well, okay",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0768
 iwařen,woorden,words,A2,naamwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,,,w0769
 iwḏan,mensen,people,A2,naamwoord,familie & mensen,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,,,w0770
-iwettḏen,neet,nee,B2,naamwoord,gezondheid,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,,,w0771
+iwettḏen,neet (eitje van een luis),nit (louse egg),B2,naamwoord,gezondheid,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,,,w0771
 iweṯ unẓaṛ,regenen,rain,A1,uitdrukking,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::uitdrukking tarifit::thema::natuur_weer,,,,w0772
 iwzan,grof gemalen tarwe,coarsely ground wheat,B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0773
 ixariqen,leugen,lie,A2,naamwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,,,w0774
-ixḍaa,kiezen,to elect,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0775
+ixḍaa,kiezen,choose,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0775
 ixef,zelf,self,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0776
 ixṣa,kapot,broken,A1,naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eigenschappen_kleuren,yaṛez,,,w0777
 iyaǧen,schouderblad,shoulder blade,B2,naamwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w0778
@@ -805,7 +805,7 @@ jjuf,borst,chest,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naa
 jmeḏ,bevriezen,freeze,B1,werkwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::natuur_weer,,,,w0803
 jmeɛ,verzamelen,"gather, collect",A2,werkwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::huis_huishouden,,,,w0804
 juffiḏ,billen,buttocks,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w0805
-kacef,raden,councils,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0806
+kacef,raden (gokken),guess,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w0806
 kalacnikuf,kalasjnikov,Kalashnikov,B2,naamwoord,samenleving & volken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,kalacnikufaṯ,,w0807
 kamira,camera,camera,A1,naamwoord,muziek & kunst,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::muziek_kunst,,kamiraṯ,,w0808
 kangaru,kangoeroe,kangaroo,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ikangaruṯen,,w0809
@@ -816,15 +816,15 @@ kasku,helm,helmet,A2,naamwoord,kleding & sieraad,tarifit::cefr::A2 tarifit::woor
 kebb,"gieten, inschenken",to pour,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0814
 kemmeř,"afmaken, voltooien","finish, complete",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0815
 kennint,jullie (v),"you (f, pl)",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0816
-kenniw,jullie (m),"you (m, pl)",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,kennint,,,w0817
-keyyef,roken,smoking,A2,werkwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w0818
+kenniw,jullie (m),"you (m, pl)",A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0817
+keyyef,roken,to smoke,A2,werkwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w0818
 kicc,met jou,with you,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0819
 kiḏi,met mij,with me,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0820
 kisu,kaas,cheese,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,farmaj,,,w0821
 kk,"langsgaan, passeren",pass by,A2,werkwoord,tijd,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::tijd,,,,w0822
 kkaa,opstaan,to get up,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0823
 kkes,"verwijderen, weghalen","remove, take away",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w0824
-kkʷua,"beledigen, uitschelden","insult, insult",B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,sayeṛ,,,w0825
+kkʷua,"beledigen, uitschelden","insult, scold",B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,sayeṛ,,,w0825
 kmeř,"heel, geheel","whole, entire",A2,klein woord,getallen & hoeveelheid,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::getallen_hoeveelheid,,,,w0826
 kruci,kruis,cross,A2,naamwoord,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,,,w0827
 ḵsi,"optillen, pakken","lift, pick up",A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,csi / ysi,,,w0828
@@ -888,7 +888,7 @@ lkanisa,kerk,church,A1,naamwoord,religie & leven-dood,tarifit::cefr::A1 tarifit:
 lkitaḇ,boek,book,A1,naamwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,lkutuḇ,,w0886
 lkufr,kofferbak,trunk,B1,naamwoord,vervoer & reizen,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::vervoer_reizen,,lkufraṯ,,w0887
 lla,nee,no,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0888
-llaḇaḇu,aanrecht,countertop,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,llaḇaḇawaṯ,,w0889
+llaḇaḇu,"gootsteen, aanrecht","sink, countertop",A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,llaḇaḇawaṯ,,w0889
 llaḥa,bezig,busy,A2,naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eigenschappen_kleuren,,,,w0890
 ḷḷah iɛawen,tot ziens (lett. God helpe),goodbye (lit. may God help),A1,uitdrukking,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::uitdrukking tarifit::thema::taal_school_communicatie,,,,w0891
 ḷḷah yehdi-k,alsjeblieft (lett. God leide je),please (lit. may God guide you),A2,uitdrukking,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::uitdrukking tarifit::thema::taal_school_communicatie,,,,w0892
@@ -901,9 +901,9 @@ llimun,citroen,lemon,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woor
 llin,"tederheid, zachtheid","tenderness, gentleness",B2,naamwoord,gevoel & denken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w0899
 llisṯa,lijst,list,A2,naamwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::overig,,llisṯaṯ,,w0900
 llumiya,kalender,calendar,A2,naamwoord,tijd,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,llumiyaṯ,,w0901
-lmakla,eten,to eat,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0902
+lmakla,eten,food,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0902
 lmakṯaba,bibliotheek,library,A1,naamwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,lmakṯabaṯ,,w0903
-lmal,bezit,possess,B1,naamwoord,handel & geld,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,agṛa,,,w0904
+lmal,bezit,"property, possession",B1,naamwoord,handel & geld,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,agṛa,,,w0904
 lmalik,koning,king,A1,naamwoord,samenleving & volken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,lmuluk,,w0905
 lmanam,droom,dream,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w0906
 lmasafa,afstand,distance,A2,naamwoord,plaats & richting & geografie,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,lbuɛḏ,lmasafaṯ,,w0907
@@ -912,7 +912,7 @@ lmuḏir,directeur,director,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::
 lmuhanḏis,ingenieur,engineer,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,,lmuhanḏisin,,w0910
 lmuhimm,hoe dan ook,"anyway, however",B1,klein woord,functiewoorden,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0911
 lmunkaṛ,zonde,sin,B1,naamwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,lmanakiṛ,,w0912
-lmusawana,hulp,staff,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w0913
+lmusawana,hulp,help,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w0913
 lmuṭuṛ,brommer,moped,A2,naamwoord,vervoer & reizen,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::vervoer_reizen,,lmuṭuṛaṯ,,w0914
 lmuwatin,burger,citizen,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,lmuwatinin,,w0915
 lmuɛellim,leraar,teacher,A1,naamwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,lmuɛellimin,,w0916
@@ -940,10 +940,10 @@ maamiṭa,metalen pan,metal pan,B2,naamwoord,eten & drinken,tarifit::cefr::B2 ta
 maaṯayen,twee keer,twice,A2,klein woord,getallen & hoeveelheid,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::getallen_hoeveelheid,,,,w0938
 mabruk,gefeliciteerd,congratulations,A1,klein woord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::taal_school_communicatie,,,,w0939
 maca,maar,but,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,walakin,,,w0940
-macca,eten,to eat,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0941
+macca,eten,food,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0941
 macina,machine,machine,A2,naamwoord,gereedschap & materiaal,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,macinaṯ,,w0942
 macina,trein,train,A1,naamwoord,vervoer & reizen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::vervoer_reizen,,macinaṯ,,w0943
-maǧa,als,as,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,mařa,,,w0944
+maǧa,als,if,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,mařa,,,w0944
 maɣar,waarom,why,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,maɣaa,,,w0945
 maḥta n ṭṭiyara,vliegveld,airport,A2,naamwoord,vervoer & reizen,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::vervoer_reizen,,maḥtaṯ n ṭṭiyaraṯ,,w0946
 makiyaj,make-up,makeup,A2,naamwoord,kleding & sieraad,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,,,w0947
@@ -968,7 +968,7 @@ mayen,wat,what,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoo
 maziɣ,Berber,Berber,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,imaziɣen,,w0966
 mbeɛd,"later, daarna","later, afterwards",A1,klein woord,tijd,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::tijd,,,,w0967
 mbřa,zonder,without,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0968
-mceḍ,kammen,combs,A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0969
+mceḍ,kammen,to comb,A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w0969
 mecḥař,hoeveel,how many,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w0970
 mecruḇat,drankje,drink,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w0971
 mekaniko,monteur,mechanic,A2,naamwoord,werk & beroep & ambacht,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::werk_beroep_ambacht,,mikanikuṯ,,w0972
@@ -1002,9 +1002,9 @@ mmuḏ,"vlecht, weven of vlechten","braid, to weave or to braid",B1,naamwoord,li
 mneɣ,"vechten, (elkaar) doden","fight, kill (each other)",A2,werkwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1000
 mneɛ,"weerhouden, vangen","hold back, catch",A2,werkwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1001
 mřaḏas,elkaar naderen,approach each other,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1002
-mřaɣa,elkaar roepen,calling each other,B2,werkwoord,taal & school & communicatie,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1003
+mřaɣa,elkaar roepen,call each other,B2,werkwoord,taal & school & communicatie,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1003
 mřec,trouwen,to marry,A1,werkwoord,familie & mensen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::familie_mensen,,,,w1004
-mřewṯa,elkaar slaan,hitting each other,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1005
+mřewṯa,elkaar slaan,hit each other,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1005
 mři,als (onwerkelijk),if (counterfactual),B1,klein woord,functiewoorden,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1006
 Mřič,Melilla,Melilla,B1,naamwoord,plaats & richting & geografie,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,,,,w1007
 msaa,gebeuren,to happen,A1,werkwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::overig,,,,w1008
@@ -1037,7 +1037,7 @@ nḍaa,gooien,to throw,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woord
 ndeh,"rijden, leiden","drive, lead",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,gewweḏ,,,w1035
 ndem,spijt hebben,be sorry,B1,werkwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1036
 nḍeq,"verklaren, beginnen te spreken","explain, begin to speak",B1,werkwoord,taal & school & communicatie,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1037
-ndeř,begraven,buried,B1,werkwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1038
+ndeř,begraven,bury,B1,werkwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1038
 ndi,vangen in een val,catch in a trap,B2,werkwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::dieren,,,,w1039
 nḍu,springen,jump,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1040
 necc,ik,I,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1041
@@ -1091,7 +1091,7 @@ nɛem,toegeven,to give in,B1,werkwoord,taal & school & communicatie,tarifit::cef
 nɛeř,vervloeken,curse,B2,werkwoord,religie & leven-dood,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1089
 ṗaḇu,kalkoen,turkey,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,iṗaḇuṯen,,w1090
 pappa,brood (babytaal),bread (baby talk),B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,,,w1091
-paṛka,parkeren,parking,A2,werkwoord,vervoer & reizen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::vervoer_reizen,,,,w1092
+paṛka,parkeren,to park,A2,werkwoord,vervoer & reizen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::vervoer_reizen,,,,w1092
 parki,plein,square,A2,naamwoord,plaats & richting & geografie,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::plaats_richting_geografie,plaṣṣa,plaṣṣaṯ,,w1093
 paṣapuaṛti,paspoort,passport,A1,naamwoord,vervoer & reizen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::vervoer_reizen,,paṣapuaṛtiṯ,,w1094
 ṗaṣṭiyya,pil,pill,A2,naamwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,ṗaṣṭiyyaṯ,,w1095
@@ -1110,7 +1110,7 @@ pulisiyya,politie,police,A1,naamwoord,samenleving & volken,tarifit::cefr::A1 tar
 puřki,omdat,because,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,minzi / laxataa,,,w1108
 qa,"(nu van belang), namelijk","(now relevant), namely",B2,klein woord,functiewoorden,tarifit::cefr::B2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1109
 qaadec,kaarden (wol),card (wool),B2,werkwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::gereedschap_materiaal,,,,w1110
-qaddef,roeien,rowing,B1,werkwoord,vervoer & reizen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::vervoer_reizen,,,,w1111
+qaddef,roeien,to row,B1,werkwoord,vervoer & reizen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::vervoer_reizen,,,,w1111
 qama,bed,bed,A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,qamaṯ,,w1112
 qandaw,grendel,latch,B2,naamwoord,huis & huishouden,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,,,w1113
 qaṛṛeḇ,"naderen, dichterbij komen","to approach, to come closer",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1114
@@ -1129,7 +1129,7 @@ qeddes,heilig,holy,B1,bijv. naamwoord,religie & leven-dood,tarifit::cefr::B1 tar
 qedjeq,haasten,rush,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1127
 qejḏeḥ,mank lopen,walk with a limp,B2,werkwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1128
 qer,minder,fewer,A1,klein woord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::getallen_hoeveelheid,,,,w1129
-qess,snijden,cutting,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,fři,,,w1130
+qess,snijden,to cut,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,fři,,,w1130
 qqen,"sluiten, vastbinden","close, tie up",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1131
 qqes,omhakken,cut down,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1132
 qqim,"zitten, blijven","sit, stay",A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1133
@@ -1153,7 +1153,7 @@ qundɛa,spin,spider,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::n
 řbacua,vijg (soort),fig (kind),A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,ṯazaaṯ,ṯiḇacuarin,,w1151
 řbanku,bank (geld),bank (money),A2,naamwoord,handel & geld,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,,řbankawaṯ,,w1152
 řḇař,"gedachten, aandacht","thoughts, attention",B1,naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1153
-řḇedjuḏ,eikel,jerk,B2,naamwoord,natuur & weer,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1154
+řḇedjuḏ,eikel (van een eik),acorn,B2,naamwoord,natuur & weer,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1154
 řḇit,kamer,room,A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,axam,řeḇyut,,w1155
 řḇuameṯ,couscouspan (stomen),couscous pot (steamer),B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,řḇuamaṯ,,w1156
 řḇumba,bom,bomb,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,řḇumbaṯ,,w1157
@@ -1176,7 +1176,7 @@ rebreq,bliksem,lightning,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::w
 řeḥmu,hitte,heat,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1174
 řehna,"rust, kalmte","peace, tranquility",A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1175
 řeḥṛam,iets wat verboden is (religie),something forbidden (religion),B2,naamwoord,religie & leven-dood,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,,,w1176
-řeḥria,zijde,"side, silk",B1,naamwoord,kleding & sieraad,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,,,w1177
+řeḥria,zijde,silk,B1,naamwoord,kleding & sieraad,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,,,w1177
 řeḥriq,pijn,pain,A1,naamwoord,gezondheid,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,,,w1178
 řeḥṛua,"kruiden, specerijen","herbs, spices",A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,ṛečub,,,w1179
 řeḥsaḇ,rekening,"bill, account",A1,naamwoord,handel & geld,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,,řeḥsaḇaṯ,,w1180
@@ -1215,7 +1215,7 @@ rexras,"kosten, inkomen","costs, income",A1,naamwoord,handel & geld,tarifit::cef
 řɣaḇeṯ,bos,forest,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,řeɣwaḇi,,w1213
 řɣaraḏ,bedoeling,intention,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1214
 řɣiğeṯ,oogst,harvest,B1,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,ṯamyir,,,w1215
-řha,bezig zijn,are busy,A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,,,,w1216
+řha,bezig zijn,be busy,A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,,,,w1216
 řhaad,gepraat,"chatter, talk",A2,naamwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,řehrud,,w1217
 řḥajeṯ,ding,thing,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::overig,,řeḥwayej,,w1218
 řḥař,"situatie, toestand","situation, condition",A2,naamwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w1219
@@ -1269,7 +1269,7 @@ rqaḏ,aap,monkey,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naa
 ṛṛaqem,nummer,number,A1,naamwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::getallen_hoeveelheid,,l'aṛqam,,w1267
 ṛṛiḏu,gordijn,curtain,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṛṛiḏawaṯ,,w1268
 ru,huilen,to cry,A1,werkwoord,gevoel & denken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1269
-rucc,spatten,splashing,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1270
+rucc,spatten,to splash,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1270
 řum,hooi,hay,B1,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1271
 ṛwaḥ,griep,flu,A2,naamwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,,,w1272
 řwazia,minister,minister,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,řwuzara,,w1273
@@ -1294,7 +1294,7 @@ sara,"wandelen, bezoeken","stroll, visit",A2,werkwoord,vervoer & reizen,tarifit:
 sarrḇa,redden,to rescue,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1292
 sarreḥ,uitrekken,stretch,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1293
 saṛs,leggen,lay,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1294
-sawem,onderhandelen (prijs),negotiate (price),B1,werkwoord,handel & geld,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handel_geld,,,,w1295
+sawem,onderhandelen (prijs),"haggle, negotiate (price)",B1,werkwoord,handel & geld,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handel_geld,,,,w1295
 ṣḇaa,geduldig zijn,be patient,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1296
 ṣbaḥ lxir,goedemorgen,good morning,A1,klein woord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::taal_school_communicatie,,,,w1297
 sḇedd,"stoppen, laten staan","stop, leave alone",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1298
@@ -1307,7 +1307,7 @@ sebbaa,geduld geven (God),grant patience (God),B1,werkwoord,religie & leven-dood
 seḇɛa,zeven,seven,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,sḇeɛ,,,w1305
 seḇɛin,zeventig,seventy,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,,,,w1306
 ṣeḍḍeɛ,storen,disturb,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1307
-seffaa,fluiten,flutes,A2,werkwoord,muziek & kunst,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::muziek_kunst,,,,w1308
+seffaa,fluiten,whistle,A2,werkwoord,muziek & kunst,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::muziek_kunst,,,,w1308
 seǧem,"groeten, hand geven","greet, shake hands",A2,werkwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1309
 seɣ,kopen,buy,A1,werkwoord,handel & geld,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handel_geld,,,,w1310
 seḥḥ,gezond,healthy,A1,bijv. naamwoord,gezondheid,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::gezondheid,,,,w1311
@@ -1320,7 +1320,7 @@ sennej,boven,"above, on top",A2,klein woord,plaats & richting & geografie,tarifi
 senneɛ,vormen,to form,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1318
 senni,daarvandaan,from there,B1,klein woord,functiewoorden,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,ssenni,,,w1319
 seqsa,vragen,to ask,A2,werkwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1320
-seř,horen,to belong,A1,werkwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1321
+seř,horen,to hear,A1,werkwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1321
 seṭṭac,zestien,sixteen,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,seṭṭacaa,,,w1322
 setta,zes,six,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,sett,,,w1323
 settin,zestig,sixty,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,,,,w1324
@@ -1348,12 +1348,12 @@ sqaa,stil zijn,be quiet,A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 t
 sqaṛṛeḇ,dichterbij brengen,bring closer,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1346
 sraqezzit,kakkerlak,cockroach,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,,,w1347
 ṣřeḥ,"verzoenen, goedmaken","reconcile, make up",B2,werkwoord,samenleving & volken,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1348
-sřuddi,kwijlen,drool,B2,werkwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1349
+sřuddi,kwijlen,"dribble, drool",B2,werkwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1349
 ssa,hiervandaan,from here,B1,klein woord,plaats & richting & geografie,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,,,,w1350
-ṣṣaa,"kalmeren, beschermen","calm down, protect",B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1351
+ṣṣaa,"kalmeren, beschermen","calm, shield",B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1351
 ssaaf,munt (geld),coin (money),A2,naamwoord,handel & geld,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,nneɛnaɛ,,,w1352
 ssaas,neerzetten,"put down, place",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1353
-ssaaweṯ,dorsen,threshing,B2,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1354
+ssaaweṯ,dorsen,thresh,B2,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1354
 ṣṣaḇun,zeep,soap,A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯiṣaḇunin,,w1355
 ṣṣaḥifa,"boek, register","book, register",B1,naamwoord,taal & school & communicatie,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,ṣṣaḥifaṯ,,w1356
 ssalam,"hallo, de vrede","hello, peace",A1,klein woord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::taal_school_communicatie,,,,w1357
@@ -1363,7 +1363,7 @@ s-salamu ɛlikum,hallo (vrede zij met jullie),hello (peace be upon you),A1,uitdr
 ssḇeḥ,ochtend,morning,A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w1361
 ṣṣbeṛ,geduld,patience,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1362
 ssḇeɛɛeḏ,"weghalen, verwijderen","remove, take away",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1363
-sscen,"tonen, laten zien","show, show",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,sseḍhaa,,,w1364
+sscen,"tonen, laten zien",show,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,sseḍhaa,,,w1364
 ṣṣḍeɛ,lawaai,noise,A2,naamwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w1365
 sseḇsi,hasjpijp,hashish pipe,B1,naamwoord,overig,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::overig,,ssḇasa,,w1366
 ssecc,"voeden, te eten geven",feed,B1,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1367
@@ -1373,7 +1373,7 @@ ssefhem,uitleggen,explain,A2,werkwoord,taal & school & communicatie,tarifit::cef
 ssefsi,"smelten, uitpakken","melt, unpack",B1,werkwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::natuur_weer,,,,w1371
 sseft,zaterdag,Saturday,A1,naamwoord,tijd,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w1372
 sseǧum,ladder,ladder,A2,naamwoord,gereedschap & materiaal,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,ssřařem,,w1373
-sseɣmi,verbouwen,renovate,B1,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1374
+sseɣmi,verbouwen (gewas),"grow, cultivate (crops)",B1,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1374
 sseɣři,slikken,swallow,A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1375
 ṣṣehḍ,hitte,heat,A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1376
 ṣṣeḥḥ,waarheid,truth,A2,naamwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w1377
@@ -1381,7 +1381,7 @@ sseɣři,slikken,swallow,A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordso
 sseḥma,opwarmen,"warm up, heat",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1379
 sseḥnunneḍ,inwikkelen,wrap up,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1380
 ssejjaaṯ,boom (collectief),tree (collective),A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1381
-ssekk,sturen,to steer,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1382
+ssekk,sturen,send,A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1382
 ssekkaa,"wakker maken, laten opstaan","wake up, raise",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1383
 ssekwila,school,school,A1,naamwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,madrase,ssekwilaṯ,,w1384
 ssemm,gif,poison,B1,naamwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,ssumum,,w1385
@@ -1400,7 +1400,7 @@ ssewjeḏ,voorbereiden,to prepare,A2,werkwoord,eten & drinken,tarifit::cefr::A2 
 ssexṣaa,"bederven, verpesten","spoil, ruin",B1,werkwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w1398
 ssexsi,"doven, uitdoen","put out, turn off",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1399
 sseyyed,"meneer, heilige","Mr, saint",A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,ssyaḏ,,w1400
-sseɛḏ,geluk,happiness,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1401
+sseɛḏ,geluk,luck,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1401
 ssfaaɣ,buigen,bend,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,aḏaṛ,,,w1402
 ssɣuyy,gillen,scream,B1,werkwoord,taal & school & communicatie,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1403
 ssɣuyy,schreeuwen,shout,A2,werkwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,jeɛjeɛ,,,w1404
@@ -1410,7 +1410,7 @@ ssiaḏ,wassen,wash,A1,werkwoord,huis & huishouden,tarifit::cefr::A1 tarifit::wo
 ssiaḍ,aankleden (iemand),dress (someone),B1,werkwoord,kleding & sieraad,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::kleding_sieraad,,,,w1408
 ssibba,"reden, oorzaak","reason, cause",A2,naamwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::overig,sabab,řesbab,,w1409
 ssiḏef,binnenlaten,let in,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1410
-ssifef,zeven,seven,B2,werkwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::gereedschap_materiaal,,,,w1411
+ssifef,"zeven (meel, met een zeef)",to sieve,B2,werkwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::gereedschap_materiaal,,,,w1411
 ssiggʷeḏ,bang maken,"scare, frighten",B1,werkwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1412
 ssiḥeř,moe maken,make you tired,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1413
 ssijj,gluren,"peek, spy",B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1414
@@ -1426,14 +1426,14 @@ ssu,uitspreiden,spread out,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::w
 ssuḍeṣ,laten slapen,put to sleep,B2,werkwoord,handelingen,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1424
 ssufeɣ,"naar buiten brengen, uitlaten","take outside, let out",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1425
 ssuq,markt,market,A1,naamwoord,handel & geld,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::handel_geld,,řeswaq,,w1426
-ssuṯaa,"eisen, vragen","demands, questions",B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1427
+ssuṯaa,"eisen, vragen","demand, ask",B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1427
 ssxarreq,liegen,lie,A2,werkwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1428
 ssyem,opvoeden,"raise, bring up",B1,werkwoord,familie & mensen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::familie_mensen,,,,w1429
 ssyiwen,"verzadigen, vol maken","satiate, fill up",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1430
 stilu,pen,pen,A1,naamwoord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::taal_school_communicatie,,stilawaṯ,,w1431
 s ṯnayn,beide,both,A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1432
 stumaɣu,maag,stomach,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w1433
-su,drinken,drinks,A1,werkwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w1434
+su,drinken,to drink,A1,werkwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::eten_drinken,,,,w1434
 suḇḥanḷḷah,verbazingwekkend! (uitroep),amazing! (exclamation),A2,uitdrukking,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::uitdrukking tarifit::thema::religie_leven-dood,,,,w1435
 ṣuḍ,blazen,blow,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1436
 suddem,zoenen,to kiss,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1437
@@ -1445,7 +1445,7 @@ susiṯ,worst,sausage,A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woo
 swa,kosten,cost,A2,werkwoord,handel & geld,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handel_geld,,,,w1443
 swaday,hieronder,below,A2,klein woord,plaats & richting & geografie,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,,,,w1444
 swadday,beneden,"below, down",A2,klein woord,plaats & richting & geografie,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,,,,w1445
-sxef,flauwvallen,fainting,B1,werkwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w1446
+sxef,flauwvallen,faint,B1,werkwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w1446
 syaḏ ṛeqcuɛ,(de spullen) afwassen,wash (the things).,A2,uitdrukking,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::uitdrukking tarifit::thema::huis_huishouden,,,,w1447
 ṯaaḇift,stiefdochter,stepdaughter,B1,naamwoord,familie & mensen,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,ṯaaḇiḇin,,w1448
 ṯaaffixt,blaar,blister,B1,naamwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,ṯiaffixin,,w1449
@@ -1484,7 +1484,7 @@ tadsa,grapje / lachen,"joking, laughing",A2,naamwoord,gevoel & denken,tarifit::c
 ṯaɣmaaṯ (n) uɣiř,elleboog,elbow,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ṯiɣemṛiwin n uɣiř,,w1482
 ṯaɣrast,bijenkorf,beehive,B2,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,ṯiɣrasin,,w1483
 ṯaɣrutt,schouder,shoulder,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w1484
-ṯaɣyuč,ezelin,donkey,B2,naamwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ṯiɣyař,,w1485
+ṯaɣyuč,ezelin,female donkey,B2,naamwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ṯiɣyař,,w1485
 ṯaḥarraft,waaier,fan,B1,naamwoord,huis & huishouden,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯiḥarrafin,,w1486
 ṯaḥebbuct,"korrel, puistje","grain, pimple",B1,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,ṯiḥebba,,w1487
 ṯaḥenjiaṯ,meisje,girl,B1,naamwoord,familie & mensen,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,ṯiḥenjirin,,w1488
@@ -1556,7 +1556,7 @@ tambaa,postzegel,postage stamp,A2,naamwoord,taal & school & communicatie,tarifit
 ṯarremmant (n) uḏaa,kuit,calf,B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ṯiremmanin n uḍaa,,w1554
 ṯaruṯ,long,lung,B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ṯurin,,w1555
 ṯasaaḏunt,vrouwelijk muildier,female mule,B2,naamwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ṯisaaḏunin,,w1556
-ṯasebbač,kraan,crane,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯisebbařin,,w1557
+ṯasebbač,kraan,"tap, faucet",A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯisebbařin,,w1557
 ṯaseḇnect,traditionele hoofddoek,traditional headscarf,B2,naamwoord,kleding & sieraad,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,ṯiseḇniyyin,,w1558
 ṯaseḥḥart,heks,witch,B1,naamwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,ṯiseḥḥarin,,w1559
 ṯasejjaaṯ,boom (één),tree (one),A2,naamwoord,natuur & weer,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,ṯisejjuṛa,,w1560
@@ -1574,7 +1574,7 @@ tambaa,postzegel,postage stamp,A2,naamwoord,taal & school & communicatie,tarifit
 ṯawtent,vrouwelijk,female,A2,naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eigenschappen_kleuren,,,,w1572
 ṯawwart,ingang,entrance,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯiwwuṛa,,w1573
 ṯawwuaṯ,deur,door,A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯiwwuṛa,,w1574
-ṯaxceft,val,fall,B1,naamwoord,gereedschap & materiaal,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,,,w1575
+ṯaxceft,val (om iets te vangen),trap,B1,naamwoord,gereedschap & materiaal,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,,,w1575
 ṯaxeddant n spitaa,verpleegster,nurse,A2,naamwoord,gezondheid,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,ṯixeddamin n ṣpiṭaa,,w1576
 ṯaxeḏmecṯ,slagersmes,butcher knife,B2,naamwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,ṯixeḏmiyyin,,w1577
 ṯaxeṣṣaaṯ,nederlaag,defeat,B1,naamwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w1578
@@ -1611,7 +1611,7 @@ tambaa,postzegel,postage stamp,A2,naamwoord,taal & school & communicatie,tarifit
 ṯaɛzaact,jonge vrouw,young woman,A2,naamwoord,familie & mensen,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,ṯiɛezriyin,,w1609
 ṯḇacuaṯ,vijg (één),fig (one),B1,naamwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯiḇacuarin,,w1610
 ṯḇaɣřa,kraai,crow,B2,naamwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ṯiḇaɣřiwin,,w1611
-tḇan,lijken,corpses,A2,werkwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::overig,,,,w1612
+tḇan,lijken,seem,A2,werkwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::overig,,,,w1612
 ṯḇanant,banaan (één),banana (one),A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯiḇananin,,w1613
 ṯḇaṭaṭṭ,aardappel (één),potato (one),A2,naamwoord,eten & drinken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯiḇaṭaṭin,,w1614
 tḇeɛ,volgen,follow,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1615
@@ -1633,7 +1633,7 @@ tesɛin,negentig,ninety,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tar
 ṯfuaḵeṯ,gevorkte tak,forked branch,B2,naamwoord,natuur & weer,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1631
 ṯfuct,zon,sun,A1,naamwoord,natuur & weer,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1632
 ṯfust,"handje, ronde (dans)","little hand, round (dance)",B2,naamwoord,lichaam,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ṯifassin,,w1633
-ṯɣaaḏent,schorpioen,scorpio,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ṯiɣaaḏmiwin,,w1634
+ṯɣaaḏent,schorpioen,scorpion,B1,naamwoord,dieren,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ṯiɣaaḏmiwin,,w1634
 ṯɣaast,offer,sacrifice,B1,naamwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,,,w1635
 ṯɣaṭṭ,geit,goat,A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,aɛeṯrus,ṯiɣaṭṭin,,w1636
 tɣiř,"denken, menen (onveranderlijk, + meewerkend vnw.)","think, believe (invariable, + indirect pron.)",A2,klein woord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::gevoel_denken,,,,w1637
@@ -1687,13 +1687,13 @@ tiři,waarschijnlijk,probably,B1,klein woord,functiewoorden,tarifit::cefr::B1 ta
 ṯiyuqit,parel,pearl,B1,naamwoord,kleding & sieraad,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,ṯyaqut,ṯiyaquṯin,,w1685
 ṯiyyaaṯ,boomstronk,tree stump,B2,naamwoord,natuur & weer,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1686
 ṯizḏent,palmboom,palm tree,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,ṯizḏenin,,w1687
-ṯizi,doorgang; eigenbelang,passage; self-interest,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1688
+ṯizi,"doorgang, dal; eigenbelang","passage, valley; self-interest",B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1688
 ṯiziṯ,knut of mug,midge or mosquito,B2,naamwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,,,w1689
 ṯizzeč,nier,kidney,B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,,,w1690
 ṯjaǧiṯ,eed,oath,B2,naamwoord,samenleving & volken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w1691
 ṯkaceḍt,kleine glas,small glass,B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯikasiyin,,w1692
 ṯkasect,glaasje,small glass,B1,naamwoord,eten & drinken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯikasiyin,,w1693
-ṯkuppat,kop,head,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯikuppaṯin,,w1694
+ṯkuppat,kop (om uit te drinken),cup,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯikuppaṯin,,w1694
 ṯlajuaṯ,baksteen (één),brick (one),B2,naamwoord,gereedschap & materiaal,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::gereedschap_materiaal,,ṯilajuaṛin,,w1695
 ṯmaamiṭat,kleine kookpan,small saucepan,B2,naamwoord,eten & drinken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯimaamiṭaṯin,,w1696
 ṯmaaṯ,baard,beard,A2,naamwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ṯimira,,w1697
@@ -1723,7 +1723,7 @@ tiři,waarschijnlijk,probably,B1,klein woord,functiewoorden,tarifit::cefr::B1 ta
 trisinti,elektriciteit,electricity,A2,naamwoord,huis & huishouden,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,,,w1721
 ṯrist,schapenvacht,sheepskin,B2,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1722
 ṯřixt,klei,clay,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,,,w1723
-ṯsa,lever,liver,B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ṯisawin,,w1724
+ṯsa,lever,liver,B1,naamwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,,ṯisawin ~ ṯisattin,,w1724
 ṯṣaḇunt,stuk zeep,bar of soap,B1,naamwoord,huis & huishouden,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯiṣaḇunin,,w1725
 ṯsappa,spade,spade,B1,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1726
 ṯṣawaṛ,foto,photo,A1,naamwoord,muziek & kunst,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::muziek_kunst,,,,w1727
@@ -1731,10 +1731,10 @@ trisinti,elektriciteit,electricity,A2,naamwoord,huis & huishouden,tarifit::cefr:
 tseɛṭac,negentien,nineteen,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,tseɛṭacaa,,,w1729
 ṯsiřit,schoen,shoe,A1,naamwoord,kleding & sieraad,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::kleding_sieraad,,ṯisiřa,,w1730
 ṯṣuneṭṭ,inwikkeldoek (baby),swaddling cloth (baby),A2,naamwoord,familie & mensen,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,ṯiṣunaḍ,,w1731
-ṯsunta,kussen,kissing,A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯisuntawin,,w1732
+ṯsunta,kussen (om op te slapen),"pillow, cushion",A1,naamwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::huis_huishouden,,ṯisuntawin,,w1732
 ttaa,"vragen om, smeken","ask for, beg",B1,werkwoord,taal & school & communicatie,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1733
 ṭṭaaf i,naast,next to,A1,klein woord,plaats & richting & geografie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::plaats_richting_geografie,zzaṯ,,,w1734
-ttaas,schuldig zijn,be guilty,B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1735
+ttaas,schuldig zijn,"owe, be guilty",B1,werkwoord,samenleving & volken,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1735
 ttaḇa,tabak,tobacco,B1,naamwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,,,w1736
 ttaḇec,blauwe plek,bruise,B1,naamwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,,,w1737
 ttaḇeɛ,litteken,scar,B1,naamwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gezondheid,,ttwaḇeɛ,,w1738
@@ -1745,10 +1745,10 @@ ttariqa,manier,way,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::na
 ṯṯayriba,ervaring,experience,A2,naamwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1743
 tteḇheṯ,verrast of verbaasd,surprised or amazed,B1,bijv. naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::gevoel_denken,,,,w1744
 tteḇřa,verslaafd zijn,be addicted,B1,werkwoord,gezondheid,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w1745
-tteḇsi,bord,board,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ttḇasa,,w1746
+tteḇsi,bord,plate,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ttḇasa,,w1746
 ṭṭef,"pakken, vangen, krijgen","grab, catch, get",A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1747
 tteffaḥ,appel (soort),apple (kind),A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,ṯiteffaḥin,,w1748
-tteḥqiq,controle,control,A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w1749
+tteḥqiq,controle,"check, checking",A2,naamwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w1749
 ṭṭeṣ,slapen,to sleep,A1,werkwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1750
 ttfuḥ,"ruiken, geurig","to smell, fragrant",A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1751
 ṭṭif-ḷḷah,gastvrijheid (als gast van God),hospitality (as a guest of God),B2,naamwoord,samenleving & volken,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::samenleving_volken,,,,w1752
@@ -1788,10 +1788,10 @@ twaẓẓu,geplant worden,be planted,B2,werkwoord,landbouw & veeteelt & visserij
 ṯyaẓiṭṭ,kip,chicken,A1,naamwoord,dieren,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,ṯiyaẓiḍin,,w1786
 ṯzayaaṯ,wijnstok,vine,B2,naamwoord,landbouw & veeteelt & visserij,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::landbouw_veeteelt_visserij,,ṯizayarin,,w1787
 ṯzayyiṯ,gebed,prayer,B1,naamwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,ṣṣala,ṣṣalawaṯ,,w1788
-ṯzuwɣeḏ,blozen,blushing,B1,naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1789
+ṯzuwɣeḏ,blozen,blush,B1,naamwoord,gevoel & denken,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::gevoel_denken,,,,w1789
 tɛellem,leren,learn,A2,werkwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,,,,w1790
 uaɣ,goud,gold,A2,naamwoord,overig,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w1791
-uaja,dromen,dreams,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1792
+uaja,dromen,to dream,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1792
 uaṯu,vijgenboom,fig tree,B1,naamwoord,natuur & weer,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::natuur_weer,,uaṯan,,w1793
 uca,"toen, dan","then, when",A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1794
 ucca,windhond,greyhound,B2,naamwoord,dieren,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,uccayen,,w1795
@@ -1801,7 +1801,7 @@ učma ṯamezzyant,jongere zus,younger sister,B1,naamwoord,familie & mensen,tari
 učma,zus,sister,A1,naamwoord,familie & mensen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,wečma,issma,,w1799
 uḏay,Jood,Jew,A2,naamwoord,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,uḏayen,,w1800
 uḍḍaabbi,waarschijnlijk,probably,B1,klein woord,functiewoorden,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1801
-uḏem,gezicht,sight,A1,naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,aɣembub,uḏmawen,,w1802
+uḏem,gezicht,face,A1,naamwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::lichaam,aɣembub,uḏmawen,,w1802
 udum,druppelen,drip,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1803
 uff,nat,wet,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w1804
 ulaḇudd,zeker,sure,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,mya ḏi mya,,,w1805
@@ -1883,7 +1883,7 @@ xřeq,geboren worden,be born,A2,werkwoord,familie & mensen,tarifit::cefr::A2 tar
 xṛingo,pannenkoek,pancake,A1,naamwoord,eten & drinken,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::eten_drinken,,xṛinguṯ,,w1881
 xs,"willen, houden van","to want, to love",A1,werkwoord,gevoel & denken,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1882
 xṣaa,"verliezen, beschadigen","lose, damage",A2,werkwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::eigenschappen_kleuren,wedda,,,w1883
-xseṛ,falen,failure,B1,werkwoord,overig,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::overig,,,,w1884
+xseṛ,falen,fail,B1,werkwoord,overig,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::overig,,,,w1884
 xwa,leeg,empty,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w1885
 x,op,on,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,xef / xaf-,,,w1886
 xyaa,"aha, goed","aha, good",A2,klein woord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::taal_school_communicatie,,,,w1887
@@ -1899,14 +1899,14 @@ yeǧi,dochter,daughter,A1,naamwoord,familie & mensen,tarifit::cefr::A1 tarifit::
 yemkin,misschien,maybe,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1897
 yemma,mijn moeder,my mother,A1,naamwoord,familie & mensen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,ṯiyemmaṯin,,w1898
 yis,"paard, hengst","horse, stallion",A1,naamwoord,dieren,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::dieren,akiḏaa,iysan,,w1899
-ymaa,jagen,hunting,A2,werkwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::dieren,,,,w1900
+ymaa,jagen,to hunt,A2,werkwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::dieren,,,,w1900
 yum,dag (bij tellen),day (when counting),B1,naamwoord,tijd,tarifit::cefr::B1 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,iyyam,,w1901
 yumayen,twee dagen,two days,B1,klein woord,tijd,tarifit::cefr::B1 tarifit::woordsoort::klein_woord tarifit::thema::tijd,,,,w1902
 yutuḇ,YouTube,YouTube,A1,naamwoord,overig,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::overig,,,,w1903
 ẓaa,"zien, bekijken","see, look at",A1,werkwoord,lichaam,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,wařa,,,w1904
-zaaḏ,scheten laten,farting,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1905
+zaaḏ,scheten laten,to fart,B1,werkwoord,lichaam,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1905
 zḏeɣ,wonen,living,A1,werkwoord,huis & huishouden,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::huis_huishouden,ddaa,,,w1906
-zḏem,hakken,heels,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1907
+zḏem,hakken (hout),chop (wood),B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1907
 zeggʷami,"sinds, vanaf dat",since,B2,klein woord,tijd,tarifit::cefr::B2 tarifit::woordsoort::klein_woord tarifit::thema::tijd,zegga,,,w1908
 zeḥḥef,mank lopen,walk with a limp,B2,werkwoord,gezondheid,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::gezondheid,,,,w1909
 ẓemm,"uitknijpen, persen","squeeze, press",B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1910
@@ -1918,14 +1918,14 @@ zid,ga door!,go on!,A2,klein woord,taal & school & communicatie,tarifit::cefr::A
 ziru,nul,zero,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,,,,w1916
 zi,"van, uit, vanaf",from,A1,klein woord,functiewoorden,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,zzi / zeg / zegg / zeggʷ / zzay-,,,w1917
 zři,iets draaien,turn something,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1918
-zu,blaffen,bark,A2,werkwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::dieren,,,,w1919
-zum,vasten,fasting,B1,werkwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1920
+zu,blaffen,to bark,A2,werkwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::dieren,,,,w1919
+zum,vasten,to fast,B1,werkwoord,religie & leven-dood,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1920
 ẓwa,oversteken,cross over,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1921
 ɛaaḍ,uitnodigen,to invite,A2,werkwoord,samenleving & volken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::samenleving_volken,,,,w1922
 ɛaan,duwen,push,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1923
 ɛaḏ,"nog, nog niet","still, not yet",A2,klein woord,functiewoorden,tarifit::cefr::A2 tarifit::woordsoort::klein_woord tarifit::thema::functiewoorden,,,,w1924
 ɛadi,gewoon,just,A1,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A1 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w1925
-zzadj,bidden,to pray,A2,werkwoord,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1926
+ẓẓaǧ,bidden,to pray,A2,werkwoord,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1926
 ɛafak,alstublieft,please,A1,klein woord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::taal_school_communicatie,,,,w1927
 ɛafak,bedankt,thank you,A1,klein woord,taal & school & communicatie,tarifit::cefr::A1 tarifit::woordsoort::klein_woord tarifit::thema::taal_school_communicatie,cukran,,,w1928
 ɛaheḏ,beloven,promise,A2,werkwoord,taal & school & communicatie,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::taal_school_communicatie,qaweṛ,,,w1929
@@ -1941,7 +1941,7 @@ zzaṯ,voor (plaats),in front of (place),A2,klein woord,plaats & richting & geog
 ɛḇaa,"meten, voor de gek houden","to measure, to fool",A2,werkwoord,getallen & hoeveelheid,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::getallen_hoeveelheid,,,,w1939
 ɛbed,aanbidden,worship,B2,werkwoord,religie & leven-dood,tarifit::cefr::B2 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1940
 ɛḏeř,"maken, repareren","make, repair",A1,werkwoord,handelingen,tarifit::cefr::A1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1941
-ɛḏes,niezen,sneezing,A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1942
+ɛḏes,niezen,sneeze,A2,werkwoord,lichaam,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::lichaam,,,,w1942
 ɛḏu,voorbijgaan,pass by,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1943
 ɛebbez,persen,press,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1944
 ɛecṛa,tien,ten,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,ɛcaa,,,w1945
@@ -1965,7 +1965,7 @@ zzeřz,schudden,shake,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woords
 ɛfes,trappen op,step on,B1,werkwoord,handelingen,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1963
 ɛfu,vergeven,forgive,A2,werkwoord,religie & leven-dood,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::religie_leven-dood,,,,w1964
 ɛgez,lui,lazy,A2,bijv. naamwoord,eigenschappen & kleuren,tarifit::cefr::A2 tarifit::woordsoort::bijv_naamwoord tarifit::thema::eigenschappen_kleuren,,,,w1965
-zzi,melken,milking,B1,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1966
+zzi,melken,to milk,B1,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::B1 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1966
 ɛic,leven,to live,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1967
 ɛicrin,twintig,twenty,A1,telwoord,getallen & hoeveelheid,tarifit::cefr::A1 tarifit::woordsoort::telwoord tarifit::thema::getallen_hoeveelheid,,,,w1968
 ɛifrit,"demon, het spook","demon, the ghost",B2,naamwoord,religie & leven-dood,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::religie_leven-dood,,ɛafarit,,w1969
@@ -1979,39 +1979,40 @@ zzina,overspel,adultery,B2,naamwoord,religie & leven-dood,tarifit::cefr::B2 tari
 zzman,"vroeger, verleden","formerly, the past",B2,naamwoord,tijd,tarifit::cefr::B2 tarifit::woordsoort::naamwoord tarifit::thema::tijd,,,,w1977
 ɛqeḇ,terugkeren,return,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1978
 ɛqeř,"zich herinneren, herkennen","remember, recognize",A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1979
-ẓẓu,planten,plants,A2,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1980
+ẓẓu,planten,to plant,A2,werkwoord,landbouw & veeteelt & visserij,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::landbouw_veeteelt_visserij,,,,w1980
 zzyenfa,rusten,rest,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1981
 zɛef,bijten,bite,A2,werkwoord,handelingen,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::handelingen,,,,w1982
 zɛem,durven,to dare,A2,werkwoord,gevoel & denken,tarifit::cefr::A2 tarifit::woordsoort::werkwoord tarifit::thema::gevoel_denken,,,,w1983
 ɛzizi,oom (vaderskant),uncle (paternal),A1,naamwoord,familie & mensen,tarifit::cefr::A1 tarifit::woordsoort::naamwoord tarifit::thema::familie_mensen,,ɛmumi ~ ɛwazizi,,w1984
-ajemmad-in,Overkant,Other side,B1,znw_m_ev,plaats & richting & geografie,alleen_oude_site tarifit::cefr::B1,,,,
-ayemmaḏ,tegenoverliggende kant,opposite side,B2,znw_m_ev,plaats & richting & geografie,alleen_oude_site tarifit::cefr::B2,,,,
-aǧenna,"hemel, lucht",the air,A2,znw_m_ev,natuur & weer,alleen_oude_site tarifit::cefr::A2,,,,
-aḏarraf (n ihaakusen),de schoenmaker,the shoemaker,B1,znw_m_ev,werk & beroep & ambacht,alleen_oude_site tarifit::cefr::B1,,,,
-aḥendǦia / aniyḇu,jongen,boy,A1,ww,familie & mensen,alleen_oude_site tarifit::cefr::A1,,,,
-deffaṛ / awaṛn (i),achter,behind,A1,znw_m_ev,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A1,,,,
-exs,houden van,love,A1,ww,gevoel & denken,alleen_oude_site tarifit::cefr::A1,,,,
-familya,familie,family,A1,ww,familie & mensen,alleen_oude_site tarifit::cefr::A1,,,,
-ggwej,ver,far,A1,ww,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A1,,,,
-ggweḏ,Bang (ww),Afraid (ww),A1,ww,gevoel & denken,alleen_oude_site tarifit::cefr::A1,,,,
-iggʷey,ver zijn,be far,A2,ww,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A2,,,,
-iri (n) umaayuř,de kraag,the collar,B1,znw_m_mv,kleding & sieraad,alleen_oude_site tarifit::cefr::B1,,,,
-iɣza,rivier,river,A1,znw_m_mv,natuur & weer,alleen_oude_site tarifit::cefr::A1,,,,
-jjeddi,"Opa, Grootvader","Grandpa, Grandfather",A1,ww,familie & mensen,alleen_oude_site tarifit::cefr::A1,,,,
-leccin,Appelsien,Orange,A2,ww,eten & drinken,alleen_oude_site tarifit::cefr::A2,,,,
-llecccin,sinaasappel (coll.),orange (coll.),A1,ww,eten & drinken,alleen_oude_site tarifit::cefr::A1,,,,
-lmexzen,de overheid,the government,A2,znw_m_ev,samenleving & volken,alleen_oude_site tarifit::cefr::A2,,,,
-myaa,"oogsten, maaien","harvest, mow",B1,ww,landbouw & veeteelt & visserij,alleen_oude_site tarifit::cefr::B1,,,,
-sewyeḏ,Bereiden,Prepare,A2,ww,eten & drinken,alleen_oude_site tarifit::cefr::A2,,,,
-ssewyeḏ,voorbereiden,to prepare,A2,ww,handelingen,alleen_oude_site tarifit::cefr::A2,,,,
-ssmun,samenvoegen,to combine,B1,ww,handelingen,alleen_oude_site tarifit::cefr::B1,,,,
-ssusef,spugen,spit,B1,ww,lichaam,alleen_oude_site tarifit::cefr::B1,,,,
-ttaaf (i) / zzaṭ,naast,next to,A1,ww,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A1,,,,
-yārḏen,tarwe,wheat,A2,znw_m_mv,landbouw & veeteelt & visserij,alleen_oude_site tarifit::cefr::A2,,,,
-ṛxeḏini,"dan, toen, vervolgens","then, then, then",A1,ww,functiewoorden,alleen_oude_site tarifit::cefr::A1,,,,
-ṯarremmant (n) uḏaa,de kuit,the calf,B1,znw_v_ev,lichaam,alleen_oude_site tarifit::cefr::B1,,,,
-ṯaɣmaaṯ (n) uɣiř,de elleboog,the elbow,A2,znw_v_ev,lichaam,alleen_oude_site tarifit::cefr::A2,,,,
-ṯaḥrusṯ (n) umeǧǧun,de oorlel,the earlobe,B2,znw_v_ev,lichaam,alleen_oude_site tarifit::cefr::B2,,,,
-ṯisi (n) ufus,de handpalm,the palm,B1,znw_v_mv,lichaam,alleen_oude_site tarifit::cefr::B1,,,,
-ṯřaṯa (n) imuan,driemaal,three times,A2,ww,getallen & hoeveelheid,alleen_oude_site tarifit::cefr::A2,,,,
-ẓer,Liggen,Lie,A1,ww,handelingen,alleen_oude_site tarifit::cefr::A1,,,,
+aḏḇia,duif,"pigeon, dove",A2,naamwoord,dieren,tarifit::cefr::A2 tarifit::woordsoort::naamwoord tarifit::thema::dieren,,,,w1985
+ajemmad-in,Overkant,Other side,B1,naamwoord,plaats & richting & geografie,alleen_oude_site tarifit::cefr::B1,,,,
+ayemmaḏ,tegenoverliggende kant,opposite side,B2,naamwoord,plaats & richting & geografie,alleen_oude_site tarifit::cefr::B2,,,,
+aǧenna,"hemel, lucht",sky,A2,naamwoord,natuur & weer,alleen_oude_site tarifit::cefr::A2,,,,
+aḏarraf (n ihaakusen),de schoenmaker,the shoemaker,B1,naamwoord,werk & beroep & ambacht,alleen_oude_site tarifit::cefr::B1,,,,
+aḥendǦia / aniyḇu,jongen,boy,A1,naamwoord,familie & mensen,alleen_oude_site tarifit::cefr::A1,,,,
+deffaṛ / awaṛn (i),achter,behind,A1,klein woord,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A1,,,,
+exs,houden van,love,A1,werkwoord,gevoel & denken,alleen_oude_site tarifit::cefr::A1,,,,
+familya,familie,family,A1,naamwoord,familie & mensen,alleen_oude_site tarifit::cefr::A1,,,,
+ggwej,ver,far,A1,werkwoord,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A1,,,,
+ggweḏ,Bang (ww),be afraid,A1,werkwoord,gevoel & denken,alleen_oude_site tarifit::cefr::A1,,,,
+iggʷey,ver zijn,be far,A2,werkwoord,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A2,,,,
+iri (n) umaayuř,de kraag,the collar,B1,naamwoord,kleding & sieraad,alleen_oude_site tarifit::cefr::B1,,,,
+iɣza,rivier,river,A1,naamwoord,natuur & weer,alleen_oude_site tarifit::cefr::A1,,,,
+jjeddi,"Opa, Grootvader","Grandpa, Grandfather",A1,naamwoord,familie & mensen,alleen_oude_site tarifit::cefr::A1,,,,
+leccin,Appelsien,Orange,A2,naamwoord,eten & drinken,alleen_oude_site tarifit::cefr::A2,,,,
+llecccin,sinaasappel (coll.),orange (coll.),A1,naamwoord,eten & drinken,alleen_oude_site tarifit::cefr::A1,,,,
+lmexzen,de overheid,the government,A2,naamwoord,samenleving & volken,alleen_oude_site tarifit::cefr::A2,,,,
+myaa,"oogsten, maaien","harvest, mow",B1,werkwoord,landbouw & veeteelt & visserij,alleen_oude_site tarifit::cefr::B1,,,,
+sewyeḏ,Bereiden,Prepare,A2,werkwoord,eten & drinken,alleen_oude_site tarifit::cefr::A2,,,,
+ssewyeḏ,voorbereiden,to prepare,A2,werkwoord,handelingen,alleen_oude_site tarifit::cefr::A2,,,,
+ssmun,samenvoegen,to combine,B1,werkwoord,handelingen,alleen_oude_site tarifit::cefr::B1,,,,
+ssusef,spugen,spit,B1,werkwoord,lichaam,alleen_oude_site tarifit::cefr::B1,,,,
+ttaaf (i) / zzaṭ,naast,next to,A1,klein woord,plaats & richting & geografie,alleen_oude_site tarifit::cefr::A1,,,,
+yārḏen,tarwe,wheat,A2,naamwoord,landbouw & veeteelt & visserij,alleen_oude_site tarifit::cefr::A2,,,,
+ṛxeḏini,"dan, toen, vervolgens","then, after that",A1,klein woord,functiewoorden,alleen_oude_site tarifit::cefr::A1,,,,
+ṯarremmant (n) uḏaa,de kuit,the calf,B1,naamwoord,lichaam,alleen_oude_site tarifit::cefr::B1,,,,
+ṯaɣmaaṯ (n) uɣiř,de elleboog,the elbow,A2,naamwoord,lichaam,alleen_oude_site tarifit::cefr::A2,,,,
+ṯaḥrusṯ (n) umeǧǧun,de oorlel,the earlobe,B2,naamwoord,lichaam,alleen_oude_site tarifit::cefr::B2,,,,
+ṯisi (n) ufus,de handpalm,the palm,B1,naamwoord,lichaam,alleen_oude_site tarifit::cefr::B1,,,,
+ṯřaṯa (n) imuan,driemaal,three times,A2,klein woord,getallen & hoeveelheid,alleen_oude_site tarifit::cefr::A2,,,,
+ẓer,Liggen,Lie,A1,werkwoord,handelingen,alleen_oude_site tarifit::cefr::A1,,,,

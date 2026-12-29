@@ -141,3 +141,9 @@ learntarifit-schrijfwijze in `woordenlijst.csv` (ontbrekende diakrieten: `r`→`
 ## Gemaakte zinnen verwijderd
 - Alle 3102 gemaakte zinnen weg van de site en uit de lessen; kopie in `_project/archief/zinnen-gemaakt.csv`.
 - `maak_zinnen.py` naar het archief; woordcontrole leest nu ook de vormtabellen in `bron/nieuw/`.
+
+## Woordenlijst nagelezen tegen het boek
+- Alle pagina's 190-218 opnieuw gelezen en twijfels nagekeken in de rest van het boek en in de open lijst van Kossmann (WOLD, CC BY 4.0, https://wold.clld.org/vocabulary/6).
+- Verkeerde Engelse vertalingen verbeterd; dubbelzinnige Nederlandse betekenissen verduidelijkt.
+- "duif" is "druif" geworden (`w0083`); duif zelf toegevoegd (`w1985`, bron WOLD).
+- Vervoeging van "laten huilen", meervouden, ff-teken en woordsoorten van de oude site hersteld.

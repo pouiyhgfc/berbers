@@ -3,7 +3,7 @@
 
 # Tarifit Woordenlijst
 > **REGEL:** Gebruik ALLEEN woorden die letterlijk in deze lijst staan.
-> Totaal: 2016 woorden.
+> Totaal: 2017 woorden.
 
 **Afkortingen woordsoort:** naamwoord · werkwoord · bijv. naamwoord · klein woord · telwoord · uitdrukking (en oude codes bij `alleen_oude_site`-rijen: ww, znw_m_ev, enz.)
 
@@ -19,7 +19,7 @@
 | aaɣ | verlichten, branden (licht) | light up, burn (light) | werkwoord | — |
 | aawaḥ | kom! (alleen gebiedend) | come! (imperative only) | klein woord | — |
 | aaxeṣ | goedkoop zijn | be cheap | werkwoord | — |
-| aayaz | man, echtgenoot | husband, husband | naamwoord | mv: iayazen |
+| aayaz | man, echtgenoot | man, husband | naamwoord | mv: iayazen |
 | aayyeq | ontbijt | breakfast | naamwoord | ook: ṛefḏuṛ |
 | aaẓem | openen | open | werkwoord | — |
 | aazu | zoeken | to search | werkwoord | ook: uuzu |
@@ -46,20 +46,20 @@
 | aḥenjia | jongen | boy | naamwoord | ook: aniyḇu · mv: iḥenjian |
 | aḥuři | schaap | sheep | naamwoord | mv: iḥuřiyen |
 | ajḍiḍ | vogel | bird | naamwoord | mv: ijḍaḍ |
-| ajenna | hemel, lucht | the air | naamwoord | mv: ijenwan |
+| ajenna | hemel, lucht | sky | naamwoord | mv: ijenwan |
 | ajjaṛ | buurman | neighbour | naamwoord | mv: ijjaṛen |
 | ak | met (samen) | with (together) | klein woord | ook: akeḏ / keḏ |
 | akebbuḏ | jas | jacket | naamwoord | ook: palto · mv: ikebbuḏen |
 | Aliman | Duitsland, Duitser | Germany, German | naamwoord | — |
 | am | als, zoals | like, as | klein woord | — |
 | aman | water (mv.) | water (pl.) | naamwoord | — |
-| amcan | plaats, plek | place, place | naamwoord | mv: imucan |
+| amcan | plaats, plek | place, spot | naamwoord | mv: imucan |
 | amecři | lunch | lunch | naamwoord | mv: imecřiwen |
 | ameddukeř | vriend | friend | naamwoord | mv: imeddukař |
 | ameḥḍaa | leerling, student | pupil, student | naamwoord | mv: imeḥḍaan |
 | amenni | zo, op die manier | so, in that way | klein woord | — |
 | ameqqṛan | groot | big | bijv. naamwoord | vr: ṯameqqṛant |
-| amezḏag | schoon | beautiful | bijv. naamwoord | vr: ṯamezḏagt |
+| amezḏag | schoon | clean | bijv. naamwoord | vr: ṯamezḏagt |
 | amezwaru | eerste | first | bijv. naamwoord | vr: ṯamezwarut |
 | ameɛnan | klein | small | bijv. naamwoord | ook: amezyan · vr: ṯameɛnant |
 | amezzuɣ | oor | ear | naamwoord | mv: imezzuɣen |
@@ -74,13 +74,13 @@
 | aqninni | konijn | rabbit | naamwoord | mv: iqninniyen |
 | aquḏḏaḏ | kort | short | bijv. naamwoord | vr: ṯaquḏḏatt |
 | aqzin | hond | dog | naamwoord | mv: iqzinen |
-| ařef | duizend | thousand | telwoord | — |
+| ařef | duizend | thousand | telwoord | mv: řuřuf |
 | ari | schrijven | to write | werkwoord | — |
 | aṛigalo | cadeau | gift | naamwoord | mv: arriɣaluṯ |
 | ařmi | totdat | until | klein woord | — |
 | arr | teruggeven, antwoorden, planten | return, answer, plant | werkwoord | — |
 | arraḏyu | radio | radio | naamwoord | mv: arraḏyawaṯ |
-| arrḇiɛ | lente | grass | naamwoord | — |
+| arrḇiɛ | lente | spring (season) | naamwoord | — |
 | arristuran | restaurant | restaurant | naamwoord | mv: arristuraniṯ |
 | aṛṛuḍ | kleren | clothes | naamwoord | — |
 | arruz | rijst | rice | naamwoord | — |
@@ -106,7 +106,7 @@
 | aziza | groen, blauw | green, blue | bijv. naamwoord | vr: ṯazizawt |
 | aẓṛu | steen | stone | naamwoord | mv: iẓṛa |
 | azul | hoi | hi | klein woord | — |
-| azyen | helft, half | half | klein woord | — |
+| azyen | helft, half | half | klein woord | mv: izeynan |
 | aɛecci | namiddag | afternoon | naamwoord | — |
 | aɛeddis | buik | belly | naamwoord | mv: iɛeddisen |
 | aɛeffan | lelijk, slecht | ugly, bad | bijv. naamwoord | vr: ṯaɛeffant |
@@ -157,7 +157,7 @@
 | cchaṛ n xemsa | mei | May | naamwoord | — |
 | cchaṛ n ɛecra | oktober | October | naamwoord | — |
 | ccuklaṯ | chocola | chocolate | naamwoord | — |
-| cḍeḥ | dansen | dancing | werkwoord | — |
+| cḍeḥ | dansen | dance | werkwoord | — |
 | cek | jij (m) | you (m, sg) | klein woord | ook: cekk |
 | cem | jij (v) | you (f, sg) | klein woord | ook: cemm |
 | cewwaa | mooi | nice | bijv. naamwoord | ook: cen / ṣbaḥ |
@@ -207,10 +207,10 @@
 | gg | doen, maken, lijken op | do, make, resemble | werkwoord | — |
 | ggʷeḏ | bang zijn, vrezen | be afraid, fear | werkwoord | — |
 | ggua | bijna | almost | klein woord | ook: ɛṛahaṛ |
-| ggw | bakken | baking | werkwoord | — |
+| ggw | bakken | bake, knead | werkwoord | — |
 | ggw jenna | omhoog | upwards | klein woord | — |
 | ǧiřeṯ | nacht | night | naamwoord | mv: ǧyaři |
-| ɣaa | lezen, studeren | read, study | werkwoord | — |
+| ɣaa | lezen, studeren, leren | read, study, learn | werkwoord | — |
 | ɣaa | naar, bij | to, at | klein woord | ook: i |
 | ɣayṯa | koek | cake | naamwoord | mv: ɣayṯaṯ |
 | ɣennej | zingen | to sing | werkwoord | — |
@@ -225,8 +225,8 @@
 | ḥseḇ | tellen | to count | werkwoord | — |
 | ḥsen | beter | better | bijv. naamwoord | — |
 | Hulanḍa | Nederland | The Netherlands | naamwoord | — |
-| hwen | makkelijk | comfortable | bijv. naamwoord | — |
-| iceṯṯar | laat | leave | naamwoord | — |
+| hwen | makkelijk | easy | bijv. naamwoord | — |
+| iceṯṯar | laat | late | naamwoord | — |
 | ict | één (v) | one (f) | telwoord | ook: icten |
 | iḏammen | bloed (mv.) | blood (pl.) | naamwoord | — |
 | iḍennaḍ | gisteren | yesterday | klein woord | — |
@@ -243,11 +243,11 @@
 | iraa | spelen | to play | werkwoord | — |
 | iřef | wild zwijn | wild boar | naamwoord | mv: iřfan |
 | isḏeḥḥac | grappig | funny | bijv. naamwoord | — |
-| isem | naam | name | naamwoord | mv: ismawen |
+| isem | naam, naamgevingsfeest | name, naming feast | naamwoord | mv: ismawen |
 | iṯri | ster | star | naamwoord | mv: iṯran |
 | iwa | nou, goed | well, okay | klein woord | — |
 | iweṯ unẓaṛ | regenen | rain | uitdrukking | — |
-| ixḍaa | kiezen | to elect | werkwoord | — |
+| ixḍaa | kiezen | choose | werkwoord | — |
 | ixef | zelf | self | klein woord | — |
 | ixṣa | kapot | broken | naamwoord | ook: yaṛez |
 | jaa- | tussen | between | klein woord | ook: jar- |
@@ -259,7 +259,7 @@
 | jjuanal | krant | newspaper | naamwoord | mv: jjuanalaṯ |
 | kamira | camera | camera | naamwoord | mv: kamiraṯ |
 | kennint | jullie (v) | you (f, pl) | klein woord | — |
-| kenniw | jullie (m) | you (m, pl) | klein woord | ook: kennint |
+| kenniw | jullie (m) | you (m, pl) | klein woord | — |
 | kisu | kaas | cheese | naamwoord | ook: farmaj |
 | kkaa | opstaan | to get up | werkwoord | — |
 | ḵsi | optillen, pakken | lift, pick up | werkwoord | ook: csi / ysi |
@@ -292,7 +292,7 @@
 | llimun | citroen | lemon | naamwoord | — |
 | lmakṯaba | bibliotheek | library | naamwoord | mv: lmakṯabaṯ |
 | lmalik | koning | king | naamwoord | mv: lmuluk |
-| lmusawana | hulp | staff | naamwoord | — |
+| lmusawana | hulp | help | naamwoord | — |
 | lmuɛellim | leraar | teacher | naamwoord | mv: lmuɛellimin |
 | lqiṣṣa | verhaal | story | naamwoord | ook: ṯḥaǧiṯ · mv: lqiṣṣaṯ |
 | luɣa | taal | language | naamwoord | ook: awař · mv: luɣaṯ |
@@ -303,9 +303,9 @@
 | lɛutla | vakantie | holiday | naamwoord | ook: fakans |
 | mabruk | gefeliciteerd | congratulations | klein woord | — |
 | maca | maar | but | klein woord | ook: walakin |
-| macca | eten | to eat | naamwoord | — |
+| macca | eten | food | naamwoord | — |
 | macina | trein | train | naamwoord | mv: macinaṯ |
-| maǧa | als | as | klein woord | ook: mařa |
+| maǧa | als | if | klein woord | ook: mařa |
 | mamec | hoe | how | klein woord | ook: mammec |
 | mani | waar | where | klein woord | — |
 | mani mma | overal | everywhere | klein woord | — |
@@ -357,7 +357,7 @@
 | qama | bed | bed | naamwoord | mv: qamaṯ |
 | qḇeř | voor (tijd) | before (time) | klein woord | ook: qiḇař |
 | qer | minder | fewer | klein woord | — |
-| qess | snijden | cutting | werkwoord | ook: fři |
+| qess | snijden | to cut | werkwoord | ook: fři |
 | qqim | zitten, blijven | sit, stay | werkwoord | — |
 | řaaḇɛa | woensdag | Wednesday | naamwoord | — |
 | řaɣa | roepen | shout | werkwoord | — |
@@ -414,7 +414,7 @@
 | seɣ | kopen | buy | werkwoord | — |
 | seḥḥ | gezond | healthy | bijv. naamwoord | — |
 | semma | bellen | to call | werkwoord | — |
-| seř | horen | to belong | werkwoord | — |
+| seř | horen | to hear | werkwoord | — |
 | seṭṭac | zestien | sixteen | telwoord | ook: seṭṭacaa |
 | setta | zes | six | telwoord | ook: sett |
 | settin | zestig | sixty | telwoord | — |
@@ -431,7 +431,7 @@
 | sseft | zaterdag | Saturday | naamwoord | — |
 | ṣṣeḥḥeṯ | gezondheid | health | naamwoord | — |
 | ssejjaaṯ | boom (collectief) | tree (collective) | naamwoord | — |
-| ssekk | sturen | to steer | werkwoord | — |
+| ssekk | sturen | send | werkwoord | — |
 | ssekwila | school | school | naamwoord | ook: madrase · mv: ssekwilaṯ |
 | ssen | weten, kennen | know | werkwoord | — |
 | sseŋw | koken | to cook | werkwoord | ook: ṯaaṯaa |
@@ -441,7 +441,7 @@
 | ssiweř | praten, spreken | talk, speak | werkwoord | — |
 | ssuq | markt | market | naamwoord | mv: řeswaq |
 | stilu | pen | pen | naamwoord | mv: stilawaṯ |
-| su | drinken | drinks | werkwoord | — |
+| su | drinken | to drink | werkwoord | — |
 | supa | soep | soup | naamwoord | — |
 | suqwaḥ | suiker | sugar | naamwoord | — |
 | ṯaḇrat | brief, de post | letter, the mail | naamwoord | mv: ṯiḇraṯin |
@@ -495,12 +495,12 @@
 | ṯsaɛaṯ | horloge | watch | naamwoord | mv: ṯisaɛaṯin |
 | tseɛṭac | negentien | nineteen | telwoord | ook: tseɛṭacaa |
 | ṯsiřit | schoen | shoe | naamwoord | mv: ṯisiřa |
-| ṯsunta | kussen | kissing | naamwoord | mv: ṯisuntawin |
+| ṯsunta | kussen (om op te slapen) | pillow, cushion | naamwoord | mv: ṯisuntawin |
 | ṭṭaaf i | naast | next to | klein woord | ook: zzaṯ |
 | ttaman | prijs | price | naamwoord | — |
 | ttariqa | manier | way | naamwoord | mv: ttariqaṯ |
 | ṯṯarix | geschiedenis | history | naamwoord | — |
-| tteḇsi | bord | board | naamwoord | mv: ttḇasa |
+| tteḇsi | bord | plate | naamwoord | mv: ttḇasa |
 | tteffaḥ | appel (soort) | apple (kind) | naamwoord | mv: ṯiteffaḥin |
 | ṭṭeṣ | slapen | to sleep | werkwoord | — |
 | ttiliḇizyun | televisie | television | naamwoord | mv: ttiliḇizyunaṯ |
@@ -516,7 +516,7 @@
 | ṯxaḏent | ring | ring | naamwoord | mv: ṯixuḏam |
 | ṯyaẓiṭṭ | kip | chicken | naamwoord | mv: ṯiyaẓiḍin |
 | učma | zus | sister | naamwoord | ook: wečma · mv: issma |
-| uḏem | gezicht | sight | naamwoord | ook: aɣembub · mv: uḏmawen |
+| uḏem | gezicht | face | naamwoord | ook: aɣembub · mv: uḏmawen |
 | uff | nat | wet | bijv. naamwoord | — |
 | ulaḇudd | zeker | sure | klein woord | ook: mya ḏi mya |
 | umi | aan wie | to whom | klein woord | — |
@@ -586,18 +586,18 @@
 | ɛeṣṣeḇ | boos zijn | be angry | werkwoord | — |
 | ɛicrin | twintig | twenty | telwoord | — |
 | ɛzizi | oom (vaderskant) | uncle (paternal) | naamwoord | mv: ɛmumi ~ ɛwazizi |
-| aḥendǦia / aniyḇu | jongen | boy | ww | — |
-| deffaṛ / awaṛn (i) | achter | behind | znw_m_ev | — |
-| exs | houden van | love | ww | — |
-| familya | familie | family | ww | — |
-| ggwej | ver | far | ww | — |
-| ggweḏ | Bang (ww) | Afraid (ww) | ww | — |
-| iɣza | rivier | river | znw_m_mv | — |
-| jjeddi | Opa, Grootvader | Grandpa, Grandfather | ww | — |
-| llecccin | sinaasappel (coll.) | orange (coll.) | ww | — |
-| ttaaf (i) / zzaṭ | naast | next to | ww | — |
-| ṛxeḏini | dan, toen, vervolgens | then, then, then | ww | — |
-| ẓer | Liggen | Lie | ww | — |
+| aḥendǦia / aniyḇu | jongen | boy | naamwoord | — |
+| deffaṛ / awaṛn (i) | achter | behind | klein woord | — |
+| exs | houden van | love | werkwoord | — |
+| familya | familie | family | naamwoord | — |
+| ggwej | ver | far | werkwoord | — |
+| ggweḏ | Bang (ww) | be afraid | werkwoord | — |
+| iɣza | rivier | river | naamwoord | — |
+| jjeddi | Opa, Grootvader | Grandpa, Grandfather | naamwoord | — |
+| llecccin | sinaasappel (coll.) | orange (coll.) | naamwoord | — |
+| ttaaf (i) / zzaṭ | naast | next to | klein woord | — |
+| ṛxeḏini | dan, toen, vervolgens | then, after that | klein woord | — |
+| ẓer | Liggen | Lie | werkwoord | — |
 
 ## Niveau A2
 
@@ -629,14 +629,14 @@
 | aceffar | dief | thief | naamwoord | mv: iceffaren |
 | aceɛɛua | haar | hair | naamwoord | mv: iceɛɛuan |
 | acniw | tweeling | twins | naamwoord | mv: acniwen |
-| acuﬀuṛ | chauffeur | driver | naamwoord | mv: icuffuṛen |
+| acuffuṛ | chauffeur | driver | naamwoord | mv: icuffuṛen |
 | aḏaaɣař | blind | blind | bijv. naamwoord | vr: ṯaḏaaɣač |
 | aḏan n tmuaṯ | worm | worm | naamwoord | — |
 | aḏef | binnengaan | enter, go inside | werkwoord | — |
 | aḍeggʷař | schoonvader, zwager | father-in-law, brother-in-law | naamwoord | mv: iḍuřan |
 | aḍehcua | doof, dove | deaf, deaf person | naamwoord | mv: iḍehcuṛa · vr: ṯaḍehcuaṯ |
 | aḍewwaa | dorp | village | naamwoord | mv: iḍewwaan |
-| aḏiř | duif | pigeon | naamwoord | ook: zzḇiḇ |
+| aḍiř | druif | grape | naamwoord | ook: zzḇiḇ |
 | afaattu | vlinder | butterfly | naamwoord | — |
 | afḏis | hamer | hammer | naamwoord | mv: ifḏisen |
 | afeǧaḥ | boer | farmer | naamwoord | mv: ifeǧaḥen |
@@ -650,11 +650,11 @@
 | aɣezḏis | zijkant, rib | side, rib | naamwoord | mv: iɣezḏisen |
 | aɣirin | daarheen, daar | over there, there | klein woord | — |
 | aɣrum n tḇaɣřa | paddenstoel | mushroom | naamwoord | — |
-| aɣyay | noot | note | naamwoord | — |
+| aɣyay | noot | nut | naamwoord | — |
 | aɣyuř | ezel | donkey | naamwoord | mv: iɣyař |
-| aḥeﬀaf | kapper | hairdresser | naamwoord | mv: iḥeffafen |
+| aḥeffaf | kapper | hairdresser | naamwoord | mv: iḥeffafen |
 | aḥeddiq | vlam | flame | naamwoord | mv: iḥeddiqen |
-| aḥeř | moe zijn, moe worden | be tired, get tired | werkwoord | — |
+| aḥeř | moe zijn, moe worden, genoeg krijgen van, tevergeefs proberen | be tired, get fed up with, try in vain | werkwoord | — |
 | aḥessen | scheren | shave | werkwoord | — |
 | ajeǧaḇ | gewaad, djellaba | robe, djellaba | naamwoord | mv: ijeǧaḇen |
 | ajeǧiḏ | koning | king | naamwoord | mv: ijeǧiḏen |
@@ -670,7 +670,7 @@
 | amecnaw | zoals | like, as | klein woord | — |
 | amejjun | oor | ear | naamwoord | mv: imejjan |
 | amen | geloven | to believe | werkwoord | — |
-| amenɣi | ruzie | row | naamwoord | — |
+| amenɣi | ruzie | quarrel | naamwoord | — |
 | ameřɣiɣ | hersenen | brain | naamwoord | — |
 | amesmia | spijker | nail | naamwoord | mv: imesmian |
 | amesřem | moslim | Muslim | naamwoord | mv: imseřmen |
@@ -685,7 +685,7 @@
 | anejjaa | timmerman | carpenter | naamwoord | mv: inejjaan |
 | anewji | gast, bezoeker | guest, visitor | naamwoord | mv: inewjiwen |
 | anewyew | bezoek | visit | naamwoord | mv: inewyewen |
-| aniyna | bel | call | naamwoord | — |
+| aniyna | bel | bell | naamwoord | — |
 | aqa | kijk, hier is | look, here is | klein woord | ook: aqqa / aq- / aqq- |
 | aqedduḥ | blik | can | naamwoord | mv: iqedduḥen |
 | aqiḍun | tent | tent | naamwoord | mv: iqiḍan |
@@ -729,7 +729,7 @@
 | azeɛɛam | dapper | brave | bijv. naamwoord | vr: ṯazeɛɛant |
 | aziḏan | geweer | gun | naamwoord | ook: rqabus |
 | aziyza | rauw | raw | bijv. naamwoord | — |
-| azizun | stom | stupid | bijv. naamwoord | vr: ṯazizunt |
+| azizun | stom (kan niet praten) | mute (unable to speak) | bijv. naamwoord | vr: ṯazizunt |
 | aɛaayan | naakt | naked | bijv. naamwoord | vr: ṯaɛaayant |
 | aɛeskari | soldaat | soldier | naamwoord | mv: iɛeskariyen |
 | aɛezri | jonge man | young man | naamwoord | mv: iɛezriyen |
@@ -784,7 +784,7 @@
 | djesseq | lijm | glue | naamwoord | — |
 | ḏřem | schuld | debt | naamwoord | ook: amaawas · mv: imaawasen |
 | ḏřeq | loslaten | let go | werkwoord | — |
-| ḏyes ttiḇeṯ | proeven | samples | uitdrukking | — |
+| ḏyes ttiḇeṯ | proeven | taste | uitdrukking | — |
 | ḏɛef | zwak | weak | bijv. naamwoord | ook: yaxu |
 | emsaḥ | poetsen | to polish | werkwoord | — |
 | esqiṛ | klap | clap | naamwoord | — |
@@ -796,7 +796,7 @@
 | farmaɛia | apotheek | pharmacy | naamwoord | mv: farmaɛiaṯ |
 | faṛṛeɣ | gieten, schenken | pour | werkwoord | — |
 | fḏaṛ | ontbijten | have breakfast | werkwoord | — |
-| fḏeḥ | drijven | to conduct | werkwoord | — |
+| fḏeḥ | drijven | float | werkwoord | — |
 | fḍeř | beter zijn | be better | werkwoord | — |
 | ffaa | verstoppen | hide | werkwoord | — |
 | ffaḏ | dorst hebben | be thirsty | werkwoord | — |
@@ -806,7 +806,7 @@
 | fiřu | draad | wire | naamwoord | mv: ifiřan |
 | fiṯu | tak | branch | naamwoord | — |
 | fiza | visum | visa | naamwoord | mv: fizaṯ |
-| fřina | remmen | brakes | werkwoord | — |
+| fřina | remmen | to brake | werkwoord | — |
 | funara | hoofddoek | headscarf | naamwoord | mv: funaraṯ |
 | furṣa | kans | chance | naamwoord | mv: furaṣ |
 | g | in | in | klein woord | — |
@@ -865,14 +865,14 @@
 | jjuf | borst | chest | naamwoord | ook: ibbec |
 | jmeɛ | verzamelen | gather, collect | werkwoord | — |
 | juffiḏ | billen | buttocks | naamwoord | — |
-| kacef | raden | councils | werkwoord | — |
+| kacef | raden (gokken) | guess | werkwoord | — |
 | kangaru | kangoeroe | kangaroo | naamwoord | mv: ikangaruṯen |
 | kartpustal | ansichtkaart | postcard | naamwoord | mv: kartpustalaṯ |
 | kaṣiṭa | cassette | cassette | naamwoord | mv: kaṣiṭaṯ |
 | kasku | helm | helmet | naamwoord | mv: ikaskuṯen |
 | kebb | gieten, inschenken | to pour | werkwoord | — |
 | kemmeř | afmaken, voltooien | finish, complete | werkwoord | — |
-| keyyef | roken | smoking | werkwoord | — |
+| keyyef | roken | to smoke | werkwoord | — |
 | kicc | met jou | with you | klein woord | — |
 | kiḏi | met mij | with me | klein woord | — |
 | kk | langsgaan, passeren | pass by | werkwoord | — |
@@ -894,7 +894,7 @@
 | lisṯiɛmaṛ | gebruik | usage | naamwoord | — |
 | liṯru | liter | litre | naamwoord | mv: liṯrawaṯ |
 | ljarima | misdaad | crime | naamwoord | mv: ljara'im |
-| llaḇaḇu | aanrecht | countertop | naamwoord | mv: llaḇaḇawaṯ |
+| llaḇaḇu | gootsteen, aanrecht | sink, countertop | naamwoord | mv: llaḇaḇawaṯ |
 | llaḥa | bezig | busy | naamwoord | — |
 | ḷḷah yehdi-k | alsjeblieft (lett. God leide je) | please (lit. may God guide you) | uitdrukking | — |
 | ḷḷa | God | God | naamwoord | ook: ḷḷah / aḷḷah |
@@ -902,7 +902,7 @@
 | llewwel | eerst | first | klein woord | — |
 | llisṯa | lijst | list | naamwoord | mv: llisṯaṯ |
 | llumiya | kalender | calendar | naamwoord | mv: llumiyaṯ |
-| lmakla | eten | to eat | naamwoord | — |
+| lmakla | eten | food | naamwoord | — |
 | lmanam | droom | dream | naamwoord | — |
 | lmasafa | afstand | distance | naamwoord | ook: lbuɛḏ · mv: lmasafaṯ |
 | lmecṛubaṯ | frisdrank | soda | naamwoord | — |
@@ -926,7 +926,7 @@
 | manis | waarvandaan | where from | klein woord | — |
 | maziɣ | Berber | Berber | naamwoord | mv: imaziɣen |
 | mbřa | zonder | without | klein woord | — |
-| mceḍ | kammen | combs | werkwoord | — |
+| mceḍ | kammen | to comb | werkwoord | — |
 | mecruḇat | drankje | drink | naamwoord | — |
 | mekaniko | monteur | mechanic | naamwoord | mv: mikanikuṯ |
 | meɛṛuf | bekend | known | bijv. naamwoord | ook: iṯwassen |
@@ -959,7 +959,7 @@
 | nnuqaaṯ | zilver | silver | naamwoord | — |
 | ns | overnachten | spend the night | werkwoord | — |
 | ŋw | gaar zijn, rijp zijn | be cooked, be ripe | werkwoord | — |
-| paṛka | parkeren | parking | werkwoord | — |
+| paṛka | parkeren | to park | werkwoord | — |
 | parki | plein | square | naamwoord | ook: plaṣṣa · mv: plaṣṣaṯ |
 | ṗaṣṭiyya | pil | pill | naamwoord | mv: ṗaṣṭiyyaṯ |
 | paṭṛun | baas | boss | naamwoord | mv: ipaṭṛunen |
@@ -1002,7 +1002,7 @@
 | řfeřfeř iteqqsen | chilipeper | chili pepper | naamwoord | — |
 | řɣaḇeṯ | bos | forest | naamwoord | mv: řeɣwaḇi |
 | řɣaraḏ | bedoeling | intention | naamwoord | — |
-| řha | bezig zijn | are busy | werkwoord | — |
+| řha | bezig zijn | be busy | werkwoord | — |
 | řhaad | gepraat | chatter, talk | naamwoord | mv: řehrud |
 | řḥař | situatie, toestand | situation, condition | naamwoord | — |
 | řḥedd | grens | border | naamwoord | mv: řḥuḏuḏ |
@@ -1037,7 +1037,7 @@
 | sḇedd | stoppen, laten staan | stop, leave alone | werkwoord | — |
 | sḇeḥ | mooi zijn, goed zijn | be pretty, be good | werkwoord | — |
 | scaa | dronken worden | get drunk | werkwoord | — |
-| seffaa | fluiten | flutes | werkwoord | — |
+| seffaa | fluiten | whistle | werkwoord | — |
 | seǧem | groeten, hand geven | greet, shake hands | werkwoord | — |
 | sejjel | opnemen (geluid) | record (audio) | werkwoord | — |
 | seḵsu | couscous | couscous | naamwoord | ook: seysu |
@@ -1057,7 +1057,7 @@
 | ssaaf | munt (geld) | coin (money) | naamwoord | ook: nneɛnaɛ |
 | ṣṣaṛf | (terug)wisselgeld | (return) change | naamwoord | — |
 | ṣṣbeṛ | geduld | patience | naamwoord | — |
-| sscen | tonen, laten zien | show, show | werkwoord | ook: sseḍhaa |
+| sscen | tonen, laten zien | show | werkwoord | ook: sseḍhaa |
 | ṣṣḍeɛ | lawaai | noise | naamwoord | — |
 | sseḏḥa | zich schamen | be ashamed | werkwoord | — |
 | sseḍhaa | laten zien | show | werkwoord | — |
@@ -1074,7 +1074,7 @@
 | sseqnunni | rollen | roll | werkwoord | — |
 | ssewjeḏ | voorbereiden | to prepare | werkwoord | — |
 | sseyyed | meneer, heilige | Mr, saint | naamwoord | mv: ssyaḏ |
-| sseɛḏ | geluk | happiness | naamwoord | — |
+| sseɛḏ | geluk | luck | naamwoord | — |
 | ssfaaɣ | buigen | bend | werkwoord | ook: aḏaṛ |
 | ssɣuyy | schreeuwen | shout | werkwoord | ook: jeɛjeɛ |
 | ssibba | reden, oorzaak | reason, cause | naamwoord | ook: sabab · mv: řesbab |
@@ -1132,7 +1132,7 @@
 | ṯaqmijjaṯ | hemd | shirt | naamwoord | — |
 | ṯaquřact | cirkel | circle | naamwoord | — |
 | ṯařa | waterbron | water spring | naamwoord | mv: ṯařiwin |
-| ṯasebbač | kraan | crane | naamwoord | mv: ṯisebbařin |
+| ṯasebbač | kraan | tap, faucet | naamwoord | mv: ṯisebbařin |
 | ṯasejjaaṯ | boom (één) | tree (one) | naamwoord | mv: ṯisejjuṛa |
 | ṯaseḵsuṯ | pot | pot | naamwoord | mv: ṯiseḵsuṯin |
 | ṯaṣṗanyut | Spaanse, Spaans (taal) | Spanish woman, Spanish (language) | naamwoord | mv: ṯiṣṗunya |
@@ -1155,7 +1155,7 @@
 | ṯaɛejjact | stof (vuil) | dust (dirt) | naamwoord | mv: ṯiɛejjajin |
 | ṯaɛraft | Arabische, Arabisch (taal) | Arab woman, Arabic (language) | naamwoord | mv: ṯaɛraḇin |
 | ṯaɛzaact | jonge vrouw | young woman | naamwoord | mv: ṯiɛezriyin |
-| tḇan | lijken | corpses | werkwoord | — |
+| tḇan | lijken | seem | werkwoord | — |
 | ṯḇanant | banaan (één) | banana (one) | naamwoord | mv: ṯiḇananin |
 | ṯḇaṭaṭṭ | aardappel (één) | potato (one) | naamwoord | mv: ṯiḇaṭaṭin |
 | ṯcacaṯ | pet | cap | naamwoord | mv: ṯicacaṯin |
@@ -1174,7 +1174,7 @@
 | ṯiřmect | huid | skin | naamwoord | — |
 | ṯiscart | knoflook | garlic | naamwoord | — |
 | ṯisi | bodem | bottom | naamwoord | — |
-| ṯkuppat | kop | head | naamwoord | mv: ṯikuppaṯin |
+| ṯkuppat | kop (om uit te drinken) | cup | naamwoord | mv: ṯikuppaṯin |
 | ṯmaaṯ | baard | beard | naamwoord | mv: ṯimira |
 | ṯmandařint | mandarijn (één) | mandarin (one) | naamwoord | mv: ṯimandařinin |
 | ṯmazixt | Berberse vrouw, Berbers (taal) | Berber woman, Berber (language) | naamwoord | mv: ṯimaziɣin |
@@ -1189,7 +1189,7 @@
 | ṯṣuneṭṭ | inwikkeldoek (baby) | swaddling cloth (baby) | naamwoord | mv: ṯiṣunaḍ |
 | ṯṯayriba | ervaring | experience | naamwoord | — |
 | ṭṭef | pakken, vangen, krijgen | grab, catch, get | werkwoord | — |
-| tteḥqiq | controle | control | naamwoord | — |
+| tteḥqiq | controle | check, checking | naamwoord | — |
 | ttfuḥ | ruiken, geurig | to smell, fragrant | werkwoord | — |
 | ttimsaḥ | krokodil | crocodile | naamwoord | mv: ttmasaḥ |
 | ttqacia | sok of kous | sock or stocking | naamwoord | — |
@@ -1202,7 +1202,7 @@
 | ṯxizzut | wortel (één) | carrot (one) | naamwoord | mv: ṯixizzuṯin |
 | tɛellem | leren | learn | werkwoord | — |
 | uaɣ | goud | gold | naamwoord | — |
-| uaja | dromen | dreams | werkwoord | — |
+| uaja | dromen | to dream | werkwoord | — |
 | uca | toen, dan | then, when | klein woord | — |
 | uḏay | Jood | Jew | naamwoord | mv: uḏayen |
 | uma | broer | brother | naamwoord | mv: ayeṯma ~ awmaṯen |
@@ -1236,20 +1236,20 @@
 | yaziḏ | haan | rooster | naamwoord | mv: iyaẓiḍen |
 | yedji-s n uma | nicht | niece | naamwoord | mv: issi-s n uma |
 | yegga | gedaan | done | uitdrukking | — |
-| ymaa | jagen | hunting | werkwoord | — |
+| ymaa | jagen | to hunt | werkwoord | — |
 | zid | ga door! | go on! | klein woord | — |
 | zři | iets draaien | turn something | werkwoord | — |
-| zu | blaffen | bark | werkwoord | — |
+| zu | blaffen | to bark | werkwoord | — |
 | ẓwa | oversteken | cross over | werkwoord | — |
 | ɛaaḍ | uitnodigen | to invite | werkwoord | — |
 | ɛaan | duwen | push | werkwoord | — |
 | ɛaḏ | nog, nog niet | still, not yet | klein woord | — |
-| zzadj | bidden | to pray | werkwoord | — |
+| ẓẓaǧ | bidden | to pray | werkwoord | — |
 | ɛaheḏ | beloven | promise | werkwoord | ook: qaweṛ |
 | zzaṯ | voor (plaats) | in front of (place) | klein woord | — |
 | ɛaweḏ | vertellen | tell | werkwoord | — |
 | ɛḇaa | meten, voor de gek houden | to measure, to fool | werkwoord | — |
-| ɛḏes | niezen | sneezing | werkwoord | — |
+| ɛḏes | niezen | sneeze | werkwoord | — |
 | ɛḏu | voorbijgaan | pass by | werkwoord | — |
 | zzecṯ n ziṯun | olijfolie | olive oil | naamwoord | — |
 | zzekrun | slot (van een deur) | lock (of a door) | naamwoord | mv: zzkaren |
@@ -1263,19 +1263,20 @@
 | zzin | schoonheid | beauty | naamwoord | — |
 | ɛqeḇ | terugkeren | return | werkwoord | — |
 | ɛqeř | zich herinneren, herkennen | remember, recognize | werkwoord | — |
-| ẓẓu | planten | plants | werkwoord | — |
+| ẓẓu | planten | to plant | werkwoord | — |
 | zzyenfa | rusten | rest | werkwoord | — |
 | zɛef | bijten | bite | werkwoord | — |
 | zɛem | durven | to dare | werkwoord | — |
-| aǧenna | hemel, lucht | the air | znw_m_ev | — |
-| iggʷey | ver zijn | be far | ww | — |
-| leccin | Appelsien | Orange | ww | — |
-| lmexzen | de overheid | the government | znw_m_ev | — |
-| sewyeḏ | Bereiden | Prepare | ww | — |
-| ssewyeḏ | voorbereiden | to prepare | ww | — |
-| yārḏen | tarwe | wheat | znw_m_mv | — |
-| ṯaɣmaaṯ (n) uɣiř | de elleboog | the elbow | znw_v_ev | — |
-| ṯřaṯa (n) imuan | driemaal | three times | ww | — |
+| aḏḇia | duif | pigeon, dove | naamwoord | — |
+| aǧenna | hemel, lucht | sky | naamwoord | — |
+| iggʷey | ver zijn | be far | werkwoord | — |
+| leccin | Appelsien | Orange | naamwoord | — |
+| lmexzen | de overheid | the government | naamwoord | — |
+| sewyeḏ | Bereiden | Prepare | werkwoord | — |
+| ssewyeḏ | voorbereiden | to prepare | werkwoord | — |
+| yārḏen | tarwe | wheat | naamwoord | — |
+| ṯaɣmaaṯ (n) uɣiř | de elleboog | the elbow | naamwoord | — |
+| ṯřaṯa (n) imuan | driemaal | three times | klein woord | — |
 
 ## Niveau B1
 
@@ -1288,7 +1289,7 @@
 | aaweř | vluchten | flee | werkwoord | — |
 | aawes | lijken op (+ ḏi) | resemble (+ ḏi) | werkwoord | ook: caba |
 | aaxu | losmaken | loosen | werkwoord | — |
-| aay | verlichten, oplichten | illuminate, illuminate | werkwoord | — |
+| aay | verlichten, oplichten | illuminate | werkwoord | — |
 | aaẓ | breken | break | werkwoord | — |
 | abeccun | vagina | vagina | naamwoord | mv: ibeccunen |
 | aḇennay | metselaar | mason | naamwoord | mv: iḇennayen |
@@ -1301,7 +1302,7 @@
 | aḏḏuwex | duizelig | dizzy | bijv. naamwoord | — |
 | aḏeggwař | schoonzoon (van een man) | son-in-law (of a man) | naamwoord | mv: iḍuřan |
 | aɣaṛṛaf | waterkan | water jug | naamwoord | mv: iɣaṛṛafen |
-| aɣarri | bedrog | deception | naamwoord | — |
+| aɣarri | bedrog | deceit | naamwoord | — |
 | aɣesmia | kaak | jaw | naamwoord | mv: iɣesmian |
 | aɣi asemmam | karnemelk | buttermilk | naamwoord | — |
 | aɣrus | boomstam | tree trunk | naamwoord | mv: iɣrusen |
@@ -1317,7 +1318,7 @@
 | amensi | avondeten | dinner, evening meal | naamwoord | mv: imensiyen |
 | amesṯen | bescherming | protection | naamwoord | — |
 | amesɛi | bedelaar | beggar | naamwoord | mv: imesɛan |
-| amettin | dode | dead person | naamwoord | mv: imettinen |
+| amettin | dode, lijk | dead person, corpse | naamwoord | mv: imettinen |
 | amɣaa | schoonvader | father-in-law | naamwoord | mv: imɣaan |
 | amnus | bezorgdheid | concern | naamwoord | — |
 | amyan | grote geitenbok | large billy goat | naamwoord | mv: imyanen |
@@ -1335,7 +1336,7 @@
 | aqellaw | penis | penis | naamwoord | mv: iqellawen |
 | aqezzaz | gierig | stingy | bijv. naamwoord | ook: joɛ · vr: ṯaqezzast |
 | ařami | totdat | until | klein woord | — |
-| arifi | Riffijn | Riffin | naamwoord | mv: irifiyen |
+| arifi | Riffijn | Riffian | naamwoord | mv: irifiyen |
 | aṛṛay | wil | will | naamwoord | — |
 | arrḇeḥ | overwinning | victory | naamwoord | — |
 | aṛṛeḥmeṯ | genade, goedheid | mercy, goodness | naamwoord | — |
@@ -1343,7 +1344,7 @@
 | arric | vacht, veren | fur, feathers | naamwoord | — |
 | arruḥ | ziel of geest | soul or spirit | naamwoord | — |
 | aṛṛẓeq | fortuin, rijkdom | fortune, wealth | naamwoord | — |
-| aryiyi | bibberen | shivering | werkwoord | — |
+| aryiyi | bibberen | shiver | werkwoord | — |
 | aseḏḥi | schaamte | shame | naamwoord | ook: ḥecma |
 | asennan | doorn | thorn | naamwoord | mv: isennanen |
 | asřif | zwager of schoonzus | brother-in-law or sister-in-law | naamwoord | mv: isřifen |
@@ -1360,7 +1361,7 @@
 | ayujiř | wees (jongen) | orphan (boy) | naamwoord | mv: iyujiřen |
 | aẓwaa | wortel (plant), spier | root (plant), muscle | naamwoord | mv: iẓewṛan |
 | azyaw | mand | basket | naamwoord | mv: izyawen |
-| azyen n nnhaa | middaguur | noon | naamwoord | — |
+| azyen n nnhaa | middaguur | noon, midday | naamwoord | — |
 | aɛḇan | weegschaal | scale | naamwoord | mv: iɛḇanen |
 | aɛejmi | kalf | calf | naamwoord | mv: iɛejmiyen |
 | aɛekkaz | wandelstok | walking stick | naamwoord | mv: iɛekkazen |
@@ -1390,14 +1391,14 @@
 | cceɛ | aansteken, aandoen | light, turn on | werkwoord | ook: ssiɣ |
 | ccɣeř | bezigheid | occupation | naamwoord | — |
 | cciṭan | duivel | devil | naamwoord | mv: ccayaṭin |
-| ccuxřeṯ | snurken | snoring | werkwoord | — |
+| ccuxřeṯ | snurken | snore | werkwoord | — |
 | cehṛayen | twee maanden | two months | klein woord | — |
 | cmes | inpakken | pack | werkwoord | — |
 | cmez | krabben | to scratch | werkwoord | — |
-| cnef | roosteren, grillen | roasting, grilling | werkwoord | ook: ccwa |
+| cnef | roosteren, grillen | roast, grill | werkwoord | ook: ccwa |
 | cqa | kunnen schelen (+ meewerkend vnw.) | care, matter (+ indirect pron.) | werkwoord | — |
 | cuaḏu | vlo | flea | naamwoord | mv: icuaḏan |
-| cxaa | snurken | snoring | werkwoord | — |
+| cxaa | snurken | snore | werkwoord | — |
 | ḏarr | beschadigen | damage | werkwoord | — |
 | ḏarrez | weven | to weave | werkwoord | — |
 | ḏarreɛ | omhelzen | embrace | werkwoord | — |
@@ -1408,18 +1409,18 @@
 | ḍḏiwana | douane | customs | naamwoord | mv: ḍḏiwanaṯ |
 | ḏeř | bedekken | cover | werkwoord | — |
 | deřbuga | trom | drum | naamwoord | mv: deřbugaṯ |
-| ḍua | rondlopen | walking around | werkwoord | — |
+| ḍua | rondlopen | walk around | werkwoord | — |
 | dɛa | smeken, vervloeken, dagvaarden | beg, curse, summon | werkwoord | — |
 | faacu | arend | eagle | naamwoord | — |
 | faayeḏ | krom | crooked | bijv. naamwoord | — |
 | feǧeq | splijten | split | werkwoord | — |
 | fekk | redden, oplossen | save, solve | werkwoord | ook: ḏřeq |
-| fewwaa | stomen | steaming | werkwoord | — |
+| fewwaa | stomen | steam | werkwoord | — |
 | ffeẓ | kauwen | chew | werkwoord | — |
 | fḥeř | seks hebben | have sex | werkwoord | — |
 | fřinu | rem | brake | naamwoord | mv: fřinawaṯ |
 | fumaḏa | zalf | ointment | naamwoord | — |
-| gaanez | opscheppen | to boast | werkwoord | — |
+| gaanez | opscheppen (stoer doen) | to boast | werkwoord | — |
 | ǧem | spinnen (wol) | spin (wool) | werkwoord | — |
 | ǧeqqaḏ | tang | pliers | naamwoord | — |
 | gewweḏ | leiden | to lead | werkwoord | — |
@@ -1432,22 +1433,22 @@
 | ɣaḇyuṭa | meeuw | seagull | naamwoord | mv: ɣaḇyuṭaṯ |
 | ɣanim | bamboe | bamboo | naamwoord | — |
 | ɣarr | jaloezie | jealousy | naamwoord | — |
-| ɣḏaa | verraden | betrayed | werkwoord | — |
+| ɣḏaa | verraden | betray | werkwoord | — |
 | ɣḏeř | laten vallen | drop | werkwoord | — |
 | ɣḏes | zinken | to sink | werkwoord | — |
 | ɣez | graven | to dig | werkwoord | — |
-| ɣmez | knipperen | flashing | werkwoord | — |
+| ɣmez | knipperen | blink | werkwoord | — |
 | ḥaac | mantel | cloak | naamwoord | — |
 | ḥaawec | oprapen | pick up | werkwoord | — |
 | ḥala mḏania | geboorteakte | birth certificate | naamwoord | ook: lizḏiyaṯ |
 | ḥarek | aanval | attack | naamwoord | ook: hjem |
-| ḥarrec | roeren of mengen | stirring or mixing | werkwoord | — |
+| ḥarrec | roeren of mengen | stir, mix | werkwoord | — |
 | harred | praten | talk, speak | werkwoord | — |
 | hḏa | leiden (religie), weiden | lead (religion), graze | werkwoord | — |
 | ḥekk | wrijven | to rub | werkwoord | — |
 | ḥkem | heersen | rule, govern | werkwoord | — |
 | hna | rustig zijn, in vrede zijn | be calm, be at peace | werkwoord | — |
-| ḥraq | aanbranden | burning | werkwoord | ook: cmeḏ |
+| ḥraq | aanbranden | burn, scorch | werkwoord | ook: cmeḏ |
 | hudd | bedreigen | to threaten | werkwoord | — |
 | hwa | naar beneden gaan, afdalen | to go down, to descend | werkwoord | — |
 | hweř | ruw (gedrag) | rough (behavior) | bijv. naamwoord | — |
@@ -1476,7 +1477,7 @@
 | jjenn | geest, djinn | spirit, djinn | naamwoord | mv: jjnun |
 | jmeḏ | bevriezen | freeze | werkwoord | — |
 | karru | kar | cart | naamwoord | mv: ikarruṯen |
-| kkʷua | beledigen, uitschelden | insult, insult | werkwoord | ook: sayeṛ |
+| kkʷua | beledigen, uitschelden | insult, scold | werkwoord | ook: sayeṛ |
 | kuffu | schuim | foam | naamwoord | — |
 | kukayin | cocaïne | cocaine | naamwoord | — |
 | ladaḇ | beleefdheid | politeness | naamwoord | — |
@@ -1490,7 +1491,7 @@
 | lkufr | kofferbak | trunk | naamwoord | mv: lkufraṯ |
 | llajua | baksteen (soort) | brick (kind) | naamwoord | mv: ṯilajuaṛin |
 | llif | liefje | sweetheart, dear | naamwoord | — |
-| lmal | bezit | possess | naamwoord | ook: agṛa |
+| lmal | bezit | property, possession | naamwoord | ook: agṛa |
 | lmuhimm | hoe dan ook | anyway, however | klein woord | — |
 | lmunkaṛ | zonde | sin | naamwoord | mv: lmanakiṛ |
 | lpitrul | petroleum | petroleum | naamwoord | — |
@@ -1514,7 +1515,7 @@
 | mɛacaṯ | gezelschap | company | naamwoord | — |
 | ndem | spijt hebben | be sorry | werkwoord | — |
 | nḍeq | verklaren, beginnen te spreken | explain, begin to speak | werkwoord | — |
-| ndeř | begraven | buried | werkwoord | — |
+| ndeř | begraven | bury | werkwoord | — |
 | neffeḍ | afstoffen, uitschudden | dust, shake out | werkwoord | — |
 | niaz | hiel | heel | naamwoord | — |
 | nkaa | ontkennen | to deny | werkwoord | — |
@@ -1528,7 +1529,7 @@
 | nqes | verminderen | decrease, reduce | werkwoord | — |
 | nɛem | toegeven | to give in | werkwoord | — |
 | ṗaḇu | kalkoen | turkey | naamwoord | mv: iṗaḇuṯen |
-| qaddef | roeien | rowing | werkwoord | — |
+| qaddef | roeien | to row | werkwoord | — |
 | qaṛṛeḇ | naderen, dichterbij komen | to approach, to come closer | werkwoord | — |
 | qaɛ | helemaal | completely | klein woord | — |
 | qḍa | op zijn (eten), dun worden | run out (food), get thin | werkwoord | — |
@@ -1547,7 +1548,7 @@
 | řeɣnuj | liederen | songs | naamwoord | — |
 | řeḥḥeg | aankomen | arrive | werkwoord | — |
 | řeḥkam | oordeel | judgment | naamwoord | — |
-| řeḥria | zijde | side, silk | naamwoord | — |
+| řeḥria | zijde | silk | naamwoord | — |
 | řeknina | pil | pill | naamwoord | mv: řekninaṯ |
 | řemḥiameṯ | zakdoek, handdoekje | handkerchief, small towel | naamwoord | mv: řemḥiamaṯ |
 | řemraḥ | binnenplaats | courtyard | naamwoord | mv: řemraḥaṯ |
@@ -1566,13 +1567,13 @@
 | řmeskin | stakker | poor wretch | naamwoord | mv: řemsakin |
 | řqebb | capuchon | hood | naamwoord | mv: řeqbub |
 | řqews | boog | arch | naamwoord | mv: řeqwas |
-| rucc | spatten | splashing | werkwoord | — |
+| rucc | spatten | to splash | werkwoord | — |
 | řum | hooi | hay | naamwoord | — |
 | řɛawḏa | merrie | mare | naamwoord | mv: řɛawḏaṯ |
 | řɛeḇḏ | mens, gelovige | human being, believer | naamwoord | mv: řeɛḇaḏ |
 | řɛeṣkaa | leger | army | naamwoord | — |
 | sarreḥ | uitrekken | stretch | werkwoord | — |
-| sawem | onderhandelen (prijs) | negotiate (price) | werkwoord | — |
+| sawem | onderhandelen (prijs) | haggle, negotiate (price) | werkwoord | — |
 | sbeyyen | aantonen | demonstrate | werkwoord | — |
 | sḏeɛ | irriteren | annoy | werkwoord | — |
 | sebbaa | geduld geven (God) | grant patience (God) | werkwoord | — |
@@ -1593,7 +1594,7 @@
 | sseḇsi | hasjpijp | hashish pipe | naamwoord | mv: ssḇasa |
 | ssecc | voeden, te eten geven | feed | werkwoord | — |
 | ssefsi | smelten, uitpakken | melt, unpack | werkwoord | — |
-| sseɣmi | verbouwen | renovate | werkwoord | — |
+| sseɣmi | verbouwen (gewas) | grow, cultivate (crops) | werkwoord | — |
 | sseḥma | opwarmen | warm up, heat | werkwoord | — |
 | sseḥnunneḍ | inwikkelen | wrap up | werkwoord | — |
 | ssemm | gif | poison | naamwoord | mv: ssumum |
@@ -1605,11 +1606,11 @@
 | ssiaḍ | aankleden (iemand) | dress (someone) | werkwoord | — |
 | ssiḏef | binnenlaten | let in | werkwoord | — |
 | ssiggʷeḏ | bang maken | scare, frighten | werkwoord | — |
-| ssuṯaa | eisen, vragen | demands, questions | werkwoord | — |
+| ssuṯaa | eisen, vragen | demand, ask | werkwoord | — |
 | ssyem | opvoeden | raise, bring up | werkwoord | — |
 | ssyiwen | verzadigen, vol maken | satiate, fill up | werkwoord | — |
 | susef | spugen | spit | werkwoord | — |
-| sxef | flauwvallen | fainting | werkwoord | — |
+| sxef | flauwvallen | faint | werkwoord | — |
 | ṯaaḇift | stiefdochter | stepdaughter | naamwoord | mv: ṯaaḇiḇin |
 | ṯaaffixt | blaar | blister | naamwoord | mv: ṯiaffixin |
 | taak | met rust laten (+ meewerkend vnw.) | leave alone (+ indirect pron.) | werkwoord | — |
@@ -1648,7 +1649,7 @@
 | ṯasřiṯ | bruid | bride | naamwoord | mv: ṯisřaṯin |
 | ṯaṯa | kameleon | chameleon | naamwoord | mv: ṯaṯiwin |
 | ṯateḇsect | schoteltje | saucer | naamwoord | mv: ṯiteḇsiyin |
-| ṯaxceft | val | fall | naamwoord | — |
+| ṯaxceft | val (om iets te vangen) | trap | naamwoord | — |
 | ṯaxeṣṣaaṯ | nederlaag | defeat | naamwoord | — |
 | ṯayḏa | den | pine | naamwoord | mv: ṯayḏiwin |
 | ṯayya | slavin | female slave | naamwoord | mv: ṯayyawin ~ ṯayyaṯin |
@@ -1663,7 +1664,7 @@
 | ṯemẓi | jeugd, kindertijd | youth, childhood | naamwoord | — |
 | ṯeqṛa | gebakken | fried | bijv. naamwoord | — |
 | ṯfiɣṛa | slang | snake | naamwoord | mv: ṯifiɣṛaṯin |
-| ṯɣaaḏent | schorpioen | scorpio | naamwoord | mv: ṯiɣaaḏmiwin |
+| ṯɣaaḏent | schorpioen | scorpion | naamwoord | mv: ṯiɣaaḏmiwin |
 | ṯɣaast | offer | sacrifice | naamwoord | — |
 | ṯɣuyyiṯ | schreeuw | scream, shout | naamwoord | mv: ṯiɣuyya |
 | ṯḥajit | verhaal, sprookje | story, fairy tale | naamwoord | mv: ṯiḥuja |
@@ -1680,17 +1681,17 @@
 | ṯisi (n) ufus | handpalm | palm | naamwoord | — |
 | ṯiyuqit | parel | pearl | naamwoord | ook: ṯyaqut · mv: ṯiyaquṯin |
 | ṯizḏent | palmboom | palm tree | naamwoord | mv: ṯizḏenin |
-| ṯizi | doorgang; eigenbelang | passage; self-interest | naamwoord | — |
+| ṯizi | doorgang, dal; eigenbelang | passage, valley; self-interest | naamwoord | — |
 | ṯizzeč | nier | kidney | naamwoord | — |
 | ṯkasect | glaasje | small glass | naamwoord | mv: ṯikasiyin |
 | ṯquḇeḥt | vogel | bird | naamwoord | mv: ṯiquḇɛaṯin |
 | ṯracca | visnet | fishing net | naamwoord | mv: ṯiracciwin |
 | ṯřixt | klei | clay | naamwoord | — |
-| ṯsa | lever | liver | naamwoord | mv: ṯisawin |
+| ṯsa | lever | liver | naamwoord | mv: ṯisawin ~ ṯisattin |
 | ṯṣaḇunt | stuk zeep | bar of soap | naamwoord | mv: ṯiṣaḇunin |
 | ṯsappa | spade | spade | naamwoord | — |
 | ttaa | vragen om, smeken | ask for, beg | werkwoord | — |
-| ttaas | schuldig zijn | be guilty | werkwoord | — |
+| ttaas | schuldig zijn | owe, be guilty | werkwoord | — |
 | ttaḇa | tabak | tobacco | naamwoord | — |
 | ttaḇec | blauwe plek | bruise | naamwoord | — |
 | ttaḇeɛ | litteken | scar | naamwoord | mv: ttwaḇeɛ |
@@ -1701,7 +1702,7 @@
 | turnifis | schroevendraaier | screwdriver | naamwoord | mv: turnifisaṯ |
 | ṯxancet | zak | bag, sack | naamwoord | mv: ṯixuncay |
 | ṯzayyiṯ | gebed | prayer | naamwoord | ook: ṣṣala · mv: ṣṣalawaṯ |
-| ṯzuwɣeḏ | blozen | blushing | naamwoord | — |
+| ṯzuwɣeḏ | blozen | blush | naamwoord | — |
 | uaṯu | vijgenboom | fig tree | naamwoord | mv: uaṯan |
 | učma ṯameqqrant | oudere zus | older sister | naamwoord | mv: issma ṯimeqqṛanin |
 | učma ṯamezzyant | jongere zus | younger sister | naamwoord | mv: issma ṯimeẓẓyanin |
@@ -1717,14 +1718,14 @@
 | wseɛ | met velen zijn | be many | werkwoord | — |
 | wṣṣa | adviseren, opdragen | advise, instruct | werkwoord | — |
 | xḇec | krabben | to scratch | werkwoord | — |
-| xseṛ | falen | failure | werkwoord | — |
+| xseṛ | falen | fail | werkwoord | — |
 | yum | dag (bij tellen) | day (when counting) | naamwoord | mv: iyyam |
 | yumayen | twee dagen | two days | klein woord | — |
-| zaaḏ | scheten laten | farting | werkwoord | — |
-| zḏem | hakken | heels | werkwoord | — |
+| zaaḏ | scheten laten | to fart | werkwoord | — |
+| zḏem | hakken (hout) | chop (wood) | werkwoord | — |
 | ẓemm | uitknijpen, persen | squeeze, press | werkwoord | — |
 | zeyyeḏ | bevallen, baren | give birth | werkwoord | — |
-| zum | vasten | fasting | werkwoord | — |
+| zum | vasten | to fast | werkwoord | — |
 | ɛajiḇ | verbazingwekkend | amazing | klein woord | — |
 | ɛamayen | twee jaar | two years | klein woord | — |
 | ɛayen | wachten op | wait for | werkwoord | — |
@@ -1733,19 +1734,19 @@
 | ẓẓeř | gaan liggen | lie down | werkwoord | — |
 | ɛess | bewaken, opletten | guard, watch over | werkwoord | — |
 | ɛfes | trappen op | step on | werkwoord | — |
-| zzi | melken | milking | werkwoord | — |
+| zzi | melken | to milk | werkwoord | — |
 | zziǧez | medelijden | pity | naamwoord | — |
 | ɛini | waarschijnlijk | probably | klein woord | — |
 | ɛjeḇ | bevallen, leuk vinden (+ meewerkend vnw.) | please, like (+ indirect pron.) | werkwoord | — |
 | ɛlaxaṭaṛ | omdat | because | klein woord | ook: ɛlaxaṭaa |
-| ajemmad-in | Overkant | Other side | znw_m_ev | — |
-| aḏarraf (n ihaakusen) | de schoenmaker | the shoemaker | znw_m_ev | — |
-| iri (n) umaayuř | de kraag | the collar | znw_m_mv | — |
-| myaa | oogsten, maaien | harvest, mow | ww | — |
-| ssmun | samenvoegen | to combine | ww | — |
-| ssusef | spugen | spit | ww | — |
-| ṯarremmant (n) uḏaa | de kuit | the calf | znw_v_ev | — |
-| ṯisi (n) ufus | de handpalm | the palm | znw_v_mv | — |
+| ajemmad-in | Overkant | Other side | naamwoord | — |
+| aḏarraf (n ihaakusen) | de schoenmaker | the shoemaker | naamwoord | — |
+| iri (n) umaayuř | de kraag | the collar | naamwoord | — |
+| myaa | oogsten, maaien | harvest, mow | werkwoord | — |
+| ssmun | samenvoegen | to combine | werkwoord | — |
+| ssusef | spugen | spit | werkwoord | — |
+| ṯarremmant (n) uḏaa | de kuit | the calf | naamwoord | — |
+| ṯisi (n) ufus | de handpalm | the palm | naamwoord | — |
 
 ## Niveau B2
 
@@ -1757,7 +1758,7 @@
 | aḇarraḥ | omroeper op de markt | market crier | naamwoord | mv: iḇarraḥen |
 | aḇeǧaɛ | slijk | mud | naamwoord | — |
 | acessas n lḥebs | gevangenisbewaarder | prison guard | naamwoord | mv: iɛessasen n lḥebs |
-| acrag | looien | tanning | werkwoord | — |
+| acrag | looien | to tan (leather) | werkwoord | — |
 | aḏḏar | afgrond (klif) | abyss (cliff) | naamwoord | mv: iḏḏaren |
 | aǧun | grote tamboerijn | large tambourine | naamwoord | mv: aǧunen |
 | aɣ- | hier heb je, alsjeblieft (+ meewerkend vnw.) | here you go, please (+ indirect pron.) | klein woord | — |
@@ -1766,7 +1767,7 @@
 | aḥurri | vrije man | free man | naamwoord | mv: iḥurriyen |
 | ajɛuḏ | veulen | foal | naamwoord | — |
 | akwaḏrun | deurpost | door post | naamwoord | mv: ikwaḏrunen |
-| aman iḇaawen | brak | broke | bijv. naamwoord | — |
+| aman iḇaawen | brak | brackish | bijv. naamwoord | — |
 | amcum | stout persoon, slecht persoon | naughty person, bad person | naamwoord | mv: imcumen |
 | amjaa | sikkel of zeis | sickle or scythe | naamwoord | mv: imjaan |
 | amuaḏus | karkas | carcass | naamwoord | mv: imuaḏas |
@@ -1813,11 +1814,11 @@
 | ccraḇ | gefermenteerde drank | fermented drink | naamwoord | — |
 | ccɛaa | lichaamshaar | body hair | naamwoord | — |
 | cekkaa | lof | praise | naamwoord | — |
-| ddebbuz | knuppel | bat | naamwoord | mv: ddbabez |
+| ddebbuz | knuppel | club, cudgel | naamwoord | mv: ddbabez |
 | ddegg | raar ding | weird thing | naamwoord | — |
 | ddeɛwa | vermaning | admonition | naamwoord | — |
 | ddhen aḥuṛi | ghee | ghee | naamwoord | — |
-| dekk | aanstampen, pletten | tamping, crushing | werkwoord | — |
+| dekk | aanstampen, pletten | tamp, crush | werkwoord | — |
 | faaɣ | krom zijn | be crooked | werkwoord | — |
 | faaq | scheiden, verdelen | separate, divide | werkwoord | — |
 | farina | zachte tarwe | soft wheat | naamwoord | — |
@@ -1826,7 +1827,7 @@
 | fřan | die-en-die (m) | so-and-so (M) | klein woord | — |
 | fřana | die-en-die (v) | so-and-so (f) | klein woord | — |
 | fṯeř | rollen (couscous) | roll (couscous) | werkwoord | — |
-| gg řqařeḇ | smeden | forging | uitdrukking | — |
+| gg řqařeḇ | smeden | to forge | uitdrukking | — |
 | ɣaaḇeř | zeven of ziften | to sieve or to sift | werkwoord | — |
 | ɣiḏu | bundel gekaarde wol | bundle of carded wool | naamwoord | mv: iɣiḏwen |
 | ḥaay | malen | grind, mill | werkwoord | — |
@@ -1846,9 +1847,9 @@
 | imeǧařen | testikels | testicles | naamwoord | — |
 | imexṯan | besnijdenis | circumcision | naamwoord | — |
 | imqeddef | peddel | paddle | naamwoord | — |
-| inaafeḍ | milt | spleen | naamwoord | mv: inaafḍawen |
+| inaafeḍ | milt | spleen | naamwoord | mv: inaafḍawen ~ inaafaḍ |
 | inaḏan | goede daden | good deeds | naamwoord | — |
-| iwettḏen | neet | nee | naamwoord | — |
+| iwettḏen | neet (eitje van een luis) | nit (louse egg) | naamwoord | — |
 | iwzan | grof gemalen tarwe | coarsely ground wheat | naamwoord | — |
 | iyaǧen | schouderblad | shoulder blade | naamwoord | — |
 | izaggwen | schaamhaar | pubic hair | naamwoord | — |
@@ -1881,8 +1882,8 @@
 | mmenḍaa | weggegooid worden | to be thrown away | werkwoord | — |
 | mmenz | verkocht worden | be sold | werkwoord | — |
 | mřaḏas | elkaar naderen | approach each other | werkwoord | — |
-| mřaɣa | elkaar roepen | calling each other | werkwoord | — |
-| mřewṯa | elkaar slaan | hitting each other | werkwoord | — |
+| mřaɣa | elkaar roepen | call each other | werkwoord | — |
+| mřewṯa | elkaar slaan | hit each other | werkwoord | — |
 | msenneḏ | op elkaar leunen | lean on each other | werkwoord | — |
 | m(u) | eigenares van, vrouw met | female owner of, woman with | klein woord | — |
 | muḏ | vlechten | braid | werkwoord | — |
@@ -1911,7 +1912,7 @@
 | qřa | bakken (in olie) | fry (in oil) | werkwoord | — |
 | qubbu | djellaba | djellaba | naamwoord | mv: iqubbuṯen |
 | řḇaa | vasteland | mainland | naamwoord | — |
-| řḇedjuḏ | eikel | jerk | naamwoord | — |
+| řḇedjuḏ | eikel (van een eik) | acorn | naamwoord | — |
 | řḇuameṯ | couscouspan (stomen) | couscous pot (steamer) | naamwoord | mv: řḇuamaṯ |
 | řefjaa | dageraad | dawn | naamwoord | — |
 | řeḥṛam | iets wat verboden is (religie) | something forbidden (religion) | naamwoord | — |
@@ -1932,13 +1933,13 @@
 | semseřqa | laten ontmoeten | introduce, bring together | werkwoord | — |
 | sqaṛṛeḇ | dichterbij brengen | bring closer | werkwoord | — |
 | ṣřeḥ | verzoenen, goedmaken | reconcile, make up | werkwoord | — |
-| sřuddi | kwijlen | drool | werkwoord | — |
-| ṣṣaa | kalmeren, beschermen | calm down, protect | werkwoord | — |
-| ssaaweṯ | dorsen | threshing | werkwoord | — |
+| sřuddi | kwijlen | dribble, drool | werkwoord | — |
+| ṣṣaa | kalmeren, beschermen | calm, shield | werkwoord | — |
+| ssaaweṯ | dorsen | thresh | werkwoord | — |
 | ssemneɣ | laten vechten | make fight | werkwoord | — |
 | ssens | laten overnachten | let spend the night | werkwoord | — |
 | ssi | meneer, heilige (kort) | Mr, saint (short) | naamwoord | — |
-| ssifef | zeven | seven | werkwoord | — |
+| ssifef | zeven (meel, met een zeef) | to sieve | werkwoord | — |
 | ssiḥeř | moe maken | make you tired | werkwoord | — |
 | ssijj | gluren | peek, spy | werkwoord | — |
 | ssizzeř | laten rennen | make run | werkwoord | — |
@@ -1950,7 +1951,7 @@
 | ṯafṯič | lont | wick | naamwoord | mv: ṯifṯiřin |
 | ṯaɣaṛṛaḇut | bootje | small boat | naamwoord | mv: ṯiɣaṛṛuḇa |
 | ṯaɣrast | bijenkorf | beehive | naamwoord | mv: ṯiɣrasin |
-| ṯaɣyuč | ezelin | donkey | naamwoord | mv: ṯiɣyař |
+| ṯaɣyuč | ezelin | female donkey | naamwoord | mv: ṯiɣyař |
 | ṯaḥraymect | sluwheid | cunning | naamwoord | — |
 | ṯaḥrust (n) umeǧǧun | oorlel | earlobe | naamwoord | — |
 | ṯajeǧaft | kleine djellaba, jurk | small djellaba, dress | naamwoord | mv: ṯijeǧaḇin |
@@ -2040,5 +2041,5 @@
 | zzina | overspel | adultery | naamwoord | — |
 | ɛizz | geliefd zijn | be loved | werkwoord | — |
 | zzman | vroeger, verleden | formerly, the past | naamwoord | — |
-| ayemmaḏ | tegenoverliggende kant | opposite side | znw_m_ev | — |
-| ṯaḥrusṯ (n) umeǧǧun | de oorlel | the earlobe | znw_v_ev | — |
+| ayemmaḏ | tegenoverliggende kant | opposite side | naamwoord | — |
+| ṯaḥrusṯ (n) umeǧǧun | de oorlel | the earlobe | naamwoord | — |

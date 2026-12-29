@@ -24,6 +24,8 @@ Klopt er een niet meer, schrijf dan een nieuwe regel met "vervangt B…". Alleen
 | B14 | 2026-12-30 | Export van u.tarifiyt.com (B13) alleen vergeleken met de woordenlijst; niets overgenomen. Na te kijken in eigen lijst: w0083 "duif" is waarschijnlijk "druif", w0067 en w0118 hebben het ligatuurteken voor ff, en de 31 rijen `alleen_oude_site` hebben vaak een verkeerde woordsoort. | `bron/nieuw/woorden.csv`, `assets/woordenlijst/woordenlijst.csv` |
 | B15 | 2026-12-30 | Idries doet niets met de export van u.tarifiyt.com. Niet opnieuw vergelijken of voorstellen. De mogelijke fouten in de eigen lijst uit B14 staan nog open. | besluit Idries |
 | B16 | 2026-12-30 | Open woordenlijst van Kossmann (WOLD, vocabulary 6, Tarifiyt): bevestigt dat w0083 druif is en niet duif, geeft een ander woord voor duif, en is bruikbaar als controlebron. Nog niets overgenomen. | https://wold.clld.org/vocabulary/6 ; data: github lexibank/wold |
+| B17 | 2026-12-30 | Alle 29 pagina's van de woordenlijst (p. 190-218) opnieuw regel voor regel nagelezen: de Tarifit-vormen kloppen. Niet nog eens doen. Fouten zaten in de vertalingen (Engels automatisch uit het Nederlands) en in woorden die niet in het boek staan. | tak `woordenlijst-controle` |
+| B18 | 2026-12-30 | De woordenlijst in het boek heeft zelf drukfouten; de grammatica gaat voor. Voorbeeld: p. 212 `ṯiřefṯ`, maar p. 40 en 45 `ṯiřeft` met de regel erbij. | scans p. 40, 45, 46, 59 |
 
 ## Werkwijze voor nieuwe zinnen
 1. Begin bij een boekzin en wijk zo min mogelijk af.

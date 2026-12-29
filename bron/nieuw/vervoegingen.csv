@@ -373,7 +373,7 @@ lachen,ḍḥec,na aḏ / a (toekomst),ḍeḥceɣ,tḍeḥceḏ,yeḍḥec,te�
 "langsgaan, passeren",kk,nu / steeds,tekkeɣ,ttekkeḏ,itekk,ttekk,ntekk,ttekkem,ttekkent,tekken,tekkent
 "langsgaan, passeren",kk,verleden,kkiɣ,ṯekkiḏ,yekka,ṯekka,nekka,ṯekkim,ṯekkint,kkin,kkint
 "langsgaan, passeren",kk,na aḏ / a (toekomst),kkeɣ,tekkeḏ,yekk,tekk,nekk,tekkem,tekkent,kken,kkent
-laten huilen,ssru,nu / steeds,=eɣ,ṯ=eḏ,ye=,ṯe=,ne=,ṯ=em,ṯ=ent,=en,=ent
+laten huilen,ssru,nu / steeds,ssruɣ,ṯessruḏ,yessru,ṯessru,nessru,ṯessrum,ṯessrunt,ssrun,ssrunt
 laten huilen,ssru,verleden,ssruɣ,ṯessruḏ,yessru,ṯessru,nessru,ṯessrum,ṯessrunt,ssrun,ssrunt
 laten huilen,ssru,na aḏ / a (toekomst),ssruɣ,tessruḏ,yessru,tessru,nessru,tessrum,tessrunt,ssrun,ssrunt
 laten ontmoeten,semseřqa,nu / steeds,semseřqiɣ,ṯsemseřqiḏ,isemseřqa,ṯsemseřqa,nsemseřqa,ṯsemseřqam,ṯsemseřqant,semseřqan,semseřqant
@@ -415,9 +415,9 @@ leven,ddaa,na aḏ / a (toekomst),ddaaɣ,teddaaḏ,yeddaa,teddaa,neddaa,teddaam,
 leven,ɛic,nu / steeds,tɛiceɣ,ttɛiceḏ,yetɛic,ttɛic,ntɛic,ttɛicem,ttɛicent,tɛicen,tɛicent
 leven,ɛic,verleden,ɛiceɣ,ṯɛiceḏ,iɛic,ṯɛic,nɛic,ṯɛicem,ṯɛicent,ɛicen,ɛicent
 leven,ɛic,na aḏ / a (toekomst),ɛiceɣ,tɛiceḏ,iɛic,tɛic,nɛic,tɛicem,tɛicent,ɛicen,ɛicent
-"lezen, studeren",ɣaa,nu / steeds,qqaaɣ,ṯeqqaaḏ,yeqqaa,ṯeqqaa,neqqaa,ṯeqqaam,ṯeqqaant,qqaan,qqaant
-"lezen, studeren",ɣaa,verleden,ɣṛiɣ,ṯeɣṛiḏ,yeɣṛa,ṯeɣṛa,neɣṛa,ṯeɣṛim,ṯeɣṛint,ɣṛin,ɣṛint
-"lezen, studeren",ɣaa,na aḏ / a (toekomst),ɣaaɣ,tɣaaḏ,iɣaa,tɣaa,nɣaa,tɣaam,tɣaant,ɣaan,ɣaant
+"lezen, studeren, leren",ɣaa,nu / steeds,qqaaɣ,ṯeqqaaḏ,yeqqaa,ṯeqqaa,neqqaa,ṯeqqaam,ṯeqqaant,qqaan,qqaant
+"lezen, studeren, leren",ɣaa,verleden,ɣṛiɣ,ṯeɣṛiḏ,yeɣṛa,ṯeɣṛa,neɣṛa,ṯeɣṛim,ṯeɣṛint,ɣṛin,ɣṛint
+"lezen, studeren, leren",ɣaa,na aḏ / a (toekomst),ɣaaɣ,tɣaaḏ,iɣaa,tɣaa,nɣaa,tɣaam,tɣaant,ɣaan,ɣaant
 lijken op (+ ḏi),aawes,verleden,aawseɣ,ṯaawseḏ,yaawes,ṯaawes,naawes,ṯaawsem,ṯaawsent,aawsen,aawsent
 lijken op (+ ḏi),aawes,na aḏ / a (toekomst),aawseɣ,taawseḏ,yaawes,taawes,naawes,taawsem,taawsent,aawsen,aawsent
 lopen,uyua,nu / steeds,gguaɣ,ṯegguaḏ,yeggua,ṯeggua,neggua,ṯegguam,ṯegguant,gguan,gguant
@@ -454,9 +454,9 @@ moe maken,ssiḥeř,na aḏ / a (toekomst),ssiḥřeɣ,tessiḥřeḏ,yessiḥe�
 moe zijn,haya,nu / steeds,thayiɣ,tthayiḏ,yethaya,tthaya,nthaya,tthayam,tthayant,thayan,thayant
 moe zijn,haya,verleden,hayiɣ,ṯhayiḏ,ihaya,ṯhaya,nhaya,ṯhayam,ṯhayant,hayan,hayant
 moe zijn,haya,na aḏ / a (toekomst),hayiɣ,thayiḏ,ihaya,thaya,nhaya,thayam,thayant,hayan,hayant
-"moe zijn, moe worden",aḥeř,nu / steeds,taḥḥřeɣ,ttaḥḥřeḏ,itaḥḥeř,ttaḥḥeř,ntaḥḥeř,ttaḥḥřem,ttaḥḥřent,taḥḥřen,taḥḥřent
-"moe zijn, moe worden",aḥeř,verleden,uḥřeɣ,ṯuḥřeḏ,yuḥeř,ṯuḥeř,nuḥeř,ṯuḥřem,ṯuḥřent,uḥřen,uḥřent
-"moe zijn, moe worden",aḥeř,na aḏ / a (toekomst),aḥřeɣ,taḥřeḏ,yaḥeř,taḥeř,naḥeř,taḥřem,taḥřent,aḥřen,aḥřent
+"moe zijn, moe worden, genoeg krijgen van, tevergeefs proberen",aḥeř,nu / steeds,taḥḥřeɣ,ttaḥḥřeḏ,itaḥḥeř,ttaḥḥeř,ntaḥḥeř,ttaḥḥřem,ttaḥḥřent,taḥḥřen,taḥḥřent
+"moe zijn, moe worden, genoeg krijgen van, tevergeefs proberen",aḥeř,verleden,uḥřeɣ,ṯuḥřeḏ,yuḥeř,ṯuḥeř,nuḥeř,ṯuḥřem,ṯuḥřent,uḥřen,uḥřent
+"moe zijn, moe worden, genoeg krijgen van, tevergeefs proberen",aḥeř,na aḏ / a (toekomst),aḥřeɣ,taḥřeḏ,yaḥeř,taḥeř,naḥeř,taḥřem,taḥřent,aḥřen,aḥřent
 "moeten, nodig hebben (+ meewerkend vnw.)",xeṣṣ,nu / steeds,txeṣṣeɣ,ttxeṣṣeḏ,yetxeṣṣ,ttxeṣṣ,ntxeṣṣ,ttxeṣṣem,ttxeṣṣent,txeṣṣen,txeṣṣent
 "moeten, nodig hebben (+ meewerkend vnw.)",xeṣṣ,verleden,xeṣṣeɣ,ṯxeṣṣeḏ,ixeṣṣ,ṯxeṣṣ,nxeṣṣ,ṯxeṣṣem,ṯxeṣṣent,xeṣṣen,xeṣṣent
 "moeten, nodig hebben (+ meewerkend vnw.)",xeṣṣ,na aḏ / a (toekomst),xeṣṣeɣ,txeṣṣeḏ,ixeṣṣ,txeṣṣ,nxeṣṣ,txeṣṣem,txeṣṣent,xeṣṣen,xeṣṣent
@@ -938,9 +938,9 @@ wrijven,ḥekk,na aḏ / a (toekomst),ḥekkeɣ,tḥekkeḏ,iḥekk,tḥekk,nḥ
 zeggen,ini,nu / steeds,qqaaɣ,ṯeqqaaḏ,yeqqaa,ṯeqqaa,neqqaa,ṯeqqaam,ṯeqqaant,qqaan,qqaant
 zeggen,ini,verleden,nniɣ,ṯenniḏ,yenna,ṯenna,nenna,ṯennam,ṯennant,nnan,nnant
 zeggen,ini,na aḏ / a (toekomst),iniɣ,tiniḏ,yini,tini,nini,tinim,tinint,inin,inint
-zeven,ssifef,nu / steeds,ssififeɣ,ṯessififeḏ,yessifif,ṯessifif,nessifif,ṯessififem,ṯessififent,ssififen,ssififent
-zeven,ssifef,verleden,ssiffeɣ,ṯessiffeḏ,yessifef,ṯessifef,nessifef,ṯessiffem,ṯessiffent,ssiffen,ssiffent
-zeven,ssifef,na aḏ / a (toekomst),ssiffeɣ,tessiffeḏ,yessifef,tessifef,nessifef,tessiffem,tessiffent,ssiffen,ssiffent
+"zeven (meel, met een zeef)",ssifef,nu / steeds,ssififeɣ,ṯessififeḏ,yessifif,ṯessifif,nessifif,ṯessififem,ṯessififent,ssififen,ssififent
+"zeven (meel, met een zeef)",ssifef,verleden,ssiffeɣ,ṯessiffeḏ,yessifef,ṯessifef,nessifef,ṯessiffem,ṯessiffent,ssiffen,ssiffent
+"zeven (meel, met een zeef)",ssifef,na aḏ / a (toekomst),ssiffeɣ,tessiffeḏ,yessifef,tessifef,nessifef,tessiffem,tessiffent,ssiffen,ssiffent
 zich aankleden,iaḍ,nu / steeds,yaṛṛḍeɣ,ṯyaṛṛḍeḏ,iyaṛṛeḍ,ṯyaṛṛeḍ,nyaṛṛeḍ,ṯyaṛṛḍem,ṯyaṛṛḍent,yaṛṛḍen,yaṛṛḍent
 zich aankleden,iaḍ,verleden,iaḍeɣ,ṯiaḍeḏ,yiaḍ,ṯiaḍ,niaḍ,ṯiaḍem,ṯiaḍent,iaḍen,iaḍent
 zich aankleden,iaḍ,na aḏ / a (toekomst),iaḍeɣ,tiaḍeḏ,yiaḍ,tiaḍ,niaḍ,tiaḍem,tiaḍent,iaḍen,iaḍent
@@ -1062,9 +1062,9 @@ drijven,fḏeḥ,na aḏ / a (toekomst),feḏḥeɣ,tfeḏḥeḏ,yefḏeḥ,tef
 seks hebben,fḥeř,nu / steeds,feḥḥřeɣ,ṯfeḥḥřeḏ,ifeḥḥeř,ṯfeḥḥeř,nfeḥḥeř,ṯfeḥḥřem,ṯfeḥḥřent,feḥḥřen,feḥḥřent
 seks hebben,fḥeř,verleden,feḥřeɣ,ṯfeḥřeḏ,yefḥeř,ṯefḥeř,nefḥeř,ṯfeḥřem,ṯfeḥřent,feḥřen,feḥřent
 seks hebben,fḥeř,na aḏ / a (toekomst),feḥřeɣ,tfeḥřeḏ,yefḥeř,tefḥeř,nefḥeř,tfeḥřem,tfeḥřent,feḥřen,feḥřent
-opscheppen,gaanez,nu / steeds,tgaanzeɣ,ttgaanzeḏ,yetgaanez,ttgaanez,ntgaanez,ttgaanzem,ttgaanzent,tgaanzen,tgaanzent
-opscheppen,gaanez,verleden,gaanzeɣ,ṯgaanzeḏ,igaanez,ṯgaanez,ngaanez,ṯgaanzem,ṯgaanzent,gaanzen,gaanzent
-opscheppen,gaanez,na aḏ / a (toekomst),gaanzeɣ,tgaanzeḏ,igaanez,tgaanez,ngaanez,tgaanzem,tgaanzent,gaanzen,gaanzent
+opscheppen (stoer doen),gaanez,nu / steeds,tgaanzeɣ,ttgaanzeḏ,yetgaanez,ttgaanez,ntgaanez,ttgaanzem,ttgaanzent,tgaanzen,tgaanzent
+opscheppen (stoer doen),gaanez,verleden,gaanzeɣ,ṯgaanzeḏ,igaanez,ṯgaanez,ngaanez,ṯgaanzem,ṯgaanzent,gaanzen,gaanzent
+opscheppen (stoer doen),gaanez,na aḏ / a (toekomst),gaanzeɣ,tgaanzeḏ,igaanez,tgaanez,ngaanez,tgaanzem,tgaanzent,gaanzen,gaanzent
 bakken,ggw,nu / steeds,teggweɣ,tteggweḏ,iteggw,tteggw,nteggw,tteggwem,tteggwent,teggwen,teggwent
 bakken,ggw,verleden,ggwiɣ,ṯeggwiḏ,yeggwa,ṯeggwa,neggwa,ṯeggwim,ṯeggwint,ggwin,ggwint
 bakken,ggw,na aḏ / a (toekomst),ggweɣ,teggweḏ,yeggw,teggw,neggw,teggwem,teggwent,ggwen,ggwent
@@ -1083,9 +1083,9 @@ stikken,jeyyef,na aḏ / a (toekomst),jeyyfeɣ,tjeyyfeḏ,ijeyyef,tjeyyef,njeyye
 bevriezen,jmeḏ,nu / steeds,jemmḏeɣ,ṯjemmḏeḏ,ijemmeḏ,ṯjemmeḏ,njemmeḏ,ṯjemmḏem,ṯjemmḏent,jemmḏen,jemmḏent
 bevriezen,jmeḏ,verleden,jemḏeɣ,ṯjemḏeḏ,yejmeḏ,ṯejmeḏ,nejmeḏ,ṯjemḏem,ṯjemḏent,jemḏen,jemḏent
 bevriezen,jmeḏ,na aḏ / a (toekomst),jemḏeɣ,tjemḏeḏ,yejmeḏ,tejmeḏ,nejmeḏ,tjemḏem,tjemḏent,jemḏen,jemḏent
-raden,kacef,nu / steeds,tkacafeɣ,ttkacafeḏ,yetkacaf,ttkacaf,ntkacaf,ttkacafem,ttkacafent,tkacafen,tkacafent
-raden,kacef,verleden,kacfeɣ,ṯkacfeḏ,ikacef,ṯkacef,nkacef,ṯkacfem,ṯkacfent,kacfen,kacfent
-raden,kacef,na aḏ / a (toekomst),kacfeɣ,tkacfeḏ,ikacef,tkacef,nkacef,tkacfem,tkacfent,kacfen,kacfent
+raden (gokken),kacef,nu / steeds,tkacafeɣ,ttkacafeḏ,yetkacaf,ttkacaf,ntkacaf,ttkacafem,ttkacafent,tkacafen,tkacafent
+raden (gokken),kacef,verleden,kacfeɣ,ṯkacfeḏ,ikacef,ṯkacef,nkacef,ṯkacfem,ṯkacfent,kacfen,kacfent
+raden (gokken),kacef,na aḏ / a (toekomst),kacfeɣ,tkacfeḏ,ikacef,tkacef,nkacef,tkacfem,tkacfent,kacfen,kacfent
 "gieten, inschenken",kebb,nu / steeds,tkebbiɣ,ttkebbiḏ,yetkebba,ttkebba,ntkebba,ttkebbam,ttkebbant,tkebban,tkebbant
 "gieten, inschenken",kebb,verleden,kebbeɣ,ṯkebbeḏ,ikebb,ṯkebb,nkebb,ṯkebbem,ṯkebbent,kebben,kebbent
 "gieten, inschenken",kebb,na aḏ / a (toekomst),kebbeɣ,tkebbeḏ,ikebb,tkebb,nkebb,tkebbem,tkebbent,kebben,kebbent
@@ -1191,9 +1191,9 @@ voorkomen,ssenjem,na aḏ / a (toekomst),ssnejmeɣ,tessnejmeḏ,yessenjem,tessen
 rollen,sseqnunni,nu / steeds,sseqnunnuyeɣ,ṯesseqnunnuyeḏ,yesseqnunnuy,ṯesseqnunnuy,nesseqnunnuy,ṯesseqnunnuyem,ṯesseqnunnuyent,sseqnunnuyen,sseqnunnuyent
 rollen,sseqnunni,verleden,sseqnunniɣ,ṯesseqnunniḏ,yesseqnunni,ṯesseqnunni,nesseqnunni,ṯesseqnunnim,ṯesseqnunnint,sseqnunnin,sseqnunnint
 rollen,sseqnunni,na aḏ / a (toekomst),sseqnunniɣ,tesseqnunniḏ,yesseqnunni,tesseqnunni,nesseqnunni,tesseqnunnim,tesseqnunnint,sseqnunnin,sseqnunnint
-verbouwen,sseɣmi,nu / steeds,sseɣmayeɣ,ṯesseɣmayeḏ,yesseɣmay,ṯesseɣmay,nesseɣmay,ṯesseɣmayem,ṯesseɣmayent,sseɣmayen,sseɣmayent
-verbouwen,sseɣmi,verleden,sseɣmiɣ,ṯesseɣmiḏ,yesseɣmi,ṯesseɣmi,nesseɣmi,ṯesseɣmim,ṯesseɣmint,sseɣmin,sseɣmint
-verbouwen,sseɣmi,na aḏ / a (toekomst),sseɣmiɣ,tesseɣmiḏ,yesseɣmi,tesseɣmi,nesseɣmi,tesseɣmim,tesseɣmint,sseɣmin,sseɣmint
+verbouwen (gewas),sseɣmi,nu / steeds,sseɣmayeɣ,ṯesseɣmayeḏ,yesseɣmay,ṯesseɣmay,nesseɣmay,ṯesseɣmayem,ṯesseɣmayent,sseɣmayen,sseɣmayent
+verbouwen (gewas),sseɣmi,verleden,sseɣmiɣ,ṯesseɣmiḏ,yesseɣmi,ṯesseɣmi,nesseɣmi,ṯesseɣmim,ṯesseɣmint,sseɣmin,sseɣmint
+verbouwen (gewas),sseɣmi,na aḏ / a (toekomst),sseɣmiɣ,tesseɣmiḏ,yesseɣmi,tesseɣmi,nesseɣmi,tesseɣmim,tesseɣmint,sseɣmin,sseɣmint
 slikken,sseɣři,nu / steeds,sseɣřayeɣ,ṯesseɣřayeḏ,yesseɣřay,ṯesseɣřay,nesseɣřay,ṯesseɣřayem,ṯesseɣřayent,sseɣřayen,sseɣřayent
 slikken,sseɣři,verleden,sseɣřiɣ,ṯesseɣřiḏ,yesseɣři,ṯesseɣři,nesseɣři,ṯesseɣřim,ṯesseɣřint,sseɣřin,sseɣřint
 slikken,sseɣři,na aḏ / a (toekomst),sseɣřiɣ,tesseɣřiḏ,yesseɣři,tesseɣři,nesseɣři,tesseɣřim,tesseɣřint,sseɣřin,sseɣřint
@@ -1274,9 +1274,9 @@ bijten,zɛef,na aḏ / a (toekomst),zeɛfeɣ,tzeɛfeḏ,yezɛef,tezɛef,nezɛef,
 durven,zɛem,nu / steeds,zeɛɛmeɣ,ṯzeɛɛmeḏ,izeɛɛem,ṯzeɛɛem,nzeɛɛem,ṯzeɛɛmem,ṯzeɛɛment,zeɛɛmen,zeɛɛment
 durven,zɛem,verleden,zeɛmeɣ,ṯzeɛmeḏ,yezɛem,ṯezɛem,nezɛem,ṯzeɛmem,ṯzeɛment,zeɛmen,zeɛment
 durven,zɛem,na aḏ / a (toekomst),zeɛmeɣ,tzeɛmeḏ,yezɛem,tezɛem,nezɛem,tzeɛmem,tzeɛment,zeɛmen,zeɛment
-hakken,zḏem,nu / steeds,zeddmeɣ,ṯzeddmeḏ,izeddem,ṯzeddem,nzeddem,ṯzeddmem,ṯzeddment,zeddmen,zeddment
-hakken,zḏem,verleden,zeḏmeɣ,ṯzeḏmeḏ,yezḏem,ṯezḏem,nezḏem,ṯzeḏmem,ṯzeḏment,zeḏmen,zeḏment
-hakken,zḏem,na aḏ / a (toekomst),zeḏmeɣ,tzeḏmeḏ,yezḏem,tezḏem,nezḏem,tzeḏmem,tzeḏment,zeḏmen,zeḏment
+hakken (hout),zḏem,nu / steeds,zeddmeɣ,ṯzeddmeḏ,izeddem,ṯzeddem,nzeddem,ṯzeddmem,ṯzeddment,zeddmen,zeddment
+hakken (hout),zḏem,verleden,zeḏmeɣ,ṯzeḏmeḏ,yezḏem,ṯezḏem,nezḏem,ṯzeḏmem,ṯzeḏment,zeḏmen,zeḏment
+hakken (hout),zḏem,na aḏ / a (toekomst),zeḏmeɣ,tzeḏmeḏ,yezḏem,tezḏem,nezḏem,tzeḏmem,tzeḏment,zeḏmen,zeḏment
 duwen,ɛaan,nu / steeds,ɛarrneɣ,ṯɛarrneḏ,iɛarren,ṯɛarren,nɛarren,ṯɛarrnem,ṯɛarrnent,ɛarrnen,ɛarrnent
 duwen,ɛaan,verleden,ɛaaneɣ,ṯɛaaneḏ,iɛaan,ṯɛaan,nɛaan,ṯɛaanem,ṯɛaanent,ɛaanen,ɛaanent
 duwen,ɛaan,na aḏ / a (toekomst),ɛaaneɣ,tɛaaneḏ,iɛaan,tɛaan,nɛaan,tɛaanem,tɛaanent,ɛaanen,ɛaanent
